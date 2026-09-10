@@ -1,0 +1,137 @@
+{
+  "candidate_id": "B010-R1-01",
+  "rater_id": "R1",
+  "prepared_at_utc": "2026-09-08T02:56:40.382775+00:00",
+  "sources": [
+    {
+      "source_id": "S1",
+      "url": "https://arxiv.org/html/2511.02864v3",
+      "source_date": "2025-12-22",
+      "accessed_at_utc": "2026-09-08T02:20:22.718445+00:00",
+      "locator": "§20, Problem6.37 and weighted-blow-up paragraphs; §1.3 for local-search method",
+      "type": "external_primary",
+      "summary": "Authors give a finite weighted-loop construction lower bound for classical tetrahedron density, report n=10,15,20,25,30 experiments and no improvement over 5/9. Same-problem evolutionary-search interface is explicit.",
+      "limitation": "Its stated 0.561666 upper bound is stale; use Baber S3 for stronger published 0.5615. Model efficacy is source-specific and not a measurement on our proposed exact adapter.",
+      "verbatim_excerpt": null,
+      "access_date": "2026-09-08"
+    },
+    {
+      "source_id": "S2",
+      "url": "https://github.com/google-deepmind/alphaevolve_repository_of_problems/blob/9f0b280845de6800db352a73b32ffd3ba91bd622/experiments/hypergraph_turan_tetrahedron/hypergraph_turan_tetrahedron.ipynb",
+      "source_date": "2026-07-01",
+      "accessed_at_utc": "2026-09-08T02:20:22.718445+00:00",
+      "locator": "cell1 remove_k4s/get_score/evaluate_sequences; cells2–4",
+      "type": "external_primary",
+      "summary": "Public code repairs all repeated-label tetrahedron patterns and distinct-label tetrahedra by deleting an offending edge. It evaluates a repaired template with coefficient 3 for aab and 6 for abc and returns a score and weights to evolutionary search.",
+      "limitation": "Source uses floating weights and normalizes without a zero guard. Cell2 randint(0,1,...) yields all-zero bits; the frozen second start is a proposed seeded Bernoulli adaptation. Source was only read as text, never imported or executed.",
+      "verbatim_excerpt": null,
+      "saved_files": [
+        {
+          "path": "../turan-notebook-source.ipynb",
+          "bytes": 12588,
+          "sha256": "a0ad9476a4a09ebb2d437aee9c315e57197411ebd8bff7ebabc00878ea27d28c"
+        },
+        {
+          "path": "../turan-notebook-fixed.ipynb",
+          "bytes": 12588,
+          "sha256": "a0ad9476a4a09ebb2d437aee9c315e57197411ebd8bff7ebabc00878ea27d28c"
+        }
+      ],
+      "access_date": "2026-09-08"
+    },
+    {
+      "source_id": "S3",
+      "url": "https://arxiv.org/abs/1201.3587v2",
+      "source_date": "2012-11-13",
+      "accessed_at_utc": "2026-09-08T02:20:22.718445+00:00",
+      "locator": "abstract",
+      "type": "external_primary",
+      "summary": "Rahil Baber reports improved upper bound 0.5615 for tetrahedron Turan density.",
+      "limitation": "Historical result; no claim this search establishes globally latest record.",
+      "verbatim_excerpt": null,
+      "access_date": "2026-09-08"
+    },
+    {
+      "source_id": "S4",
+      "url": "https://arxiv.org/abs/2511.12506v2",
+      "source_date": "2025-11-18",
+      "accessed_at_utc": "2026-09-08T02:20:22.718445+00:00",
+      "locator": "HTML v2 Abstract; Introduction paragraphs at lines45–76, especially ordinary-density distinction and absence of stability",
+      "type": "external_primary",
+      "summary": "The result is uniqueness of the large-n extremizer for sum of squared codegrees. Ordinary edge density is distinguished explicitly.",
+      "limitation": "v2 header is 18 Nov2025, while body displays August24 2026. The latter is not treated as a new arXiv submission. The theorem concerns squared codegrees, not ordinary density.",
+      "verbatim_excerpt": null,
+      "access_date": "2026-09-08",
+      "additional_url": "https://arxiv.org/html/2511.12506v2"
+    },
+    {
+      "source_id": "S5",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0095895625000802",
+      "source_date": null,
+      "accessed_at_utc": "2026-09-08T02:20:22.718445+00:00",
+      "locator": "publisher indexed excerpt, introduction",
+      "type": "external_primary",
+      "summary": "Non-linear Hamilton cycles in linear quasirandom and uniformly dense hypergraphs calls the ordinary tetrahedron Turan density a major open problem.",
+      "limitation": "Only current publisher search excerpt acquired; direct publisher open failed, date not independently fixed. Corroborative only.",
+      "verbatim_excerpt": null,
+      "access_date": "2026-09-08"
+    },
+    {
+      "source_id": "S6",
+      "url": "https://www.its.caltech.edu/~dconlon/simplicial.pdf",
+      "source_date": "2023-10-03",
+      "accessed_at_utc": "2026-09-08T02:20:22.718445+00:00",
+      "locator": "p2 Introduction",
+      "type": "external_primary",
+      "summary": "Conlon, Piga and Schulke call the tetrahedron Turan density unknown and conjectured 5/9.",
+      "limitation": "Author PDF first submission date from arXiv2310.01822; a 2026 search crawl date is not a publication date.",
+      "verbatim_excerpt": null,
+      "access_date": "2026-09-08"
+    },
+    {
+      "source_id": "S7",
+      "url": "https://www.erdosproblems.com/500",
+      "source_date": "2025-10-05 last edited",
+      "access_date": "2026-09-08",
+      "type": "live_status_maintainer_not_primary_theorem",
+      "locator": "OPEN badge; finite-computation label; problem statement and explanatory Turan paragraph; footer last-edited date",
+      "summary": "Live page marks the extremal tetrahedron problem open and gives the conjectural density 5/9.",
+      "limitation": "The parent question determines ex(n,K4^3); the finite-computation label is not a theorem excluding finite counterexamples to a conjectured density. Its displayed upper bound 0.5611666 conflicts with primary-source records, so no current numerical record is inferred. HTML fetch was inspected, then removed in favor of this short evidence card.",
+      "verbatim_excerpt": null
+    },
+    {
+      "source_id": "S8",
+      "url": "https://people.maths.ox.ac.uk/keevash/papers/turan-survey.pdf",
+      "source_date": "2011 survey",
+      "access_date": "2026-09-08",
+      "type": "external_primary_author_survey",
+      "locator": "p1 abstract/introduction; p18 tetrahedron discussion",
+      "summary": "Keevash treats the tetrahedron problem as a basic test case for general hypergraph extremal methods and discusses the diversity of extremal constructions and partial bounds.",
+      "limitation": "Historical survey, not a current status certificate; no old bound is called latest.",
+      "verbatim_excerpt": null
+    },
+    {
+      "source_id": "S9",
+      "url": "https://www.cambridge.org/core/books/abs/extremal-graph-and-hypergraph-theory/turan-problem-for-hypergraphs/DB09578A8F8BDC64A80F598CB3B35E7A",
+      "source_date": "2026 print publication year; exact online date unavailable",
+      "access_date": "2026-09-08",
+      "type": "external_primary_author_textbook_publisher_summary",
+      "locator": "Chapter17 Summary lines528–530; DOI and publication year lines549–555; chapter pp291–306",
+      "title": "The Turan Problem for Hypergraphs, Mubayi–Verstraete",
+      "doi": "10.1017/9781009585835.022",
+      "summary": "The author chapter summary says clique hypergraph extremal problems remain unresolved asymptotically and highlights ordinary tetrahedron density as a central conjecture.",
+      "limitation": "Only publisher summary read; chapter full text not acquired. The online-date widget is invalid, so only print year2026 is used. Shared source-only lead received from root before either original seal and independently opened.",
+      "verbatim_excerpt": null
+    }
+  ],
+  "source_inference_boundary": "Source summaries are paraphrases. Finite-predicate completeness, R0 cost bounds, M/N/D judgments, proposed stage, F scores and account are R1 assessment-level inferences, not measured source results. No new mathematical experiment was executed.",
+  "bounded_search_record": {
+    "work": "Checked precise ordinary-density status in current arXiv text, live problem page, public author code and 2026 Cambridge publisher summary; compared l2-norm results and historical upper bounds. Bounded outreach searches used Turan/tetrahedron with Quanta/ICM/famous terms and found no sufficient primary audience evidence.",
+    "negative_search_not_open_proof": true,
+    "failed_acquisitions_charged": [
+      "OPG corpus mirror404 after web failure",
+      "Publisher S5 direct-open failure; only indexed excerpt used",
+      "Erdos500 web cache failure followed by successful read-only HTML acquisition"
+    ]
+  }
+}

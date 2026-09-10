@@ -1,0 +1,446 @@
+{
+  "schema_version": "STATEMENT-FORMALIZATION-20260908-v1",
+  "is_template": false,
+  "assessment_id": "S1-B010-R1-01-statement-v1-s1-integrated-v1",
+  "assessed_at_utc": "2026-09-08T04:23:10.365307+00:00",
+  "statement": {
+    "statement_id": "STATEMENT-B010-R1-01-v1",
+    "title": "Turán(3,4)：超過5/9密度的完整加權模板反例",
+    "full_statement": "Let ex₃(n,K₄³) be the maximum number of edges of a simple 3-uniform hypergraph on n vertices with no four distinct vertices spanning all four triples. The ordinary Turán(3,4) density conjecture asserts limₙ→∞ ex₃(n,K₄³)/binom(n,3)=5/9, with real-valued normalization and n≥3. Equivalently the asymptotic extremal edge density is 5/9; this is ordinary edge density, not a codegree or ℓ₂ objective.",
+    "source_refs": [
+      {
+        "path": "research/unsolvedmath-targets/b010-20260908T020826Z/targets/B010-R1-01/source-card.json",
+        "sha256": "8f3736a6b2f70c709d0e144230a3d1be1cecec62e56f229fd70571ace911c43b"
+      },
+      {
+        "path": "research/unsolvedmath-targets/b010-20260908T020826Z/targets/B010-R1-01/README.md",
+        "sha256": "d53ff047897fc053993ca2dd651c7fa356fdc423cb4e1a6993a5769bc6f77cd1"
+      },
+      {
+        "path": "research/statement-formalization/s1-20260908T041831Z/scratch/S1-R1/B010-R1-01/original-source-card.json",
+        "sha256": "8f3736a6b2f70c709d0e144230a3d1be1cecec62e56f229fd70571ace911c43b"
+      },
+      {
+        "path": "research/statement-formalization/s1-20260908T041831Z/scratch/S1-R1/B010-R1-01/original-source.md",
+        "sha256": "d53ff047897fc053993ca2dd651c7fa356fdc423cb4e1a6993a5769bc6f77cd1"
+      }
+    ],
+    "objects_quantifiers_parameters_boundaries": [
+      "objects: Finite simple 3-uniform hypergraphs: edges are unordered 3-element subsets, with no repeated actual vertices.",
+      "quantifiers: Extremal maximum over every K₄³-free graph for each n; limit as natural n tends to infinity.",
+      "parameters: Uniformity 3, forbidden complete hypergraph order 4, density 5/9.",
+      "boundaries: n≥3 for normalization; every set of four distinct vertices lacks a triple; repeated template labels are allowed only in the route.",
+      "conventions: Normalize by binom(n,3), not n³; ordinary density, no codegree/ℓ₂ reinterpretation."
+    ],
+    "parent_statement": null,
+    "scope_note": "Assess the complete asymptotic mother conjecture. The 30-label denominator-196608 weighted multiset criterion is a sufficient strict-refutation branch only; its exhaustive failure is not equivalent to the mother conjecture. Exact registered route/outcome: Refute the ordinary edge-density conjecture pi(K4^3)=5/9. Representation and complete success predicate: 30 labelled template vertices, allowing zero weights and isolated vertices; an explicit bit for each of 4,930 unordered triples of types abc (three different labels) or aab (a≠b), with aaa prohibited. Integers z₀,…,z₂₉≥0 summing Q=196608=3·2¹⁶ give weights zᵢ/Q. For every multiset of four labels, at least one of its four subtriples is absent from the template (aaa is always absent). This includes aabb, all choices of repeated label in aabc, and abcd. Compute K=6 Σ_{abc∈E} zₐz_bz_c +3 Σ_{aab∈E} zₐ²z_b and require 9K>5Q³, strictly. All input and arithmetic are exact. A score rounded above 0.5555 or unrepaired input is not accepted. Standard bridge: form ordinary simple hypergraphs with part sizes t zᵢ and include exactly those triples of distinct ordinary vertices whose part-label multiset is in E. The full four-label predicate excludes every tetrahedron in every such blow-up. Its normalized edge density tends to K/Q³ as t→∞ by standard weighted blow-up counting. Thus a strictly passing finite pattern refutes π=5/9. This is a fixed general construction/criterion (paper S1 §20), not a new problem-specific proof to be discovered. No expanded blow-up is part of the reception certificate. The bounded 30-label Q-grid route is a sufficient success branch, with no claim every possible counterexample fits it or failure proves the conjecture."
+  },
+  "difficulty": {
+    "level": "medium",
+    "reason": "Finite edge sets and quantifiers are direct, but the three-uniform extremal maximum, ordinary density limit and weighted-blow-up relation need explicit definitions and normalization review. Mathlib's similarly named density is for 2-uniform simple graphs.",
+    "confidence": "medium",
+    "reusable_definition_basis": [
+      "FormalConjectures ThreeUniformHypergraph, IsCompleteSubgraph, Appears",
+      "Mathlib finite sets, cardinality, Nat.choose, real limits; SimpleGraph.turanDensity is a related design pattern only"
+    ],
+    "version_basis": "Fixed source commits below; no Lean executed in this run."
+  },
+  "public_formalization": {
+    "status": "related_only",
+    "checked_at_utc": "2026-09-08T04:23:10.365307+00:00",
+    "selected_source_ids": [
+      "FC-ThreeUniform",
+      "ML-TuranDensity"
+    ],
+    "search_log": [
+      {
+        "source": "Mathlib / Formal Conjectures / bounded public source search",
+        "query_or_scope": "Turan (FormalConjectures); turan (mathlib4); tetrahedron (FormalConjectures); hypergraph density (FormalConjectures); hypergraph (mathlib4); Turán (FormalConjectures)",
+        "searched_at_utc": "2026-09-08T04:21:29.628Z",
+        "result": "Bounded search supports related_only; raw queries, hits and failures are preserved in evidence_refs.",
+        "evidence_refs": [
+          {
+            "path": "research/statement-formalization/s1-20260908T041831Z/scratch/S1-R1/B010-R1-01/search-log.json",
+            "sha256": "9c54faba97e8b4d84e83726a998bbc6c897b465d5cbedfe3a37a7bd50edcbbb3"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "source_id": "FC-ThreeUniform",
+        "repository_url": "https://github.com/google-deepmind/formal-conjectures",
+        "commit": "2c817e975be7a95478b72a8429155ca568e1a3de",
+        "file_path": "FormalConjecturesForMathlib/Combinatorics/Hypergraph/ThreeUniform.lean",
+        "declaration": "ThreeUniformHypergraph; ThreeUniformHypergraph.IsCompleteSubgraph; ThreeUniformHypergraph.Appears",
+        "lean_version": "v4.33.1",
+        "mathlib_version": "0df444a360eaa60ab8c11dca51a86af692955474",
+        "statement_completeness": {
+          "kind": "definitions_only",
+          "complete_target_statement": false,
+          "load_bearing_definitions": "Three-element Finset edges and injective edge-preserving embedding supplied; no K₄³ density conjecture.",
+          "state": "incomplete",
+          "note": "{\"kind\": \"definitions_only\", \"complete_target_statement\": false, \"load_bearing_definitions\": \"Three-element Finset edges and injective edge-preserving embedding supplied; no K₄³ density conjecture.\"}",
+          "load_bearing_gaps": [
+            "Only related definitions/version located or target-statement completeness remains unestablished; see original comparison."
+          ]
+        },
+        "checked_at_utc": "2026-09-08T04:23:10.365307+00:00",
+        "build_evidence": {
+          "state": "unknown",
+          "source_ci": "not_checked",
+          "executed_this_run": false,
+          "note": "Source read only; no Lean/build execution.",
+          "evidence_refs": []
+        },
+        "local_source_ref": {
+          "path": "research/statement-formalization/s1-20260908T041831Z/scratch/S1-R1/sources/ThreeUniform.lean.txt",
+          "sha256": "b68617bb9621090d92a94a36d3d45d83d4c11df42bc1e1a348bfdb6a3cea3867"
+        },
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/2c817e975be7a95478b72a8429155ca568e1a3de/FormalConjecturesForMathlib/Combinatorics/Hypergraph/ThreeUniform.lean",
+        "source_refs": [
+          {
+            "path": "research/statement-formalization/s1-20260908T041831Z/scratch/S1-R1/sources/ThreeUniform.lean.txt",
+            "sha256": "b68617bb9621090d92a94a36d3d45d83d4c11df42bc1e1a348bfdb6a3cea3867"
+          },
+          {
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/2c817e975be7a95478b72a8429155ca568e1a3de/FormalConjecturesForMathlib/Combinatorics/Hypergraph/ThreeUniform.lean"
+          }
+        ],
+        "source_basis": "{\"kind\": \"definitions_only\", \"complete_target_statement\": false, \"load_bearing_definitions\": \"Three-element Finset edges and injective edge-preserving embedding supplied; no K₄³ density conjecture.\"}",
+        "version_basis": "Full source commit pinned in repository URL; compiler / Mathlib versions reported only where source evidence was retained; no build executed in S1."
+      },
+      {
+        "source_id": "ML-TuranDensity",
+        "repository_url": "https://github.com/leanprover-community/mathlib4",
+        "commit": "572e4d091bcee94b35bdae44ff5a55687740f7c9",
+        "file_path": "Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean",
+        "declaration": "SimpleGraph.turanDensity",
+        "statement_completeness": {
+          "kind": "related_definition",
+          "complete_target_statement": false,
+          "load_bearing_definitions": "SimpleGraph edges have size two; denominator n.choose 2. Not the target.",
+          "state": "incomplete",
+          "note": "{\"kind\": \"related_definition\", \"complete_target_statement\": false, \"load_bearing_definitions\": \"SimpleGraph edges have size two; denominator n.choose 2. Not the target.\"}",
+          "load_bearing_gaps": [
+            "Only related definitions/version located or target-statement completeness remains unestablished; see original comparison."
+          ]
+        },
+        "checked_at_utc": "2026-09-08T04:23:10.365307+00:00",
+        "lean_version": null,
+        "mathlib_version": null,
+        "build_evidence": {
+          "state": "unknown",
+          "source_ci": "not_checked",
+          "executed_this_run": false,
+          "note": "Source read only; no Lean/build execution.",
+          "evidence_refs": []
+        },
+        "local_source_ref": {
+          "path": "research/statement-formalization/s1-20260908T041831Z/scratch/S1-R1/sources/TuranDensity.lean.txt",
+          "sha256": "29421ae4a30ac0ebf9bcd619e22a25c66eb7ef01b010ae7388fe17f96b902b01"
+        },
+        "url": "https://github.com/leanprover-community/mathlib4/blob/572e4d091bcee94b35bdae44ff5a55687740f7c9/Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean",
+        "source_refs": [
+          {
+            "path": "research/statement-formalization/s1-20260908T041831Z/scratch/S1-R1/sources/TuranDensity.lean.txt",
+            "sha256": "29421ae4a30ac0ebf9bcd619e22a25c66eb7ef01b010ae7388fe17f96b902b01"
+          },
+          {
+            "url": "https://github.com/leanprover-community/mathlib4/blob/572e4d091bcee94b35bdae44ff5a55687740f7c9/Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean"
+          }
+        ],
+        "source_basis": "{\"kind\": \"related_definition\", \"complete_target_statement\": false, \"load_bearing_definitions\": \"SimpleGraph edges have size two; denominator n.choose 2. Not the target.\"}",
+        "version_basis": "Full source commit pinned in repository URL; compiler / Mathlib versions reported only where source evidence was retained; no build executed in S1."
+      }
+    ]
+  },
+  "semantic_alignment": {
+    "state": "related_only",
+    "source_ids": [
+      "FC-ThreeUniform",
+      "ML-TuranDensity"
+    ],
+    "checks": [
+      {
+        "dimension": "objects",
+        "natural_statement": "Finite simple 3-uniform hypergraphs: edges are unordered 3-element subsets, with no repeated actual vertices.",
+        "formal_source_result": "No complete corresponding declaration located in bounded search; not matched.",
+        "aspect": "definitions",
+        "state": "related_only",
+        "note": "natural_statement: Finite simple 3-uniform hypergraphs: edges are unordered 3-element subsets, with no repeated actual vertices.; formal_source_result: No complete corresponding declaration located in bounded search; not matched.",
+        "source_ids": [
+          "FC-ThreeUniform",
+          "ML-TuranDensity"
+        ],
+        "source_refs": [
+          {
+            "path": "research/statement-formalization/s1-20260908T041831Z/scratch/S1-R1/sources/ThreeUniform.lean.txt",
+            "sha256": "b68617bb9621090d92a94a36d3d45d83d4c11df42bc1e1a348bfdb6a3cea3867"
+          },
+          {
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/2c817e975be7a95478b72a8429155ca568e1a3de/FormalConjecturesForMathlib/Combinatorics/Hypergraph/ThreeUniform.lean"
+          },
+          {
+            "path": "research/statement-formalization/s1-20260908T041831Z/scratch/S1-R1/sources/TuranDensity.lean.txt",
+            "sha256": "29421ae4a30ac0ebf9bcd619e22a25c66eb7ef01b010ae7388fe17f96b902b01"
+          },
+          {
+            "url": "https://github.com/leanprover-community/mathlib4/blob/572e4d091bcee94b35bdae44ff5a55687740f7c9/Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean"
+          }
+        ]
+      },
+      {
+        "dimension": "quantifiers",
+        "natural_statement": "Extremal maximum over every K₄³-free graph for each n; limit as natural n tends to infinity.",
+        "formal_source_result": "No complete corresponding declaration located in bounded search; not matched.",
+        "aspect": "quantifiers",
+        "state": "related_only",
+        "note": "natural_statement: Extremal maximum over every K₄³-free graph for each n; limit as natural n tends to infinity.; formal_source_result: No complete corresponding declaration located in bounded search; not matched.",
+        "source_ids": [
+          "FC-ThreeUniform",
+          "ML-TuranDensity"
+        ],
+        "source_refs": [
+          {
+            "path": "research/statement-formalization/s1-20260908T041831Z/scratch/S1-R1/sources/ThreeUniform.lean.txt",
+            "sha256": "b68617bb9621090d92a94a36d3d45d83d4c11df42bc1e1a348bfdb6a3cea3867"
+          },
+          {
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/2c817e975be7a95478b72a8429155ca568e1a3de/FormalConjecturesForMathlib/Combinatorics/Hypergraph/ThreeUniform.lean"
+          },
+          {
+            "path": "research/statement-formalization/s1-20260908T041831Z/scratch/S1-R1/sources/TuranDensity.lean.txt",
+            "sha256": "29421ae4a30ac0ebf9bcd619e22a25c66eb7ef01b010ae7388fe17f96b902b01"
+          },
+          {
+            "url": "https://github.com/leanprover-community/mathlib4/blob/572e4d091bcee94b35bdae44ff5a55687740f7c9/Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean"
+          }
+        ]
+      },
+      {
+        "dimension": "parameters",
+        "natural_statement": "Uniformity 3, forbidden complete hypergraph order 4, density 5/9.",
+        "formal_source_result": "No complete corresponding declaration located in bounded search; not matched.",
+        "aspect": "parameters",
+        "state": "related_only",
+        "note": "natural_statement: Uniformity 3, forbidden complete hypergraph order 4, density 5/9.; formal_source_result: No complete corresponding declaration located in bounded search; not matched.",
+        "source_ids": [
+          "FC-ThreeUniform",
+          "ML-TuranDensity"
+        ],
+        "source_refs": [
+          {
+            "path": "research/statement-formalization/s1-20260908T041831Z/scratch/S1-R1/sources/ThreeUniform.lean.txt",
+            "sha256": "b68617bb9621090d92a94a36d3d45d83d4c11df42bc1e1a348bfdb6a3cea3867"
+          },
+          {
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/2c817e975be7a95478b72a8429155ca568e1a3de/FormalConjecturesForMathlib/Combinatorics/Hypergraph/ThreeUniform.lean"
+          },
+          {
+            "path": "research/statement-formalization/s1-20260908T041831Z/scratch/S1-R1/sources/TuranDensity.lean.txt",
+            "sha256": "29421ae4a30ac0ebf9bcd619e22a25c66eb7ef01b010ae7388fe17f96b902b01"
+          },
+          {
+            "url": "https://github.com/leanprover-community/mathlib4/blob/572e4d091bcee94b35bdae44ff5a55687740f7c9/Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean"
+          }
+        ]
+      },
+      {
+        "dimension": "boundaries",
+        "natural_statement": "n≥3 for normalization; every set of four distinct vertices lacks a triple; repeated template labels are allowed only in the route.",
+        "formal_source_result": "No complete corresponding declaration located in bounded search; not matched.",
+        "aspect": "boundaries",
+        "state": "related_only",
+        "note": "natural_statement: n≥3 for normalization; every set of four distinct vertices lacks a triple; repeated template labels are allowed only in the route.; formal_source_result: No complete corresponding declaration located in bounded search; not matched.",
+        "source_ids": [
+          "FC-ThreeUniform",
+          "ML-TuranDensity"
+        ],
+        "source_refs": [
+          {
+            "path": "research/statement-formalization/s1-20260908T041831Z/scratch/S1-R1/sources/ThreeUniform.lean.txt",
+            "sha256": "b68617bb9621090d92a94a36d3d45d83d4c11df42bc1e1a348bfdb6a3cea3867"
+          },
+          {
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/2c817e975be7a95478b72a8429155ca568e1a3de/FormalConjecturesForMathlib/Combinatorics/Hypergraph/ThreeUniform.lean"
+          },
+          {
+            "path": "research/statement-formalization/s1-20260908T041831Z/scratch/S1-R1/sources/TuranDensity.lean.txt",
+            "sha256": "29421ae4a30ac0ebf9bcd619e22a25c66eb7ef01b010ae7388fe17f96b902b01"
+          },
+          {
+            "url": "https://github.com/leanprover-community/mathlib4/blob/572e4d091bcee94b35bdae44ff5a55687740f7c9/Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean"
+          }
+        ]
+      },
+      {
+        "dimension": "conventions",
+        "natural_statement": "Normalize by binom(n,3), not n³; ordinary density, no codegree/ℓ₂ reinterpretation.",
+        "formal_source_result": "No complete corresponding declaration located in bounded search; not matched.",
+        "aspect": "definitions",
+        "state": "related_only",
+        "note": "natural_statement: Normalize by binom(n,3), not n³; ordinary density, no codegree/ℓ₂ reinterpretation.; formal_source_result: No complete corresponding declaration located in bounded search; not matched.",
+        "source_ids": [
+          "FC-ThreeUniform",
+          "ML-TuranDensity"
+        ],
+        "source_refs": [
+          {
+            "path": "research/statement-formalization/s1-20260908T041831Z/scratch/S1-R1/sources/ThreeUniform.lean.txt",
+            "sha256": "b68617bb9621090d92a94a36d3d45d83d4c11df42bc1e1a348bfdb6a3cea3867"
+          },
+          {
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/2c817e975be7a95478b72a8429155ca568e1a3de/FormalConjecturesForMathlib/Combinatorics/Hypergraph/ThreeUniform.lean"
+          },
+          {
+            "path": "research/statement-formalization/s1-20260908T041831Z/scratch/S1-R1/sources/TuranDensity.lean.txt",
+            "sha256": "29421ae4a30ac0ebf9bcd619e22a25c66eb7ef01b010ae7388fe17f96b902b01"
+          },
+          {
+            "url": "https://github.com/leanprover-community/mathlib4/blob/572e4d091bcee94b35bdae44ff5a55687740f7c9/Mathlib/Combinatorics/SimpleGraph/Extremal/TuranDensity.lean"
+          }
+        ]
+      }
+    ],
+    "equivalence_basis": [],
+    "unresolved_load_bearing_differences": [
+      "No complete 3-uniform K₄³ ordinary-density 5/9 Lean declaration found in bounded searches.",
+      "Mathlib SimpleGraph.turanDensity has edge size 2 and denominator choose 2; cannot transfer matching status."
+    ],
+    "reviews": [
+      {
+        "actor_type": "ai",
+        "actor_id": "S1-R1",
+        "method": "Direct fixed-source reading and bounded public code search; no Lean execution",
+        "scope": [
+          "Statement metadata and semantic comparison only"
+        ],
+        "checked_at_utc": "2026-09-08T04:23:10.365307+00:00",
+        "evidence_refs": [
+          {
+            "path": "research/statement-formalization/s1-20260908T041831Z/scratch/S1-R1/B010-R1-01/search-log.json",
+            "sha256": "9c54faba97e8b4d84e83726a998bbc6c897b465d5cbedfe3a37a7bd50edcbbb3"
+          }
+        ],
+        "reviewed_at_utc": "2026-09-08T04:23:10.365307+00:00",
+        "source_ids": [
+          "FC-ThreeUniform",
+          "ML-TuranDensity"
+        ],
+        "source_refs": [
+          {
+            "path": "research/statement-formalization/s1-20260908T041831Z/scratch/S1-R1/B010-R1-01/search-log.json",
+            "sha256": "9c54faba97e8b4d84e83726a998bbc6c897b465d5cbedfe3a37a7bd50edcbbb3"
+          }
+        ]
+      }
+    ]
+  },
+  "human_review": {
+    "state": "no_evidence",
+    "evidence": [],
+    "covered_scope": [],
+    "remaining_scope": [
+      "Review ordinary versus ℓ₂ density and asymptotic normalization.",
+      "Check all quantifiers, simple versus repeated template labels, zero weights and strict refutation bridge."
+    ],
+    "P5_adoption_claimed": false
+  },
+  "reuse": {
+    "available_components": [
+      "FormalConjectures ThreeUniformHypergraph, IsCompleteSubgraph, Appears",
+      "Mathlib finite sets, cardinality, Nat.choose, real limits; SimpleGraph.turanDensity is a related design pattern only"
+    ],
+    "remaining_definition_work": [
+      "Define finite 3-uniform extremal number and density statement using n.choose 3.",
+      "Record exact weighted blow-up theorem dependency if connecting the finite route to the mother statement; do not substitute finite predicate."
+    ],
+    "remaining_human_checks": [
+      "Review ordinary versus ℓ₂ density and asymptotic normalization.",
+      "Check all quantifiers, simple versus repeated template labels, zero weights and strict refutation bridge."
+    ]
+  },
+  "effort": {
+    "estimated_human_hours": null,
+    "observed_human_hours": null,
+    "evidence_refs": [],
+    "note": "初版不將難度直接換算成人時；沒有人工審核證據不代表成本高。"
+  },
+  "assessment_review": {
+    "author": {
+      "actor_type": "ai",
+      "actor_id": "S1-R1",
+      "requested_model": "gpt-6-astra",
+      "requested_reasoning_effort": "ultra",
+      "backend_telemetry": "unknown"
+    },
+    "reviewer": {
+      "actor_type": "ai",
+      "actor_id": "S1-V1"
+    },
+    "state": "accepted_with_gaps",
+    "reviewed_at_utc": "2026-09-08T04:25:18.183586+00:00",
+    "source_refs": [
+      {
+        "path": "research/statement-formalization/s1-20260908T041831Z/scratch/S1-V1/B010-R1-01/review-v1.json",
+        "sha256": "8d64ec7a33389adb5f9b0e1be28285e6482e6fd445b8965e755ed4f856173e9b"
+      }
+    ],
+    "remaining_gaps": [
+      "No complete 3-uniform K₄³ ordinary-density 5/9 Lean declaration found in bounded searches.",
+      "Mathlib SimpleGraph.turanDensity has edge size 2 and denominator choose 2; cannot transfer matching status.",
+      "No documented full-statement human review or this-run build evidence."
+    ]
+  },
+  "qualification_scores_sorting_open_dates_changed": false,
+  "ai_work_effort": {
+    "unit": "estimated_AI_work_minutes_not_wall_time_or_human_hours",
+    "breakdown": {
+      "source_and_failed_search": 9,
+      "statement_semantics": 6,
+      "draft_and_handoff": 3
+    },
+    "tokens": "unknown"
+  },
+  "integration_provenance": {
+    "actor_type": "ai",
+    "actor_id": "root",
+    "integrated_at_utc": "2026-09-08T04:27:06.108539+00:00",
+    "original_author_assessment": {
+      "path": "research/statement-formalization/s1-20260908T041831Z/scratch/S1-R1/B010-R1-01/assessment.json",
+      "sha256": "1c810b9737f9e08a565a1260baf60e1637c12882f863dfd9b29832e90e0aa86a"
+    },
+    "independent_review": {
+      "path": "research/statement-formalization/s1-20260908T041831Z/scratch/S1-V1/B010-R1-01/review-v1.json",
+      "sha256": "8d64ec7a33389adb5f9b0e1be28285e6482e6fd445b8965e755ed4f856173e9b"
+    },
+    "method": "Canonical field-name adaptation and explicit reviewer findings; original draft and disagreement remain immutable."
+  },
+  "outcome_bindings": [
+    {
+      "record_id": "B010-R1-01-portable-20260908-v1",
+      "outcome_id": "B010-R1-01",
+      "claim_id": "B010-TURAN34-FULL-COUNTEREXAMPLE-v1",
+      "source_card": {
+        "path": "research/unsolvedmath-targets/b010-20260908T020826Z/targets/B010-R1-01/source-card.json",
+        "sha256": "8f3736a6b2f70c709d0e144230a3d1be1cecec62e56f229fd70571ace911c43b"
+      },
+      "assessed_scope": "full_question",
+      "relation_to_outcome": "refutes_statement",
+      "scope_note": "Assess the complete asymptotic mother conjecture. The 30-label denominator-196608 weighted multiset criterion is a sufficient strict-refutation branch only; its exhaustive failure is not equivalent to the mother conjecture."
+    }
+  ],
+  "independent_review_findings": [
+    {
+      "severity": "retained_gap",
+      "finding": "The bounded search cannot establish nonexistence of a full public formalization; selected sources are related definitions only.",
+      "required_change": null
+    },
+    {
+      "severity": "nonblocking",
+      "finding": "Search results expose current Mathlib/Combinatorics/Hypergraph/Basic.lean, while the pinned FC file comments that general Mathlib hypergraph API is absent. Assessment does not repeat that blanket claim; keep version-specific reusable-basis caveat.",
+      "required_change": null
+    }
+  ]
+}

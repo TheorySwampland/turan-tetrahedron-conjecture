@@ -1,0 +1,86 @@
+{
+  "recorded_on": "2026-09-11",
+  "files": [
+    {
+      "file": "atlas/card.md",
+      "source_repository": "https://github.com/chimingchang/selective-open-problems-atlas",
+      "source_commit": "ebfd7a6c56e187998f9bf6cad60afcc0a643c7b9",
+      "source_path": "docs/catalogs/target-cards/B010-R1-01-portable-20260908-v1.md",
+      "source_url": "https://github.com/chimingchang/selective-open-problems-atlas/blob/ebfd7a6c56e187998f9bf6cad60afcc0a643c7b9/docs/catalogs/target-cards/B010-R1-01-portable-20260908-v1.md",
+      "source_sha256": "044b8c1046ec1582294fac770f4fb8c4419996e4003860dc2a0ff81f4300f3e5",
+      "sha256": "ce1586255aab2604875176996a4ce790c937c04485e7c71b1574dd420ba181b1",
+      "transformation": "relative Markdown links resolved to pinned source URLs"
+    },
+    {
+      "file": "atlas/packet.md",
+      "source_repository": "https://github.com/chimingchang/selective-open-problems-atlas",
+      "source_commit": "ebfd7a6c56e187998f9bf6cad60afcc0a643c7b9",
+      "source_path": "research/unsolvedmath-targets/b010-20260908T020826Z/neutral/B010-R1-01/packet-v2.md",
+      "source_url": "https://github.com/chimingchang/selective-open-problems-atlas/blob/ebfd7a6c56e187998f9bf6cad60afcc0a643c7b9/research/unsolvedmath-targets/b010-20260908T020826Z/neutral/B010-R1-01/packet-v2.md",
+      "source_sha256": "cc1952bddd72d1c59dece5102de58a3be7db9f9cd9288b216612cf3e75c4a73a",
+      "sha256": "cc1952bddd72d1c59dece5102de58a3be7db9f9cd9288b216612cf3e75c4a73a",
+      "transformation": "relative Markdown links resolved to pinned source URLs"
+    },
+    {
+      "file": "atlas/target.md",
+      "source_repository": "https://github.com/chimingchang/selective-open-problems-atlas",
+      "source_commit": "ebfd7a6c56e187998f9bf6cad60afcc0a643c7b9",
+      "source_path": "research/unsolvedmath-targets/b010-20260908T020826Z/targets/B010-R1-01/README.md",
+      "source_url": "https://github.com/chimingchang/selective-open-problems-atlas/blob/ebfd7a6c56e187998f9bf6cad60afcc0a643c7b9/research/unsolvedmath-targets/b010-20260908T020826Z/targets/B010-R1-01/README.md",
+      "source_sha256": "d53ff047897fc053993ca2dd651c7fa356fdc423cb4e1a6993a5769bc6f77cd1",
+      "sha256": "e66ce25ae1a5d7465f9141478ab6802c666425d03f09ca20b340dd87946205c9",
+      "transformation": "relative Markdown links resolved to pinned source URLs"
+    },
+    {
+      "file": "atlas/source-card.json",
+      "source_repository": "https://github.com/chimingchang/selective-open-problems-atlas",
+      "source_commit": "ebfd7a6c56e187998f9bf6cad60afcc0a643c7b9",
+      "source_path": "research/unsolvedmath-targets/b010-20260908T020826Z/targets/B010-R1-01/source-card.json",
+      "source_url": "https://github.com/chimingchang/selective-open-problems-atlas/blob/ebfd7a6c56e187998f9bf6cad60afcc0a643c7b9/research/unsolvedmath-targets/b010-20260908T020826Z/targets/B010-R1-01/source-card.json",
+      "source_sha256": "8f3736a6b2f70c709d0e144230a3d1be1cecec62e56f229fd70571ace911c43b",
+      "sha256": "8f3736a6b2f70c709d0e144230a3d1be1cecec62e56f229fd70571ace911c43b",
+      "transformation": "none"
+    },
+    {
+      "file": "atlas/selected-cost-and-conditions.json",
+      "source_repository": "https://github.com/chimingchang/selective-open-problems-atlas",
+      "source_commit": "ebfd7a6c56e187998f9bf6cad60afcc0a643c7b9",
+      "source_path": "research/unsolvedmath-targets/b010-20260908T020826Z/targets/B010-R1-01/selected-cost-and-conditions.json",
+      "source_url": "https://github.com/chimingchang/selective-open-problems-atlas/blob/ebfd7a6c56e187998f9bf6cad60afcc0a643c7b9/research/unsolvedmath-targets/b010-20260908T020826Z/targets/B010-R1-01/selected-cost-and-conditions.json",
+      "source_sha256": "eeef8daa01a290c14ee2f69cd7ad5abdd2d865128f5026045555e642762fadc7",
+      "sha256": "eeef8daa01a290c14ee2f69cd7ad5abdd2d865128f5026045555e642762fadc7",
+      "transformation": "none"
+    },
+    {
+      "file": "atlas/sources-index.json",
+      "source_repository": "https://github.com/chimingchang/selective-open-problems-atlas",
+      "source_commit": "ebfd7a6c56e187998f9bf6cad60afcc0a643c7b9",
+      "source_path": "research/unsolvedmath-targets/b010-20260908T020826Z/scratch/R1/B010-R1-01/sources-index.json",
+      "source_url": "https://github.com/chimingchang/selective-open-problems-atlas/blob/ebfd7a6c56e187998f9bf6cad60afcc0a643c7b9/research/unsolvedmath-targets/b010-20260908T020826Z/scratch/R1/B010-R1-01/sources-index.json",
+      "source_sha256": "992184f9c7c066ef2f382ed32daae2798d6937b4be413d2bbdbca63716da0bc3",
+      "sha256": "992184f9c7c066ef2f382ed32daae2798d6937b4be413d2bbdbca63716da0bc3",
+      "transformation": "none"
+    },
+    {
+      "file": "atlas/statement-formalization.json",
+      "source_repository": "https://github.com/chimingchang/selective-open-problems-atlas",
+      "source_commit": "ebfd7a6c56e187998f9bf6cad60afcc0a643c7b9",
+      "source_path": "research/statement-formalization/s1-20260908T041831Z/assessments/STATEMENT-B010-R1-01-v1.json",
+      "source_url": "https://github.com/chimingchang/selective-open-problems-atlas/blob/ebfd7a6c56e187998f9bf6cad60afcc0a643c7b9/research/statement-formalization/s1-20260908T041831Z/assessments/STATEMENT-B010-R1-01-v1.json",
+      "source_sha256": "4a1b2cbad4367c0648fee2793f9575f17c48cfbd0bc4b8bbcb6aaf81496fdbde",
+      "sha256": "4a1b2cbad4367c0648fee2793f9575f17c48cfbd0bc4b8bbcb6aaf81496fdbde",
+      "transformation": "none"
+    },
+    {
+      "file": "source/hypergraph_turan_tetrahedron.ipynb",
+      "source_repository": "https://github.com/chimingchang/selective-open-problems-atlas",
+      "source_commit": "ebfd7a6c56e187998f9bf6cad60afcc0a643c7b9",
+      "source_path": "research/unsolvedmath-targets/b010-20260908T020826Z/scratch/R1/turan-notebook-fixed.ipynb",
+      "source_url": "https://github.com/chimingchang/selective-open-problems-atlas/blob/ebfd7a6c56e187998f9bf6cad60afcc0a643c7b9/research/unsolvedmath-targets/b010-20260908T020826Z/scratch/R1/turan-notebook-fixed.ipynb",
+      "source_sha256": "a0ad9476a4a09ebb2d437aee9c315e57197411ebd8bff7ebabc00878ea27d28c",
+      "sha256": "a0ad9476a4a09ebb2d437aee9c315e57197411ebd8bff7ebabc00878ea27d28c",
+      "transformation": "none",
+      "original_author_url": "https://github.com/google-deepmind/alphaevolve_repository_of_problems/blob/9f0b280845de6800db352a73b32ffd3ba91bd622/experiments/hypergraph_turan_tetrahedron/hypergraph_turan_tetrahedron.ipynb"
+    }
+  ]
+}

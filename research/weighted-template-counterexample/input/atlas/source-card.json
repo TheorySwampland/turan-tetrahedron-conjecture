@@ -1,0 +1,642 @@
+{
+  "schema_version": "B010-INTEGRATED-D-AOP-FIT-v1",
+  "candidate_id": "B010-R1-01",
+  "outcome_id": "B010-R1-01",
+  "claim_id": "B010-TURAN34-FULL-COUNTEREXAMPLE-v1",
+  "route_id": "TURAN30-MULTISET-EXACT-REPAIR-v1",
+  "stage_id": "TURAN30-TWO-POLICIES-THREE-FULL-SWEEPS-v1",
+  "resource_profile": "HT-10P-2Studio-20260906-v1",
+  "policy_version": "D-AOP-FIT-20260907-v1",
+  "score_scale": "AOP-FIT-SIX-20260907-v1",
+  "assessment_as_of_utc": "2026-09-08T02:56:40.382775+00:00",
+  "owner": "R1",
+  "reviewer": "V1",
+  "exact_statement": "Refute the ordinary edge-density conjecture pi(K4^3)=5/9. Representation and complete success predicate: 30 labelled template vertices, allowing zero weights and isolated vertices; an explicit bit for each of 4,930 unordered triples of types abc (three different labels) or aab (a≠b), with aaa prohibited. Integers z₀,…,z₂₉≥0 summing Q=196608=3·2¹⁶ give weights zᵢ/Q. For every multiset of four labels, at least one of its four subtriples is absent from the template (aaa is always absent). This includes aabb, all choices of repeated label in aabc, and abcd. Compute K=6 Σ_{abc∈E} zₐz_bz_c +3 Σ_{aab∈E} zₐ²z_b and require 9K>5Q³, strictly. All input and arithmetic are exact. A score rounded above 0.5555 or unrepaired input is not accepted. Standard bridge: form ordinary simple hypergraphs with part sizes t zᵢ and include exactly those triples of distinct ordinary vertices whose part-label multiset is in E. The full four-label predicate excludes every tetrahedron in every such blow-up. Its normalized edge density tends to K/Q³ as t→∞ by standard weighted blow-up counting. Thus a strictly passing finite pattern refutes π=5/9. This is a fixed general construction/criterion (paper S1 §20), not a new problem-specific proof to be discovered. No expanded blow-up is part of the reception certificate. The bounded 30-label Q-grid route is a sufficient success branch, with no claim every possible counterexample fits it or failure proves the conjecture.",
+  "statement_ref": {
+    "path": "research/unsolvedmath-targets/b010-20260908T020826Z/neutral/B010-R1-01/packet-v2.md",
+    "sha256": "cc1952bddd72d1c59dece5102de58a3be7db9f9cd9288b216612cf3e75c4a73a"
+  },
+  "basic_qualification": {
+    "owner": {
+      "A1": {
+        "state": "qualified",
+        "profile": "A1-R0-20260906-v2",
+        "reason": "Qualified as a prospective direct finite certificate: the entire acceptance predicate is fixed, exact and small, with the generic weighted-blow-up interpretation already supplied by S1 and fully explained in assessment.md. No problem-specific global proof or certificate of search exhaustion is required. This does not assert that a passing object exists in the fixed grid.",
+        "R0_account": {
+          "profile": "A1-R0-20260906-v2",
+          "state": "analytically_supported_not_benchmarked",
+          "receiver_input": "30 exact nonnegative integer weights summing196608 plus4930bits and a fixed format/version; ordinary expanded blow-ups are not inputs.",
+          "input_bound_KiB": 100,
+          "environment_transfer_MiB": 250,
+          "peak_RAM_MiB": 256,
+          "disk_GiB": 1,
+          "CPU_workers": 1,
+          "CPU_core_hours": 1,
+          "wall_hours_including_install_wait": 2,
+          "cost_basis": "One parse with fixed range/length rejection, at most40920 multiset quadruples with four bit lookups each, and4930 integer monomials. Reject malformed or out-of-range integers before arithmetic. Even a loose unreduced bound fits128-bit unsigned arithmetic; arbitrary-precision integers avoid machine overflow concerns. Proposed bounds include environment setup and a second independent recomputation, with large analytical margin below R0 ceilings; these are estimates, not executed timings.",
+          "human_setup_and_recheck": "Included in the34h whole account, particularly the6h reception/packaging allocation.",
+          "rejection_rules": [
+            "Wrong bit length or non-bit value",
+            "Missing, negative, non-integer, over-Q or incorrectly summed weight",
+            "Any all-present four-label multiset",
+            "9K<=5Q^3",
+            "Float-only, rounded, NaN or unrepaired-input claim"
+          ]
+        },
+        "original_state": "qualified"
+      },
+      "M": {
+        "threshold_state": "meets_3",
+        "estimate": {
+          "kind": "best_level",
+          "level": 4,
+          "interval": null,
+          "lower_bound": null
+        },
+        "reason": "The exact strict counterexample would overturn the central proposed density for the simplest unresolved clique hypergraph Turan problem. This changes a flagship example organizing extremal combinatorics, even if the discovery is one construction and supplies no general new theory. It is more consequential than a new lower bound that remains at or below5/9.",
+        "neighbor_basis": "M3 is safely exceeded on the documented centrality across a broad extremal-combinatorics survey and current textbook; M4 follows from settling the named major-field conjecture in the negative. M5 is not established: no exact new density, general classification, or large new theory is part of the promised result.",
+        "confidence": "medium-high for M4; high for threshold3",
+        "evidence_refs": [
+          "S8",
+          "S9",
+          "S4"
+        ],
+        "work_performed": [
+          "Read adopted M scale and common-outcome rule",
+          "Compared the full strict counterexample with specialist bound improvements and a full exact-density determination",
+          "Read professional survey/current textbook and recent research introduction"
+        ],
+        "remaining_gap": "A precise journal or award prediction is not established or needed; influence beyond this major field is not promised.",
+        "state": "meets_3"
+      },
+      "N": {
+        "threshold_state": "not_established",
+        "estimate": {
+          "kind": "interval",
+          "level": null,
+          "interval": [
+            2,
+            3
+          ],
+          "lower_bound": null
+        },
+        "reason": "A complete refutation clearly warrants professional mathematical attention. The accessible sources establish broad research interest, but bounded checking did not establish likely mathematical-popular coverage beyond specialist audiences sufficiently to certify N3.",
+        "neighbor_basis": "N1 is too low for the full conjecture; N2 is supported by substantial cross-subfield professional relevance. N3 remains plausible, not proven. N4–N5 lack an independent audience basis for this precise outcome.",
+        "confidence": "medium for N2 floor; low on upper audience reach",
+        "evidence_refs": [
+          "S8",
+          "S9",
+          "S4"
+        ],
+        "work_performed": [
+          "Read adopted N threshold and audience definitions",
+          "Tried bounded primary-source outreach searches using Turan/tetrahedron with Quanta/ICM/famous terms",
+          "Separated media reach from problem age, prize, author fame and mathematical importance"
+        ],
+        "remaining_gap": "A credible primary outreach/editorial precedent for this full outcome could establish N3; negative searches are not evidence that such coverage cannot occur.",
+        "state": "not_established"
+      },
+      "admission_channel": "M",
+      "same_complete_outcome": true
+    },
+    "reviewer": {
+      "A1": {
+        "state": "qualified",
+        "profile": "A1-R0-20260906-v2",
+        "reason": "The received object is finite explicit bits and small integers. A fixed already-known blowup construction turns its full local predicate and exact strict density inequality into the entire stated counterexample. No general conjecture proof, infinite certificate, or expanded graph is required at reception.",
+        "representation": "30 labeled vertices;4930 binary unordered triples abc/aab, aaa prohibited;30 nonnegative integer weights totaling Q=196608. Reject wrong length/type/index, duplicates in sparse encoding, negative or noninteger weights, wrong sum, floats/nonfinite and any illegal triple.",
+        "complete_predicate": [
+          "Parse full object, canonical unordered index table and weights.",
+          "Enumerate all C(33,4)=40920 four-label multisets, requiring at least one absent constituent triple, with aaa absent by definition. Check aabb, all aabc repeated-label cases and abcd; all higher multiplicities containing aaa are automatically excluded.",
+          "Compute K exactly with coefficients6 for abc and3 for aab; require strict9K>5Q^3. Never accept a rounded score or an unrepaired sequence."
+        ],
+        "bridge_audit": "Use part sizes t*z_i and include triples of distinct actual vertices according to label multiset. Every four actual vertices has a label multiset rejected by the full template predicate, so no K4 occurs. Counts have cubic leading terms sum_abc z_a*z_b*z_c + (1/2)sum_aab z_a^2*z_b; normalization by binom(tQ,3) tends to K/Q^3. This checks applicability of the standard bridge in S1; it is not a new mathematical proof deliverable or discovery exercise. Zero weights and missing aaa preserve soundness.",
+        "scope_loss": "30 labels and fixed rational grid are a sufficient refutation branch only; absence in this family would not settle the conjecture.",
+        "R0_account": {
+          "hypothetical_profile": "R0-2026-M5-Pro-14, adopted reference only",
+          "epistemic_type": "conservative engineering estimate; no checker or benchmark run",
+          "total_human_hours": 2,
+          "total_CPU_core_hours": 2,
+          "wall_clock_hours": 2,
+          "CPU_workers_max": 1,
+          "peak_RAM_GiB": 1,
+          "disk_GiB": 0.1,
+          "transfer_GiB": 0.01,
+          "coverage": "Receive/parse/index, full multiset predicate, exact monomials and strict arithmetic, independent second reading/recheck and verdict log; no expanded blowup.",
+          "scale_basis": "4930 bits plus30 at-most18-bit weights; canonical JSON well below0.01GiB.40920 four-label cases and4930 monomials per reception; all intermediates fit a simple checked128-bit integer representation, with arbitrary precision alternative. Budget leaves orders of magnitude room and is inside8workers/16GiB/10GiBtransfer/100GiBdisk/24wallh/192coreh.",
+          "research_account_relation": "Future repeated/final receptions are included in stage rows, not charged as additional work beyond the whole scenario."
+        },
+        "original_state": "qualified"
+      },
+      "M": {
+        "threshold_state": "meets_3",
+        "estimate": {
+          "kind": "best_level",
+          "level": 4,
+          "interval": null,
+          "lower_bound": null
+        },
+        "reason": "The entire result overturns the canonical tetrahedron density prediction at the foundation of extremal hypergraph clique theory. S7 treats this as an emblematic unresolved problem across the major field; S8 places it in broad combinatorics teaching. Refutation itself changes the candidate extremal landscape, without borrowing an unpromised exact new density or general theory.",
+        "neighbor_basis": "M3 would capture an important named subfield conjecture but undersells this field-defining basic clique case and its central role in a modern comprehensive text. M5 is unsupported: a finite counterexample need not create broad new theory or a foundational research program. M4 does not require new general theory.",
+        "confidence": "high for M>=3; medium-high for best4",
+        "evidence_refs": [
+          "S7",
+          "S8",
+          "S1"
+        ],
+        "work_performed": [
+          "Read frozen full asymptotic refutation statement rather than stronger finite formula orK5 sibling.",
+          "Fresh primary chapter summary, broad teaching exposition and research problem reading; compared M3/M4/M5 boundaries."
+        ],
+        "remaining_gap": null,
+        "state": "meets_3"
+      },
+      "N": {
+        "threshold_state": "not_established",
+        "estimate": {
+          "kind": "interval",
+          "level": null,
+          "interval": [
+            2,
+            3
+          ],
+          "lower_bound": null
+        },
+        "reason": "Full refutation would clearly be professional combinatorics news. Its elementary geometric statement and textbook visibility make a mathematical popular-news event plausible, but located primary evidence is research and advanced teaching, not demonstrated circulation beyond mathematically trained audiences. I do not infer N3 solely from age, famous authors, an AI origin or M4.",
+        "neighbor_basis": "N1 is too narrow for a basic conjecture represented across authoritative field texts and courses. N3 remains plausible but its nonspecialist mathematical-news audience is not firmly established in the bounded source read. N4 international mainstream science reach is still less supported. [2,3] is uncertainty, not a finding below3.",
+        "confidence": "medium for professional impact; low-medium for interval boundary",
+        "evidence_refs": [
+          "S7",
+          "S8",
+          "S1"
+        ],
+        "work_performed": [
+          "Separate assessment of the full counterexample direction.",
+          "Bounded primary public-audience source search at MathWorld, Quanta and maths.org returned no results; this is missing support, not proof of no audience.",
+          "Compared N1/N2/N3/N4 boundaries and stopped without importing the parent conjecture publicity grade."
+        ],
+        "remaining_gap": "Additional direct evidence of nonspecialist mathematical-news audience could distinguish N2 fromN3; not needed for admission through independently supported M4.",
+        "state": "not_established"
+      },
+      "MN_OR_reviewed": true,
+      "MN_OR_state": "met via M4; Nthresholdnotestablished"
+    }
+  },
+  "D_current_by_rater": {
+    "R1": {
+      "review_action": "supplemented",
+      "assessed_at_utc": "2026-09-08T02:56:40.382775+00:00",
+      "assessed_proposition": "Any complete resolution of the ordinary tetrahedron Turan density conjecture pi(K4^3)=5/9, including a strict counterexample or a proof; not merely the30-label rational grid.",
+      "current_interval": [
+        9.5,
+        9.8
+      ],
+      "confidence": "medium-low; broad scale-band judgment, not success probability",
+      "reason": "The obstacle is structural, not certificate size: many competing extremal constructions block the usual stability route, flag-algebra upper bounds leave a gap, and the source same-problem program search at several template sizes did not improve the conjectured density. The finite counterexample direction has a concrete evaluator but no supported expectation that a violating pattern exists or that local moves approach one. These observations support the major-breakthrough band for any complete answer, without treating fame or age alone as difficulty evidence.",
+      "known_discovery_obstacles": [
+        "No supported full proof route in the bounded review",
+        "No stability around a unique ordinary-density extremizer; many constructions compete",
+        "Upper-bound methods and the5/9 construction still leave unresolved ordinary density",
+        "A strict-refutation direction may be mathematically empty if the conjecture is true"
+      ],
+      "A1_direction_obstacles": [
+        "A passing30-label Q-grid object is only a sufficient branch and may not exist even if some larger counterexample does",
+        "Deletion repair can destroy useful edge combinations; single-bit and one-unit weight neighborhoods may be trapped",
+        "S1 same-problem model search did not improve5/9",
+        "Grid and local-stage exhaustion would not resolve the unrestricted conjecture"
+      ],
+      "prior_assessment_refs": [
+        "Core sopa-2026-0035 and B005-R1-04 prior-defer metadata only; no prior D score reused"
+      ],
+      "evidence_refs": [
+        "S1",
+        "S3",
+        "S4",
+        "S8",
+        "S9"
+      ],
+      "work_performed": [
+        "Re-read D_any policy and scale",
+        "Checked current full ordinary scope against l2 result",
+        "Separated discovery obstacles from direct verification",
+        "Compared full proof and finite-refutation directions before selecting broad band"
+      ],
+      "used_as_admission_gate": false
+    },
+    "V1": {
+      "review_action": "supplemented",
+      "assessed_at_utc": "2026-09-08T02:56:40.103789+00:00",
+      "assessed_proposition": "ANY complete yes/no resolution of the ordinary edge-density conjecture pi(K4^3)=5/9: an unrestricted valid counterexample or a proof for all ordinary finite3-graphs asymptotically. This does not mean determining a new exact density after refutation, and does not mean deciding existence in the30-label Q-grid.",
+      "current_interval": [
+        9,
+        9.8
+      ],
+      "confidence": "low; deliberately broad calibration band",
+      "reason": "Primary2026 text and recent research show a central structural gap despite established bounds and long resistance. Candidate extremizers and alternative upper-bound approaches do not form a known complete route. Evidence supports core-to-flagship difficulty, but cannot reliably distinguish a9–9.5 core-problem band from a9.5–9.8 breakthrough band or forecast a sudden finite counterexample. This is a broad expert inference, not a source-assigned number or a measurement.",
+      "known_discovery_obstacles": [
+        "No sharp ordinary upper bound is known in the located sources; historically0.5615 remains above5/9. A small numeric gap is not a measure of distance to a proof.",
+        "Many candidate ordinary extremal constructions complicate structural classification; the l2 uniqueness result solves another objective.",
+        "The prior reported AI search at sizes through30 recovered5/9 without a higher lower bound; this is narrow negative method evidence, not nonexistence or an exhaustive assessment of proof directions."
+      ],
+      "A1_direction_obstacles": [
+        "No supplied witness exceeds5/9; there may be none at any size if the conjecture is true.",
+        "No evidence guarantees a counterexample in30 labels or the specified denominator.",
+        "Complete local neighborhoods can be flat or trapped; cheap exact reception says nothing about discovery time."
+      ],
+      "prior_assessment_refs": [],
+      "evidence_refs": [
+        "S1",
+        "S3",
+        "S4",
+        "S7",
+        "S8"
+      ],
+      "work_performed": [
+        "Scoped D to the full ordinary conjecture before judging.",
+        "Read current primary open statement, known gap, source negative search and adjacent theorem scope.",
+        "Considered both full proof and full refutation routes; no unsupported easy grid-nonexistence surrogate used."
+      ],
+      "used_as_admission_gate": false
+    }
+  },
+  "score_profiles": [
+    {
+      "role": "R1",
+      "stage_id": "TURAN30-TWO-POLICIES-THREE-FULL-SWEEPS-v1",
+      "scores": {
+        "R": {
+          "value": 5,
+          "interval": null,
+          "confidence": "high",
+          "reason": "Exact representation, complete repeated-label rejection, deletion-only repair, strict score and the generic full-outcome bridge are specified and auditable. Initialization provenance is corrected in packetv2."
+        },
+        "G": {
+          "value": 4,
+          "interval": null,
+          "confidence": "medium-high",
+          "reason": "A complete neighborhood returns exact scores and deleted-edge diagnostics that directly constrain the next repair policy/state choice. Whole rejections and no-improvement are meaningful; local information does not locate a global counterexample."
+        },
+        "H": {
+          "value": 3,
+          "interval": null,
+          "confidence": "medium, conditional",
+          "reason": "One34humanh/12day/360coreh account includes preparation, failures, all six sweeps and closeout within HT. Engineering and service conditions remain, and the6h human margin is limited."
+        },
+        "S": {
+          "value": 3,
+          "interval": null,
+          "confidence": "medium-high",
+          "reason": "Public author source and general construction are available, but exact arithmetic, independent predicate, bounded logs and initialization correction require substantive adapter work. Source availability is not a ready exact pipeline."
+        },
+        "L_m": {
+          "value": 4,
+          "interval": null,
+          "confidence": "medium",
+          "reason": "AI proposes bounded deletion choices/order at the repair bottleneck, using complete neighbor and removal feedback; the same-target source program-evolution relation supports transfer. This role can be falsified by complete policy evaluations, but no positive or comparative gain is claimed."
+        },
+        "T": {
+          "value": 3,
+          "interval": null,
+          "confidence": "medium, conditional",
+          "reason": "Six complete5800-candidate sweeps form three feedback/revision rounds for two policy-state tracks. Their operation counts and full cost are plausible within the account, subject to measured end-to-end throughput, service waits and supervision caps."
+        }
+      },
+      "scenarios": [
+        {
+          "scenario_id": "HT-TURAN30-SIXFULL-34H-12D-360CPU-v1",
+          "vector": [
+            5,
+            4,
+            3,
+            3,
+            4,
+            3
+          ],
+          "F": 74,
+          "coarse_display_band": [
+            70,
+            75
+          ],
+          "basis": "One intact conditional engineering/service scenario; no mixed per-rater or independent endpoint vector.",
+          "totals": {
+            "W0": 74
+          }
+        }
+      ],
+      "totals_by_weight": {
+        "W0": [
+          74,
+          74
+        ]
+      },
+      "original_ref": {
+        "path": "research/unsolvedmath-targets/b010-20260908T020826Z/scratch/R1/B010-R1-01/assessment.json",
+        "sha256": "f03a187829cf96079a01d08a78cdee84d61c190186eca6cacf69c9cba1d8887c"
+      },
+      "raw_judgments_preserved": true
+    },
+    {
+      "role": "V1",
+      "stage_id": "TURAN30-TWO-POLICIES-THREE-FULL-SWEEPS-v1",
+      "scores": {
+        "R": {
+          "value": 5,
+          "interval": null,
+          "confidence": "medium",
+          "reason": "Full finite semantics, meaningful bit/weight operations, deletion-only repair, rejection, exact score and ordinary-target bridge are explicit and reviewable. Substantive implementation is charged underS, not a missing semantic operation."
+        },
+        "G": {
+          "value": 4,
+          "interval": null,
+          "confidence": "medium",
+          "reason": "A whole5800-neighbor sweep returns exact validity/density, removed-edge diagnostics and full neighborhood scores that constrain the next deletion policy or restart. This is stronger than a single pass/fail. I stop short of5 because neighborhoods can collapse to duplicate repaired states and may say little about a useful escape choice."
+        },
+        "H": {
+          "value": 3,
+          "interval": null,
+          "confidence": "medium-low planning",
+          "reason": "The intact34humanh/360CPUh/12day scenario fits the reference envelope, including failures, independent receptions and closeout; human, calendar and service margin remains limited."
+        },
+        "S": {
+          "value": 3,
+          "interval": null,
+          "confidence": "medium",
+          "reason": "Author code and standard bridge are obtained, but exact encoding, integer arithmetic, returned repaired objects, independent final validator and compact full logs need substantial adaptation. These are ordinary engineering, not new method or theorem gaps."
+        },
+        "L_m": {
+          "value": 4,
+          "interval": null,
+          "confidence": "medium",
+          "reason": "AI directly chooses and revises deletion choices/order and restart/continuation using complete diagnostics, an actual heuristic bottleneck inside the same finite weighted search. Source work establishes a concrete AI interface; comparative gain and transfer from floating AlphaEvolve to these Pro seats are unknown. The explicit choice supports4, not an assumed gain-based5."
+        },
+        "T": {
+          "value": 3,
+          "interval": null,
+          "confidence": "medium-low planning",
+          "reason": "All six full sweeps are costed; each completed sweep has a use for the next round. A compiled finite pass supports conditional repeated operation, but actual throughput, full-log generation and service waits have not been measured."
+        }
+      },
+      "scenarios": [
+        {
+          "scenario_id": "V1-TURAN30-FULL6-34H-360CPU-12D-v1",
+          "vector": [
+            5,
+            4,
+            3,
+            3,
+            4,
+            3
+          ],
+          "weights": [
+            3,
+            4,
+            3,
+            3,
+            4,
+            3
+          ],
+          "F": 74,
+          "coarse_band": "70–75",
+          "shared_assumptions": "H/T/S share the full exactadapter, complete6sweeps, actualservice/schedule and samewholecost conditions. No score tradeoff can repair basicqualification.",
+          "totals": {
+            "W0": 74
+          }
+        }
+      ],
+      "totals_by_weight": {
+        "W0": [
+          74,
+          74
+        ]
+      },
+      "original_ref": {
+        "path": "research/unsolvedmath-targets/b010-20260908T020826Z/scratch/V1/B010-R1-01/assessment.json",
+        "sha256": "93878ec7852092538791beddcb2042c49f0ee09919e17ef8c63e609b8a18a19a"
+      },
+      "raw_judgments_preserved": true
+    }
+  ],
+  "seven_questions_by_rater": {
+    "R1": {
+      "R": {
+        "answer": "The mathematical object is E,z in a fixed finite grid; deletion repair never adds an edge, malformed input is rejected, and the independent checker covers every repeated-label type. The AI may change the candidate and bounded repair policy, never acceptance.",
+        "evidence_refs": [
+          "S1",
+          "S2"
+        ],
+        "responsibility": "Research engineer owns exact adapter; mathematical receiver independently applies the fixed predicate."
+      },
+      "G": {
+        "answer": "Each frozen-state full sweep returns all5800 outcomes, exact density numerators, removed-edge IDs/counts, selected valid state and gap to5/9. These expose which deletion choices lost weighted mass and reject the declared whole neighborhood. Censored sweeps are marked incomplete.",
+        "evidence_refs": [
+          "S2"
+        ],
+        "responsibility": "Adapter records complete feedback; AI revises only its predeclared policy/state choice; human checks interpretation."
+      },
+      "H": {
+        "answer": "Use the single intact34h/12d/360coreh scenario below. No undisclosed external cluster, extra model seat, omitted failure tail or zero-cost setup. Conditions bind the same account.",
+        "evidence_refs": [
+          "frozen_packet_v2",
+          "HT-10P-2Studio-20260906-v1"
+        ],
+        "responsibility": "Human project owner and resource scheduler track joint wall/human/core/service totals."
+      },
+      "S": {
+        "answer": "The notebook supplies the repair and floating objective reference; a small exact compiled or indexed adapter remains to build. The randint initialization defect is corrected prospectively, not represented as a source result.",
+        "evidence_refs": [
+          "S2",
+          "shared_preseal_erratum"
+        ],
+        "responsibility": "Engineer ports/reimplements the finite predicate and record format; reviewer owns independent reception."
+      },
+      "L": {
+        "answer": "AI modifies conflict-edge deletion preference/order and selects continuing or saved restart states. Complete score/removal feedback tests these specific choices. Source model search on the identical density target supports a method relation, not measured advantage.",
+        "evidence_refs": [
+          "S1",
+          "S2"
+        ],
+        "responsibility": "Two seats provide serialized proposal and critique; human bounds policies and approves their fixed interfaces before each full round."
+      },
+      "C": {
+        "answer": "Success is atomic: one complete E,z must pass independently. Saved states and diagnostics make work reusable but partial edges or several subthreshold scores cannot be combined into a certificate.",
+        "evidence_refs": [
+          "fixed_acceptance_predicate"
+        ],
+        "responsibility": "Keep hash-labelled states, policy versions, logs and rollback points. Recheck a saved state before reuse; reject it if a record or exact-validation mismatch occurs."
+      },
+      "T": {
+        "answer": "Three rounds on two tracks yield six full sweeps. Later proposals depend on completed preceding diagnostics. No gain requirement; each finished neighborhood is useful about its chosen state and policy. A runtime-capped partial sweep is censored and does not count as one of six.",
+        "evidence_refs": [
+          "S1",
+          "S2",
+          "frozen_packet_v2"
+        ],
+        "responsibility": "Scheduler allows feedback latency and preserves closeout; researcher stops before consuming reserves when completion becomes unsupported."
+      }
+    },
+    "V1": {
+      "R": {
+        "state": "met",
+        "evidence": "P0 full object/operations and independent S2 source audit; A1 bridge above.",
+        "responsibility": "Future research owner records actual30-label starts and exact legal policy outputs; reception owner enforces full predicate.",
+        "condition_ids": []
+      },
+      "G": {
+        "state": "met",
+        "evidence": "Every round evaluates all4930toggles+870transfers from one frozen state, with a full validity and density result plus repairs. Those results restrict the particular policy and center for the next round; no quota-only inference.",
+        "responsibility": "Research owner produces complete neighborhood map and separates infeasible, repaired, valid belowthreshold, improved and censored results.",
+        "condition_ids": []
+      },
+      "H": {
+        "state": "conditional_gap",
+        "evidence": "One complete34h/360CPUh/12d account; no borrowing assumed.",
+        "responsibility": "Engineering receiver and scheduler must confirmC1/C2 before research expansion.",
+        "condition_ids": [
+          "C1",
+          "C2"
+        ]
+      },
+      "S": {
+        "state": "conditional_gap",
+        "evidence": "Located source implementation and standard bridge; exact arithmetic/format and diagnostic adapter still to install.",
+        "responsibility": "Engineering receiver pins and checks the port within the existing preparation account.",
+        "condition_ids": [
+          "C1"
+        ]
+      },
+      "L": {
+        "state": "met",
+        "evidence": "Concrete AI repair ordering/deletion and continuation/restart interface established before any engineering gate; source reports matching the known objective, not improvement.",
+        "responsibility": "AI proposal seat authors policy/rationale; critique seat examines complete neighborhood feedback; human operator applies legality and recorded stop rules.",
+        "condition_ids": []
+      },
+      "C": {
+        "state": "met",
+        "evidence": "Saved independently valid templates and exact weights are real ordinary-density lower-bound objects and reusable neighborhood centers. Saved diagnostics delimit only that finite neighborhood, not a theorem across templates.",
+        "responsibility": "Research owner version-locks state/policy/seed and revalidates before reuse; preserve earlier best state for rollback.",
+        "condition_ids": []
+      },
+      "T": {
+        "state": "conditional_gap",
+        "evidence": "Six completed sweeps as minimum full stage,34,800evaluations. No success quota, gain condition or completed-run claim.",
+        "responsibility": "Engineering receiver checks full-pass throughput; scheduler books services and host; censored runs charged and not reclassified useful.",
+        "condition_ids": [
+          "C1",
+          "C2"
+        ]
+      }
+    }
+  },
+  "L_split_by_rater": {
+    "R1": {
+      "evidence": {
+        "state": "same_exact_target_method_relation_supported",
+        "refs": [
+          "S1",
+          "S2"
+        ],
+        "detail": "Program modification is evaluated on weighted tetrahedron-free lower-bound templates; source reports no improvement over5/9."
+      },
+      "AI_role": "Choose bounded repair edge preference/order and next saved complete state in response to exact complete-neighborhood feedback.",
+      "transfer_to_exact_target": "The exact numerator is the same weighted density objective after deterministic rationalization; the full repeated-label predicate repairs the literal objective transfer. Policy changes affect which complete repaired candidate survives.",
+      "comparative_gain": {
+        "state": "unknown_not_required",
+        "detail": "No experiments here; no claim of improvement over notebook lexicographic policy, another model, or a human baseline."
+      }
+    },
+    "V1": {
+      "evidence": "Actual target-specific source search/repairedobjective and output interface; nobetterthan5/9 result preserved.",
+      "AI_role": "Propose and revise deletionpolicy, interpret fullneighborhood feedback, choose savedvalidstate continuation/restart.",
+      "transfer_to_exact_target": "Finitepolicy choice and fullobject score transfer to the sameweightedK4free objective; rationalgrid and exactchecks preventfloatingfalsepositives. SourceAlphaEvolve capability is not assumed for currentseats.",
+      "comparative_gain": {
+        "state": "unknown",
+        "reason": "No comparativeexperiment performed or required. Source knownboundrecovery establishes a concreteinterface, not superiority or a chance ofcounterexample."
+      }
+    }
+  },
+  "C_progress_by_rater": {
+    "R1": {
+      "kind": "atomic_certificate_with_reusable_search_state",
+      "applicability": "C is separate from weighted F; proof accumulation not applicable.",
+      "saved_artifacts": [
+        "complete E,z state",
+        "policy and initialization seed/version",
+        "all neighbor scores and compact removal log",
+        "independent-validation result and content hash"
+      ],
+      "combination_rule": "Only reuse complete independently valid states; never add partial proofs or average scores.",
+      "recheck_and_rollback": "A cached state is cheaply rechecked using the full predicate; on mismatch discard derived feedback and roll back to last independently validated state. Every final success is recomputed from its complete E,z.",
+      "cost_included": "Rechecks in candidate-work and20coreh reception/closeout, with6humanh packaging/reception; compact full removal IDs fit within2GiB disk.",
+      "actual_progress_claim": "No research has been executed. A completed negative stage would document only specified local neighborhoods, not nonexistence in the grid or the full conjecture."
+    },
+    "V1": {
+      "mode": "diagnostic_or_restricted_accumulation",
+      "state": "met",
+      "saved_object": "Canonical fullyvalid weightedtemplate, exactscore and policy/seed version; complete finite-neighborhood diagnostics.",
+      "valid_domain": "Only checked30-labelQ-grid states/neighborhoods. Eachvalidstate represents a lowerbound ordinaryblowupfamily; subthresholdstates do not advance theknownbound.",
+      "reuse_and_cost": "Revalidate savedcenter and restart/continue using fullstate; included in300CPUusefulwork and20CPUfinalreceptionrow.",
+      "rollback": "Keep earlierindependentvalidbeststate and immutablefeedback; invalid/newpolicy output returns to it.",
+      "relation_to_full_target": "A strictlypassing savedstate completelyrefutes theconjecture. Accumulated noimprovement neverprovesglobalnonexistence orupperbound.",
+      "load_bearing_obligation": "C carries reproducible localstate reuse; it is not a hiddenproofobligation, scorecomponent or claim of cumulative theoremprogress.",
+      "in_total_score": false
+    }
+  },
+  "research_start_supported": true,
+  "delivery_status": "conditional",
+  "research_start_supported_by_rater": {
+    "R1": true,
+    "V1": true
+  },
+  "fit_only_status_by_rater": {
+    "R1": "conditional",
+    "V1": "conditional"
+  },
+  "selected_cost_scenario": {
+    "path": "research/unsolvedmath-targets/b010-20260908T020826Z/targets/B010-R1-01/selected-cost-and-conditions.json",
+    "sha256": "eeef8daa01a290c14ee2f69cd7ad5abdd2d865128f5026045555e642762fadc7"
+  },
+  "original_assessments": {
+    "owner": {
+      "initial": {
+        "path": "research/unsolvedmath-targets/b010-20260908T020826Z/scratch/R1/B010-R1-01/assessment.json",
+        "sha256": "f03a187829cf96079a01d08a78cdee84d61c190186eca6cacf69c9cba1d8887c"
+      },
+      "source_index": {
+        "path": "research/unsolvedmath-targets/b010-20260908T020826Z/scratch/R1/B010-R1-01/sources-index.json",
+        "sha256": "992184f9c7c066ef2f382ed32daae2798d6937b4be413d2bbdbca63716da0bc3"
+      },
+      "seal": {
+        "path": "research/unsolvedmath-targets/b010-20260908T020826Z/scratch/R1/B010-R1-01/immutable-original-manifest.json",
+        "sha256": "e0a652758c0c152f4c458c1fd03e2689d54caa06cc1f49f6d5897b159489dc64"
+      }
+    },
+    "reviewer": {
+      "initial": {
+        "path": "research/unsolvedmath-targets/b010-20260908T020826Z/scratch/V1/B010-R1-01/assessment.json",
+        "sha256": "93878ec7852092538791beddcb2042c49f0ee09919e17ef8c63e609b8a18a19a"
+      },
+      "source_index": {
+        "path": "research/unsolvedmath-targets/b010-20260908T020826Z/scratch/V1/B010-R1-01/sources-index.json",
+        "sha256": "93168e3b2edbd8d696f5f7224ce97fc1580954158af9c65437977ead64b00dc2"
+      },
+      "seal": {
+        "path": "research/unsolvedmath-targets/b010-20260908T020826Z/scratch/V1/B010-R1-01/immutable-original-manifest.json",
+        "sha256": "4fd3cbcab9241956edb6bcc338d26ad401bbfeaaa6e9a8b33bc1a42c638e0949"
+      }
+    }
+  },
+  "comparison_ref": {
+    "path": "research/unsolvedmath-targets/b010-20260908T020826Z/comparisons/B010-R1-01/comparison.json",
+    "sha256": "18445c21d6710ad0a80c15c55f3d3bd2cc78943bfbb1e75afeb198a04203b10d"
+  },
+  "qualification_comparison_updates": [],
+  "score_comparison_updates": [],
+  "assessment_section_comparison_updates": [],
+  "sealed_initial_sections_by_rater": {
+    "R1": {},
+    "V1": {}
+  },
+  "no_D_or_F_admission_threshold": true,
+  "research_execution_started": false,
+  "review_completed": true
+}

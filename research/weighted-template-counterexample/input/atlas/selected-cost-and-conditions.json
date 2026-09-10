@@ -1,0 +1,295 @@
+{
+  "candidate_id": "B010-R1-01",
+  "outcome_id": "B010-R1-01",
+  "claim_id": "B010-TURAN34-FULL-COUNTEREXAMPLE-v1",
+  "route_id": "TURAN30-MULTISET-EXACT-REPAIR-v1",
+  "stage_id": "TURAN30-TWO-POLICIES-THREE-FULL-SWEEPS-v1",
+  "resource_profile": "HT-10P-2Studio-20260906-v1",
+  "selected_source_rater": "V1",
+  "selection_reason": "Choose completeV1 34humanh/12days/360coreh/6workers/4GiB/2GiB/0.2GiBtransfer/USD300 andbothconditions; explicit300CPUh candidatework plus60other and32interaction plan. R1intactalternative retained.",
+  "planning_choice_not_consensus": true,
+  "complete_cost_scenario": {
+    "scenario_id": "V1-TURAN30-FULL6-34H-360CPU-12D-v1",
+    "source_rater": "V1",
+    "scenario_origin": "Independently accepted and expanded the one intact neutral proposed account; this is not a splice with a counterpart account.",
+    "stage_id": "TURAN30-TWO-POLICIES-THREE-FULL-SWEEPS-v1",
+    "resource_profile": "HT-10P-2Studio-20260906-v1",
+    "all_resource_rows": [
+      {
+        "id": "r1",
+        "stage": "source and legal-method mapping carried into research",
+        "human_hours": 3,
+        "CPU_core_hours": 2,
+        "model_requests": 2,
+        "additional_USD": 0,
+        "epistemic_type": "engineering planning estimate, unmeasured",
+        "GPU_device_hours": 0
+      },
+      {
+        "id": "r2",
+        "stage": "exact representation, arithmetic and independent validation adapter",
+        "human_hours": 7,
+        "CPU_core_hours": 8,
+        "model_requests": 4,
+        "additional_USD": 40,
+        "epistemic_type": "engineering planning estimate, unmeasured",
+        "GPU_device_hours": 0
+      },
+      {
+        "id": "r3",
+        "stage": "repair port, deterministic starts and compact complete diagnostics",
+        "human_hours": 5,
+        "CPU_core_hours": 6,
+        "model_requests": 4,
+        "additional_USD": 40,
+        "epistemic_type": "engineering planning estimate, unmeasured",
+        "GPU_device_hours": 0
+      },
+      {
+        "id": "r4",
+        "stage": "C1 engineering qualification plus C2 service/schedule confirmation",
+        "human_hours": 3,
+        "CPU_core_hours": 4,
+        "model_requests": 2,
+        "additional_USD": 20,
+        "epistemic_type": "engineering planning estimate, unmeasured",
+        "GPU_device_hours": 0
+      },
+      {
+        "id": "r5",
+        "stage": "six complete useful sweeps and AI review; all complete rejections included",
+        "human_hours": 8,
+        "CPU_core_hours": 300,
+        "model_requests": 12,
+        "additional_USD": 100,
+        "epistemic_type": "engineering planning estimate, unmeasured",
+        "GPU_device_hours": 0
+      },
+      {
+        "id": "r6",
+        "stage": "format/service/adapter failures, censored work and limited retry reserve",
+        "human_hours": 2,
+        "CPU_core_hours": 20,
+        "model_requests": 8,
+        "additional_USD": 60,
+        "epistemic_type": "engineering planning estimate, unmeasured",
+        "GPU_device_hours": 0
+      },
+      {
+        "id": "r7",
+        "stage": "independent final receptions, integration, archive and closeout",
+        "human_hours": 6,
+        "CPU_core_hours": 20,
+        "model_requests": 0,
+        "additional_USD": 40,
+        "epistemic_type": "engineering planning estimate, unmeasured",
+        "GPU_device_hours": 0
+      }
+    ],
+    "stage_fixed_before_scoring": {
+      "start": "Two recorded valid30-label Q-grid states, source three-class baseline and explicitly proposed reproducible random-bit/random-weight adapted start, each rationalized and repaired; source literal bit initializer caveat preserved.",
+      "minimum_useful_output": "Six whole sweeps: two initial policies with three sequential rounds each; each sweeps all4930toggles and870one-grid-unit directed transfers from its frozen start. Exact complete scores, repair removals, best valid state and gap for each sweep; AI choices for subsequentround recorded.",
+      "route_loss": "Local30-label grid exploration only; no bound on allpossible templates and no complete nonexistence inference.",
+      "stop": "After six complete sweeps, a strict passing certificate, or resource/censoring stop. Early strict success must receive full exact independent reception; absent success the stage is called complete only if allsix sweeps completed. A resource stop is censored, not a smaller completed stage.",
+      "closeout": "Preserve allvalidbeststates and diagnostics, record allfailed/censoredwork, verify exact anyclaimedcounterexample independently and package scoped conclusions."
+    },
+    "useful_iteration": {
+      "input": "One frozen complete legal state and one predeclared deletion policy.",
+      "AI_selection": "Choose/revise deletion rank or bounded deterministic deletion choice and restart/continue choice. Finite policy must only remove a present edge from a current violation; no insertions during repair.",
+      "load_bearing_feedback": "For the full neighborhood: exact valid/rejected result, whole-object density and strictgap, deletededge diagnostics and complete rankable outcomes. Deletions cannot create violations, so a full deletion-only pass is sufficient; independent final fullcheck confirms.",
+      "next_step_use": "Compare which choices destroy valuable edges, identify duplicates/flatness, choose a revised policy or another saved valid center for the next round. Complete noimprovement restricts those selected policies only.",
+      "full_rejection_can_be_useful": true,
+      "timeout_is_censored_not_useful": true,
+      "planned_useful_count": 6,
+      "planned_candidate_evaluations_max": 34800,
+      "failures_accounting": "Every belowthreshold/invalid/infeasible complete candidate is within r5, not a free throwaway or double count. Adaptererrors,servicefailures,timeouts and necessary capped retries use r6. If r6 cannot complete the fullstage within totals, stop censored; no witness or positivegain required."
+    },
+    "engineering_basis": {
+      "four_label_cases_per_pass_max": 40920,
+      "candidate_evaluations_max": 34800,
+      "full_candidate_work": "Repair sweep plus separate final validity pass over <=40920multisets each, then<=4930monomials, diagnostics and serialization.",
+      "total_four_label_checks_bound": 2848032000,
+      "monomials_bound": 171564000,
+      "compiled_rate_basis": "300CPUh allows about2800fourlabel checks/sec inclusive allowance for monomials/logs. Use array-indexed compiled finite loops; this is a planning threshold to be confirmed, not measured performance.",
+      "log_basis": "At most4930deletions/candidate ->171.6million smallindices in a conservative bound; compact binary indices under0.4GiB, all34800fullbitstates about0.022GiB plusweights/scores.2GiB requires streaming compact logs and avoiding unbounded text expansion; setup/scratch included.",
+      "arithmetic_basis": "Q<2^18; K<=Q^3 by comparison with the full multinomial cube for nonnegativeweights;9K<2^58. Checked128-bit integers easilycover all parsed bounded inputs. No candidate arithmetic was executed.",
+      "no_mathematical_test_run": true
+    },
+    "scenario_totals": {
+      "human_hours": 34,
+      "calendar_days": 12,
+      "CPU_core_hours": 360,
+      "GPU_device_hours": 0,
+      "CPU_workers_max": 6,
+      "peak_RAM_GiB": 4,
+      "disk_GiB": 2,
+      "transfer_GiB": 0.2,
+      "additional_USD": 300,
+      "model_requests_total": 32,
+      "substantive_requests": 24,
+      "retry_requests": 8
+    },
+    "model_service": {
+      "reference_seats": 2,
+      "reference_plan": "Pro20x",
+      "model_assignment": "Future proposal and critique roles; exact model versions and reasoning settings recorded at engineering/service confirmation, not assumed from source AlphaEvolve.",
+      "seat_account": "Oneproposal seat up to16interactions, onecritique seat up to16; total24substantive+8retry. Interactions do not define a guaranteed token entitlement.",
+      "known_capacity": null,
+      "visible_input_tokens": null,
+      "visible_output_tokens": null,
+      "hidden_reasoning_tokens": null,
+      "observed_USD": null,
+      "subscription_fee_separate": true,
+      "additional_fallback_ceiling_USD": 300,
+      "no_success_probability_inference": true
+    },
+    "calendar_schedule": {
+      "days1to3": "Carried source mapping, exactadapter, repair/diagnosticport and C1/C2.",
+      "days4to7": "Three rounds in order, with two policy tracks fitting one6workerhost; freeze starts betweenrounds and humanAIreview.",
+      "days8to10": "Included service/queue/failure slack; do not expand thefixedsixsweeps.",
+      "days11to12": "Independent final reception, archive and closeout.",
+      "stop_new_work": "No additional sweep if remaining complete work plus failures and closeout no longer fits day12/34h/360CPUh; reserve closeout before launch.",
+      "critical_path": "Preparation -> engineering/service -> round1feedback -> revisions -> round2feedback -> revisions -> round3 -> reception/closeout. Total360CPUh at6workers is60fullyutilizedwallh, spread within this12day plan."
+    },
+    "shared_schedule": {
+      "hosts_reference": 2,
+      "initial_slot": "One candidate slot on one hypotheticalStudio",
+      "CPU_workers": 6,
+      "CPU_core_hours": 360,
+      "GPU_device_hours": 0,
+      "peak_RAM_GiB": 4,
+      "disk_TiB": 0.001953125,
+      "borrowing": "none",
+      "other_candidates_affected": [],
+      "per_host_peak_limits": {
+        "CPU_workers": 32,
+        "RAM_GiB": 400,
+        "disk_TiB": 8,
+        "heavy_GPU": 1
+      },
+      "fleet_limits": {
+        "CPU_core_hours": 10000,
+        "GPU_device_hours": 500
+      },
+      "actual_aggregate_allocation": "unknown; must be booked by C2. This candidate by itself fits initial1000CPUh/64GiB/1TiB slot.",
+      "transfer_and_waits": "0.2GiB completecase transfer,3daysqueue/service slack included."
+    },
+    "conditions": [
+      {
+        "condition_id": "C1",
+        "responsibility": "S/H/T",
+        "current_support": "A1 sound complete criterion and useful iteration mechanism are already supported; code exists and operation bound is finite.",
+        "remaining_gap": "Installed exact port, independent full validation, compact complete logs and full-work throughput need engineering confirmation.",
+        "responsible_receiver_role": "Named role: research engineering receiver assigned by root at handoff",
+        "confirmation_method": "Before research expansion pin source/adapter versions and all canonical index/rounding/repair semantics; confirm standard format and integer-overflow guards, serialization and independent validation against declared engineering fixtures; measure a representative full repair+validation+score+log workload, with conservative fullstage projection. This is a future ordinary engineering condition, not authorized execution during selection.",
+        "pass_criterion": "Full same-stage projected candidate work<=300CPUh; total<=360CPUh,6workers,4GiBpeakRAM,2GiBdisk and0.2GiBtransfer; everycandidate gets complete exact feedback; port/setup/diagnostics plus qualification fit their15humanh/18CPUh rowsr2-r4. No requirement to find any witness or improve5/9. Complete semantic checks cannot be omitted to meet throughput.",
+        "confirmation_cost_by_resource": {
+          "human_hours": 2,
+          "CPU_core_hours": 4,
+          "model_requests": 1,
+          "additional_USD": 10,
+          "contained_in_rows": [
+            "r4"
+          ]
+        },
+        "included_in_stage_totals": true,
+        "sequence_and_dependencies": "After source/method qualification already recorded; after preparationr1-r3; before any of six research sweeps. C2 may follow once adapter allocation is known.",
+        "fail_stop_or_new_route": "Stop/defer the research start if the same fullstage cannot fit. Charge sunk preparations and any failed/censored work. Do not silently thin neighborhoods, weaken exact predicates, enlarge resources, demand positivegain or invent a new mathematical bridge."
+      },
+      {
+        "condition_id": "C2",
+        "responsibility": "H/T",
+        "current_support": "Reference scenario needs one6worker CPU slot, no GPU, two serialized Pro20x proposal/critique seats and12days.",
+        "remaining_gap": "Actual shared host and subscription/service availability plus calendar dependencies are unknown.",
+        "responsible_receiver_role": "Named role: shared resource scheduler/service receiver assigned by root at handoff",
+        "confirmation_method": "Book one host slot and six sweep/review windows against all admitted tasks; confirm two Pro20x seats can serve the bounded32interaction plan under current limits, with optionalfallback within the same300USD ceiling. Record actual service limits when known and stop/reset waits.",
+        "pass_criterion": "End-to-end plan including3daysservicequeue slack and2dayscloseout fits12days,34humanh and360CPUh; no more than6workers/4GiB/2GiB; perhost aggregate<=32workers/400GiB/8TiB and fleet<=10000CPUh/500GPUdeviceh; max+300USD for entirecase. Sourcefree notebook reading does not establish model availability.",
+        "confirmation_cost_by_resource": {
+          "human_hours": 1,
+          "CPU_core_hours": 0,
+          "model_requests": 1,
+          "additional_USD": 10,
+          "contained_in_rows": [
+            "r4"
+          ]
+        },
+        "included_in_stage_totals": true,
+        "sequence_and_dependencies": "After C1 preparation footprint is known, before useful sweep expansion; recheck forecast after each complete sweep.",
+        "fail_stop_or_new_route": "Wait only within included3days slack; otherwise stop/defer before starting more work and close out within reserves. No assumed guaranteed seat tokens, silent borrowing or outside cluster."
+      }
+    ],
+    "not_required_conditions": [
+      "Findcounterexample",
+      "ProvepositiveAIgain",
+      "Knowtimetoasolution",
+      "Runresearchiterationduringselection",
+      "Developnewproofbridge"
+    ],
+    "known_necessary_exceeds": false,
+    "unmeasured_values_remain_unknown": true,
+    "double_count_policy": "Rows partition allcost. Completefailedcandidates included r5; reserves r6 are additionalfailures only; reception allowance is already r7. C1/C2 are contained in r4, not addedagain."
+  },
+  "conditions": [
+    {
+      "condition_id": "C1",
+      "responsibility": "S/H/T",
+      "current_support": "A1 sound complete criterion and useful iteration mechanism are already supported; code exists and operation bound is finite.",
+      "remaining_gap": "Installed exact port, independent full validation, compact complete logs and full-work throughput need engineering confirmation.",
+      "responsible_receiver_role": "Named role: research engineering receiver assigned by root at handoff",
+      "confirmation_method": "Before research expansion pin source/adapter versions and all canonical index/rounding/repair semantics; confirm standard format and integer-overflow guards, serialization and independent validation against declared engineering fixtures; measure a representative full repair+validation+score+log workload, with conservative fullstage projection. This is a future ordinary engineering condition, not authorized execution during selection.",
+      "pass_criterion": "Full same-stage projected candidate work<=300CPUh; total<=360CPUh,6workers,4GiBpeakRAM,2GiBdisk and0.2GiBtransfer; everycandidate gets complete exact feedback; port/setup/diagnostics plus qualification fit their15humanh/18CPUh rowsr2-r4. No requirement to find any witness or improve5/9. Complete semantic checks cannot be omitted to meet throughput.",
+      "confirmation_cost_by_resource": {
+        "human_hours": 2,
+        "CPU_core_hours": 4,
+        "model_requests": 1,
+        "additional_USD": 10,
+        "contained_in_rows": [
+          "r4"
+        ]
+      },
+      "included_in_stage_totals": true,
+      "sequence_and_dependencies": "After source/method qualification already recorded; after preparationr1-r3; before any of six research sweeps. C2 may follow once adapter allocation is known.",
+      "fail_stop_or_new_route": "Stop/defer the research start if the same fullstage cannot fit. Charge sunk preparations and any failed/censored work. Do not silently thin neighborhoods, weaken exact predicates, enlarge resources, demand positivegain or invent a new mathematical bridge."
+    },
+    {
+      "condition_id": "C2",
+      "responsibility": "H/T",
+      "current_support": "Reference scenario needs one6worker CPU slot, no GPU, two serialized Pro20x proposal/critique seats and12days.",
+      "remaining_gap": "Actual shared host and subscription/service availability plus calendar dependencies are unknown.",
+      "responsible_receiver_role": "Named role: shared resource scheduler/service receiver assigned by root at handoff",
+      "confirmation_method": "Book one host slot and six sweep/review windows against all admitted tasks; confirm two Pro20x seats can serve the bounded32interaction plan under current limits, with optionalfallback within the same300USD ceiling. Record actual service limits when known and stop/reset waits.",
+      "pass_criterion": "End-to-end plan including3daysservicequeue slack and2dayscloseout fits12days,34humanh and360CPUh; no more than6workers/4GiB/2GiB; perhost aggregate<=32workers/400GiB/8TiB and fleet<=10000CPUh/500GPUdeviceh; max+300USD for entirecase. Sourcefree notebook reading does not establish model availability.",
+      "confirmation_cost_by_resource": {
+        "human_hours": 1,
+        "CPU_core_hours": 0,
+        "model_requests": 1,
+        "additional_USD": 10,
+        "contained_in_rows": [
+          "r4"
+        ]
+      },
+      "included_in_stage_totals": true,
+      "sequence_and_dependencies": "After C1 preparation footprint is known, before useful sweep expansion; recheck forecast after each complete sweep.",
+      "fail_stop_or_new_route": "Wait only within included3days slack; otherwise stop/defer before starting more work and close out within reserves. No assumed guaranteed seat tokens, silent borrowing or outside cluster."
+    }
+  ],
+  "unchanged_original_scenario": true,
+  "no_scenario_admitted": false,
+  "alternative_complete_scenario_refs": [
+    {
+      "path": "research/unsolvedmath-targets/b010-20260908T020826Z/scratch/R1/B010-R1-01/assessment.json",
+      "sha256": "f03a187829cf96079a01d08a78cdee84d61c190186eca6cacf69c9cba1d8887c"
+    }
+  ],
+  "conditions_executed": false,
+  "selected_condition_clarification_refs": [
+    {
+      "path": "research/unsolvedmath-targets/b010-20260908T020826Z/scratch/R1/B010-R1-01/comparison-response.json",
+      "sha256": "7ce4160993acb8a0dcbdf86d99294593f0fdd9e4ec6f6bceff1ba87d6ae12c8c"
+    },
+    {
+      "path": "research/unsolvedmath-targets/b010-20260908T020826Z/scratch/V1/B010-R1-01/comparison-response.json",
+      "sha256": "1e6408e57faf3e44eacfba4ddeb79e8d06eb7dd5784836fd91f8076602b9367a"
+    }
+  ]
+}
