@@ -12,3 +12,8 @@
 * `Human alignment`: 人类审核或对齐状态。
 
 ## Research Unit
+
+### weighted-template-counterexample
+
+* `Program`: M4 选题后的 Turán 四面体猜想完整反例研究。
+* `Status`: 已初始化，尚未启动。见[研究入口](research/weighted-template-counterexample/ENTRY.md)。
