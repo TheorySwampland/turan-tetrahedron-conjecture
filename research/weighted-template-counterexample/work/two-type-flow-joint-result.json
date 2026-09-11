@@ -1,0 +1,73 @@
+{
+  "passed": true,
+  "mass": [
+    "1",
+    "1",
+    "1"
+  ],
+  "second_moment": [
+    "17/25",
+    "17/25",
+    "17/25"
+  ],
+  "pair": [
+    {
+      "pair": [
+        0,
+        1
+      ],
+      "forward": "16/25",
+      "reverse": "9/25",
+      "pairwise_realizable": true,
+      "old_pair_atom_slack": "48/625"
+    },
+    {
+      "pair": [
+        0,
+        2
+      ],
+      "forward": "7/10",
+      "reverse": "3/10",
+      "pairwise_realizable": true,
+      "old_pair_atom_slack": "147/1250"
+    },
+    {
+      "pair": [
+        1,
+        2
+      ],
+      "forward": "16/25",
+      "reverse": "9/25",
+      "pairwise_realizable": true,
+      "old_pair_atom_slack": "48/625"
+    }
+  ],
+  "forced_atom_weights_per_group": [
+    "4/5",
+    "1/5"
+  ],
+  "all_16_orientation_flow_values": [
+    "0",
+    "1/25",
+    "4/25",
+    "1/5",
+    "8/25",
+    "9/25",
+    "16/25",
+    "17/25",
+    "4/5",
+    "21/25",
+    "24/25",
+    "1"
+  ],
+  "orientation_count": 16,
+  "distinct_flow_count": 12,
+  "third_pair_flow_attainable_with_forced_atoms": false,
+  "simultaneously_realizable": false,
+  "source_sha256": {
+    "two-type-flow-joint.py": "1476df00b3afb5c6214ec5b4d9165c3f7c6d70e240931af3db4796a202b8a0d4",
+    "two-type-flow.py": "435e46d3059ddb5722cd79155af8631f59845ae65348a0ce81a0cc0703c28fba"
+  },
+  "cpu_seconds": 0.000338999999999999,
+  "peak_rss_bytes": 23347200
+}

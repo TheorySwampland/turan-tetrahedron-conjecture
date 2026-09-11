@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "count": {
+    "independent_radical_interval_cases": 1700,
+    "scaled_or_reversed_decision_calls": 5100,
+    "exact_radical_boundary_cases": 200,
+    "common_parameter_moment_splits": 85,
+    "low_moment_cases": 36,
+    "primary_path_records_replayed": 33,
+    "invalid_domain_cases": 8
+  },
+  "false_points": [
+    {
+      "Q": "3/5",
+      "R": "3/5",
+      "A": "1/2",
+      "old_pair_atom_slack": "7/50"
+    },
+    {
+      "Q": "4/5",
+      "R": "4/5",
+      "A": "77/100",
+      "old_pair_atom_slack": "29/5000"
+    }
+  ],
+  "primary_orientation_coverage": 60098,
+  "primary_distinct_flow_cases": 6313,
+  "primary_decision_calls_for_flow_cases": 12626,
+  "joint_obstruction_review": {
+    "pairwise_criteria_passed": 3,
+    "orientation_count": 16,
+    "distinct_subset_sums": 12,
+    "third_pair_flow_in_subset_sums": false,
+    "source_sha256": {
+      "two-type-flow-joint.py": "1476df00b3afb5c6214ec5b4d9165c3f7c6d70e240931af3db4796a202b8a0d4",
+      "two-type-flow.py": "435e46d3059ddb5722cd79155af8631f59845ae65348a0ce81a0cc0703c28fba"
+    },
+    "result_sha256": "13328b663e50d3377f69fa92822d4b44885b926b7a999fbed04c4eb10b0bb658"
+  },
+  "primary_source_sha256": "435e46d3059ddb5722cd79155af8631f59845ae65348a0ce81a0cc0703c28fba",
+  "primary_result_sha256": "465b4d58776d0e165211fa0449c93bf3c6c46479270a9baa81bf77cd5304dec7",
+  "review_source_sha256": "5eceb51163d5e74c3d1b84e6cb6381dc4f41389f38bb21273537978b2b7d1fdc",
+  "cpu_seconds": 0.140427,
+  "peak_rss_bytes": 23134208,
+  "numerical_search_performed": false
+}
