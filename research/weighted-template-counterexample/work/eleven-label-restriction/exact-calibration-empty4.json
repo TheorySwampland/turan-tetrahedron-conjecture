@@ -1,0 +1,154 @@
+{
+  "degrees": [
+    1,
+    1,
+    1,
+    1
+  ],
+  "extra_deletions": 0,
+  "symmetry": true,
+  "variables": 194,
+  "star_count": 0,
+  "minimum_distinct_edges": 4,
+  "minimum_K": 36,
+  "ordinary_previous_bound": 1,
+  "full_previous_bound": 5,
+  "full_vertex_rows": [
+    {
+      "vertex": 0,
+      "bound_before_normalization": 0,
+      "normalized_bound": 3,
+      "normalized_total_weight": 9
+    },
+    {
+      "vertex": 1,
+      "bound_before_normalization": 0,
+      "normalized_bound": 3,
+      "normalized_total_weight": 9
+    },
+    {
+      "vertex": 2,
+      "bound_before_normalization": 0,
+      "normalized_bound": 3,
+      "normalized_total_weight": 9
+    },
+    {
+      "vertex": 3,
+      "bound_before_normalization": 0,
+      "normalized_bound": 3,
+      "normalized_total_weight": 9
+    }
+  ],
+  "full_vertex_clauses": 164,
+  "ordinary_pair_bound": 0,
+  "pair_selection": "all",
+  "pair_rows": [
+    {
+      "pair": [
+        0,
+        1
+      ],
+      "potential_meeting_triples": 4,
+      "normalized_bound": 0,
+      "normalized_total_weight": 4
+    },
+    {
+      "pair": [
+        0,
+        2
+      ],
+      "potential_meeting_triples": 4,
+      "normalized_bound": 0,
+      "normalized_total_weight": 4
+    },
+    {
+      "pair": [
+        0,
+        3
+      ],
+      "potential_meeting_triples": 4,
+      "normalized_bound": 0,
+      "normalized_total_weight": 4
+    },
+    {
+      "pair": [
+        1,
+        2
+      ],
+      "potential_meeting_triples": 4,
+      "normalized_bound": 0,
+      "normalized_total_weight": 4
+    },
+    {
+      "pair": [
+        1,
+        3
+      ],
+      "potential_meeting_triples": 4,
+      "normalized_bound": 0,
+      "normalized_total_weight": 4
+    },
+    {
+      "pair": [
+        2,
+        3
+      ],
+      "potential_meeting_triples": 4,
+      "normalized_bound": 0,
+      "normalized_total_weight": 4
+    }
+  ],
+  "pair_clauses": 42,
+  "canonical_extra_clauses": 12,
+  "exact_extra_clauses": 0,
+  "exact_extra_count": 0,
+  "solver": {
+    "command": [
+      "/opt/homebrew/bin/cadical",
+      "-t",
+      "2",
+      "research/weighted-template-counterexample/work/eleven-label-restriction/exact-calibration-empty4.cnf",
+      "research/weighted-template-counterexample/work/eleven-label-restriction/exact-calibration-empty4.drat"
+    ],
+    "returncode": 20,
+    "wall_seconds": 0.010096750018419698,
+    "cpu_seconds": 0.003731,
+    "censor_reason": null,
+    "log": "exact-calibration-empty4.log"
+  },
+  "status": "UNSAT",
+  "cnf": "exact-calibration-empty4.cnf",
+  "cnf_sha256": "6390bcbeba77776bbb828f007d953c9e30d8259f5a7bb85945f381ed8c0e06e0",
+  "clauses": 509,
+  "source_sha256": "1cb4d083eaa7f72ed1da9ba644d9d50f3f2d6d277be80c560b5de3219d360d46",
+  "dependency_sha256": {
+    "eleven_label_solver.py": "257c2a7636d0b6eb601ea1d26844c627fe93e96f495a9d14cc8b589c652854a8",
+    "eleven_label_defect.py": "f195564ea911a714a1774366f082e9679703b9fd8e6a8f0873bab1ed6d76ed57",
+    "eleven_label_vertex.py": "ae4a3b43624132d32543f5f16d60ab89832b95cff033e4634f42fe616cfa633b",
+    "eleven_label_restriction.py": "8c2b7f975912a1dc11c9a2525f5b6772ae2a770709a2ef4a0f2ada21adaf0d72"
+  },
+  "raw_proof_bytes": 805,
+  "checker": {
+    "command": [
+      "/Users/Reiko/.local/bin/drat-trim",
+      "research/weighted-template-counterexample/work/eleven-label-restriction/exact-calibration-empty4.cnf",
+      "research/weighted-template-counterexample/work/eleven-label-restriction/exact-calibration-empty4.drat",
+      "-l",
+      "research/weighted-template-counterexample/work/eleven-label-restriction/exact-calibration-empty4.trim.drat",
+      "-C",
+      "-t",
+      "2"
+    ],
+    "returncode": 0,
+    "wall_seconds": 0.036314583994681016,
+    "cpu_seconds": 0.030312,
+    "censor_reason": null,
+    "log": "exact-calibration-empty4.check.log"
+  },
+  "proof_verified": true,
+  "raw_proof_sha256": "e96d851795fd8754d45d8293e7b348f76d3dfe38b5df849152e31043193a497f",
+  "retained_proof_sha256": "27c75d9cc2d8de1f992ea4ca9e100efb483f29ca4fceb8be3327a0ceb73fb3d5",
+  "retained_raw_proof_bytes": 48,
+  "proof": "exact-calibration-empty4.drat.gz",
+  "compressed_proof_bytes": 90
+}

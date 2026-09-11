@@ -1,0 +1,149 @@
+{
+  "degrees": [
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "extra_deletions": 3,
+  "symmetry": true,
+  "variables": 20125,
+  "star_count": 60,
+  "minimum_distinct_edges": 102,
+  "minimum_K": 738,
+  "ordinary_previous_bound": 75,
+  "full_previous_bound": 184,
+  "full_vertex_rows": [
+    {
+      "vertex": 0,
+      "bound_before_normalization": 25,
+      "normalized_bound": 25,
+      "normalized_total_weight": 138
+    },
+    {
+      "vertex": 1,
+      "bound_before_normalization": 25,
+      "normalized_bound": 25,
+      "normalized_total_weight": 138
+    },
+    {
+      "vertex": 2,
+      "bound_before_normalization": 20,
+      "normalized_bound": 20,
+      "normalized_total_weight": 136
+    },
+    {
+      "vertex": 3,
+      "bound_before_normalization": 20,
+      "normalized_bound": 20,
+      "normalized_total_weight": 136
+    },
+    {
+      "vertex": 4,
+      "bound_before_normalization": 20,
+      "normalized_bound": 20,
+      "normalized_total_weight": 136
+    },
+    {
+      "vertex": 5,
+      "bound_before_normalization": 20,
+      "normalized_bound": 20,
+      "normalized_total_weight": 136
+    },
+    {
+      "vertex": 6,
+      "bound_before_normalization": 20,
+      "normalized_bound": 20,
+      "normalized_total_weight": 136
+    },
+    {
+      "vertex": 7,
+      "bound_before_normalization": 20,
+      "normalized_bound": 20,
+      "normalized_total_weight": 136
+    },
+    {
+      "vertex": 8,
+      "bound_before_normalization": 20,
+      "normalized_bound": 20,
+      "normalized_total_weight": 136
+    },
+    {
+      "vertex": 9,
+      "bound_before_normalization": 20,
+      "normalized_bound": 20,
+      "normalized_total_weight": 136
+    },
+    {
+      "vertex": 10,
+      "bound_before_normalization": 20,
+      "normalized_bound": 20,
+      "normalized_total_weight": 136
+    }
+  ],
+  "full_vertex_clauses": 34411,
+  "ordinary_pair_bound": 54,
+  "pair_selection": "degree-representative",
+  "pair_rows": [
+    {
+      "pair": [
+        0,
+        1
+      ],
+      "potential_meeting_triples": 81,
+      "normalized_bound": 33,
+      "normalized_total_weight": 81
+    },
+    {
+      "pair": [
+        0,
+        2
+      ],
+      "potential_meeting_triples": 81,
+      "normalized_bound": 33,
+      "normalized_total_weight": 81
+    },
+    {
+      "pair": [
+        2,
+        3
+      ],
+      "potential_meeting_triples": 81,
+      "normalized_bound": 33,
+      "normalized_total_weight": 81
+    }
+  ],
+  "pair_clauses": 7887,
+  "solver": {
+    "command": [
+      "/opt/homebrew/bin/cadical",
+      "-t",
+      "8",
+      "research/weighted-template-counterexample/work/eleven-label-restriction/pairrep-p08.cnf",
+      "research/weighted-template-counterexample/work/eleven-label-restriction/pairrep-p08.drat"
+    ],
+    "returncode": 0,
+    "wall_seconds": 8.06287983400398,
+    "cpu_seconds": 7.972091,
+    "censor_reason": "Native solver returned UNKNOWN at its configured limit; see log.",
+    "log": "pairrep-p08.log"
+  },
+  "status": "UNKNOWN",
+  "cnf": "pairrep-p08.cnf",
+  "cnf_sha256": "82dc8f19fc73c05237d7209e4d70aa11d0dabba67c79099f12852d8e6134017f",
+  "clauses": 74170,
+  "source_sha256": "8c2b7f975912a1dc11c9a2525f5b6772ae2a770709a2ef4a0f2ada21adaf0d72",
+  "dependency_sha256": {
+    "eleven_label_solver.py": "257c2a7636d0b6eb601ea1d26844c627fe93e96f495a9d14cc8b589c652854a8",
+    "eleven_label_defect.py": "f195564ea911a714a1774366f082e9679703b9fd8e6a8f0873bab1ed6d76ed57",
+    "eleven_label_vertex.py": "ae4a3b43624132d32543f5f16d60ab89832b95cff033e4634f42fe616cfa633b"
+  },
+  "raw_proof_bytes": 9792138
+}

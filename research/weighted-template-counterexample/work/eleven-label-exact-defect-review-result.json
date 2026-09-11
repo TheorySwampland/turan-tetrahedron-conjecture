@@ -1,0 +1,5893 @@
+{
+  "status": "passed",
+  "encoder_sha256": "1cb4d083eaa7f72ed1da9ba644d9d50f3f2d6d277be80c560b5de3219d360d46",
+  "fixed_assignment_cases": 45368,
+  "preserved_base_prefix_checks": 1778,
+  "native_case_count": 483,
+  "native_cases": [
+    {
+      "degrees": [
+        0
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        3,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        3,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        3,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        3,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        3,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        3,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        3,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        3,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        3,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        3,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "degree-representative",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "degree-representative",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "degree-representative",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "degree-representative",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "degree-representative",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "degree-representative",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "degree-representative",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "degree-representative",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "degree-representative",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "degree-representative",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 5,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 5,
+      "symmetry": false,
+      "pair_selection": "degree-representative",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 5,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 5,
+      "symmetry": true,
+      "pair_selection": "degree-representative",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 6,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 6,
+      "symmetry": false,
+      "pair_selection": "degree-representative",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 6,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 6,
+      "symmetry": true,
+      "pair_selection": "degree-representative",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "degree-representative",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "degree-representative",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "degree-representative",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "degree-representative",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "degree-representative",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "degree-representative",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "degree-representative",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "degree-representative",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "degree-representative",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "degree-representative",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 5,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 5,
+      "symmetry": false,
+      "pair_selection": "degree-representative",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 5,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 5,
+      "symmetry": true,
+      "pair_selection": "degree-representative",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 6,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 6,
+      "symmetry": false,
+      "pair_selection": "degree-representative",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 6,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 6,
+      "symmetry": true,
+      "pair_selection": "degree-representative",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "pair_selection": "degree-representative",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "pair_selection": "degree-representative",
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "degree-representative",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "pair_selection": "degree-representative",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "pair_selection": "degree-representative",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "pair_selection": "degree-representative",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "pair_selection": "degree-representative",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "pair_selection": "degree-representative",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "pair_selection": "degree-representative",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "pair_selection": "degree-representative",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 5,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 5,
+      "symmetry": false,
+      "pair_selection": "degree-representative",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 5,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 5,
+      "symmetry": true,
+      "pair_selection": "degree-representative",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 6,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 6,
+      "symmetry": false,
+      "pair_selection": "degree-representative",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 6,
+      "symmetry": true,
+      "pair_selection": "all",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 6,
+      "symmetry": true,
+      "pair_selection": "degree-representative",
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "pair_selection": "all",
+      "status": "UNSAT",
+      "negative_target_regression": true
+    }
+  ],
+  "wall_seconds": 6.0136407499958295,
+  "review_python_cpu_seconds": 4.828945,
+  "native_cpu_seconds": 1.0610519999999999,
+  "retained_result_review": [
+    {
+      "status": "passed",
+      "result": [
+        {
+          "manifest": "research/weighted-template-counterexample/work/eleven-label-restriction/exact-calibration-empty4.json",
+          "solver_status": "UNSAT",
+          "formula_regeneration": "passed",
+          "cnf_sha256": "6390bcbeba77776bbb828f007d953c9e30d8259f5a7bb85945f381ed8c0e06e0",
+          "proof_replay": {
+            "status": "verified",
+            "retained_proof_sha256": "27c75d9cc2d8de1f992ea4ca9e100efb483f29ca4fceb8be3327a0ceb73fb3d5",
+            "checker_output": "\nc turning on binary mode checking\n\nc parsing input formula with 194 variables and 509 clauses\n\nc finished parsing, read 48 bytes from proof file\n\nc UNSAT via unit propagation on the input instance\n\nc 8 of 509 clauses in core                            \n\nc 1 of 2 lemmas in core using 8 resolution steps\n\nc 0 RAT lemmas in core; 0 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.026 seconds\n",
+            "native_cpu_seconds": 0.028546000000000002
+          },
+          "witness_review": null
+        },
+        {
+          "manifest": "research/weighted-template-counterexample/work/eleven-label-restriction/exact-calibration-delete4.json",
+          "solver_status": "SAT",
+          "formula_regeneration": "passed",
+          "cnf_sha256": "563783ada897cde154aa0e0b23b660011d943efeb0a2bb77cbfb9495d93311e2",
+          "proof_replay": null,
+          "witness_review": {
+            "status": "passed",
+            "K": 30
+          }
+        },
+        {
+          "manifest": "research/weighted-template-counterexample/work/eleven-label-restriction/exact-pairrep-p05.json",
+          "solver_status": "UNKNOWN",
+          "formula_regeneration": "passed",
+          "cnf_sha256": "947e690f4ad291b1ae00c9eea4be29d6b79150db946f13c5dfbb4a8faa49ddf7",
+          "proof_replay": null,
+          "witness_review": null
+        },
+        {
+          "manifest": "research/weighted-template-counterexample/work/eleven-label-restriction/exact-pairrep-a41-p10.json",
+          "solver_status": "UNKNOWN",
+          "formula_regeneration": "passed",
+          "cnf_sha256": "22b616f605937704eaa829ca075b35f93a60d6b7ea1f450445362d85e061d385",
+          "proof_replay": null,
+          "witness_review": null
+        },
+        {
+          "manifest": "research/weighted-template-counterexample/work/eleven-label-restriction/exact-pairrep-a41-p22.json",
+          "solver_status": "UNKNOWN",
+          "formula_regeneration": "passed",
+          "cnf_sha256": "52c60ef25e1eb55da4ac7d9d1ccce36449c6e6f2bd089ff20ca30e3a694e041a",
+          "proof_replay": null,
+          "witness_review": null
+        }
+      ],
+      "wall_seconds": 0.19548137500532903,
+      "python_cpu_seconds": 0.16355899999999998,
+      "native_cpu_seconds": 0.028546000000000002,
+      "native_cpu_budget": 5.0
+    }
+  ]
+}

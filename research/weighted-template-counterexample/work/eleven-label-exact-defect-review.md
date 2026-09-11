@@ -1,0 +1,49 @@
+# Eleven-label exact-defect review
+
+Independent review of [eleven_label_exact_defect.py](eleven_label_exact_defect.py), whose frozen SHA-256 is `1cb4d083eaa7f72ed1da9ba644d9d50f3f2d6d277be80c560b5de3219d360d46`. This wrapper preserves the [reviewed restriction formula](eleven-label-restriction-review.md), makes deletion variables canonical, and requires exactly the specified number of additional absent triples. The audit program is [eleven_label_exact_defect_review.py](eleven_label_exact_defect_review.py), with recorded output in [eleven-label-exact-defect-review-result.json](eleven-label-exact-defect-review-result.json).
+
+## Equivalence and scope
+
+For fixed outgoing degrees, let \(S=\sum_v\binom{d_v}{2}\), deletion budget \(L\), and target \(T_0=\binom n3-S-L\). If \(T_0\ge0\), any legal template with at least \(T_0\) distinct triples can be reduced to exactly \(T_0\) by deleting distinct triples. This preserves every repeated-label edge, every outgoing degree, and legality. The resulting legal template satisfies all ordinary and full restriction bounds under the same premises. Its deletion variables may be set exactly on the absent eligible triples, giving precisely \(L\) canonical deletions.
+
+The outgoing arc vector remains unchanged by this deletion, so any existing lexicographic arc comparison remains satisfied. Equivalently, one can first relabel to the least arc vector and then choose canonical exact deletions. Thus the exact wrapper preserves existence for every intended eleven-label branch, whose target is 102.
+
+The nonnegative-target premise is necessary. On three labels with degrees \((0,1,2)\) and \(L=1\), the single distinct triple is already forced absent, so \(T_0=-1\). The predecessor at-most formula has a legal transitive orientation, while one canonical additional deletion is impossible. The exact wrapper correctly reports UNSAT for that exact-count problem; it is not equivalent to the predecessor for a negative target. The source docstring's broad equivalence statement must be read with this qualification, which is also explicit in the campaign note. No research run uses a negative target.
+
+## Clause audit
+
+The complete restriction formula remains an unchanged prefix. The wrapper reconstructs the existing star identifiers in their original center/leaf-pair order and appends three clauses per distinct triple, each of the form \(\neg e_t\lor\neg y\). They forbid an extra deletion on a triple already forced absent by any star. This is exactly canonicality because the inherited absence equivalence is unchanged.
+
+It then calls the already audited signed weighted totalizer on coefficients \(-1\) for every \(e_t\), with bound \(-L\). This expresses \(-\sum_t e_t\le-L\), or \(\sum_t e_t\ge L\). Normalization gives positive weights on the complemented literals and the bound \(\binom n3-L\). Together with the inherited at-most constraint this enforces equality. Consequently the selected distinct count is exactly \(T_0\), and the score is exactly the recorded target \(K\). The solver receiver additionally asserts both the exact number of extra absent eligible triples and the exact score.
+
+## Independent computation
+
+All 45,368 fixed-assignment checks passed. These exhaust every partial orientation and every extra subset through four labels, at the actual extra count and one greater when available, with symmetry off and on. The expected answer is computed from direct four-multiset legality, canonicality, exact extra count, and independent arc lexicographic comparisons. Testing the larger count detects omission of the new lower-bound constraint.
+
+The audit also passed 1778 checks that the predecessor remains the exact prefix and that the canonical and exact-count clause totals agree. All 483 native cases matched independent enumeration or the previously proved five-label single-row calibration. They include infeasible profiles, targets below zero, and both all-pair and representative-pair modes. In particular, the explicit negative-target example above is UNSAT.
+
+The main exact-wrapper audit used 4.828945 Python CPU seconds and 1.061052 native CPU seconds. Its successful retained-result check added 0.163559 Python CPU seconds and 0.028546 native CPU seconds. The combined accounting with the restriction audit is recorded in [that review](eleven-label-restriction-review.md).
+
+## Retained artifact
+
+The [exact calibration UNSAT proof](eleven-label-restriction/exact-calibration-empty4.json) passed a fresh independent replay after byte-for-byte CNF regeneration, all producer/dependency hash checks, and the decompressed archived-proof hash check. The checker returned zero with `s VERIFIED`. The [exact calibration SAT witness](eleven-label-restriction/exact-calibration-delete4.json) passed direct full-template legality, outgoing-degree, exact-deletion-count, and ordered-triple score checks, with \(K=30\).
+
+All three exact-wrapper eleven-label research formulas also regenerated byte for byte with matching hashes. They remain UNKNOWN and provide no new exclusion. The completed combined inventory has six UNKNOWN research runs, covering five profiles; all 24 previously unresolved profiles remain unresolved.
+
+## Reproduction
+
+Run from the repository root:
+
+```sh
+UV_CACHE_DIR=/private/tmp/weighted-template-uv-cache \
+PYTHONPYCACHEPREFIX=/private/tmp/weighted-template-review-pycache \
+uv run --no-project research/weighted-template-counterexample/work/eleven_label_exact_defect_review.py
+
+UV_CACHE_DIR=/private/tmp/weighted-template-uv-cache \
+PYTHONPYCACHEPREFIX=/private/tmp/weighted-template-review-pycache \
+uv run --no-project research/weighted-template-counterexample/work/eleven_label_exact_defect_review.py \
+    --result research/weighted-template-counterexample/work/eleven-label-restriction/exact-calibration-empty4.json \
+    --result research/weighted-template-counterexample/work/eleven-label-restriction/exact-calibration-delete4.json
+```
+
+Further exact-wrapper result manifests can be supplied with additional `--result <manifest>` arguments. No large SAT search is performed by this review helper, and no producer source or earlier certificate was changed.
