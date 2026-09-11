@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "source_sha256": "75960781a4f274e269348ddb440dc8a9206e2f92577cd0c03d7533e6afa10e9e",
+  "polynomial_identity_count": 8,
+  "polynomial_identities": [
+    "energy decomposition",
+    "small moment factorization",
+    "one-heavy capped packing",
+    "tail moment merge",
+    "two-heavy cubic deficit",
+    "two-heavy second moment",
+    "two-group variance completion",
+    "marked shift quadratic"
+  ],
+  "tournament_fixture_count": 4395,
+  "joint_equality_fixture_count": 2,
+  "incoming_branch_fixture_count": 3098,
+  "marked_inequality_fixture_count": 21619,
+  "invalid_argument_checks": 4,
+  "scope": "Exact identities and bounded deterministic fixtures; analytic proof is in marked-variance.md",
+  "process_cpu_seconds": 0.28243300000000005,
+  "max_rss_bytes": 22691840
+}
