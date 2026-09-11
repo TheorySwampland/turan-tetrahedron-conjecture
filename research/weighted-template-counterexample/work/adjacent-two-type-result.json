@@ -1,0 +1,266 @@
+{
+  "status": "PASS",
+  "scope": "Twelve of twenty-eight actual two-type families excluded at arbitrary support, with additional conditional reductions.",
+  "symbolic_check": {
+    "symbolic_swap_identities": 3,
+    "shared_repair_affine_identities": 3,
+    "core_optimization_identities": 2
+  },
+  "completion": {
+    "excluded_pairs": [
+      [
+        "000",
+        "001"
+      ],
+      [
+        "000",
+        "010"
+      ],
+      [
+        "000",
+        "011"
+      ],
+      [
+        "000",
+        "100"
+      ],
+      [
+        "000",
+        "101"
+      ],
+      [
+        "000",
+        "110"
+      ],
+      [
+        "001",
+        "010"
+      ],
+      [
+        "001",
+        "011"
+      ],
+      [
+        "010",
+        "011"
+      ],
+      [
+        "010",
+        "100"
+      ],
+      [
+        "010",
+        "110"
+      ],
+      [
+        "100",
+        "110"
+      ]
+    ],
+    "remaining_pairs": [
+      [
+        "000",
+        "111"
+      ],
+      [
+        "001",
+        "100"
+      ],
+      [
+        "001",
+        "101"
+      ],
+      [
+        "001",
+        "110"
+      ],
+      [
+        "001",
+        "111"
+      ],
+      [
+        "010",
+        "101"
+      ],
+      [
+        "010",
+        "111"
+      ],
+      [
+        "011",
+        "100"
+      ],
+      [
+        "011",
+        "101"
+      ],
+      [
+        "011",
+        "110"
+      ],
+      [
+        "011",
+        "111"
+      ],
+      [
+        "100",
+        "101"
+      ],
+      [
+        "100",
+        "111"
+      ],
+      [
+        "101",
+        "110"
+      ],
+      [
+        "101",
+        "111"
+      ],
+      [
+        "110",
+        "111"
+      ]
+    ],
+    "counts": {
+      "full_multiset_checks": 368256,
+      "core_formula_checks": 1248,
+      "completion_safe_a": 624,
+      "orientation_weight_cases": 1248,
+      "completion_safe_c": 520,
+      "completion_local_ab": 44,
+      "weight_swaps": 26,
+      "completion_local_ac": 26,
+      "completion_shared_abc": 34
+    }
+  },
+  "collapsed_diagnostic": {
+    "diagnostic_scope": "Collapsed marked-core Jensen plus exact rational tail-moment bound and stability; NOT the full two-partition bound.",
+    "rational_grid_points": 154,
+    "grid_denominator": 30,
+    "best_core_mass_s": "2/5",
+    "best_h000": "4/15",
+    "best_h111": "1/3",
+    "tail_second_moment": "41/225",
+    "conditional_energy": "4501/10125",
+    "stability_coefficient_3_over_4": "7501/16875",
+    "stability_coefficient_5_over_4": "4501/10125",
+    "weaker_upper": "16876/30375",
+    "weaker_margin": "1/30375",
+    "actual_two_atom_variance_penalty": "16/2025",
+    "actual_density": "16636/30375",
+    "actual_margin": "-239/30375",
+    "realizing_template": {
+      "weights": [
+        15,
+        2,
+        1,
+        12,
+        15
+      ],
+      "edges": [
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          4
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          2,
+          4
+        ],
+        [
+          2,
+          3,
+          3
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          4
+        ]
+      ]
+    },
+    "realization_checker": {
+      "valid": true,
+      "checked_four_label_multisets": 70,
+      "violation_count": 0,
+      "first_violation": null,
+      "Q": 45,
+      "K": 49908,
+      "density": "16636/30375",
+      "margin_9K_minus_5Q3": -6453,
+      "double_edge_correction_L": 668,
+      "counterexample": false
+    },
+    "full_partition_false_positive_claimed": false,
+    "counterexample_template": false
+  },
+  "native_solver_used": false,
+  "heuristic_search_used": false,
+  "dependencies_sha256": {
+    "adjacent-two-type-check.py": "e677581e09756f47c3c57e1ae2e41c8edadc4896130eabb1d2a1004c3387d478",
+    "template.py": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db",
+    "missing-pair.md": "7bdfeeb7b4281321e36d7622504d4c9f874826be6334b8df6bfda5bbe2f23726",
+    "matching-theorem.md": "5b8eff8b0d7f1e25ceeda1e4236b217944e99481382ff4f5e5a89e0fc0835e74",
+    "tail-moment-bound.md": "177fc213df55491d449d2c70fabc9bf9a9d16580b53f5378a51f7dff7bd11a73",
+    "adjacent-one-type.md": "75ef2c2dbfaa64c1654c62a2f7710dbcb9fad1600efce0c54b9c7bd97d3dcc73",
+    "tournament-moment-frontier.md": "b883f4fa9835461cd3136001d29f5d8e5f1f7d2cef930a1cabdf62ba103de023"
+  },
+  "resource": {
+    "cpu_seconds_before_json_export": 0.26328,
+    "peak_rss_mib": 25.484375,
+    "python": "3.14.6"
+  }
+}
