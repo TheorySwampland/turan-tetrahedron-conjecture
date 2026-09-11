@@ -1,0 +1,60 @@
+{
+  "phase": "all",
+  "family": {
+    "triangle": {
+      "maximal_H_template_count": 36352,
+      "isomorphism_class_count": 1102,
+      "method_count": {
+        "ray_subtraction": 1026,
+        "convex_merge": 76
+      },
+      "covered_class_count": 1102,
+      "all_classes_covered": true,
+      "unresolved_mask": [],
+      "unexamined_mask": [],
+      "cpu_seconds": 6.274059
+    },
+    "star": {
+      "maximal_H_template_count": 26224,
+      "isomorphism_class_count": 2196,
+      "method_count": {
+        "ray_subtraction": 2169,
+        "convex_merge": 27
+      },
+      "covered_class_count": 2196,
+      "all_classes_covered": true,
+      "unresolved_mask": [],
+      "unexamined_mask": [],
+      "cpu_seconds": 16.062326
+    },
+    "path": {
+      "maximal_H_template_count": 21948,
+      "isomorphism_class_count": 5487,
+      "method_count": {
+        "ray_subtraction": 5326,
+        "convex_merge": 161
+      },
+      "covered_class_count": 5487,
+      "all_classes_covered": true,
+      "unresolved_mask": [],
+      "unexamined_mask": [],
+      "cpu_seconds": 40.047829
+    },
+    "path_pair": {
+      "maximal_H_template_count": 14872,
+      "isomorphism_class_count": 3833,
+      "method_count": {
+        "convex_merge": 393,
+        "ray_subtraction": 3440
+      },
+      "covered_class_count": 3833,
+      "all_classes_covered": true,
+      "unresolved_mask": [],
+      "unexamined_mask": [],
+      "cpu_seconds": 28.549853
+    }
+  },
+  "cpu_limit_seconds": 120.0,
+  "cpu_seconds": 98.166812,
+  "max_rss_bytes": 312328192
+}
