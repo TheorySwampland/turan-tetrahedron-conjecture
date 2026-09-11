@@ -1,0 +1,131 @@
+{
+  "status": "PASS",
+  "radius": "1/30",
+  "counter": {
+    "baseline_outside_patterns": 120,
+    "hessian_point_checks": 240,
+    "gradient_finite_difference_checks": 80,
+    "transfer_steps": 839,
+    "closed_boundary_endpoints": 1168,
+    "designated_arc_paths": 1280,
+    "actual_tournament_fixtures": 80,
+    "small_support_endpoints": 112
+  },
+  "retained_search_distance": {
+    "best_7": {
+      "minimum_l1_distance": "1/72",
+      "cycle": [
+        0,
+        1,
+        2
+      ],
+      "inside_proved_radius": true
+    },
+    "best_8": {
+      "minimum_l1_distance": "7/360",
+      "cycle": [
+        0,
+        2,
+        4
+      ],
+      "inside_proved_radius": true
+    },
+    "best_9": {
+      "minimum_l1_distance": "11/360",
+      "cycle": [
+        0,
+        2,
+        4
+      ],
+      "inside_proved_radius": true
+    },
+    "best_10": {
+      "minimum_l1_distance": "1/36",
+      "cycle": [
+        4,
+        8,
+        9
+      ],
+      "inside_proved_radius": true
+    },
+    "best_11": {
+      "minimum_l1_distance": "11/360",
+      "cycle": [
+        0,
+        6,
+        9
+      ],
+      "inside_proved_radius": true
+    },
+    "best_12": {
+      "minimum_l1_distance": "11/180",
+      "cycle": [
+        0,
+        4,
+        6
+      ],
+      "inside_proved_radius": false
+    },
+    "distributed_7": {
+      "minimum_l1_distance": "11/15",
+      "cycle": [
+        0,
+        1,
+        6
+      ],
+      "inside_proved_radius": false
+    },
+    "distributed_8": {
+      "minimum_l1_distance": "43/60",
+      "cycle": [
+        0,
+        1,
+        4
+      ],
+      "inside_proved_radius": false
+    },
+    "distributed_9": {
+      "minimum_l1_distance": "77/90",
+      "cycle": [
+        0,
+        1,
+        4
+      ],
+      "inside_proved_radius": false
+    },
+    "distributed_10": {
+      "minimum_l1_distance": "7/8",
+      "cycle": [
+        0,
+        1,
+        3
+      ],
+      "inside_proved_radius": false
+    },
+    "distributed_11": {
+      "minimum_l1_distance": "8/9",
+      "cycle": [
+        0,
+        1,
+        3
+      ],
+      "inside_proved_radius": false
+    },
+    "distributed_12": {
+      "minimum_l1_distance": "347/360",
+      "cycle": [
+        0,
+        1,
+        4
+      ],
+      "inside_proved_radius": false
+    }
+  },
+  "scope": "Exact checks of an analytic local theorem, plus read-only classification of saved search points; no new search",
+  "source_sha256": {
+    "two-mark-local-check.py": "35ba3660f8b3ba7f5a9b9971ddbfa97fb8de4d4f94a18de732b520a4df09a700",
+    "two-mark-search-result.json": "fa2efbd4e4a144efe10d91485c9bc9aff3a768b8819652320ac2f67ee936005f"
+  },
+  "cpu_seconds": 0.536027,
+  "peak_rss_bytes": 23445504
+}
