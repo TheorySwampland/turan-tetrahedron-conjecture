@@ -1,0 +1,39 @@
+{
+  "scope": "Sharp cubic moments, rational supports, and quantitative tournament energy",
+  "moment_fixture": {
+    "exact_optimizer_fixtures": 324,
+    "global_support_checks": 41160,
+    "integer_weight_fixtures": 1715
+  },
+  "tournament_fixture": {
+    "weighted_tournament_cases": 4907,
+    "stability_strictly_above_old_constant": 4899
+  },
+  "adjacent_fixture": {
+    "counter": {
+      "partition_bounds_checked": 863,
+      "partition_bounds_strictly_improved": 380,
+      "actual_adjacent_cases": 476
+    },
+    "full_type_energy_checks": {
+      "actual_orientation_weight_cases": 476,
+      "full_multiset_checks": 35955,
+      "exhausted_orientations_through_five": 137,
+      "positive_type_checks": 784,
+      "positive_mixed_corrections": 7,
+      "pair_atom_checks": 353
+    },
+    "earlier_obstruction_strongest_density_bound_decrease": "692278913089/122511360000000",
+    "earlier_obstruction_new_upper": "201244825018301/367534080000000"
+  },
+  "universal_adjacent_pair_exclusion_claimed": false,
+  "source_sha256": {
+    "tail-moment-bound.py": "cd6ac42a79e3e75159270f706d8c3a89f06953c8a04586717a2b1b1b89adbd4f",
+    "adjacent-type-energy-check.py": "e3af83d996073f6bcbd1a1e4f03091d0be7fd23bd6e7a0f471a26516b2d31cac",
+    "adjacent-flow-obstacle-check.py": "2d54752189717fbcd59b857d5c9332e48f0ff36ef76e804afc0f202cb8a8c340",
+    "adjacent-flow-obstacle-result.json": "ea280bf92446d10e00e55d0dfd6745f8977c57358b02cb0e687fc65e0f0084dc",
+    "template.py": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db"
+  },
+  "cpu_seconds": 0.5854250000000001,
+  "peak_rss_bytes": 27066368
+}

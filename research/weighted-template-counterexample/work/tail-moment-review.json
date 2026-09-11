@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "scope": "Exact identities and fixtures; formal arguments are in the review note",
+  "perturbation_identity_count": 2,
+  "branch_identity_count": 192,
+  "stability_identity_count": 3,
+  "moment_fixture_count": 1000,
+  "global_line_fixture_count": 24000,
+  "tournament_fixture_count": 360,
+  "two_heavy_fixture_count": 37,
+  "cpu_seconds": 0.04171299999999999,
+  "source_sha256": "05dc757dfe919a45aad1dae00c6676471fa21aff1642f7f00d48197de6b1cf79",
+  "peak_rss_bytes": 22429696
+}
