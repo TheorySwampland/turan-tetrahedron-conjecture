@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "scope": "Partial analytic result and exact identity review; the unrestricted two-mark inequality remains open",
+  "source_sha256": "868cecee5750dec0a7d3cba93f8b185f976101f58af6843df60228f3ad692a5c",
+  "arithmetic_helper_sha256": "75960781a4f274e269348ddb440dc8a9206e2f92577cd0c03d7533e6afa10e9e",
+  "polynomial_identity_count": 9,
+  "polynomial_identities": [
+    "source derivative square",
+    "source endpoint polynomial",
+    "source positive quadratic",
+    "designated arc reversal",
+    "marked reversal screen",
+    "shift from matching boundary",
+    "optimized split excess over missing pair",
+    "maximum possible requested gain",
+    "small moment threshold"
+  ],
+  "actual_tournament_fixture_count": 1,
+  "fixture_boundary_gap": "21/25",
+  "fixture_boundary_derivative": "-3/5",
+  "fixture_is_counterexample": false,
+  "process_cpu_seconds": 0.0013710000000000007,
+  "max_rss_bytes": 23199744
+}
