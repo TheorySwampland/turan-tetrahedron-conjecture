@@ -1,0 +1,68 @@
+{
+  "degrees": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4
+  ],
+  "symmetry": true,
+  "arc_variables": 90,
+  "star_variables": 360,
+  "variables": 1130,
+  "clause_count": {
+    "anti_reciprocity": 45,
+    "degree": 1860,
+    "star_equivalence": 1080,
+    "quartet": 210,
+    "symmetry": 2040
+  },
+  "solver": {
+    "command": [
+      "/opt/homebrew/bin/cadical",
+      "-t",
+      "5",
+      "research/weighted-template-counterexample/work/ten-label-near-threshold/probe.cnf",
+      "research/weighted-template-counterexample/work/ten-label-near-threshold/probe.drat"
+    ],
+    "returncode": 20,
+    "wall_seconds": 1.3030611669819336,
+    "cpu_seconds": 1.258108,
+    "censor_reason": null,
+    "log": "probe.log"
+  },
+  "status": "UNSAT",
+  "cnf": "probe.cnf",
+  "cnf_sha256": "15c72b8ff3e7a8a88564848b870550a6494732815af6357a43acc54812b1d18d",
+  "clauses": 5235,
+  "source_sha256": "257c2a7636d0b6eb601ea1d26844c627fe93e96f495a9d14cc8b589c652854a8",
+  "raw_proof_bytes": 3264729,
+  "checker": {
+    "command": [
+      "/Users/Reiko/.local/bin/drat-trim",
+      "research/weighted-template-counterexample/work/ten-label-near-threshold/probe.cnf",
+      "research/weighted-template-counterexample/work/ten-label-near-threshold/probe.drat",
+      "-l",
+      "research/weighted-template-counterexample/work/ten-label-near-threshold/probe.trim.drat",
+      "-C",
+      "-t",
+      "10"
+    ],
+    "returncode": 0,
+    "wall_seconds": 1.0316877079894766,
+    "cpu_seconds": 1.016842,
+    "censor_reason": null,
+    "log": "probe.check.log"
+  },
+  "proof_verified": true,
+  "raw_proof_sha256": "0040ae9371d1e0e19bf737f1a79e8cd29134a0a4f18dcf964fa8487eec4b1f11",
+  "retained_proof_sha256": "4f2c87531ee8ff06e010d45408a1d7f3837a1effcff01ae4d07aee3dab9158f9",
+  "retained_raw_proof_bytes": 2015597,
+  "proof": "probe.drat.gz",
+  "compressed_proof_bytes": 825114
+}

@@ -1,0 +1,23 @@
+{
+  "manifest": "probe.json",
+  "status": "verified",
+  "cnf_sha256": "15c72b8ff3e7a8a88564848b870550a6494732815af6357a43acc54812b1d18d",
+  "retained_proof_sha256": "4f2c87531ee8ff06e010d45408a1d7f3837a1effcff01ae4d07aee3dab9158f9",
+  "checker_output": "\nc turning on binary mode checking\n\nc parsing input formula with 1130 variables and 5235 clauses\n\nc finished parsing, read 2015597 bytes from proof file\n\nc detected empty clause; start verification via backward checking\n\nc 3022 of 5235 clauses in core                            \n\nc 42332 of 42861 lemmas in core using 2509159 resolution steps\n\nc 0 RAT lemmas in core; 9082 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.742 seconds\n",
+  "encoder_sha256": "257c2a7636d0b6eb601ea1d26844c627fe93e96f495a9d14cc8b589c652854a8",
+  "review_helper_sha256": "f46b487b86c7ca1d9ade1f3e34f192b700d756e0c73a6c1ba304393f31c5b616",
+  "checker_commands": [
+    [
+      "drat-trim",
+      "<regenerated-and-compared-cnf>",
+      "<decompressed-retained-proof>",
+      "-t",
+      "5"
+    ]
+  ],
+  "checker_cpu_limit_seconds": 5,
+  "checker_wall_limit_seconds": 5,
+  "new_sat_solves": 0,
+  "wall_seconds": 0.7625827080046292,
+  "native_cpu_seconds": 0.732513
+}
