@@ -1,0 +1,2741 @@
+{
+  "scope": "all legal five-label templates at all positive integer weights with 5 <= Q <= completed_max_Q",
+  "requested_max_Q": 30,
+  "completed_max_Q": 30,
+  "all_requested_weights_complete": true,
+  "representative_weight_pair_count": 36196524,
+  "python_version": "3.14.6",
+  "cpu_seconds": 16.319173,
+  "result": [
+    {
+      "Q": 5,
+      "positive_weight_composition_count": 1,
+      "representative_weight_pair_count": 254,
+      "best_class_mask": 26066627,
+      "reception": {
+        "valid": true,
+        "checked_four_label_multisets": 70,
+        "violation_count": 0,
+        "first_violation": null,
+        "Q": 5,
+        "K": 66,
+        "density": "66/125",
+        "margin_9K_minus_5Q3": -31,
+        "double_edge_correction_L": 8,
+        "counterexample": false
+      },
+      "witness": {
+        "name": "five-label-positive-grid-Q5",
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            4,
+            4
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "Q": 6,
+      "positive_weight_composition_count": 5,
+      "representative_weight_pair_count": 1270,
+      "best_class_mask": 26066627,
+      "reception": {
+        "valid": true,
+        "checked_four_label_multisets": 70,
+        "violation_count": 0,
+        "first_violation": null,
+        "Q": 6,
+        "K": 120,
+        "density": "5/9",
+        "margin_9K_minus_5Q3": 0,
+        "double_edge_correction_L": 12,
+        "counterexample": false
+      },
+      "witness": {
+        "name": "five-label-positive-grid-Q6",
+        "weights": [
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            4,
+            4
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "Q": 7,
+      "positive_weight_composition_count": 15,
+      "representative_weight_pair_count": 3810,
+      "best_class_mask": 26066627,
+      "reception": {
+        "valid": true,
+        "checked_four_label_multisets": 70,
+        "violation_count": 0,
+        "first_violation": null,
+        "Q": 7,
+        "K": 186,
+        "density": "186/343",
+        "margin_9K_minus_5Q3": -41,
+        "double_edge_correction_L": 16,
+        "counterexample": false
+      },
+      "witness": {
+        "name": "five-label-positive-grid-Q7",
+        "weights": [
+          2,
+          1,
+          1,
+          1,
+          2
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            4,
+            4
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "Q": 8,
+      "positive_weight_composition_count": 35,
+      "representative_weight_pair_count": 8890,
+      "best_class_mask": 26066627,
+      "reception": {
+        "valid": true,
+        "checked_four_label_multisets": 70,
+        "violation_count": 0,
+        "first_violation": null,
+        "Q": 8,
+        "K": 279,
+        "density": "279/512",
+        "margin_9K_minus_5Q3": -49,
+        "double_edge_correction_L": 21,
+        "counterexample": false
+      },
+      "witness": {
+        "name": "five-label-positive-grid-Q8",
+        "weights": [
+          2,
+          1,
+          2,
+          1,
+          2
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            4,
+            4
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "Q": 9,
+      "positive_weight_composition_count": 70,
+      "representative_weight_pair_count": 17780,
+      "best_class_mask": 26066627,
+      "reception": {
+        "valid": true,
+        "checked_four_label_multisets": 70,
+        "violation_count": 0,
+        "first_violation": null,
+        "Q": 9,
+        "K": 405,
+        "density": "5/9",
+        "margin_9K_minus_5Q3": 0,
+        "double_edge_correction_L": 27,
+        "counterexample": false
+      },
+      "witness": {
+        "name": "five-label-positive-grid-Q9",
+        "weights": [
+          3,
+          1,
+          2,
+          1,
+          2
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            4,
+            4
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "Q": 10,
+      "positive_weight_composition_count": 126,
+      "representative_weight_pair_count": 32004,
+      "best_class_mask": 26066627,
+      "reception": {
+        "valid": true,
+        "checked_four_label_multisets": 70,
+        "violation_count": 0,
+        "first_violation": null,
+        "Q": 10,
+        "K": 549,
+        "density": "549/1000",
+        "margin_9K_minus_5Q3": -59,
+        "double_edge_correction_L": 33,
+        "counterexample": false
+      },
+      "witness": {
+        "name": "five-label-positive-grid-Q10",
+        "weights": [
+          3,
+          1,
+          2,
+          1,
+          3
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            4,
+            4
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "Q": 11,
+      "positive_weight_composition_count": 210,
+      "representative_weight_pair_count": 53340,
+      "best_class_mask": 26066627,
+      "reception": {
+        "valid": true,
+        "checked_four_label_multisets": 70,
+        "violation_count": 0,
+        "first_violation": null,
+        "Q": 11,
+        "K": 732,
+        "density": "732/1331",
+        "margin_9K_minus_5Q3": -67,
+        "double_edge_correction_L": 40,
+        "counterexample": false
+      },
+      "witness": {
+        "name": "five-label-positive-grid-Q11",
+        "weights": [
+          3,
+          1,
+          3,
+          1,
+          3
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            4,
+            4
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "Q": 12,
+      "positive_weight_composition_count": 330,
+      "representative_weight_pair_count": 83820,
+      "best_class_mask": 26066627,
+      "reception": {
+        "valid": true,
+        "checked_four_label_multisets": 70,
+        "violation_count": 0,
+        "first_violation": null,
+        "Q": 12,
+        "K": 960,
+        "density": "5/9",
+        "margin_9K_minus_5Q3": 0,
+        "double_edge_correction_L": 48,
+        "counterexample": false
+      },
+      "witness": {
+        "name": "five-label-positive-grid-Q12",
+        "weights": [
+          4,
+          1,
+          3,
+          1,
+          3
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            4,
+            4
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "Q": 13,
+      "positive_weight_composition_count": 495,
+      "representative_weight_pair_count": 125730,
+      "best_class_mask": 26066627,
+      "reception": {
+        "valid": true,
+        "checked_four_label_multisets": 70,
+        "violation_count": 0,
+        "first_violation": null,
+        "Q": 13,
+        "K": 1212,
+        "density": "1212/2197",
+        "margin_9K_minus_5Q3": -77,
+        "double_edge_correction_L": 56,
+        "counterexample": false
+      },
+      "witness": {
+        "name": "five-label-positive-grid-Q13",
+        "weights": [
+          4,
+          1,
+          3,
+          1,
+          4
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            4,
+            4
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "Q": 14,
+      "positive_weight_composition_count": 715,
+      "representative_weight_pair_count": 181610,
+      "best_class_mask": 26066627,
+      "reception": {
+        "valid": true,
+        "checked_four_label_multisets": 70,
+        "violation_count": 0,
+        "first_violation": null,
+        "Q": 14,
+        "K": 1515,
+        "density": "1515/2744",
+        "margin_9K_minus_5Q3": -85,
+        "double_edge_correction_L": 65,
+        "counterexample": false
+      },
+      "witness": {
+        "name": "five-label-positive-grid-Q14",
+        "weights": [
+          4,
+          1,
+          4,
+          1,
+          4
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            4,
+            4
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "Q": 15,
+      "positive_weight_composition_count": 1001,
+      "representative_weight_pair_count": 254254,
+      "best_class_mask": 26066627,
+      "reception": {
+        "valid": true,
+        "checked_four_label_multisets": 70,
+        "violation_count": 0,
+        "first_violation": null,
+        "Q": 15,
+        "K": 1875,
+        "density": "5/9",
+        "margin_9K_minus_5Q3": 0,
+        "double_edge_correction_L": 75,
+        "counterexample": false
+      },
+      "witness": {
+        "name": "five-label-positive-grid-Q15",
+        "weights": [
+          5,
+          1,
+          4,
+          1,
+          4
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            4,
+            4
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "Q": 16,
+      "positive_weight_composition_count": 1365,
+      "representative_weight_pair_count": 346710,
+      "best_class_mask": 26066627,
+      "reception": {
+        "valid": true,
+        "checked_four_label_multisets": 70,
+        "violation_count": 0,
+        "first_violation": null,
+        "Q": 16,
+        "K": 2265,
+        "density": "2265/4096",
+        "margin_9K_minus_5Q3": -95,
+        "double_edge_correction_L": 85,
+        "counterexample": false
+      },
+      "witness": {
+        "name": "five-label-positive-grid-Q16",
+        "weights": [
+          5,
+          1,
+          4,
+          1,
+          5
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            4,
+            4
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "Q": 17,
+      "positive_weight_composition_count": 1820,
+      "representative_weight_pair_count": 462280,
+      "best_class_mask": 26066627,
+      "reception": {
+        "valid": true,
+        "checked_four_label_multisets": 70,
+        "violation_count": 0,
+        "first_violation": null,
+        "Q": 17,
+        "K": 2718,
+        "density": "2718/4913",
+        "margin_9K_minus_5Q3": -103,
+        "double_edge_correction_L": 96,
+        "counterexample": false
+      },
+      "witness": {
+        "name": "five-label-positive-grid-Q17",
+        "weights": [
+          5,
+          1,
+          5,
+          1,
+          5
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            4,
+            4
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "Q": 18,
+      "positive_weight_composition_count": 2380,
+      "representative_weight_pair_count": 604520,
+      "best_class_mask": 26066627,
+      "reception": {
+        "valid": true,
+        "checked_four_label_multisets": 70,
+        "violation_count": 0,
+        "first_violation": null,
+        "Q": 18,
+        "K": 3240,
+        "density": "5/9",
+        "margin_9K_minus_5Q3": 0,
+        "double_edge_correction_L": 108,
+        "counterexample": false
+      },
+      "witness": {
+        "name": "five-label-positive-grid-Q18",
+        "weights": [
+          6,
+          1,
+          5,
+          1,
+          5
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            4,
+            4
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "Q": 19,
+      "positive_weight_composition_count": 3060,
+      "representative_weight_pair_count": 777240,
+      "best_class_mask": 26066627,
+      "reception": {
+        "valid": true,
+        "checked_four_label_multisets": 70,
+        "violation_count": 0,
+        "first_violation": null,
+        "Q": 19,
+        "K": 3798,
+        "density": "3798/6859",
+        "margin_9K_minus_5Q3": -113,
+        "double_edge_correction_L": 120,
+        "counterexample": false
+      },
+      "witness": {
+        "name": "five-label-positive-grid-Q19",
+        "weights": [
+          6,
+          1,
+          5,
+          1,
+          6
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            4,
+            4
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "Q": 20,
+      "positive_weight_composition_count": 3876,
+      "representative_weight_pair_count": 984504,
+      "best_class_mask": 26066627,
+      "reception": {
+        "valid": true,
+        "checked_four_label_multisets": 70,
+        "violation_count": 0,
+        "first_violation": null,
+        "Q": 20,
+        "K": 4431,
+        "density": "4431/8000",
+        "margin_9K_minus_5Q3": -121,
+        "double_edge_correction_L": 133,
+        "counterexample": false
+      },
+      "witness": {
+        "name": "five-label-positive-grid-Q20",
+        "weights": [
+          6,
+          1,
+          6,
+          1,
+          6
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            4,
+            4
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "Q": 21,
+      "positive_weight_composition_count": 4845,
+      "representative_weight_pair_count": 1230630,
+      "best_class_mask": 26066627,
+      "reception": {
+        "valid": true,
+        "checked_four_label_multisets": 70,
+        "violation_count": 0,
+        "first_violation": null,
+        "Q": 21,
+        "K": 5145,
+        "density": "5/9",
+        "margin_9K_minus_5Q3": 0,
+        "double_edge_correction_L": 147,
+        "counterexample": false
+      },
+      "witness": {
+        "name": "five-label-positive-grid-Q21",
+        "weights": [
+          7,
+          1,
+          6,
+          1,
+          6
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            4,
+            4
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "Q": 22,
+      "positive_weight_composition_count": 5985,
+      "representative_weight_pair_count": 1520190,
+      "best_class_mask": 26066627,
+      "reception": {
+        "valid": true,
+        "checked_four_label_multisets": 70,
+        "violation_count": 0,
+        "first_violation": null,
+        "Q": 22,
+        "K": 5901,
+        "density": "5901/10648",
+        "margin_9K_minus_5Q3": -131,
+        "double_edge_correction_L": 161,
+        "counterexample": false
+      },
+      "witness": {
+        "name": "five-label-positive-grid-Q22",
+        "weights": [
+          7,
+          1,
+          6,
+          1,
+          7
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            4,
+            4
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "Q": 23,
+      "positive_weight_composition_count": 7315,
+      "representative_weight_pair_count": 1858010,
+      "best_class_mask": 26066627,
+      "reception": {
+        "valid": true,
+        "checked_four_label_multisets": 70,
+        "violation_count": 0,
+        "first_violation": null,
+        "Q": 23,
+        "K": 6744,
+        "density": "6744/12167",
+        "margin_9K_minus_5Q3": -139,
+        "double_edge_correction_L": 176,
+        "counterexample": false
+      },
+      "witness": {
+        "name": "five-label-positive-grid-Q23",
+        "weights": [
+          7,
+          1,
+          7,
+          1,
+          7
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            4,
+            4
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "Q": 24,
+      "positive_weight_composition_count": 8855,
+      "representative_weight_pair_count": 2249170,
+      "best_class_mask": 26066627,
+      "reception": {
+        "valid": true,
+        "checked_four_label_multisets": 70,
+        "violation_count": 0,
+        "first_violation": null,
+        "Q": 24,
+        "K": 7680,
+        "density": "5/9",
+        "margin_9K_minus_5Q3": 0,
+        "double_edge_correction_L": 192,
+        "counterexample": false
+      },
+      "witness": {
+        "name": "five-label-positive-grid-Q24",
+        "weights": [
+          8,
+          1,
+          7,
+          1,
+          7
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            4,
+            4
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "Q": 25,
+      "positive_weight_composition_count": 10626,
+      "representative_weight_pair_count": 2699004,
+      "best_class_mask": 26066627,
+      "reception": {
+        "valid": true,
+        "checked_four_label_multisets": 70,
+        "violation_count": 0,
+        "first_violation": null,
+        "Q": 25,
+        "K": 8664,
+        "density": "8664/15625",
+        "margin_9K_minus_5Q3": -149,
+        "double_edge_correction_L": 208,
+        "counterexample": false
+      },
+      "witness": {
+        "name": "five-label-positive-grid-Q25",
+        "weights": [
+          8,
+          1,
+          7,
+          1,
+          8
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            4,
+            4
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "Q": 26,
+      "positive_weight_composition_count": 12650,
+      "representative_weight_pair_count": 3213100,
+      "best_class_mask": 26066627,
+      "reception": {
+        "valid": true,
+        "checked_four_label_multisets": 70,
+        "violation_count": 0,
+        "first_violation": null,
+        "Q": 26,
+        "K": 9747,
+        "density": "9747/17576",
+        "margin_9K_minus_5Q3": -157,
+        "double_edge_correction_L": 225,
+        "counterexample": false
+      },
+      "witness": {
+        "name": "five-label-positive-grid-Q26",
+        "weights": [
+          8,
+          1,
+          8,
+          1,
+          8
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            4,
+            4
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "Q": 27,
+      "positive_weight_composition_count": 14950,
+      "representative_weight_pair_count": 3797300,
+      "best_class_mask": 26066627,
+      "reception": {
+        "valid": true,
+        "checked_four_label_multisets": 70,
+        "violation_count": 0,
+        "first_violation": null,
+        "Q": 27,
+        "K": 10935,
+        "density": "5/9",
+        "margin_9K_minus_5Q3": 0,
+        "double_edge_correction_L": 243,
+        "counterexample": false
+      },
+      "witness": {
+        "name": "five-label-positive-grid-Q27",
+        "weights": [
+          9,
+          1,
+          8,
+          1,
+          8
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            4,
+            4
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "Q": 28,
+      "positive_weight_composition_count": 17550,
+      "representative_weight_pair_count": 4457700,
+      "best_class_mask": 26066627,
+      "reception": {
+        "valid": true,
+        "checked_four_label_multisets": 70,
+        "violation_count": 0,
+        "first_violation": null,
+        "Q": 28,
+        "K": 12177,
+        "density": "12177/21952",
+        "margin_9K_minus_5Q3": -167,
+        "double_edge_correction_L": 261,
+        "counterexample": false
+      },
+      "witness": {
+        "name": "five-label-positive-grid-Q28",
+        "weights": [
+          9,
+          1,
+          8,
+          1,
+          9
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            4,
+            4
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "Q": 29,
+      "positive_weight_composition_count": 20475,
+      "representative_weight_pair_count": 5200650,
+      "best_class_mask": 26066627,
+      "reception": {
+        "valid": true,
+        "checked_four_label_multisets": 70,
+        "violation_count": 0,
+        "first_violation": null,
+        "Q": 29,
+        "K": 13530,
+        "density": "13530/24389",
+        "margin_9K_minus_5Q3": -175,
+        "double_edge_correction_L": 280,
+        "counterexample": false
+      },
+      "witness": {
+        "name": "five-label-positive-grid-Q29",
+        "weights": [
+          9,
+          1,
+          9,
+          1,
+          9
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            4,
+            4
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "Q": 30,
+      "positive_weight_composition_count": 23751,
+      "representative_weight_pair_count": 6032754,
+      "best_class_mask": 26066627,
+      "reception": {
+        "valid": true,
+        "checked_four_label_multisets": 70,
+        "violation_count": 0,
+        "first_violation": null,
+        "Q": 30,
+        "K": 15000,
+        "density": "5/9",
+        "margin_9K_minus_5Q3": 0,
+        "double_edge_correction_L": 300,
+        "counterexample": false
+      },
+      "witness": {
+        "name": "five-label-positive-grid-Q30",
+        "weights": [
+          10,
+          1,
+          9,
+          1,
+          9
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            4,
+            4
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ]
+        ]
+      }
+    }
+  ]
+}
