@@ -1,0 +1,168 @@
+{
+  "phase": "resume",
+  "cpu_limit_seconds": 240.0,
+  "scope": "only previously unexamined masks; initial records retained unchanged",
+  "family": {
+    "path5": {
+      "covered_class_count": 7466,
+      "all_classes_covered": true,
+      "method_count": {
+        "ray_subtraction": 7200,
+        "convex_merge": 266
+      },
+      "unresolved_mask": [],
+      "unexamined_mask": [],
+      "cpu_seconds": 54.106989,
+      "max_rss_bytes": 401981440
+    },
+    "fork": {
+      "covered_class_count": 15003,
+      "all_classes_covered": true,
+      "method_count": {
+        "ray_subtraction": 14626,
+        "convex_merge": 377
+      },
+      "unresolved_mask": [],
+      "unexamined_mask": [],
+      "cpu_seconds": 92.843463,
+      "max_rss_bytes": 715456512
+    }
+  },
+  "cpu_seconds": 151.936717,
+  "max_rss_bytes": 888487936,
+  "coverage": {
+    "scope": "all nine four-edge missing graphs on six labels, arbitrary nonnegative real weights",
+    "family": {
+      "path5": {
+        "classification_file": "six-label-four-missing-path5-class.json",
+        "classified_class_count": 12367,
+        "covered_class_count": 12367,
+        "remaining_mask": [],
+        "certificate_source": [
+          {
+            "file": "six-label-four-missing-path5-bound.json",
+            "sha256": "07e8b73e010bd5b021ddc7696e97a10b9bffd221e1f4f8f75ab297400c18a439",
+            "certified_class_count": 4901
+          },
+          {
+            "file": "six-label-four-missing-path5-resume-bound.json",
+            "sha256": "2181d28c56147d4b4ba69277caecb3615723a8fec610cc4794b2699e03b099af",
+            "certified_class_count": 7466
+          }
+        ]
+      },
+      "star4": {
+        "classification_file": "six-label-four-missing-star4-class.json",
+        "classified_class_count": 1447,
+        "covered_class_count": 1447,
+        "remaining_mask": [],
+        "certificate_source": [
+          {
+            "file": "six-label-four-missing-star4-bound.json",
+            "sha256": "3218f62874797ea17859b5141204ceee4254137803919e76923e2e58ff2f737c",
+            "certified_class_count": 1447
+          }
+        ]
+      },
+      "fork": {
+        "classification_file": "six-label-four-missing-fork-class.json",
+        "classified_class_count": 15003,
+        "covered_class_count": 15003,
+        "remaining_mask": [],
+        "certificate_source": [
+          {
+            "file": "six-label-four-missing-fork-bound.json",
+            "sha256": "82e5b7c6937c275134325dad3eec95937d6355a7484e6bf475112ab4ce11c28c",
+            "certified_class_count": 0
+          },
+          {
+            "file": "six-label-four-missing-fork-resume-bound.json",
+            "sha256": "37b6aa90d430b0c2f58274809d2e4ebc1f2fc6f46bb9760cd15c11a0593d647b",
+            "certified_class_count": 15003
+          }
+        ]
+      },
+      "cycle4": {
+        "classification_file": "six-label-four-missing-cycle4-class.json",
+        "classified_class_count": 1698,
+        "covered_class_count": 1698,
+        "remaining_mask": [],
+        "certificate_source": [
+          {
+            "file": "six-label-four-missing-cycle4-bound.json",
+            "sha256": "39eea11e59a7469d07f2da94a159094373f097623520e4ef99432d6ae87e5422",
+            "certified_class_count": 1698
+          }
+        ]
+      },
+      "paw": {
+        "classification_file": "six-label-four-missing-paw-class.json",
+        "classified_class_count": 9071,
+        "covered_class_count": 9071,
+        "remaining_mask": [],
+        "certificate_source": [
+          {
+            "file": "six-label-four-missing-paw-bound.json",
+            "sha256": "4159d9a15bb1f1e2476b67544c0741fe3ba8eb544f755b21cf0c92105166f093",
+            "certified_class_count": 9071
+          }
+        ]
+      },
+      "triangle_pair": {
+        "classification_file": "six-label-four-missing-triangle_pair-class.json",
+        "classified_class_count": 2450,
+        "covered_class_count": 2450,
+        "remaining_mask": [],
+        "certificate_source": [
+          {
+            "file": "six-label-four-missing-triangle_pair-bound.json",
+            "sha256": "107e2bf1c6cfafdb15504489eddcc0b58fbe5e6850e6f33de551e88ebbd17de5",
+            "certified_class_count": 2450
+          }
+        ]
+      },
+      "star_pair": {
+        "classification_file": "six-label-four-missing-star_pair-class.json",
+        "classified_class_count": 1883,
+        "covered_class_count": 1883,
+        "remaining_mask": [],
+        "certificate_source": [
+          {
+            "file": "six-label-four-missing-star_pair-bound.json",
+            "sha256": "bf4e9ab23ed1d6a6619e5a3d5e3edaea9eba12445b1ce63537c23b05206035aa",
+            "certified_class_count": 1883
+          }
+        ]
+      },
+      "path_pair": {
+        "classification_file": "six-label-four-missing-path_pair-class.json",
+        "classified_class_count": 5386,
+        "covered_class_count": 5386,
+        "remaining_mask": [],
+        "certificate_source": [
+          {
+            "file": "six-label-four-missing-path_pair-bound.json",
+            "sha256": "21f64fa1dae346a0a7a99542485b1d33158b0af83a7697b9de13e41284aa2834",
+            "certified_class_count": 5386
+          }
+        ]
+      },
+      "two_path": {
+        "classification_file": "six-label-four-missing-two_path-class.json",
+        "classified_class_count": 2452,
+        "covered_class_count": 2452,
+        "remaining_mask": [],
+        "certificate_source": [
+          {
+            "file": "six-label-four-missing-two_path-bound.json",
+            "sha256": "6e7117a5bf4f13016f7ae696e91b0c6181a946449555a00a194b12118d0f415f",
+            "certified_class_count": 2452
+          }
+        ]
+      }
+    },
+    "all_classes_covered": true,
+    "covered_class_count": 51757,
+    "classified_class_count": 51757
+  }
+}

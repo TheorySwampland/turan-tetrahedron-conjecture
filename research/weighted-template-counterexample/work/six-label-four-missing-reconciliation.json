@@ -1,0 +1,10 @@
+{
+  "phase": "reconcile",
+  "all_classes_covered": true,
+  "covered_class_count": 51757,
+  "coverage_byte_unchanged": true,
+  "cpu_seconds": 1.828424,
+  "max_rss_bytes": 533184512,
+  "historical_resume_max_rss_bytes": 888487936,
+  "historical_producer_snapshot": "six-label-four-missing-producer-snapshot.py"
+}

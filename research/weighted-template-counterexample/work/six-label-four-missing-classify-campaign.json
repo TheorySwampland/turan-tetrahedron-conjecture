@@ -1,0 +1,285 @@
+{
+  "phase": "classify",
+  "cpu_limit_seconds": 240.0,
+  "family": {
+    "path5": {
+      "orientation_count": 2048,
+      "maximal_H_template_count": 24734,
+      "isomorphism_class_count": 12367,
+      "pattern_automorphism_count": 2,
+      "cpu_seconds": 5.723404,
+      "max_rss_bytes": 66207744
+    },
+    "star4": {
+      "orientation_count": 2048,
+      "maximal_H_template_count": 34376,
+      "isomorphism_class_count": 1447,
+      "pattern_automorphism_count": 24,
+      "cpu_seconds": 1.110808,
+      "max_rss_bytes": 106102784
+    },
+    "fork": {
+      "orientation_count": 2048,
+      "maximal_H_template_count": 30006,
+      "isomorphism_class_count": 15003,
+      "pattern_automorphism_count": 2,
+      "cpu_seconds": 7.648862,
+      "max_rss_bytes": 113754112
+    },
+    "cycle4": {
+      "orientation_count": 2048,
+      "maximal_H_template_count": 27112,
+      "isomorphism_class_count": 1698,
+      "pattern_automorphism_count": 16,
+      "cpu_seconds": 1.120032,
+      "max_rss_bytes": 156106752
+    },
+    "paw": {
+      "orientation_count": 2048,
+      "maximal_H_template_count": 35428,
+      "isomorphism_class_count": 9071,
+      "pattern_automorphism_count": 4,
+      "cpu_seconds": 5.625886,
+      "max_rss_bytes": 156106752
+    },
+    "triangle_pair": {
+      "orientation_count": 2048,
+      "maximal_H_template_count": 26432,
+      "isomorphism_class_count": 2450,
+      "pattern_automorphism_count": 12,
+      "cpu_seconds": 1.386821,
+      "max_rss_bytes": 159416320
+    },
+    "star_pair": {
+      "orientation_count": 2048,
+      "maximal_H_template_count": 22052,
+      "isomorphism_class_count": 1883,
+      "pattern_automorphism_count": 12,
+      "cpu_seconds": 0.957957,
+      "max_rss_bytes": 159416320
+    },
+    "path_pair": {
+      "orientation_count": 2048,
+      "maximal_H_template_count": 21074,
+      "isomorphism_class_count": 5386,
+      "pattern_automorphism_count": 4,
+      "cpu_seconds": 2.373789,
+      "max_rss_bytes": 159416320
+    },
+    "two_path": {
+      "orientation_count": 2048,
+      "maximal_H_template_count": 19616,
+      "isomorphism_class_count": 2452,
+      "pattern_automorphism_count": 8,
+      "cpu_seconds": 1.144176,
+      "max_rss_bytes": 161693696
+    }
+  },
+  "graph_list": {
+    "unlabeled_four_edge_graph_count": 9,
+    "labeled_four_edge_graph_count": 1365,
+    "all_graphs_covered": true,
+    "family": {
+      "path5": {
+        "missing_pair": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "labeled_graph_count": 360,
+        "automorphism_count": 2
+      },
+      "star4": {
+        "missing_pair": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        "labeled_graph_count": 30,
+        "automorphism_count": 24
+      },
+      "fork": {
+        "missing_pair": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "labeled_graph_count": 360,
+        "automorphism_count": 2
+      },
+      "cycle4": {
+        "missing_pair": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "labeled_graph_count": 45,
+        "automorphism_count": 16
+      },
+      "paw": {
+        "missing_pair": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "labeled_graph_count": 180,
+        "automorphism_count": 4
+      },
+      "triangle_pair": {
+        "missing_pair": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "labeled_graph_count": 60,
+        "automorphism_count": 12
+      },
+      "star_pair": {
+        "missing_pair": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "labeled_graph_count": 60,
+        "automorphism_count": 12
+      },
+      "path_pair": {
+        "missing_pair": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "labeled_graph_count": 180,
+        "automorphism_count": 4
+      },
+      "two_path": {
+        "missing_pair": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "labeled_graph_count": 90,
+        "automorphism_count": 8
+      }
+    }
+  },
+  "cpu_seconds": 27.354659,
+  "max_rss_bytes": 161693696
+}
