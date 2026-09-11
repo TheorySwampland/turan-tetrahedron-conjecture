@@ -1,0 +1,88 @@
+{
+  "passed": true,
+  "cpu_cutoff": null,
+  "count": {
+    "retained_certificates": 21,
+    "retained_four_multisets": 20039,
+    "literal_integer_transfers": 36469,
+    "feasible_marked_integer_points": 158044,
+    "complete_marked_transfer_domains": 2024,
+    "complete_coordinate_lines": 251,
+    "complete_single_arc_neighbors": 251,
+    "complete_stationarity_records": 6
+  },
+  "completed_stationarity_sizes": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "initial_result_sha256": "aba2380a54f6c09e29553c383fba6506a72e0df55da618e88848127537eb7097",
+  "polished_result_sha256": "00d535c810bbac2666a99b752cf3d5b753f04421b37832fd1d7017c55a203f53",
+  "producer_sha256": "ef53bdf5260e0b1d34ca4f19aa0194aea26940757e7dd046d00f114c5ddd12fa",
+  "polish_producer_sha256": "a2dfcaeb0f91aacb5dc973051eb9eb86b785c5949fc6c8baea74c544c0b7c711",
+  "dependency_sha256": {
+    "two-mark-search.py": "395b94aa8268b244c63c4071e2e2b00e1df6945231374de30fb26d7c11d6b5c2",
+    "two-mark-collapse-reduction.md": "ea32fa03cb80d49296ecc744b67cfdfdfb8d44f51f56eb914e08220d6f892451",
+    "two-mark-review.md": "e7cb0a9dd31e57ac70fe4be958942f525b937f8d3dd239d84a72ffed282950d2",
+    "two-mark-local.md": "a43da70363ae07a12f5fe2cc6fc863460d6554f8b03149461ab4818e5221ea03",
+    "two-mark-local-review.md": "4a9a06ce15f426ce4106f3cce72d3e6c6815d510a9071f4f2a9235be7e387ed7"
+  },
+  "review_source_sha256": "3a62180ae9b7a2d058d1c7dc893e599e6ef61d6141119c48ab9966340da6a204",
+  "diagnostic_result_sha256": "ed35257fe2ef98a6f05e5bb701d3533795e2ff647e759d754865fb8ef509fa6f",
+  "diagnostic_source_sha256": "62c84131279d5c4f6703638bdec31c7345c1eb9ab19a8d7e39716f9fad862969",
+  "retrospective_pair_moments": [
+    {
+      "kind": "polished",
+      "labels": 7,
+      "pair_moment": "14299/43200"
+    },
+    {
+      "kind": "polished",
+      "labels": 8,
+      "pair_moment": "85537/259200"
+    },
+    {
+      "kind": "polished",
+      "labels": 9,
+      "pair_moment": "85289/259200"
+    },
+    {
+      "kind": "polished",
+      "labels": 10,
+      "pair_moment": "8503/25920"
+    },
+    {
+      "kind": "polished",
+      "labels": 11,
+      "pair_moment": "14131/43200"
+    },
+    {
+      "kind": "polished",
+      "labels": 12,
+      "pair_moment": "84589/259200"
+    },
+    {
+      "kind": "fractional_descent",
+      "labels": 8,
+      "pair_moment": "85537/259200"
+    },
+    {
+      "kind": "fractional_descent",
+      "labels": 10,
+      "pair_moment": "8503/25920"
+    },
+    {
+      "kind": "fractional_descent",
+      "labels": 11,
+      "pair_moment": "14131/43200"
+    }
+  ],
+  "pair_moment_filter_used_by_campaign": false,
+  "cpu_seconds": 0.246745,
+  "numerical_search_performed": false,
+  "primary_interval_or_neighborhood_routines_called": false,
+  "scope": "All 21 retained templates, including three fractional descents; literal integer-transfer and single-arc neighborhoods at six polished states."
+}

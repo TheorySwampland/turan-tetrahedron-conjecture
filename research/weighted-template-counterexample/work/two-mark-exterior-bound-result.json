@@ -1,0 +1,567 @@
+{
+  "passed": true,
+  "retrospective_only": true,
+  "no_search": true,
+  "records": {
+    "7": {
+      "weights": [
+        "241",
+        "1",
+        "26",
+        "213",
+        "1",
+        "237",
+        "1"
+      ],
+      "mark": 0,
+      "target": 2,
+      "s_z_p_r": [
+        "241",
+        "26",
+        "239",
+        "216"
+      ],
+      "groups": [
+        {
+          "incoming_bits": [
+            0,
+            0
+          ],
+          "mass_moment_offset": [
+            "2",
+            "2",
+            "0"
+          ]
+        },
+        {
+          "incoming_bits": [
+            0,
+            1
+          ],
+          "mass_moment_offset": [
+            "237",
+            "56169",
+            "26"
+          ]
+        },
+        {
+          "incoming_bits": [
+            1,
+            0
+          ],
+          "mass_moment_offset": [
+            "214",
+            "45370",
+            "241"
+          ]
+        }
+      ],
+      "qp": {
+        "energy": "1355491784237/51146",
+        "total_score": "109570",
+        "scores": [
+          "115566/239",
+          "13694571/239",
+          "51787"
+        ],
+        "active_cut_masks": [
+          4
+        ],
+        "multipliers": [
+          "11531/51146"
+        ],
+        "dual_base": "57783/239",
+        "projections_attempted": 5,
+        "cut_count": 6
+      },
+      "endpoint_tail_energy": "12005584900/453",
+      "cut_improvement": "132963961/23169138",
+      "bound_minus_target": {
+        "joint_endpoint": "-394377301969/96640",
+        "joint_all_cuts": "-66790623512987/16366720",
+        "cubic_endpoint": "85517305/151",
+        "cubic_all_cuts": "28966894341/51146",
+        "fixed_weights_all_cuts": "28966894341/51146"
+      },
+      "actual_minus_target": "569907",
+      "new_summary_bound_certifies": true,
+      "old_endpoint_bound_certifies": true,
+      "incoming_region_predicate": {
+        "positive_parts_above_N_over_three": 1,
+        "incoming_mass_u": 214,
+        "s_times_u_minus_z_times_s_plus_u": 39744,
+        "at_most_one_heavy_and_z_le_su_over_s_plus_u": true,
+        "classification_only_no_theorem_assumed_here": true
+      }
+    },
+    "8": {
+      "weights": [
+        "240",
+        "30",
+        "238",
+        "1",
+        "1",
+        "208",
+        "1",
+        "1"
+      ],
+      "mark": 0,
+      "target": 1,
+      "s_z_p_r": [
+        "240",
+        "30",
+        "239",
+        "212"
+      ],
+      "groups": [
+        {
+          "incoming_bits": [
+            0,
+            0
+          ],
+          "mass_moment_offset": [
+            "1",
+            "1",
+            "0"
+          ]
+        },
+        {
+          "incoming_bits": [
+            0,
+            1
+          ],
+          "mass_moment_offset": [
+            "238",
+            "56644",
+            "30"
+          ]
+        },
+        {
+          "incoming_bits": [
+            1,
+            0
+          ],
+          "mass_moment_offset": [
+            "211",
+            "43267",
+            "240"
+          ]
+        }
+      ],
+      "qp": {
+        "energy": "1333252955610/50429",
+        "total_score": "109074",
+        "scores": [
+          "57807/239",
+          "13758066/239",
+          "51267"
+        ],
+        "active_cut_masks": [
+          4
+        ],
+        "multipliers": [
+          "55536/50429"
+        ],
+        "dual_base": "57807/239",
+        "projections_attempted": 5,
+        "cut_count": 6
+      },
+      "endpoint_tail_energy": "660952082/25",
+      "cut_improvement": "171347072/1260725",
+      "bound_minus_target": {
+        "joint_endpoint": "-741227007/160",
+        "joint_all_cuts": "-37377280571139/8068640",
+        "cubic_endpoint": "18988821/25",
+        "cubic_all_cuts": "38324051817/50429",
+        "fixed_weights_all_cuts": "38418606192/50429"
+      },
+      "actual_minus_target": "764448",
+      "new_summary_bound_certifies": true,
+      "old_endpoint_bound_certifies": true,
+      "incoming_region_predicate": {
+        "positive_parts_above_N_over_three": 1,
+        "incoming_mass_u": 211,
+        "s_times_u_minus_z_times_s_plus_u": 37110,
+        "at_most_one_heavy_and_z_le_su_over_s_plus_u": true,
+        "classification_only_no_theorem_assumed_here": true
+      }
+    },
+    "9": {
+      "weights": [
+        "236",
+        "33",
+        "1",
+        "241",
+        "1",
+        "1",
+        "205",
+        "1",
+        "1"
+      ],
+      "mark": 3,
+      "target": 1,
+      "s_z_p_r": [
+        "241",
+        "33",
+        "240",
+        "210"
+      ],
+      "groups": [
+        {
+          "incoming_bits": [
+            0,
+            0
+          ],
+          "mass_moment_offset": [
+            "4",
+            "4",
+            "0"
+          ]
+        },
+        {
+          "incoming_bits": [
+            0,
+            1
+          ],
+          "mass_moment_offset": [
+            "236",
+            "55696",
+            "33"
+          ]
+        },
+        {
+          "incoming_bits": [
+            1,
+            0
+          ],
+          "mass_moment_offset": [
+            "206",
+            "42026",
+            "241"
+          ]
+        }
+      ],
+      "qp": {
+        "energy": "11670264841/446",
+        "total_score": "108029",
+        "scores": [
+          "216058/223",
+          "12747422/223",
+          "11126987/223"
+        ],
+        "active_cut_masks": [],
+        "multipliers": [],
+        "dual_base": "108029/446",
+        "projections_attempted": 1,
+        "cut_count": 6
+      },
+      "endpoint_tail_energy": "11670264841/446",
+      "cut_improvement": "0",
+      "bound_minus_target": {
+        "joint_endpoint": "-90122416651/17840",
+        "joint_all_cuts": "-90122416651/17840",
+        "cubic_endpoint": "424748229/446",
+        "cubic_all_cuts": "424748229/446",
+        "fixed_weights_all_cuts": "424748229/446"
+      },
+      "actual_minus_target": "962316",
+      "new_summary_bound_certifies": true,
+      "old_endpoint_bound_certifies": true,
+      "incoming_region_predicate": {
+        "positive_parts_above_N_over_three": 1,
+        "incoming_mass_u": 206,
+        "s_times_u_minus_z_times_s_plus_u": 34895,
+        "at_most_one_heavy_and_z_le_su_over_s_plus_u": true,
+        "classification_only_no_theorem_assumed_here": true
+      }
+    },
+    "10": {
+      "weights": [
+        "201",
+        "1",
+        "1",
+        "236",
+        "34",
+        "243",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "mark": 5,
+      "target": 4,
+      "s_z_p_r": [
+        "243",
+        "34",
+        "242",
+        "207"
+      ],
+      "groups": [
+        {
+          "incoming_bits": [
+            0,
+            0
+          ],
+          "mass_moment_offset": [
+            "6",
+            "6",
+            "0"
+          ]
+        },
+        {
+          "incoming_bits": [
+            0,
+            1
+          ],
+          "mass_moment_offset": [
+            "236",
+            "55696",
+            "34"
+          ]
+        },
+        {
+          "incoming_bits": [
+            1,
+            0
+          ],
+          "mass_moment_offset": [
+            "201",
+            "40401",
+            "243"
+          ]
+        }
+      ],
+      "qp": {
+        "energy": "6247522867/242",
+        "total_score": "106940",
+        "scores": [
+          "174291/121",
+          "6855446/121",
+          "48843"
+        ],
+        "active_cut_masks": [
+          4
+        ],
+        "multipliers": [
+          "709/242"
+        ],
+        "dual_base": "58097/242",
+        "projections_attempted": 5,
+        "cut_count": 6
+      },
+      "endpoint_tail_energy": "11436163600/443",
+      "cut_improvement": "101038881/107206",
+      "bound_minus_target": {
+        "joint_endpoint": "-368983043893/70880",
+        "joint_all_cuts": "-100748967221/19360",
+        "cubic_endpoint": "505131264/443",
+        "cubic_all_cuts": "276625017/242",
+        "fixed_weights_all_cuts": "276625017/242"
+      },
+      "actual_minus_target": "1173294",
+      "new_summary_bound_certifies": true,
+      "old_endpoint_bound_certifies": true,
+      "incoming_region_predicate": {
+        "positive_parts_above_N_over_three": 1,
+        "incoming_mass_u": 201,
+        "s_times_u_minus_z_times_s_plus_u": 33747,
+        "at_most_one_heavy_and_z_le_su_over_s_plus_u": true,
+        "classification_only_no_theorem_assumed_here": true
+      }
+    },
+    "11": {
+      "weights": [
+        "234",
+        "1",
+        "1",
+        "1",
+        "233",
+        "1",
+        "1",
+        "1",
+        "245",
+        "1",
+        "1"
+      ],
+      "mark": 8,
+      "target": 4,
+      "s_z_p_r": [
+        "245",
+        "233",
+        "7",
+        "240"
+      ],
+      "groups": [
+        {
+          "incoming_bits": [
+            0,
+            0
+          ],
+          "mass_moment_offset": [
+            "5",
+            "5",
+            "0"
+          ]
+        },
+        {
+          "incoming_bits": [
+            0,
+            1
+          ],
+          "mass_moment_offset": [
+            "2",
+            "2",
+            "233"
+          ]
+        },
+        {
+          "incoming_bits": [
+            1,
+            0
+          ],
+          "mass_moment_offset": [
+            "235",
+            "54757",
+            "245"
+          ]
+        }
+      ],
+      "qp": {
+        "energy": "1172926967/79",
+        "total_score": "59941",
+        "scores": [
+          "1195",
+          "39164/79",
+          "4601770/79"
+        ],
+        "active_cut_masks": [
+          6
+        ],
+        "multipliers": [
+          "701/79"
+        ],
+        "dual_base": "239",
+        "projections_attempted": 7,
+        "cut_count": 6
+      },
+      "endpoint_tail_energy": "3592923481/242",
+      "cut_improvement": "7371015/19118",
+      "bound_minus_target": {
+        "joint_endpoint": "-155342999/77440",
+        "joint_all_cuts": "-64871801/50560",
+        "cubic_endpoint": "335145009/242",
+        "cubic_all_cuts": "109498218/79",
+        "fixed_weights_all_cuts": "109498218/79"
+      },
+      "actual_minus_target": "1387080",
+      "new_summary_bound_certifies": true,
+      "old_endpoint_bound_certifies": true,
+      "incoming_region_predicate": {
+        "positive_parts_above_N_over_three": 1,
+        "incoming_mass_u": 235,
+        "s_times_u_minus_z_times_s_plus_u": -54265,
+        "at_most_one_heavy_and_z_le_su_over_s_plus_u": false,
+        "classification_only_no_theorem_assumed_here": true
+      }
+    },
+    "12": {
+      "weights": [
+        "1",
+        "1",
+        "231",
+        "1",
+        "244",
+        "1",
+        "1",
+        "1",
+        "1",
+        "236",
+        "1",
+        "1"
+      ],
+      "mark": 9,
+      "target": 2,
+      "s_z_p_r": [
+        "236",
+        "231",
+        "9",
+        "248"
+      ],
+      "groups": [
+        {
+          "incoming_bits": [
+            0,
+            0
+          ],
+          "mass_moment_offset": [
+            "4",
+            "4",
+            "0"
+          ]
+        },
+        {
+          "incoming_bits": [
+            0,
+            1
+          ],
+          "mass_moment_offset": [
+            "5",
+            "5",
+            "231"
+          ]
+        },
+        {
+          "incoming_bits": [
+            1,
+            0
+          ],
+          "mass_moment_offset": [
+            "244",
+            "59536",
+            "236"
+          ]
+        }
+      ],
+      "qp": {
+        "energy": "3717462841/253",
+        "total_score": "60971",
+        "scores": [
+          "243884/253",
+          "304855/253",
+          "14876924/253"
+        ],
+        "active_cut_masks": [],
+        "multipliers": [],
+        "dual_base": "60971/253",
+        "projections_attempted": 1,
+        "cut_count": 6
+      },
+      "endpoint_tail_energy": "3717462841/253",
+      "cut_improvement": "0",
+      "bound_minus_target": {
+        "joint_endpoint": "-3410364107/161920",
+        "joint_all_cuts": "-3410364107/161920",
+        "cubic_endpoint": "388852410/253",
+        "cubic_all_cuts": "388852410/253",
+        "fixed_weights_all_cuts": "388852410/253"
+      },
+      "actual_minus_target": "1537452",
+      "new_summary_bound_certifies": true,
+      "old_endpoint_bound_certifies": true,
+      "incoming_region_predicate": {
+        "positive_parts_above_N_over_three": 2,
+        "incoming_mass_u": 244,
+        "s_times_u_minus_z_times_s_plus_u": -53296,
+        "at_most_one_heavy_and_z_le_su_over_s_plus_u": false,
+        "classification_only_no_theorem_assumed_here": true
+      }
+    }
+  },
+  "summary_bound_certificate_count": 6,
+  "old_endpoint_certificate_count": 6,
+  "source_sha256": "570697e6a6ef5a367289d50f81b350c81ed0237888a1aaefb95173a220bba67e",
+  "endpoint_bound_source_sha256": "10d87b98081e126c423ba488819a684d235bc9dc030132e43e0cdfc0d2295eb1",
+  "input_sha256": "e59744cda20a774674bda5725620f63e1c8cef9f32093c82e08ec3ea90439e49",
+  "cpu_seconds": 0.005524000000000001,
+  "peak_rss_bytes": 27213824
+}

@@ -1,0 +1,77 @@
+{
+  "passed": true,
+  "count": {
+    "reported_completed_sweeps": 119,
+    "reported_seed_attempts": 15,
+    "reported_accepted_moves": 113,
+    "retained_certificates": 6,
+    "retained_four_multisets": 5726,
+    "literal_integer_transfers": 36469,
+    "feasible_marked_integer_points": 108515,
+    "complete_marked_transfer_domains": 1278,
+    "marked_integer_points_removed_by_pair_moment": 77815,
+    "complete_coordinate_lines": 251,
+    "complete_single_arc_neighbors": 251,
+    "complete_stationarity_records": 6
+  },
+  "records": [
+    {
+      "labels": 7,
+      "H": 5129163,
+      "pair_moment": "5761/17280",
+      "density": "22976677/41472000",
+      "integer_stationary": true
+    },
+    {
+      "labels": 8,
+      "H": 6880032,
+      "pair_moment": "14401/43200",
+      "density": "2152037/3888000",
+      "integer_stationary": true
+    },
+    {
+      "labels": 9,
+      "H": 8660844,
+      "pair_moment": "86401/259200",
+      "density": "5733269/10368000",
+      "integer_stationary": true
+    },
+    {
+      "labels": 10,
+      "H": 10559646,
+      "pair_moment": "5401/16200",
+      "density": "11454817/20736000",
+      "integer_stationary": true
+    },
+    {
+      "labels": 11,
+      "H": 12483720,
+      "pair_moment": "1967/3600",
+      "density": "572147/1036800",
+      "integer_stationary": true
+    },
+    {
+      "labels": 12,
+      "H": 13837068,
+      "pair_moment": "138817/259200",
+      "density": "5717293/10368000",
+      "integer_stationary": true
+    }
+  ],
+  "result_sha256": "e59744cda20a774674bda5725620f63e1c8cef9f32093c82e08ec3ea90439e49",
+  "producer_sha256": "624af184770e7aef6cca7b8eefdfa4666d7b3b3a304b32ba13192c1d16070af3",
+  "exterior_producer_sha256": "ef53bdf5260e0b1d34ca4f19aa0194aea26940757e7dd046d00f114c5ddd12fa",
+  "review_source_sha256": "50a1f437845739d31c6ad74deb150957c7b7950305500bac26f77928dda79190",
+  "independent_helper_sha256": "3a62180ae9b7a2d058d1c7dc893e599e6ef61d6141119c48ab9966340da6a204",
+  "dependency_sha256": {
+    "two-mark-search.py": "395b94aa8268b244c63c4071e2e2b00e1df6945231374de30fb26d7c11d6b5c2",
+    "two-mark-collapse-reduction.md": "ea32fa03cb80d49296ecc744b67cfdfdfb8d44f51f56eb914e08220d6f892451",
+    "two-mark-review.md": "e7cb0a9dd31e57ac70fe4be958942f525b937f8d3dd239d84a72ffed282950d2",
+    "two-mark-local.md": "a43da70363ae07a12f5fe2cc6fc863460d6554f8b03149461ab4818e5221ea03",
+    "two-mark-local-review.md": "4a9a06ce15f426ce4106f3cce72d3e6c6815d510a9071f4f2a9235be7e387ed7"
+  },
+  "cpu_seconds": 0.24548200000000003,
+  "numerical_search_performed": false,
+  "producer_routines_imported": false,
+  "scope": "All six retained certificates and every saved integer-transfer/marked-arc domain, polynomial, minimum, and single-arc neighbor. Search history counters and monotonicity checked; intermediate search states and calibration were not replayed."
+}

@@ -1,0 +1,92 @@
+{
+  "passed": true,
+  "records": [
+    {
+      "labels": 7,
+      "cubic_endpoint_minus_target": "85517305/151",
+      "incoming_predicate": true,
+      "heavy_part_count": 1,
+      "incoming_inequality_gap": 39744
+    },
+    {
+      "labels": 8,
+      "cubic_endpoint_minus_target": "18988821/25",
+      "incoming_predicate": true,
+      "heavy_part_count": 1,
+      "incoming_inequality_gap": 37110
+    },
+    {
+      "labels": 9,
+      "cubic_endpoint_minus_target": "424748229/446",
+      "incoming_predicate": true,
+      "heavy_part_count": 1,
+      "incoming_inequality_gap": 34895
+    },
+    {
+      "labels": 10,
+      "cubic_endpoint_minus_target": "505131264/443",
+      "incoming_predicate": true,
+      "heavy_part_count": 1,
+      "incoming_inequality_gap": 33747
+    },
+    {
+      "labels": 11,
+      "cubic_endpoint_minus_target": "335145009/242",
+      "incoming_predicate": false,
+      "heavy_part_count": 1,
+      "incoming_inequality_gap": -54265
+    },
+    {
+      "labels": 12,
+      "cubic_endpoint_minus_target": "388852410/253",
+      "incoming_predicate": false,
+      "heavy_part_count": 2,
+      "incoming_inequality_gap": -53296
+    }
+  ],
+  "classification_count": 27,
+  "old_strictly_below_pair_threshold": 21,
+  "new_strictly_above_pair_threshold": 6,
+  "endpoint_invariance_count": 3,
+  "positive_cubic_endpoint_count": 6,
+  "incoming_predicate_true_sizes": [
+    7,
+    8,
+    9,
+    10
+  ],
+  "incoming_predicate_false_sizes": [
+    11,
+    12
+  ],
+  "review_source_sha256": "398a9db99cbec5340ff3852660371a7f5e80fd3806146a4eadd97e8125ce631c",
+  "bound_result_sha256": "bed92466c8a05328a9e9f01f9423b5e1009aef7c1553c0a3a8bc5ae8437ea5e9",
+  "classification_result_sha256": "1e4e3b311276d361f6b18e8a57560a2e608a2998d3e39bd0c3ea58fa6c205ab1",
+  "bound_source_sha256": "570697e6a6ef5a367289d50f81b350c81ed0237888a1aaefb95173a220bba67e",
+  "classification_source_sha256": "495348f4ab543c6340c7bb6b4f847baf8506c962a550e556943a0358891b07fd",
+  "endpoint_bound_source_sha256": "10d87b98081e126c423ba488819a684d235bc9dc030132e43e0cdfc0d2295eb1",
+  "pair_theorem_sha256": "ed26ca1bdab756476069ea1cd0176630068b138de0187311bad5e407ebc9b1cc",
+  "input_sha256": {
+    "two-mark-exterior-result.json": "aba2380a54f6c09e29553c383fba6506a72e0df55da618e88848127537eb7097",
+    "two-mark-exterior-polish-result.json": "00d535c810bbac2666a99b752cf3d5b753f04421b37832fd1d7017c55a203f53",
+    "two-mark-exterior-diagnostic-result.json": "ed35257fe2ef98a6f05e5bb701d3533795e2ff647e759d754865fb8ef509fa6f",
+    "two-mark-exterior-pair-result.json": "e59744cda20a774674bda5725620f63e1c8cef9f32093c82e08ec3ea90439e49"
+  },
+  "producer_cpu_seconds": {
+    "two-mark-exterior-result.json": 12.752863999999999,
+    "two-mark-exterior-polish-result.json": 1.461456,
+    "two-mark-exterior-diagnostic-result.json": 0.007505999999999999,
+    "two-mark-exterior-pair-result.json": 3.6789259999999997,
+    "two-mark-exterior-classify-result.json": 0.017102,
+    "two-mark-exterior-bound-result.json": 0.005524000000000001
+  },
+  "previous_review_cpu_seconds": {
+    "two-mark-exterior-review.json": 0.246745,
+    "two-mark-exterior-review-pair.json": 0.24548200000000003
+  },
+  "cpu_seconds": 0.03355000000000001,
+  "numerical_search_performed": false,
+  "producer_routines_imported": false,
+  "qp_solver_replayed": false,
+  "scope": "Six exact cubic endpoint bounds, tail groups and incoming predicates; all 27 pair-moment classifications; three endpoint-transfer invariances. No QP certificate or incoming-theorem proof replay."
+}
