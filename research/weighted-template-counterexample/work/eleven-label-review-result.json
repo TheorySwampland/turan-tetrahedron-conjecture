@@ -1,0 +1,1002 @@
+{
+  "status": "passed",
+  "encoder_sha256": "257c2a7636d0b6eb601ea1d26844c627fe93e96f495a9d14cc8b589c652854a8",
+  "summary": [
+    {
+      "m": 1,
+      "partial_orientations": 1,
+      "legal_saturations": 1,
+      "maximum_K": 0,
+      "feasible_sorted_degree_profiles": 1
+    },
+    {
+      "m": 2,
+      "partial_orientations": 3,
+      "legal_saturations": 3,
+      "maximum_K": 3,
+      "feasible_sorted_degree_profiles": 2
+    },
+    {
+      "m": 3,
+      "partial_orientations": 27,
+      "legal_saturations": 27,
+      "maximum_K": 15,
+      "feasible_sorted_degree_profiles": 6
+    },
+    {
+      "m": 4,
+      "partial_orientations": 729,
+      "legal_saturations": 566,
+      "maximum_K": 33,
+      "feasible_sorted_degree_profiles": 14
+    }
+  ],
+  "fixed_assignment_cases": 1520,
+  "wrong_degree_assignment_cases": 1518,
+  "reciprocal_assignment_cases": 6810,
+  "independent_decoder_cases": 597,
+  "native_cases": [
+    {
+      "degrees": [
+        0
+      ],
+      "symmetry": false,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0
+      ],
+      "symmetry": true,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0
+      ],
+      "symmetry": false,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0
+      ],
+      "symmetry": true,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1
+      ],
+      "symmetry": false,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1
+      ],
+      "symmetry": true,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1
+      ],
+      "symmetry": false,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1
+      ],
+      "symmetry": true,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0
+      ],
+      "symmetry": false,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0
+      ],
+      "symmetry": true,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1
+      ],
+      "symmetry": false,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1
+      ],
+      "symmetry": true,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2
+      ],
+      "symmetry": false,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2
+      ],
+      "symmetry": true,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1
+      ],
+      "symmetry": false,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1
+      ],
+      "symmetry": true,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2
+      ],
+      "symmetry": false,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2
+      ],
+      "symmetry": true,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2
+      ],
+      "symmetry": false,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2
+      ],
+      "symmetry": true,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1
+      ],
+      "symmetry": false,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1
+      ],
+      "symmetry": true,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2
+      ],
+      "symmetry": false,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2
+      ],
+      "symmetry": true,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2
+      ],
+      "symmetry": false,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2
+      ],
+      "symmetry": true,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2
+      ],
+      "symmetry": false,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2
+      ],
+      "symmetry": true,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "symmetry": false,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "symmetry": true,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "symmetry": false,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "symmetry": true,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "symmetry": false,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "symmetry": true,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "symmetry": false,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "symmetry": true,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "symmetry": false,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "symmetry": true,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "symmetry": false,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "symmetry": true,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        3
+      ],
+      "symmetry": false,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        3
+      ],
+      "symmetry": true,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "symmetry": false,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "symmetry": true,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        3
+      ],
+      "symmetry": false,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        3
+      ],
+      "symmetry": true,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "symmetry": false,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "symmetry": true,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "symmetry": false,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "symmetry": true,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "symmetry": false,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "symmetry": true,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        3
+      ],
+      "symmetry": false,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        3
+      ],
+      "symmetry": true,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "symmetry": false,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "symmetry": true,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "symmetry": false,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "symmetry": true,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        3,
+        3
+      ],
+      "symmetry": false,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        3,
+        3
+      ],
+      "symmetry": true,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "symmetry": false,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "symmetry": true,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        3
+      ],
+      "symmetry": false,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        3
+      ],
+      "symmetry": true,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        3,
+        3
+      ],
+      "symmetry": false,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        3,
+        3
+      ],
+      "symmetry": true,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        3,
+        3,
+        3
+      ],
+      "symmetry": false,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        0,
+        3,
+        3,
+        3
+      ],
+      "symmetry": true,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "symmetry": false,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "symmetry": true,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "symmetry": false,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "symmetry": true,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "symmetry": false,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "symmetry": true,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "symmetry": false,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "symmetry": true,
+      "status": "SAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "symmetry": false,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "symmetry": true,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "symmetry": false,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "symmetry": true,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "symmetry": false,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "symmetry": true,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "symmetry": false,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "symmetry": true,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        3,
+        3
+      ],
+      "symmetry": false,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        3,
+        3
+      ],
+      "symmetry": true,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "symmetry": false,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "symmetry": true,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "symmetry": false,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "symmetry": true,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "symmetry": false,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "symmetry": true,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "symmetry": false,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "symmetry": true,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "symmetry": false,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "symmetry": true,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "symmetry": false,
+      "status": "UNSAT"
+    },
+    {
+      "degrees": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "symmetry": true,
+      "status": "UNSAT"
+    }
+  ],
+  "native_case_count": 98,
+  "replayed_certificates": [
+    {
+      "manifest": "research/weighted-template-counterexample/work/eleven-label/calibration2.json",
+      "status": "verified",
+      "cnf_sha256": "ff3ea1ad24ede3f7fdc324330223b34d885749576c71fc208f314c044327cab7",
+      "retained_proof_sha256": "4aee6b03a6d37db9b889916b67ff4045fabc10df51c1764b0a7e854f4ec7c6a8",
+      "checker_output": "\nc turning on binary mode checking\n\nc parsing input formula with 24 variables and 59 clauses\n\nc finished parsing, read 167 bytes from proof file\n\nc detected empty clause; start verification via backward checking\n\nc 37 of 59 clauses in core                            \n\nc 12 of 13 lemmas in core using 48 resolution steps\n\nc 0 RAT lemmas in core; 0 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.028 seconds\n"
+    },
+    {
+      "manifest": "research/weighted-template-counterexample/work/eleven-label/eleven-sym.json",
+      "status": "verified",
+      "cnf_sha256": "d1eb08b02f5568cd11e382b141ac785d3c54ba0854ad656eaf25b6c21411514b",
+      "retained_proof_sha256": "a8f140a29235df7e17a5a85e7ba456758ff25b40c3ac432c66819313084c8b84",
+      "checker_output": "\nc turning on binary mode checking\n\nc parsing input formula with 2315 variables and 10975 clauses\n\nc finished parsing, read 3127287 bytes from proof file\n\nc detected empty clause; start verification via backward checking\n\nc 3923 of 10975 clauses in core                            \n\nc 58965 of 59599 lemmas in core using 3547938 resolution steps\n\nc 0 RAT lemmas in core; 12912 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 1.434 seconds\n"
+    }
+  ],
+  "wall_seconds": 2.049564292014111,
+  "review_python_cpu_seconds": 0.299403,
+  "native_cpu_seconds": 1.666242
+}

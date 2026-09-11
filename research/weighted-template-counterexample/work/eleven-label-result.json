@@ -1,0 +1,223 @@
+{
+  "date": "2026-09-11",
+  "objective": "Search the complete saturated eleven-label strict-counterexample branch with outdegrees ten4,one3.",
+  "branch": {
+    "weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "degrees": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      3
+    ],
+    "A": 43,
+    "T": 102,
+    "K": 741,
+    "margin": 14,
+    "status": "UNSAT",
+    "certificate": "eleven-label/eleven-sym.json"
+  },
+  "consequence": {
+    "uniform11_K_upper": 738,
+    "sharpness_claimed": false,
+    "primitive_denominator_excluded_through": 11,
+    "external_premise": "Ordinary eleven-vertex tetrahedron-free edge bound T<=102; finite-bound-transfer.md."
+  },
+  "baseline": {
+    "certificate": "eleven-label/baseline.json",
+    "valid": true,
+    "checked_four_label_multisets": 1001,
+    "violation_count": 0,
+    "first_violation": null,
+    "Q": 11,
+    "K": 732,
+    "density": "732/1331",
+    "margin_9K_minus_5Q3": -67,
+    "double_edge_correction_L": 40,
+    "counterexample": false
+  },
+  "source_sha256": "257c2a7636d0b6eb601ea1d26844c627fe93e96f495a9d14cc8b589c652854a8",
+  "run": [
+    {
+      "degrees": [
+        1,
+        1,
+        1
+      ],
+      "symmetry": false,
+      "status": "SAT",
+      "cnf_sha256": "d5884c428c09ed7be78179c1da452bf03389a861cd10bf5563fa7af9edd44932",
+      "source_sha256": "257c2a7636d0b6eb601ea1d26844c627fe93e96f495a9d14cc8b589c652854a8",
+      "raw_proof_bytes": 0,
+      "result_file": "eleven-label/calibration0.json",
+      "solver_cpu_seconds": 0.0042710000000000005,
+      "checker_cpu_seconds": 0,
+      "reception": {
+        "valid": true,
+        "checked_four_label_multisets": 15,
+        "violation_count": 0,
+        "first_violation": null,
+        "Q": 3,
+        "K": 15,
+        "density": "5/9",
+        "margin_9K_minus_5Q3": 0,
+        "double_edge_correction_L": 3,
+        "counterexample": false
+      }
+    },
+    {
+      "degrees": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "symmetry": false,
+      "status": "SAT",
+      "cnf_sha256": "d3c835495a7e10c9dc5dbef075499e725dd21251ceb25faaa41b8c04ed9f3970",
+      "source_sha256": "257c2a7636d0b6eb601ea1d26844c627fe93e96f495a9d14cc8b589c652854a8",
+      "raw_proof_bytes": 0,
+      "result_file": "eleven-label/calibration1.json",
+      "solver_cpu_seconds": 0.0029490000000000002,
+      "checker_cpu_seconds": 0,
+      "reception": {
+        "valid": true,
+        "checked_four_label_multisets": 35,
+        "violation_count": 0,
+        "first_violation": null,
+        "Q": 4,
+        "K": 33,
+        "density": "33/64",
+        "margin_9K_minus_5Q3": -23,
+        "double_edge_correction_L": 5,
+        "counterexample": false
+      }
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "symmetry": false,
+      "status": "UNSAT",
+      "cnf_sha256": "ff3ea1ad24ede3f7fdc324330223b34d885749576c71fc208f314c044327cab7",
+      "source_sha256": "257c2a7636d0b6eb601ea1d26844c627fe93e96f495a9d14cc8b589c652854a8",
+      "raw_proof_bytes": 50,
+      "result_file": "eleven-label/calibration2.json",
+      "solver_cpu_seconds": 0.004167,
+      "checker_cpu_seconds": 0.034252,
+      "proof": "eleven-label/calibration2.drat.gz",
+      "proof_verified": true,
+      "retained_proof_sha256": "4aee6b03a6d37db9b889916b67ff4045fabc10df51c1764b0a7e854f4ec7c6a8",
+      "compressed_proof_bytes": 145
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        1,
+        1,
+        2
+      ],
+      "symmetry": true,
+      "status": "SAT",
+      "cnf_sha256": "00dbf184d0877220e850199d7093946b7baa24560232abeedf90fdafba217706",
+      "source_sha256": "257c2a7636d0b6eb601ea1d26844c627fe93e96f495a9d14cc8b589c652854a8",
+      "raw_proof_bytes": 12,
+      "result_file": "eleven-label/calibration3.json",
+      "solver_cpu_seconds": 0.0036650000000000016,
+      "checker_cpu_seconds": 0,
+      "reception": {
+        "valid": true,
+        "checked_four_label_multisets": 70,
+        "violation_count": 0,
+        "first_violation": null,
+        "Q": 5,
+        "K": 66,
+        "density": "66/125",
+        "margin_9K_minus_5Q3": -31,
+        "double_edge_correction_L": 8,
+        "counterexample": false
+      }
+    },
+    {
+      "degrees": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3
+      ],
+      "symmetry": false,
+      "status": "UNKNOWN",
+      "cnf_sha256": "ca34485fe85f821f5572a4d7e44882569618b3e43e9d5fb5e8a17b14a0826bba",
+      "source_sha256": "257c2a7636d0b6eb601ea1d26844c627fe93e96f495a9d14cc8b589c652854a8",
+      "raw_proof_bytes": 101449794,
+      "result_file": "eleven-label/eleven-no-sym.json",
+      "solver_cpu_seconds": 36.839592,
+      "checker_cpu_seconds": 0
+    },
+    {
+      "degrees": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3
+      ],
+      "symmetry": true,
+      "status": "UNSAT",
+      "cnf_sha256": "d1eb08b02f5568cd11e382b141ac785d3c54ba0854ad656eaf25b6c21411514b",
+      "source_sha256": "257c2a7636d0b6eb601ea1d26844c627fe93e96f495a9d14cc8b589c652854a8",
+      "raw_proof_bytes": 4823161,
+      "result_file": "eleven-label/eleven-sym.json",
+      "solver_cpu_seconds": 2.1942540000000004,
+      "checker_cpu_seconds": 1.821601,
+      "proof": "eleven-label/eleven-sym.drat.gz",
+      "proof_verified": true,
+      "retained_proof_sha256": "a8f140a29235df7e17a5a85e7ba456758ff25b40c3ac432c66819313084c8b84",
+      "compressed_proof_bytes": 1262708
+    }
+  ],
+  "resource": {
+    "solver_cpu_seconds": 39.048898,
+    "original_checker_cpu_seconds": 1.855853,
+    "independent_review_and_python_overhead_included": false,
+    "individual_solver_wall_limit_seconds_at_most": 60,
+    "raw_proof_cap_bytes": 100000000,
+    "retained_compressed_proof_bytes": 1262853
+  },
+  "fixed_missing_graph_branches_run": false
+}

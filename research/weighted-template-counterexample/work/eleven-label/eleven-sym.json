@@ -1,0 +1,69 @@
+{
+  "degrees": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3
+  ],
+  "symmetry": true,
+  "arc_variables": 110,
+  "star_variables": 495,
+  "variables": 2315,
+  "clause_count": {
+    "anti_reciprocity": 55,
+    "degree": 3975,
+    "star_equivalence": 1485,
+    "quartet": 330,
+    "symmetry": 5130
+  },
+  "solver": {
+    "command": [
+      "/opt/homebrew/bin/cadical",
+      "-t",
+      "30",
+      "research/weighted-template-counterexample/work/eleven-label/eleven-sym.cnf",
+      "research/weighted-template-counterexample/work/eleven-label/eleven-sym.drat"
+    ],
+    "returncode": 20,
+    "wall_seconds": 2.276257457997417,
+    "cpu_seconds": 2.1942540000000004,
+    "censor_reason": null,
+    "log": "eleven-sym.log"
+  },
+  "status": "UNSAT",
+  "cnf": "eleven-sym.cnf",
+  "cnf_sha256": "d1eb08b02f5568cd11e382b141ac785d3c54ba0854ad656eaf25b6c21411514b",
+  "clauses": 10975,
+  "source_sha256": "257c2a7636d0b6eb601ea1d26844c627fe93e96f495a9d14cc8b589c652854a8",
+  "raw_proof_bytes": 4823161,
+  "checker": {
+    "command": [
+      "/Users/Reiko/.local/bin/drat-trim",
+      "research/weighted-template-counterexample/work/eleven-label/eleven-sym.cnf",
+      "research/weighted-template-counterexample/work/eleven-label/eleven-sym.drat",
+      "-l",
+      "research/weighted-template-counterexample/work/eleven-label/eleven-sym.trim.drat",
+      "-C",
+      "-t",
+      "20"
+    ],
+    "returncode": 0,
+    "wall_seconds": 1.8536869999952614,
+    "cpu_seconds": 1.821601,
+    "censor_reason": null,
+    "log": "eleven-sym.check.log"
+  },
+  "proof_verified": true,
+  "raw_proof_sha256": "437a6fea06cb037b8e40f7e2a00052a455830945241ed6bb495c3acf9077da96",
+  "retained_proof_sha256": "a8f140a29235df7e17a5a85e7ba456758ff25b40c3ac432c66819313084c8b84",
+  "retained_raw_proof_bytes": 3127287,
+  "proof": "eleven-sym.drat.gz",
+  "compressed_proof_bytes": 1262708
+}
