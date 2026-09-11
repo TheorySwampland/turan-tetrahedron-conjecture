@@ -1,0 +1,552 @@
+{
+  "status": "PASS",
+  "scope": "One exact legal fixture; it refutes only sufficiency of sharp moments plus group-mean Jensen, not the designated-arc target",
+  "collapsed_labels": [
+    "M",
+    "c",
+    "I_1",
+    "I_2",
+    "I_3",
+    "P"
+  ],
+  "collapsed_arcs": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      5,
+      1
+    ]
+  ],
+  "collapsed_scores": [
+    2,
+    1000,
+    453,
+    103,
+    453,
+    1
+  ],
+  "split_labels": [
+    "a",
+    "b",
+    "c",
+    "I_1",
+    "I_2",
+    "I_3",
+    "P"
+  ],
+  "split_arcs": [
+    [
+      0,
+      6
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      6,
+      2
+    ]
+  ],
+  "mass_s_z_u_p": [
+    "2",
+    "1",
+    "1000",
+    "1"
+  ],
+  "group_second_moments": [
+    "415000",
+    "1"
+  ],
+  "group_sharp_cubic_moments": [
+    "183250000",
+    "1"
+  ],
+  "flow_I_to_P": "1000",
+  "energy_S": 539167037,
+  "target": "4048192283/9",
+  "sharp_moment_group_mean_lower": "448210787",
+  "sharp_mean_minus_target": "-14295200/9",
+  "actual_minus_target": "804311050/9",
+  "lost_within_group_variance_times_3": "90956250",
+  "combined_aggregate_bound": {
+    "mass_s_z_u_p": [
+      "2",
+      "1",
+      "1000",
+      "1"
+    ],
+    "second_moments_I_P": [
+      "415000",
+      "1"
+    ],
+    "flow_I_to_P": "1000",
+    "flow_realizable": true,
+    "lower_bounds": {
+      "group_jensen": "1332382361/3",
+      "expanded_group": "461073287",
+      "pooled_tail": "1382900537111/3003",
+      "global_moment": "459399717781/1004",
+      "global_joint_variance": "32954473764701/72288",
+      "marked_M": "4048192256/9",
+      "marked_c": "4048192256/9"
+    },
+    "target": "4048192283/9",
+    "maximum_lower_bound": "461073287",
+    "normalized_bound_minus_target": "25366825/2277108144"
+  },
+  "q_pair": "415010",
+  "q_pair_minus_N_squared_over_3": "237014/3",
+  "q_pair_small_moment_screen_applies": false,
+  "certificates": {
+    "collapsed_complete_tournament": {
+      "weights": [
+        2,
+        1,
+        450,
+        450,
+        100,
+        1
+      ],
+      "edges": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          5
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          0,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          1,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          5,
+          5
+        ],
+        [
+          2,
+          2,
+          3
+        ],
+        [
+          2,
+          2,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          4,
+          4
+        ],
+        [
+          3,
+          3,
+          4
+        ],
+        [
+          3,
+          3,
+          5
+        ],
+        [
+          4,
+          4,
+          5
+        ]
+      ]
+    },
+    "optimized_split_template": {
+      "weights": [
+        1,
+        1,
+        1,
+        450,
+        450,
+        100,
+        1
+      ],
+      "edges": [
+        [
+          0,
+          0,
+          6
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          6
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          0,
+          2,
+          6
+        ],
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          0,
+          4,
+          4
+        ],
+        [
+          0,
+          5,
+          5
+        ],
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          6
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          4,
+          4
+        ],
+        [
+          1,
+          5,
+          5
+        ],
+        [
+          2,
+          2,
+          3
+        ],
+        [
+          2,
+          2,
+          4
+        ],
+        [
+          2,
+          2,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          2,
+          6,
+          6
+        ],
+        [
+          3,
+          3,
+          4
+        ],
+        [
+          3,
+          3,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          5,
+          5
+        ],
+        [
+          4,
+          4,
+          5
+        ],
+        [
+          4,
+          4,
+          6
+        ],
+        [
+          5,
+          5,
+          6
+        ]
+      ]
+    }
+  },
+  "certificate_checks": {
+    "collapsed_complete_tournament": {
+      "valid": true,
+      "checked_four_label_multisets": 126,
+      "violation_count": 0,
+      "first_violation": null,
+      "Q": 1004,
+      "K": 472881027,
+      "density": "472881027/1012048064",
+      "margin_9K_minus_5Q3": -804311077,
+      "double_edge_correction_L": 296505,
+      "counterexample": false
+    },
+    "optimized_split_template": {
+      "valid": true,
+      "checked_four_label_multisets": 210,
+      "violation_count": 0,
+      "first_violation": null,
+      "Q": 1004,
+      "K": 472881030,
+      "density": "236440515/506024032",
+      "margin_9K_minus_5Q3": -804311050,
+      "double_edge_correction_L": 296504,
+      "counterexample": false
+    }
+  },
+  "cpu_seconds": 0.009772000000000003,
+  "peak_rss_bytes": 25509888,
+  "source_sha256": {
+    "alternating-group-obstruction.py": "ffaee8ae2e06219ac9aa7756c2b372cda4ef1ac07c52a4d89895657dda76510a",
+    "alternating-group-diagnostic.py": "7ac5c86f5de37754aa0b146a8a71a94d4bb1a100cb79c6c7f0bfb5c6ea3e1fe7",
+    "template.py": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db",
+    "tournament-moment-frontier.py": "6b354102faa4709e413abd2b0e7e15489ba7411afb01a5f1b32856e41dd5c005",
+    "two-type-flow.py": "435e46d3059ddb5722cd79155af8631f59845ae65348a0ce81a0cc0703c28fba",
+    "marked-variance.py": "75960781a4f274e269348ddb440dc8a9206e2f92577cd0c03d7533e6afa10e9e"
+  }
+}

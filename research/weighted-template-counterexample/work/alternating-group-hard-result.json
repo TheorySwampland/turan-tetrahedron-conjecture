@@ -1,0 +1,15 @@
+{
+  "method": "exact integer polynomial expansion; no numerical search or grid",
+  "verified_identity": [
+    "atom_crossflow_completed_square",
+    "atom_strip_gap",
+    "group_moment_comparison"
+  ],
+  "identity_check_cpu_seconds": 0.0005509999999999959,
+  "prior_expansion_helper_cpu_seconds": [
+    0.007324,
+    0.0077
+  ],
+  "total_recorded_route_cpu_seconds": 0.015574999999999995,
+  "checker_sha256": "e20b1d779062f396bf53aaf0e3e42b5da48a00f2c68737fde025fe02bddb9457"
+}

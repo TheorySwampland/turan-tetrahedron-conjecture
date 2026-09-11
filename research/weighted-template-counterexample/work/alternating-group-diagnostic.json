@@ -1,0 +1,59 @@
+{
+  "scope": "Fixed finite exact aggregate diagnostic; no enumeration of actual templates and no universal claim",
+  "parameter_grid": {
+    "s": [
+      2,
+      3,
+      4
+    ],
+    "p": "positive integer less than s",
+    "z_and_u": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "group_second_moment": "mass squared divided by 1, 2, or 3",
+    "flow": "0, 1/4, 1/2, 3/4, 1 of up, plus clamped group-score equalizer"
+  },
+  "counter": {
+    "aggregate_cases": 4847,
+    "flow_realizable": 4520,
+    "bound_closes_target": 4520,
+    "flow_infeasible": 327
+  },
+  "worst_bound_case": {
+    "mass_s_z_u_p": [
+      "4",
+      "1",
+      "3",
+      "3"
+    ],
+    "second_moments_I_P": [
+      "9",
+      "9"
+    ],
+    "flow_I_to_P": "0",
+    "flow_realizable": true,
+    "lower_bounds": {
+      "group_jensen": "626",
+      "expanded_group": "626",
+      "pooled_tail": "1189/2",
+      "global_moment": "20392/33",
+      "global_joint_variance": "235699/396",
+      "marked_M": "5324/9",
+      "marked_c": "5324/9"
+    },
+    "target": "5567/9",
+    "maximum_lower_bound": "626",
+    "normalized_bound_minus_target": "67/11979"
+  },
+  "cpu_seconds": 1.111556,
+  "peak_rss_bytes": 25247744,
+  "source_sha256": {
+    "alternating-group-diagnostic.py": "7ac5c86f5de37754aa0b146a8a71a94d4bb1a100cb79c6c7f0bfb5c6ea3e1fe7",
+    "tournament-moment-frontier.py": "6b354102faa4709e413abd2b0e7e15489ba7411afb01a5f1b32856e41dd5c005",
+    "two-type-flow.py": "435e46d3059ddb5722cd79155af8631f59845ae65348a0ce81a0cc0703c28fba",
+    "marked-variance.py": "75960781a4f274e269348ddb440dc8a9206e2f92577cd0c03d7533e6afa10e9e"
+  }
+}
