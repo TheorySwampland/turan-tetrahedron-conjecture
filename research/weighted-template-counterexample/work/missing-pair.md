@@ -1,5 +1,7 @@
 # Sparse missing-pair reduction
 
+The later [weighted matching-template theorem](matching-theorem.md) now excludes every missing matching for arbitrary support and real weights, with a self-contained proof and equality criterion. This note retains the original reductions and the earlier state of the search; its adjacent-pair formula remains relevant beyond that theorem.
+
 ## Scope
 
 This note studies a legal weighted template through its repeated-edge orientation \(D\): an arc \(i\to j\) means that \(iij\) is present. A missing pair has neither orientation. The distinct-edge set \(H\) must be contained in the eligible set \(\mathcal B(D)\) defined in [the structural note](structure.md), with one deletion from every eligible tetrahedron.

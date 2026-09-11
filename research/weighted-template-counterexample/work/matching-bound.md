@@ -1,5 +1,7 @@
 # Heavy-part score bound
 
+The universal gap described in this historical development note is now closed by [the weighted matching-template theorem](matching-theorem.md), using the complete [noncyclic](matching-cross-case.md) and [directed-cycle](matching-cycle-bound.md) arguments. The pointwise bounds, proofs, and earlier search record below are retained as prerequisites and provenance.
+
 ## Result and scope
 
 This note proves a stronger upper bound for arbitrary-support templates whose missing graph is a matching. It retains both lower and upper bounds on the heavy labels' outscores, then shows that splitting the remaining mass cannot improve the resulting relaxation. Its exact rational certificates exclude all six incumbents from [the targeted matching campaign](matching_survivor.md), including the three candidates that escaped the previous Jensen test.

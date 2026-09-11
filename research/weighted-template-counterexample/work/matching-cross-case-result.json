@@ -1,0 +1,45 @@
+{
+  "source_sha256": "6f91229bb3d9e242bcade3ce0041d0ab0b2aa82d63131a7383a937a95caa549d",
+  "polynomial_identity": [
+    "Delta",
+    "J",
+    "positive_f",
+    "scalar_square",
+    "row_completion",
+    "one_arc_second_case",
+    "one_arc_third_case"
+  ],
+  "cross_orientation_orbit": {
+    "0": [
+      0,
+      15
+    ],
+    "1": [
+      1,
+      2,
+      4,
+      7,
+      8,
+      11,
+      13,
+      14
+    ],
+    "3": [
+      3,
+      5,
+      10,
+      12
+    ],
+    "6": [
+      6,
+      9
+    ]
+  },
+  "analytic_review": "Two independent audits passed, including zero endpoints and c=0.",
+  "parameter_sampling_used": false,
+  "proved_cross_type": [
+    "one exceptional arc",
+    "two arcs in one row"
+  ],
+  "directed_four_cycle_case_proved_by_this_artifact": false
+}

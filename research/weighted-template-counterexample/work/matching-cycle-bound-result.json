@@ -1,0 +1,37 @@
+{
+  "method": "exact rational polynomial coefficient comparison; no sampling",
+  "identity": [
+    {
+      "identity": "ratio_square_derivative",
+      "coefficient_count": 3,
+      "exact_coefficient_equality": true
+    },
+    {
+      "identity": "ratio_cube_derivative",
+      "coefficient_count": 6,
+      "exact_coefficient_equality": true
+    },
+    {
+      "identity": "square_ratio_endpoint",
+      "coefficient_count": 3,
+      "exact_coefficient_equality": true
+    },
+    {
+      "identity": "cube_ratio_endpoint",
+      "coefficient_count": 2,
+      "exact_coefficient_equality": true
+    },
+    {
+      "identity": "middle_case_square",
+      "coefficient_count": 4,
+      "exact_coefficient_equality": true
+    }
+  ],
+  "scope": "polynomial identities only; inequality domains and template application require analytic review",
+  "script_sha256": "2e348aa5201e3febbfaf075f3bbd5688ddb00affaca6089999eead0fcfaeac99",
+  "dependency_sha256": {
+    "matching-bound.py": "7db9b722ab3e95b12b3878be73d3ec89a034f5a3b23092326f8620c048e66017",
+    "missing_pair_search.py": "c247500e1add9299dd43824df4a1b20bd6e6c5067cc5cae705777a249302025b"
+  },
+  "cpu_seconds": 0.0010550000000000004
+}
