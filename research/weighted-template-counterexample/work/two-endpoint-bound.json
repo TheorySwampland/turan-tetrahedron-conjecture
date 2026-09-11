@@ -1,0 +1,1156 @@
+{
+  "status": "PASS",
+  "scope": "Exact sufficient energy bounds and calibration on frozen actual tournaments; no global designated-arc theorem or search",
+  "source_sha256": "10d87b98081e126c423ba488819a684d235bc9dc030132e43e0cdfc0d2295eb1",
+  "retained_input_sha256": "fa2efbd4e4a144efe10d91485c9bc9aff3a768b8819652320ac2f67ee936005f",
+  "record_count": 13,
+  "strict_cut_improvement_count": 8,
+  "summary_bound_certificate_count": 13,
+  "newly_certified_over_endpoint_count": 0,
+  "projection_attempts": 577,
+  "examples": {
+    "best_7": {
+      "weights": [
+        "237",
+        "238",
+        "241",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "mark": 2,
+      "target": 3,
+      "s_z_p_r": [
+        "241",
+        "1",
+        "240",
+        "240"
+      ],
+      "groups": [
+        {
+          "incoming_bits": [
+            0,
+            0
+          ],
+          "mass_moment_offset": [
+            "2",
+            "2",
+            "0"
+          ]
+        },
+        {
+          "incoming_bits": [
+            0,
+            1
+          ],
+          "mass_moment_offset": [
+            "238",
+            "56170",
+            "1"
+          ]
+        },
+        {
+          "incoming_bits": [
+            1,
+            0
+          ],
+          "mass_moment_offset": [
+            "238",
+            "56644",
+            "241"
+          ]
+        }
+      ],
+      "qp": {
+        "energy": "6662042450/239",
+        "total_score": "115430",
+        "scores": [
+          "115430/239",
+          "13736170/239",
+          "13736170/239"
+        ],
+        "active_cut_masks": [],
+        "multipliers": [],
+        "dual_base": "57715/239",
+        "projections_attempted": 1,
+        "cut_count": 6
+      },
+      "endpoint_tail_energy": "6662042450/239",
+      "cut_improvement": "0",
+      "bound_minus_target": {
+        "joint_endpoint": "-25843757361/152960",
+        "joint_all_cuts": "-25843757361/152960",
+        "cubic_endpoint": "124131057/239",
+        "cubic_all_cuts": "124131057/239",
+        "fixed_weights_all_cuts": "124131057/239"
+      },
+      "actual_minus_target": "519777",
+      "new_summary_bound_certifies": true,
+      "old_endpoint_bound_certifies": true
+    },
+    "best_8": {
+      "weights": [
+        "241",
+        "1",
+        "237",
+        "2",
+        "236",
+        "1",
+        "1",
+        "1"
+      ],
+      "mark": 0,
+      "target": 3,
+      "s_z_p_r": [
+        "241",
+        "2",
+        "240",
+        "240"
+      ],
+      "groups": [
+        {
+          "incoming_bits": [
+            0,
+            0
+          ],
+          "mass_moment_offset": [
+            "3",
+            "3",
+            "0"
+          ]
+        },
+        {
+          "incoming_bits": [
+            0,
+            1
+          ],
+          "mass_moment_offset": [
+            "237",
+            "55697",
+            "2"
+          ]
+        },
+        {
+          "incoming_bits": [
+            1,
+            0
+          ],
+          "mass_moment_offset": [
+            "237",
+            "56169",
+            "241"
+          ]
+        }
+      ],
+      "qp": {
+        "energy": "13322007241/477",
+        "total_score": "115421",
+        "scores": [
+          "115421/159",
+          "9118259/159",
+          "9118259/159"
+        ],
+        "active_cut_masks": [],
+        "multipliers": [],
+        "dual_base": "115421/477",
+        "projections_attempted": 1,
+        "cut_count": 6
+      },
+      "endpoint_tail_energy": "13322007241/477",
+      "cut_improvement": "0",
+      "bound_minus_target": {
+        "joint_endpoint": "-34308168689/101760",
+        "joint_all_cuts": "-34308168689/101760",
+        "cubic_endpoint": "110317867/159",
+        "cubic_all_cuts": "110317867/159",
+        "fixed_weights_all_cuts": "110317867/159"
+      },
+      "actual_minus_target": "693957",
+      "new_summary_bound_certifies": true,
+      "old_endpoint_bound_certifies": true
+    },
+    "best_9": {
+      "weights": [
+        "242",
+        "4",
+        "233",
+        "1",
+        "236",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "mark": 0,
+      "target": 1,
+      "s_z_p_r": [
+        "242",
+        "4",
+        "241",
+        "236"
+      ],
+      "groups": [
+        {
+          "incoming_bits": [
+            0,
+            0
+          ],
+          "mass_moment_offset": [
+            "3",
+            "3",
+            "0"
+          ]
+        },
+        {
+          "incoming_bits": [
+            0,
+            1
+          ],
+          "mass_moment_offset": [
+            "238",
+            "55698",
+            "4"
+          ]
+        },
+        {
+          "incoming_bits": [
+            1,
+            0
+          ],
+          "mass_moment_offset": [
+            "233",
+            "54289",
+            "242"
+          ]
+        }
+      ],
+      "qp": {
+        "energy": "6686851317/241",
+        "total_score": "114681",
+        "scores": [
+          "174885/241",
+          "13874210/241",
+          "56386"
+        ],
+        "active_cut_masks": [
+          4
+        ],
+        "multipliers": [
+          "27/241"
+        ],
+        "dual_base": "58295/241",
+        "projections_attempted": 5,
+        "cut_count": 6
+      },
+      "endpoint_tail_energy": "4383910587/158",
+      "cut_improvement": "56619/38078",
+      "bound_minus_target": {
+        "joint_endpoint": "-6827252829/10112",
+        "joint_all_cuts": "-20827356171/30848",
+        "cubic_endpoint": "136793337/158",
+        "cubic_all_cuts": "208654203/241",
+        "fixed_weights_all_cuts": "208824831/241"
+      },
+      "actual_minus_target": "867009",
+      "new_summary_bound_certifies": true,
+      "old_endpoint_bound_certifies": true
+    },
+    "best_10": {
+      "weights": [
+        "1",
+        "1",
+        "1",
+        "2",
+        "235",
+        "1",
+        "1",
+        "1",
+        "235",
+        "242"
+      ],
+      "mark": 9,
+      "target": 3,
+      "s_z_p_r": [
+        "242",
+        "2",
+        "241",
+        "239"
+      ],
+      "groups": [
+        {
+          "incoming_bits": [
+            0,
+            0
+          ],
+          "mass_moment_offset": [
+            "4",
+            "4",
+            "0"
+          ]
+        },
+        {
+          "incoming_bits": [
+            0,
+            1
+          ],
+          "mass_moment_offset": [
+            "237",
+            "55227",
+            "2"
+          ]
+        },
+        {
+          "incoming_bits": [
+            1,
+            0
+          ],
+          "mass_moment_offset": [
+            "235",
+            "55225",
+            "242"
+          ]
+        }
+      ],
+      "qp": {
+        "energy": "3329520804/119",
+        "total_score": "115404",
+        "scores": [
+          "115404/119",
+          "6837687/119",
+          "6779985/119"
+        ],
+        "active_cut_masks": [],
+        "multipliers": [],
+        "dual_base": "28851/119",
+        "projections_attempted": 1,
+        "cut_count": 6
+      },
+      "endpoint_tail_energy": "3329520804/119",
+      "cut_improvement": "0",
+      "bound_minus_target": {
+        "joint_endpoint": "-198427658/595",
+        "joint_all_cuts": "-198427658/595",
+        "cubic_endpoint": "123862371/119",
+        "cubic_all_cuts": "123862371/119",
+        "fixed_weights_all_cuts": "123946266/119"
+      },
+      "actual_minus_target": "1042272",
+      "new_summary_bound_certifies": true,
+      "old_endpoint_bound_certifies": true
+    },
+    "best_11": {
+      "weights": [
+        "233",
+        "1",
+        "1",
+        "3",
+        "1",
+        "1",
+        "241",
+        "1",
+        "1",
+        "236",
+        "1"
+      ],
+      "mark": 6,
+      "target": 3,
+      "s_z_p_r": [
+        "241",
+        "3",
+        "240",
+        "240"
+      ],
+      "groups": [
+        {
+          "incoming_bits": [
+            0,
+            0
+          ],
+          "mass_moment_offset": [
+            "4",
+            "4",
+            "0"
+          ]
+        },
+        {
+          "incoming_bits": [
+            0,
+            1
+          ],
+          "mass_moment_offset": [
+            "236",
+            "55696",
+            "3"
+          ]
+        },
+        {
+          "incoming_bits": [
+            1,
+            0
+          ],
+          "mass_moment_offset": [
+            "236",
+            "54292",
+            "241"
+          ]
+        }
+      ],
+      "qp": {
+        "energy": "99858579119/3540",
+        "total_score": "115876",
+        "scores": [
+          "29149/30",
+          "1719791/30",
+          "57578"
+        ],
+        "active_cut_masks": [
+          4
+        ],
+        "multipliers": [
+          "7549/7080"
+        ],
+        "dual_base": "29149/120",
+        "projections_attempted": 5,
+        "cut_count": 6
+      },
+      "endpoint_tail_energy": "3356811844/119",
+      "cut_improvement": "56987401/421260",
+      "bound_minus_target": {
+        "joint_endpoint": "-37706441161/76160",
+        "joint_all_cuts": "-18685212441/37760",
+        "cubic_endpoint": "145059057/119",
+        "cubic_all_cuts": "1438879619/1180",
+        "fixed_weights_all_cuts": "1441357619/1180"
+      },
+      "actual_minus_target": "1222119",
+      "new_summary_bound_certifies": true,
+      "old_endpoint_bound_certifies": true
+    },
+    "best_12": {
+      "weights": [
+        "241",
+        "1",
+        "1",
+        "1",
+        "223",
+        "1",
+        "235",
+        "1",
+        "1",
+        "1",
+        "1",
+        "13"
+      ],
+      "mark": 0,
+      "target": 11,
+      "s_z_p_r": [
+        "241",
+        "13",
+        "240",
+        "228"
+      ],
+      "groups": [
+        {
+          "incoming_bits": [
+            0,
+            0
+          ],
+          "mass_moment_offset": [
+            "2",
+            "2",
+            "0"
+          ]
+        },
+        {
+          "incoming_bits": [
+            0,
+            1
+          ],
+          "mass_moment_offset": [
+            "238",
+            "55228",
+            "13"
+          ]
+        },
+        {
+          "incoming_bits": [
+            1,
+            0
+          ],
+          "mass_moment_offset": [
+            "226",
+            "49732",
+            "241"
+          ]
+        }
+      ],
+      "qp": {
+        "energy": "751789375073/27120",
+        "total_score": "113657",
+        "scores": [
+          "58519/120",
+          "6963761/120",
+          "55138"
+        ],
+        "active_cut_masks": [
+          4
+        ],
+        "multipliers": [
+          "3913/27120"
+        ],
+        "dual_base": "58519/240",
+        "projections_attempted": 5,
+        "cut_count": 6
+      },
+      "endpoint_tail_energy": "12917913649/466",
+      "cut_improvement": "15311569/6318960",
+      "bound_minus_target": {
+        "joint_endpoint": "-78934031853/37280",
+        "joint_all_cuts": "-153124917767/72320",
+        "cubic_endpoint": "651028665/466",
+        "cubic_all_cuts": "12629462993/9040",
+        "fixed_weights_all_cuts": "12666780113/9040"
+      },
+      "actual_minus_target": "1403766",
+      "new_summary_bound_certifies": true,
+      "old_endpoint_bound_certifies": true
+    },
+    "distributed_7": {
+      "weights": [
+        "229",
+        "155",
+        "73",
+        "83",
+        "37",
+        "71",
+        "72"
+      ],
+      "mark": 0,
+      "target": 3,
+      "s_z_p_r": [
+        "229",
+        "83",
+        "228",
+        "298"
+      ],
+      "groups": [
+        {
+          "incoming_bits": [
+            0,
+            0
+          ],
+          "mass_moment_offset": [
+            "155",
+            "24025",
+            "0"
+          ]
+        },
+        {
+          "incoming_bits": [
+            0,
+            1
+          ],
+          "mass_moment_offset": [
+            "73",
+            "5329",
+            "83"
+          ]
+        },
+        {
+          "incoming_bits": [
+            1,
+            0
+          ],
+          "mass_moment_offset": [
+            "143",
+            "10225",
+            "229"
+          ]
+        },
+        {
+          "incoming_bits": [
+            1,
+            1
+          ],
+          "mass_moment_offset": [
+            "37",
+            "1369",
+            "312"
+          ]
+        }
+      ],
+      "qp": {
+        "energy": "4517784280/143",
+        "total_score": "113108",
+        "scores": [
+          "39215",
+          "19199",
+          "43150",
+          "11544"
+        ],
+        "active_cut_masks": [
+          8,
+          12,
+          14
+        ],
+        "multipliers": [
+          "1466/143",
+          "5541/143",
+          "10"
+        ],
+        "dual_base": "253",
+        "projections_attempted": 449,
+        "cut_count": 14
+      },
+      "endpoint_tail_energy": "1599177458/51",
+      "cut_improvement": "1724621786/7293",
+      "bound_minus_target": {
+        "joint_endpoint": "-77699044423/10880",
+        "joint_all_cuts": "-613006743417/91520",
+        "cubic_endpoint": "361628237/17",
+        "cubic_all_cuts": "3143379981/143",
+        "fixed_weights_all_cuts": "3143379981/143"
+      },
+      "actual_minus_target": "22522299",
+      "new_summary_bound_certifies": true,
+      "old_endpoint_bound_certifies": true
+    },
+    "distributed_8": {
+      "weights": [
+        "101",
+        "187",
+        "54",
+        "64",
+        "174",
+        "51",
+        "42",
+        "47"
+      ],
+      "mark": 1,
+      "target": 4,
+      "s_z_p_r": [
+        "187",
+        "174",
+        "160",
+        "266"
+      ],
+      "groups": [
+        {
+          "incoming_bits": [
+            0,
+            0
+          ],
+          "mass_moment_offset": [
+            "118",
+            "7012",
+            "0"
+          ]
+        },
+        {
+          "incoming_bits": [
+            0,
+            1
+          ],
+          "mass_moment_offset": [
+            "42",
+            "1764",
+            "174"
+          ]
+        },
+        {
+          "incoming_bits": [
+            1,
+            0
+          ],
+          "mass_moment_offset": [
+            "148",
+            "12410",
+            "187"
+          ]
+        },
+        {
+          "incoming_bits": [
+            1,
+            1
+          ],
+          "mass_moment_offset": [
+            "51",
+            "2601",
+            "361"
+          ]
+        }
+      ],
+      "qp": {
+        "energy": "353775476701/11210",
+        "total_score": "105942",
+        "scores": [
+          "31894",
+          "1168377/95",
+          "4117138/95",
+          "18411"
+        ],
+        "active_cut_masks": [
+          8,
+          14
+        ],
+        "multipliers": [
+          "12953/190",
+          "252653/11210"
+        ],
+        "dual_base": "15947/59",
+        "projections_attempted": 91,
+        "cut_count": 14
+      },
+      "endpoint_tail_energy": "11223707364/359",
+      "cut_improvement": "1187636585219/4024390",
+      "bound_minus_target": {
+        "joint_endpoint": "-75528501481/14360",
+        "joint_all_cuts": "-422062260563/89680",
+        "cubic_endpoint": "9917544606/359",
+        "cubic_all_cuts": "319606085763/11210",
+        "fixed_weights_all_cuts": "319606085763/11210"
+      },
+      "actual_minus_target": "44975250",
+      "new_summary_bound_certifies": true,
+      "old_endpoint_bound_certifies": true
+    },
+    "distributed_9": {
+      "weights": [
+        "121",
+        "120",
+        "52",
+        "52",
+        "171",
+        "51",
+        "51",
+        "51",
+        "51"
+      ],
+      "mark": 4,
+      "target": 0,
+      "s_z_p_r": [
+        "171",
+        "121",
+        "154",
+        "224"
+      ],
+      "groups": [
+        {
+          "incoming_bits": [
+            0,
+            0
+          ],
+          "mass_moment_offset": [
+            "52",
+            "2704",
+            "0"
+          ]
+        },
+        {
+          "incoming_bits": [
+            0,
+            1
+          ],
+          "mass_moment_offset": [
+            "102",
+            "5202",
+            "121"
+          ]
+        },
+        {
+          "incoming_bits": [
+            1,
+            0
+          ],
+          "mass_moment_offset": [
+            "172",
+            "17104",
+            "171"
+          ]
+        },
+        {
+          "incoming_bits": [
+            1,
+            1
+          ],
+          "mass_moment_offset": [
+            "102",
+            "5202",
+            "292"
+          ]
+        }
+      ],
+      "qp": {
+        "energy": "5477776144/107",
+        "total_score": "148024",
+        "scores": [
+          "1924312/107",
+          "3774612/107",
+          "6365032/107",
+          "3774612/107"
+        ],
+        "active_cut_masks": [],
+        "multipliers": [],
+        "dual_base": "37006/107",
+        "projections_attempted": 1,
+        "cut_count": 14
+      },
+      "endpoint_tail_energy": "5477776144/107",
+      "cut_improvement": "0",
+      "bound_minus_target": {
+        "joint_endpoint": "317693504523/68480",
+        "joint_all_cuts": "317693504523/68480",
+        "cubic_endpoint": "4858517511/107",
+        "cubic_all_cuts": "4858517511/107",
+        "fixed_weights_all_cuts": "4858517511/107"
+      },
+      "actual_minus_target": "53871783",
+      "new_summary_bound_certifies": true,
+      "old_endpoint_bound_certifies": true
+    },
+    "distributed_10": {
+      "weights": [
+        "240",
+        "120",
+        "45",
+        "45",
+        "45",
+        "45",
+        "45",
+        "45",
+        "45",
+        "45"
+      ],
+      "mark": 0,
+      "target": 2,
+      "s_z_p_r": [
+        "240",
+        "45",
+        "120",
+        "210"
+      ],
+      "groups": [
+        {
+          "incoming_bits": [
+            0,
+            0
+          ],
+          "mass_moment_offset": [
+            "120",
+            "14400",
+            "0"
+          ]
+        },
+        {
+          "incoming_bits": [
+            1,
+            0
+          ],
+          "mass_moment_offset": [
+            "90",
+            "4050",
+            "240"
+          ]
+        },
+        {
+          "incoming_bits": [
+            1,
+            1
+          ],
+          "mass_moment_offset": [
+            "225",
+            "10125",
+            "285"
+          ]
+        }
+      ],
+      "qp": {
+        "energy": "448861500/7",
+        "total_score": "166050",
+        "scores": [
+          "37800",
+          "256500/7",
+          "641250/7"
+        ],
+        "active_cut_masks": [
+          6
+        ],
+        "multipliers": [
+          "645/7"
+        ],
+        "dual_base": "315",
+        "projections_attempted": 7,
+        "cut_count": 6
+      },
+      "endpoint_tail_energy": "1838173500/29",
+      "cut_improvement": "149769000/203",
+      "bound_minus_target": {
+        "joint_endpoint": "4603199625/232",
+        "joint_all_cuts": "1188583875/56",
+        "cubic_endpoint": "1860651000/29",
+        "cubic_all_cuts": "464616000/7",
+        "fixed_weights_all_cuts": "464616000/7"
+      },
+      "actual_minus_target": "73021500",
+      "new_summary_bound_certifies": true,
+      "old_endpoint_bound_certifies": true
+    },
+    "distributed_11": {
+      "weights": [
+        "240",
+        "120",
+        "40",
+        "40",
+        "40",
+        "40",
+        "40",
+        "40",
+        "40",
+        "40",
+        "40"
+      ],
+      "mark": 0,
+      "target": 2,
+      "s_z_p_r": [
+        "240",
+        "40",
+        "120",
+        "360"
+      ],
+      "groups": [
+        {
+          "incoming_bits": [
+            0,
+            0
+          ],
+          "mass_moment_offset": [
+            "120",
+            "14400",
+            "0"
+          ]
+        },
+        {
+          "incoming_bits": [
+            1,
+            0
+          ],
+          "mass_moment_offset": [
+            "240",
+            "9600",
+            "240"
+          ]
+        },
+        {
+          "incoming_bits": [
+            1,
+            1
+          ],
+          "mass_moment_offset": [
+            "80",
+            "3200",
+            "280"
+          ]
+        }
+      ],
+      "qp": {
+        "energy": "60960000",
+        "total_score": "163200",
+        "scores": [
+          "38400",
+          "93600",
+          "31200"
+        ],
+        "active_cut_masks": [
+          6
+        ],
+        "multipliers": [
+          "70"
+        ],
+        "dual_base": "320",
+        "projections_attempted": 7,
+        "cut_count": 6
+      },
+      "endpoint_tail_energy": "665856000/11",
+      "cut_improvement": "4704000/11",
+      "bound_minus_target": {
+        "joint_endpoint": "212148000/11",
+        "joint_all_cuts": "20088000",
+        "cubic_endpoint": "705024000/11",
+        "cubic_all_cuts": "65376000",
+        "fixed_weights_all_cuts": "65376000"
+      },
+      "actual_minus_target": "74496000",
+      "new_summary_bound_certifies": true,
+      "old_endpoint_bound_certifies": true
+    },
+    "distributed_12": {
+      "weights": [
+        "121",
+        "120",
+        "36",
+        "36",
+        "132",
+        "36",
+        "36",
+        "36",
+        "59",
+        "36",
+        "36",
+        "36"
+      ],
+      "mark": 4,
+      "target": 0,
+      "s_z_p_r": [
+        "132",
+        "121",
+        "131",
+        "228"
+      ],
+      "groups": [
+        {
+          "incoming_bits": [
+            0,
+            0
+          ],
+          "mass_moment_offset": [
+            "36",
+            "1296",
+            "0"
+          ]
+        },
+        {
+          "incoming_bits": [
+            0,
+            1
+          ],
+          "mass_moment_offset": [
+            "95",
+            "4777",
+            "121"
+          ]
+        },
+        {
+          "incoming_bits": [
+            1,
+            0
+          ],
+          "mass_moment_offset": [
+            "192",
+            "16992",
+            "132"
+          ]
+        },
+        {
+          "incoming_bits": [
+            1,
+            1
+          ],
+          "mass_moment_offset": [
+            "144",
+            "5184",
+            "253"
+          ]
+        }
+      ],
+      "qp": {
+        "energy": "28288212481/467",
+        "total_score": "168191",
+        "scores": [
+          "6054876/467",
+          "15978145/467",
+          "32292672/467",
+          "24219504/467"
+        ],
+        "active_cut_masks": [],
+        "multipliers": [],
+        "dual_base": "168191/467",
+        "projections_attempted": 1,
+        "cut_count": 14
+      },
+      "endpoint_tail_energy": "28288212481/467",
+      "cut_improvement": "0",
+      "bound_minus_target": {
+        "joint_endpoint": "3413943202043/298880",
+        "joint_all_cuts": "3413943202043/298880",
+        "cubic_endpoint": "27888885726/467",
+        "cubic_all_cuts": "27888885726/467",
+        "fixed_weights_all_cuts": "28020691806/467"
+      },
+      "actual_minus_target": "69829806",
+      "new_summary_bound_certifies": true,
+      "old_endpoint_bound_certifies": true
+    },
+    "four_label_calibration": {
+      "weights": [
+        "2",
+        "1",
+        "1",
+        "1"
+      ],
+      "mark": 0,
+      "target": 1,
+      "s_z_p_r": [
+        "2",
+        "1",
+        "1",
+        "2"
+      ],
+      "groups": [
+        {
+          "incoming_bits": [
+            0,
+            0
+          ],
+          "mass_moment_offset": [
+            "1",
+            "1",
+            "0"
+          ]
+        },
+        {
+          "incoming_bits": [
+            1,
+            0
+          ],
+          "mass_moment_offset": [
+            "1",
+            "1",
+            "2"
+          ]
+        }
+      ],
+      "qp": {
+        "energy": "5",
+        "total_score": "3",
+        "scores": [
+          "1",
+          "2"
+        ],
+        "active_cut_masks": [
+          2
+        ],
+        "multipliers": [
+          "1"
+        ],
+        "dual_base": "1",
+        "projections_attempted": 3,
+        "cut_count": 2
+      },
+      "endpoint_tail_energy": "9/2",
+      "cut_improvement": "1/2",
+      "bound_minus_target": {
+        "joint_endpoint": "-521/240",
+        "joint_all_cuts": "-37/30",
+        "cubic_endpoint": "35/18",
+        "cubic_all_cuts": "31/9",
+        "fixed_weights_all_cuts": "31/9"
+      },
+      "actual_minus_target": "31/9",
+      "new_summary_bound_certifies": true,
+      "old_endpoint_bound_certifies": true
+    }
+  },
+  "process_cpu_seconds": 0.024252,
+  "max_rss_bytes": 23740416
+}
