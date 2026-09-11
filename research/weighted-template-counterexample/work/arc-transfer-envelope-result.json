@@ -1,0 +1,152 @@
+{
+  "passed": true,
+  "symbolic_identities": [
+    "endpoint_energy_expansion",
+    "rational_positive_decomposition"
+  ],
+  "count": {
+    "actual_tournament_fixtures": 1088,
+    "rational_transfer_identities": 4992,
+    "uniform_sufficient_comparisons": 1137,
+    "receiver_objects": 2176,
+    "four_label_multisets": 213248
+  },
+  "samples": [
+    {
+      "weights": [
+        5,
+        2,
+        1,
+        2,
+        1
+      ],
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "coefficient": {
+        "h": 7,
+        "k": 3,
+        "p": 4,
+        "r": 4,
+        "b": 0,
+        "q": 0,
+        "J_B": 0,
+        "J_C": 0,
+        "L": -9
+      },
+      "bound_gap": "9",
+      "actual_gap": "1120/9"
+    },
+    {
+      "weights": [
+        5,
+        2,
+        1,
+        2,
+        1
+      ],
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "coefficient": {
+        "h": 7,
+        "k": 3,
+        "p": 4,
+        "r": 3,
+        "b": 1,
+        "q": 0,
+        "J_B": 3,
+        "J_C": 0,
+        "L": -10
+      },
+      "bound_gap": "15",
+      "actual_gap": "1174/9"
+    }
+  ],
+  "numerical_search": false,
+  "cpu_seconds": 0.407904,
+  "peak_rss_bytes": 26083328,
+  "sha256": {
+    "arc-transfer-envelope-check.py": "6ceb3ffc70da9925688a7709ed8a60c2f9fa553dc27eb02cafc354b7760e0e89",
+    "adjacent-two-type-check.py": "e677581e09756f47c3c57e1ae2e41c8edadc4896130eabb1d2a1004c3387d478",
+    "template.py": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db"
+  }
+}
