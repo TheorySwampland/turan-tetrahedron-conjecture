@@ -1,0 +1,75 @@
+{
+  "analytic_review": "PASS: incoming-group variance, fixed-tail shift, both sign branches, global coverage, equality, zero weights, and ordinary-tournament dependency.",
+  "artifact_sha256": {
+    "marked-tournament-check.py": "8f767f3126a15d7da43fad33c82cb2f996c1a481d70148ba9c9c08760193afd5",
+    "marked-tournament-result.json": "6f53385ebd65abcfd020c5cb20a4dee1938faf75aa4a363716a2c3f11b7a1efe",
+    "marked-tournament-review.md": "364864ab00f226c94c18dc28be11de185866745f16e0b9f13f352a8b61a29022",
+    "marked-tournament.md": "b00062f3ec7a9c25af96a96a434b250fe369049896b23bc32e13112322e030ae",
+    "marked-variance.md": "6b2300f23f87e4a3a692fac1489ff3624b520594ec775595c92fbb280353917c",
+    "structure.md": "b9a28f346cbcc82e2f46470c27b5b8e00031d1df9652b7c0f484229689417a89"
+  },
+  "fixture_counts": {
+    "equality": 11074,
+    "equality_balanced_cycle": 262,
+    "equality_marked_singleton": 5407,
+    "equality_zero_total": 5405,
+    "incoming_branch": 11742,
+    "marked_fixtures": 101718,
+    "orientations": 1099,
+    "positive_deficit": 18657,
+    "shift_branch": 6915,
+    "shift_negative_linear": 354,
+    "shift_nonnegative_linear": 6561,
+    "weighted_tournaments": 20600,
+    "zero_mark": 37507,
+    "zero_mark_balanced_cycle": 64,
+    "zero_total": 5405
+  },
+  "identities": [
+    "marked_weight_shift",
+    "negative_linear_branch_basepoint",
+    "two_group_variance",
+    "normalized_energy_decomposition"
+  ],
+  "replay_payload_matches_primary": true,
+  "resource": {
+    "cpu_seconds": 0.647975,
+    "peak_rss_mib": 21.96875
+  },
+  "review_date": "2026-09-12",
+  "source_and_dependency_sha256": {
+    "marked-tournament-check.py": "8f767f3126a15d7da43fad33c82cb2f996c1a481d70148ba9c9c08760193afd5",
+    "marked-variance.md": "6b2300f23f87e4a3a692fac1489ff3624b520594ec775595c92fbb280353917c",
+    "structure.md": "b9a28f346cbcc82e2f46470c27b5b8e00031d1df9652b7c0f484229689417a89"
+  },
+  "status": "PASS",
+  "support_profiles": {
+    "1": {
+      "marked_fixtures": 2,
+      "orientations": 1,
+      "weight_profiles": 2
+    },
+    "2": {
+      "marked_fixtures": 28,
+      "orientations": 2,
+      "weight_profiles": 7
+    },
+    "3": {
+      "marked_fixtures": 312,
+      "orientations": 8,
+      "weight_profiles": 13
+    },
+    "4": {
+      "marked_fixtures": 4096,
+      "orientations": 64,
+      "weight_profiles": 16
+    },
+    "5": {
+      "marked_fixtures": 97280,
+      "orientations": 1024,
+      "weight_profiles": 19
+    }
+  },
+  "universal_proof_analytic": true,
+  "verification_method": "Independent analytic and source review, followed by importing algebra_checks and fixture_checks without invoking the primary entry point."
+}
