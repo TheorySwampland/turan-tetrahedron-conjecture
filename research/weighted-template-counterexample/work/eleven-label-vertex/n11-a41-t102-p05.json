@@ -1,0 +1,81 @@
+{
+  "degrees": [
+    2,
+    2,
+    3,
+    3,
+    3,
+    4,
+    4,
+    5,
+    5,
+    5,
+    5
+  ],
+  "extra_deletions": 0,
+  "symmetry": true,
+  "variables": 11148,
+  "star_count": 63,
+  "minimum_distinct_edges": 102,
+  "minimum_K": 735,
+  "ordinary_previous_bound": 75,
+  "vertex_weighted_caps": [
+    17,
+    17,
+    15,
+    15,
+    15,
+    12,
+    12,
+    8,
+    8,
+    8,
+    8
+  ],
+  "vertex_clauses": 19125,
+  "solver": {
+    "command": [
+      "/opt/homebrew/bin/cadical",
+      "-t",
+      "3",
+      "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p05.cnf",
+      "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p05.drat"
+    ],
+    "returncode": 20,
+    "wall_seconds": 1.0156337920052465,
+    "cpu_seconds": 0.9987109999999999,
+    "censor_reason": null,
+    "log": "n11-a41-t102-p05.log"
+  },
+  "status": "UNSAT",
+  "cnf": "n11-a41-t102-p05.cnf",
+  "cnf_sha256": "6fa920f8aeeee4c3f784d6b2829747f225405b145c5d93a5493a77edf9869628",
+  "clauses": 26853,
+  "source_sha256": "ae4a3b43624132d32543f5f16d60ab89832b95cff033e4634f42fe616cfa633b",
+  "defect_source_sha256": "f195564ea911a714a1774366f082e9679703b9fd8e6a8f0873bab1ed6d76ed57",
+  "orientation_source_sha256": "257c2a7636d0b6eb601ea1d26844c627fe93e96f495a9d14cc8b589c652854a8",
+  "raw_proof_bytes": 2283995,
+  "checker": {
+    "command": [
+      "/Users/Reiko/.local/bin/drat-trim",
+      "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p05.cnf",
+      "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p05.drat",
+      "-l",
+      "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p05.trim.drat",
+      "-C",
+      "-t",
+      "3"
+    ],
+    "returncode": 0,
+    "wall_seconds": 0.76140870800009,
+    "cpu_seconds": 0.6839709999999997,
+    "censor_reason": null,
+    "log": "n11-a41-t102-p05.check.log"
+  },
+  "proof_verified": true,
+  "raw_proof_sha256": "3d75ca011f5e99dcd54ab875ef5c704fc978efe595159d09f34b5aca04239d4e",
+  "retained_proof_sha256": "5b4e88ae8848bee6a1aefee5bc099c3c9f531e6a0f47982ad3fde7e45dd5d213",
+  "retained_raw_proof_bytes": 1128634,
+  "proof": "n11-a41-t102-p05.drat.gz",
+  "compressed_proof_bytes": 502106
+}

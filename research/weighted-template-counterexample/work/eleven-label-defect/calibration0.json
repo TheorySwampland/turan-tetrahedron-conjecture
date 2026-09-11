@@ -1,0 +1,58 @@
+{
+  "degrees": [
+    1,
+    1,
+    1,
+    1
+  ],
+  "extra_deletions": 0,
+  "symmetry": true,
+  "variables": 96,
+  "star_count": 0,
+  "minimum_distinct_edges": 4,
+  "minimum_K": 36,
+  "solver": {
+    "command": [
+      "/opt/homebrew/bin/cadical",
+      "-t",
+      "5",
+      "research/weighted-template-counterexample/work/eleven-label-defect/calibration0.cnf",
+      "research/weighted-template-counterexample/work/eleven-label-defect/calibration0.drat"
+    ],
+    "returncode": 20,
+    "wall_seconds": 0.010225000005448237,
+    "cpu_seconds": 0.0039109999999999995,
+    "censor_reason": null,
+    "log": "calibration0.log"
+  },
+  "status": "UNSAT",
+  "cnf": "calibration0.cnf",
+  "cnf_sha256": "428c47e817bb6e9d283d81e925a2c07585d1eed592355f75ba65b274d33f1522",
+  "clauses": 267,
+  "source_sha256": "f195564ea911a714a1774366f082e9679703b9fd8e6a8f0873bab1ed6d76ed57",
+  "orientation_source_sha256": "257c2a7636d0b6eb601ea1d26844c627fe93e96f495a9d14cc8b589c652854a8",
+  "raw_proof_bytes": 193,
+  "checker": {
+    "command": [
+      "/Users/Reiko/.local/bin/drat-trim",
+      "research/weighted-template-counterexample/work/eleven-label-defect/calibration0.cnf",
+      "research/weighted-template-counterexample/work/eleven-label-defect/calibration0.drat",
+      "-l",
+      "research/weighted-template-counterexample/work/eleven-label-defect/calibration0.trim.drat",
+      "-C",
+      "-t",
+      "5"
+    ],
+    "returncode": 0,
+    "wall_seconds": 0.07237712500500493,
+    "cpu_seconds": 0.035734,
+    "censor_reason": null,
+    "log": "calibration0.check.log"
+  },
+  "proof_verified": true,
+  "raw_proof_sha256": "85b873db8e3ddd753e26d026d9ac3f1936f20516de1b850a724fa6eabd40557d",
+  "retained_proof_sha256": "822cb7fffb93519ad3fb5ed28959135ce2cb776c8c4f31caed308e3ab62bf3e4",
+  "retained_raw_proof_bytes": 108,
+  "proof": "calibration0.drat.gz",
+  "compressed_proof_bytes": 120
+}

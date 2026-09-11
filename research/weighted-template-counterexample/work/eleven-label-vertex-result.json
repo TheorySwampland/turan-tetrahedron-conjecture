@@ -1,0 +1,1641 @@
+{
+  "profile_source": "research/weighted-template-counterexample/work/next-finite-branch-result.json",
+  "profile_source_sha256": "75d47232843c6dd1a57e8185675e513f67f4b6f424d452cdc0137e4875efdfd2",
+  "profiles_expected": 40,
+  "profiles_attempted": 40,
+  "profiles_unattempted": [],
+  "excluded_before_solver": [
+    "n11-a41-t102-p09"
+  ],
+  "status_count": {
+    "SAT": 0,
+    "UNSAT": 16,
+    "UNKNOWN": 24
+  },
+  "all_profiles_verified_unsat": false,
+  "solver_cpu_seconds": 80.06789699999997,
+  "native_cpu_seconds": 87.78662999999997,
+  "solver_cpu_budget": 81.0,
+  "native_cpu_budget": 95.0,
+  "source_sha256": "271587ec9a2a998f0c46f4d69dbdbe861e00545ad7ae031b362b5dbff9772324",
+  "case": [
+    {
+      "profile": {
+        "id": "n11-a42-t102-p01",
+        "n": 11,
+        "A": 42,
+        "T": 102,
+        "W": 246,
+        "K": 738,
+        "outdegrees": [
+          2,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "degree_multiplicity": {
+          "2": 1,
+          "3": 2,
+          "4": 6,
+          "5": 2
+        },
+        "star_count": 63,
+        "extra_missing_triples": 0,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 18,
+          "full_vertex_cap": 29,
+          "maximum_extra_incidence_capacity": 0,
+          "required_extra_incidence": 0,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a42-t102-p01.json",
+      "status": "UNSAT"
+    },
+    {
+      "profile": {
+        "id": "n11-a42-t102-p02",
+        "n": 11,
+        "A": 42,
+        "T": 102,
+        "W": 246,
+        "K": 738,
+        "outdegrees": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          4,
+          4,
+          4,
+          5,
+          5,
+          5
+        ],
+        "degree_multiplicity": {
+          "3": 5,
+          "4": 3,
+          "5": 3
+        },
+        "star_count": 63,
+        "extra_missing_triples": 0,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 18,
+          "full_vertex_cap": 29,
+          "maximum_extra_incidence_capacity": 0,
+          "required_extra_incidence": 0,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a42-t102-p02.json",
+      "status": "UNSAT"
+    },
+    {
+      "profile": {
+        "id": "n11-a42-t102-p03",
+        "n": 11,
+        "A": 42,
+        "T": 102,
+        "W": 246,
+        "K": 738,
+        "outdegrees": [
+          3,
+          3,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          6
+        ],
+        "degree_multiplicity": {
+          "3": 4,
+          "4": 6,
+          "6": 1
+        },
+        "star_count": 63,
+        "extra_missing_triples": 0,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 18,
+          "full_vertex_cap": 29,
+          "maximum_extra_incidence_capacity": 0,
+          "required_extra_incidence": 0,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a42-t102-p03.json",
+      "status": "UNSAT"
+    },
+    {
+      "profile": {
+        "id": "n11-a42-t102-p04",
+        "n": 11,
+        "A": 42,
+        "T": 102,
+        "W": 246,
+        "K": 738,
+        "outdegrees": [
+          2,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5
+        ],
+        "degree_multiplicity": {
+          "2": 1,
+          "3": 1,
+          "4": 8,
+          "5": 1
+        },
+        "star_count": 62,
+        "extra_missing_triples": 1,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 18,
+          "full_vertex_cap": 29,
+          "maximum_extra_incidence_capacity": 11,
+          "required_extra_incidence": 3,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a42-t102-p04.json",
+      "status": "UNSAT"
+    },
+    {
+      "profile": {
+        "id": "n11-a42-t102-p05",
+        "n": 11,
+        "A": 42,
+        "T": 102,
+        "W": 246,
+        "K": 738,
+        "outdegrees": [
+          3,
+          3,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "degree_multiplicity": {
+          "3": 4,
+          "4": 5,
+          "5": 2
+        },
+        "star_count": 62,
+        "extra_missing_triples": 1,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 18,
+          "full_vertex_cap": 29,
+          "maximum_extra_incidence_capacity": 11,
+          "required_extra_incidence": 3,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a42-t102-p05.json",
+      "status": "UNKNOWN"
+    },
+    {
+      "profile": {
+        "id": "n11-a42-t102-p06",
+        "n": 11,
+        "A": 42,
+        "T": 102,
+        "W": 246,
+        "K": 738,
+        "outdegrees": [
+          2,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "degree_multiplicity": {
+          "2": 1,
+          "4": 10
+        },
+        "star_count": 61,
+        "extra_missing_triples": 2,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 18,
+          "full_vertex_cap": 29,
+          "maximum_extra_incidence_capacity": 22,
+          "required_extra_incidence": 6,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a42-t102-p06.json",
+      "status": "UNSAT"
+    },
+    {
+      "profile": {
+        "id": "n11-a42-t102-p07",
+        "n": 11,
+        "A": 42,
+        "T": 102,
+        "W": 246,
+        "K": 738,
+        "outdegrees": [
+          3,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5
+        ],
+        "degree_multiplicity": {
+          "3": 3,
+          "4": 7,
+          "5": 1
+        },
+        "star_count": 61,
+        "extra_missing_triples": 2,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 18,
+          "full_vertex_cap": 29,
+          "maximum_extra_incidence_capacity": 22,
+          "required_extra_incidence": 6,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a42-t102-p07.json",
+      "status": "UNKNOWN"
+    },
+    {
+      "profile": {
+        "id": "n11-a42-t102-p08",
+        "n": 11,
+        "A": 42,
+        "T": 102,
+        "W": 246,
+        "K": 738,
+        "outdegrees": [
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "degree_multiplicity": {
+          "3": 2,
+          "4": 9
+        },
+        "star_count": 60,
+        "extra_missing_triples": 3,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 18,
+          "full_vertex_cap": 29,
+          "maximum_extra_incidence_capacity": 26,
+          "required_extra_incidence": 9,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a42-t102-p08.json",
+      "status": "UNKNOWN"
+    },
+    {
+      "profile": {
+        "id": "n11-a43-t101-p01",
+        "n": 11,
+        "A": 43,
+        "T": 101,
+        "W": 245,
+        "K": 735,
+        "outdegrees": [
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5
+        ],
+        "degree_multiplicity": {
+          "3": 2,
+          "4": 8,
+          "5": 1
+        },
+        "star_count": 64,
+        "extra_missing_triples": 0,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 19,
+          "full_vertex_cap": 30,
+          "maximum_extra_incidence_capacity": 0,
+          "required_extra_incidence": 0,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a43-t101-p01.json",
+      "status": "UNSAT"
+    },
+    {
+      "profile": {
+        "id": "n11-a43-t101-p02",
+        "n": 11,
+        "A": 43,
+        "T": 101,
+        "W": 245,
+        "K": 735,
+        "outdegrees": [
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "degree_multiplicity": {
+          "3": 1,
+          "4": 10
+        },
+        "star_count": 63,
+        "extra_missing_triples": 1,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 19,
+          "full_vertex_cap": 30,
+          "maximum_extra_incidence_capacity": 11,
+          "required_extra_incidence": 3,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a43-t101-p02.json",
+      "status": "UNSAT"
+    },
+    {
+      "profile": {
+        "id": "n11-a41-t102-p01",
+        "n": 11,
+        "A": 41,
+        "T": 102,
+        "W": 245,
+        "K": 735,
+        "outdegrees": [
+          1,
+          2,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "degree_multiplicity": {
+          "1": 1,
+          "2": 1,
+          "4": 7,
+          "5": 2
+        },
+        "star_count": 63,
+        "extra_missing_triples": 0,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 18,
+          "full_vertex_cap": 30,
+          "maximum_extra_incidence_capacity": 0,
+          "required_extra_incidence": 0,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p01.json",
+      "status": "UNSAT"
+    },
+    {
+      "profile": {
+        "id": "n11-a41-t102-p02",
+        "n": 11,
+        "A": 41,
+        "T": 102,
+        "W": 245,
+        "K": 735,
+        "outdegrees": [
+          1,
+          3,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          5,
+          5,
+          5
+        ],
+        "degree_multiplicity": {
+          "1": 1,
+          "3": 3,
+          "4": 4,
+          "5": 3
+        },
+        "star_count": 63,
+        "extra_missing_triples": 0,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 18,
+          "full_vertex_cap": 30,
+          "maximum_extra_incidence_capacity": 0,
+          "required_extra_incidence": 0,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p02.json",
+      "status": "UNSAT"
+    },
+    {
+      "profile": {
+        "id": "n11-a41-t102-p03",
+        "n": 11,
+        "A": 41,
+        "T": 102,
+        "W": 245,
+        "K": 735,
+        "outdegrees": [
+          1,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          6
+        ],
+        "degree_multiplicity": {
+          "1": 1,
+          "3": 2,
+          "4": 7,
+          "6": 1
+        },
+        "star_count": 63,
+        "extra_missing_triples": 0,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 18,
+          "full_vertex_cap": 30,
+          "maximum_extra_incidence_capacity": 0,
+          "required_extra_incidence": 0,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p03.json",
+      "status": "UNSAT"
+    },
+    {
+      "profile": {
+        "id": "n11-a41-t102-p04",
+        "n": 11,
+        "A": 41,
+        "T": 102,
+        "W": 245,
+        "K": 735,
+        "outdegrees": [
+          2,
+          2,
+          2,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5,
+          5,
+          5
+        ],
+        "degree_multiplicity": {
+          "2": 3,
+          "4": 5,
+          "5": 3
+        },
+        "star_count": 63,
+        "extra_missing_triples": 0,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 18,
+          "full_vertex_cap": 30,
+          "maximum_extra_incidence_capacity": 0,
+          "required_extra_incidence": 0,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p04.json",
+      "status": "UNSAT"
+    },
+    {
+      "profile": {
+        "id": "n11-a41-t102-p05",
+        "n": 11,
+        "A": 41,
+        "T": 102,
+        "W": 245,
+        "K": 735,
+        "outdegrees": [
+          2,
+          2,
+          3,
+          3,
+          3,
+          4,
+          4,
+          5,
+          5,
+          5,
+          5
+        ],
+        "degree_multiplicity": {
+          "2": 2,
+          "3": 3,
+          "4": 2,
+          "5": 4
+        },
+        "star_count": 63,
+        "extra_missing_triples": 0,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 18,
+          "full_vertex_cap": 30,
+          "maximum_extra_incidence_capacity": 0,
+          "required_extra_incidence": 0,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p05.json",
+      "status": "UNSAT"
+    },
+    {
+      "profile": {
+        "id": "n11-a41-t102-p06",
+        "n": 11,
+        "A": 41,
+        "T": 102,
+        "W": 245,
+        "K": 735,
+        "outdegrees": [
+          2,
+          2,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5,
+          6
+        ],
+        "degree_multiplicity": {
+          "2": 2,
+          "3": 2,
+          "4": 5,
+          "5": 1,
+          "6": 1
+        },
+        "star_count": 63,
+        "extra_missing_triples": 0,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 18,
+          "full_vertex_cap": 30,
+          "maximum_extra_incidence_capacity": 0,
+          "required_extra_incidence": 0,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p06.json",
+      "status": "UNSAT"
+    },
+    {
+      "profile": {
+        "id": "n11-a41-t102-p07",
+        "n": 11,
+        "A": 41,
+        "T": 102,
+        "W": 245,
+        "K": 735,
+        "outdegrees": [
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          4,
+          4,
+          5,
+          5,
+          6
+        ],
+        "degree_multiplicity": {
+          "2": 1,
+          "3": 5,
+          "4": 2,
+          "5": 2,
+          "6": 1
+        },
+        "star_count": 63,
+        "extra_missing_triples": 0,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 18,
+          "full_vertex_cap": 30,
+          "maximum_extra_incidence_capacity": 0,
+          "required_extra_incidence": 0,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p07.json",
+      "status": "UNSAT"
+    },
+    {
+      "profile": {
+        "id": "n11-a41-t102-p08",
+        "n": 11,
+        "A": 41,
+        "T": 102,
+        "W": 245,
+        "K": 735,
+        "outdegrees": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          4,
+          4,
+          6,
+          6
+        ],
+        "degree_multiplicity": {
+          "3": 7,
+          "4": 2,
+          "6": 2
+        },
+        "star_count": 63,
+        "extra_missing_triples": 0,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 18,
+          "full_vertex_cap": 30,
+          "maximum_extra_incidence_capacity": 0,
+          "required_extra_incidence": 0,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p08.json",
+      "status": "UNSAT"
+    },
+    {
+      "profile": {
+        "id": "n11-a41-t102-p10",
+        "n": 11,
+        "A": 41,
+        "T": 102,
+        "W": 245,
+        "K": 735,
+        "outdegrees": [
+          1,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "degree_multiplicity": {
+          "1": 1,
+          "3": 2,
+          "4": 6,
+          "5": 2
+        },
+        "star_count": 62,
+        "extra_missing_triples": 1,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 18,
+          "full_vertex_cap": 30,
+          "maximum_extra_incidence_capacity": 11,
+          "required_extra_incidence": 3,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p10.json",
+      "status": "UNKNOWN"
+    },
+    {
+      "profile": {
+        "id": "n11-a41-t102-p11",
+        "n": 11,
+        "A": 41,
+        "T": 102,
+        "W": 245,
+        "K": 735,
+        "outdegrees": [
+          2,
+          2,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          5,
+          5,
+          5
+        ],
+        "degree_multiplicity": {
+          "2": 2,
+          "3": 2,
+          "4": 4,
+          "5": 3
+        },
+        "star_count": 62,
+        "extra_missing_triples": 1,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 18,
+          "full_vertex_cap": 30,
+          "maximum_extra_incidence_capacity": 11,
+          "required_extra_incidence": 3,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p11.json",
+      "status": "UNKNOWN"
+    },
+    {
+      "profile": {
+        "id": "n11-a41-t102-p12",
+        "n": 11,
+        "A": 41,
+        "T": 102,
+        "W": 245,
+        "K": 735,
+        "outdegrees": [
+          2,
+          2,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          6
+        ],
+        "degree_multiplicity": {
+          "2": 2,
+          "3": 1,
+          "4": 7,
+          "6": 1
+        },
+        "star_count": 62,
+        "extra_missing_triples": 1,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 18,
+          "full_vertex_cap": 30,
+          "maximum_extra_incidence_capacity": 11,
+          "required_extra_incidence": 3,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p12.json",
+      "status": "UNKNOWN"
+    },
+    {
+      "profile": {
+        "id": "n11-a41-t102-p13",
+        "n": 11,
+        "A": 41,
+        "T": 102,
+        "W": 245,
+        "K": 735,
+        "outdegrees": [
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          4,
+          5,
+          5,
+          5,
+          5
+        ],
+        "degree_multiplicity": {
+          "2": 1,
+          "3": 5,
+          "4": 1,
+          "5": 4
+        },
+        "star_count": 62,
+        "extra_missing_triples": 1,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 18,
+          "full_vertex_cap": 30,
+          "maximum_extra_incidence_capacity": 11,
+          "required_extra_incidence": 3,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p13.json",
+      "status": "UNKNOWN"
+    },
+    {
+      "profile": {
+        "id": "n11-a41-t102-p14",
+        "n": 11,
+        "A": 41,
+        "T": 102,
+        "W": 245,
+        "K": 735,
+        "outdegrees": [
+          2,
+          3,
+          3,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          5,
+          6
+        ],
+        "degree_multiplicity": {
+          "2": 1,
+          "3": 4,
+          "4": 4,
+          "5": 1,
+          "6": 1
+        },
+        "star_count": 62,
+        "extra_missing_triples": 1,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 18,
+          "full_vertex_cap": 30,
+          "maximum_extra_incidence_capacity": 11,
+          "required_extra_incidence": 3,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p14.json",
+      "status": "UNKNOWN"
+    },
+    {
+      "profile": {
+        "id": "n11-a41-t102-p15",
+        "n": 11,
+        "A": 41,
+        "T": 102,
+        "W": 245,
+        "K": 735,
+        "outdegrees": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          4,
+          5,
+          5,
+          6
+        ],
+        "degree_multiplicity": {
+          "3": 7,
+          "4": 1,
+          "5": 2,
+          "6": 1
+        },
+        "star_count": 62,
+        "extra_missing_triples": 1,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 18,
+          "full_vertex_cap": 30,
+          "maximum_extra_incidence_capacity": 11,
+          "required_extra_incidence": 3,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p15.json",
+      "status": "UNSAT"
+    },
+    {
+      "profile": {
+        "id": "n11-a41-t102-p16",
+        "n": 11,
+        "A": 41,
+        "T": 102,
+        "W": 245,
+        "K": 735,
+        "outdegrees": [
+          1,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5
+        ],
+        "degree_multiplicity": {
+          "1": 1,
+          "3": 1,
+          "4": 8,
+          "5": 1
+        },
+        "star_count": 61,
+        "extra_missing_triples": 2,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 18,
+          "full_vertex_cap": 30,
+          "maximum_extra_incidence_capacity": 22,
+          "required_extra_incidence": 6,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p16.json",
+      "status": "UNKNOWN"
+    },
+    {
+      "profile": {
+        "id": "n11-a41-t102-p17",
+        "n": 11,
+        "A": 41,
+        "T": 102,
+        "W": 245,
+        "K": 735,
+        "outdegrees": [
+          2,
+          2,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "degree_multiplicity": {
+          "2": 2,
+          "3": 1,
+          "4": 6,
+          "5": 2
+        },
+        "star_count": 61,
+        "extra_missing_triples": 2,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 18,
+          "full_vertex_cap": 30,
+          "maximum_extra_incidence_capacity": 22,
+          "required_extra_incidence": 6,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p17.json",
+      "status": "UNKNOWN"
+    },
+    {
+      "profile": {
+        "id": "n11-a41-t102-p18",
+        "n": 11,
+        "A": 41,
+        "T": 102,
+        "W": 245,
+        "K": 735,
+        "outdegrees": [
+          2,
+          3,
+          3,
+          3,
+          3,
+          4,
+          4,
+          4,
+          5,
+          5,
+          5
+        ],
+        "degree_multiplicity": {
+          "2": 1,
+          "3": 4,
+          "4": 3,
+          "5": 3
+        },
+        "star_count": 61,
+        "extra_missing_triples": 2,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 18,
+          "full_vertex_cap": 30,
+          "maximum_extra_incidence_capacity": 22,
+          "required_extra_incidence": 6,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p18.json",
+      "status": "UNKNOWN"
+    },
+    {
+      "profile": {
+        "id": "n11-a41-t102-p19",
+        "n": 11,
+        "A": 41,
+        "T": 102,
+        "W": 245,
+        "K": 735,
+        "outdegrees": [
+          2,
+          3,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          6
+        ],
+        "degree_multiplicity": {
+          "2": 1,
+          "3": 3,
+          "4": 6,
+          "6": 1
+        },
+        "star_count": 61,
+        "extra_missing_triples": 2,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 18,
+          "full_vertex_cap": 30,
+          "maximum_extra_incidence_capacity": 22,
+          "required_extra_incidence": 6,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p19.json",
+      "status": "UNKNOWN"
+    },
+    {
+      "profile": {
+        "id": "n11-a41-t102-p20",
+        "n": 11,
+        "A": 41,
+        "T": 102,
+        "W": 245,
+        "K": 735,
+        "outdegrees": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          5,
+          5,
+          5,
+          5
+        ],
+        "degree_multiplicity": {
+          "3": 7,
+          "5": 4
+        },
+        "star_count": 61,
+        "extra_missing_triples": 2,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 18,
+          "full_vertex_cap": 30,
+          "maximum_extra_incidence_capacity": 22,
+          "required_extra_incidence": 6,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p20.json",
+      "status": "UNKNOWN"
+    },
+    {
+      "profile": {
+        "id": "n11-a41-t102-p21",
+        "n": 11,
+        "A": 41,
+        "T": 102,
+        "W": 245,
+        "K": 735,
+        "outdegrees": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          4,
+          4,
+          4,
+          5,
+          6
+        ],
+        "degree_multiplicity": {
+          "3": 6,
+          "4": 3,
+          "5": 1,
+          "6": 1
+        },
+        "star_count": 61,
+        "extra_missing_triples": 2,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 18,
+          "full_vertex_cap": 30,
+          "maximum_extra_incidence_capacity": 22,
+          "required_extra_incidence": 6,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p21.json",
+      "status": "UNKNOWN"
+    },
+    {
+      "profile": {
+        "id": "n11-a41-t102-p22",
+        "n": 11,
+        "A": 41,
+        "T": 102,
+        "W": 245,
+        "K": 735,
+        "outdegrees": [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "degree_multiplicity": {
+          "1": 1,
+          "4": 10
+        },
+        "star_count": 60,
+        "extra_missing_triples": 3,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 18,
+          "full_vertex_cap": 30,
+          "maximum_extra_incidence_capacity": 33,
+          "required_extra_incidence": 9,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p22.json",
+      "status": "UNKNOWN"
+    },
+    {
+      "profile": {
+        "id": "n11-a41-t102-p23",
+        "n": 11,
+        "A": 41,
+        "T": 102,
+        "W": 245,
+        "K": 735,
+        "outdegrees": [
+          2,
+          2,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5
+        ],
+        "degree_multiplicity": {
+          "2": 2,
+          "4": 8,
+          "5": 1
+        },
+        "star_count": 60,
+        "extra_missing_triples": 3,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 18,
+          "full_vertex_cap": 30,
+          "maximum_extra_incidence_capacity": 33,
+          "required_extra_incidence": 9,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p23.json",
+      "status": "UNKNOWN"
+    },
+    {
+      "profile": {
+        "id": "n11-a41-t102-p24",
+        "n": 11,
+        "A": 41,
+        "T": 102,
+        "W": 245,
+        "K": 735,
+        "outdegrees": [
+          2,
+          3,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "degree_multiplicity": {
+          "2": 1,
+          "3": 3,
+          "4": 5,
+          "5": 2
+        },
+        "star_count": 60,
+        "extra_missing_triples": 3,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 18,
+          "full_vertex_cap": 30,
+          "maximum_extra_incidence_capacity": 33,
+          "required_extra_incidence": 9,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p24.json",
+      "status": "UNKNOWN"
+    },
+    {
+      "profile": {
+        "id": "n11-a41-t102-p25",
+        "n": 11,
+        "A": 41,
+        "T": 102,
+        "W": 245,
+        "K": 735,
+        "outdegrees": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          4,
+          4,
+          5,
+          5,
+          5
+        ],
+        "degree_multiplicity": {
+          "3": 6,
+          "4": 2,
+          "5": 3
+        },
+        "star_count": 60,
+        "extra_missing_triples": 3,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 18,
+          "full_vertex_cap": 30,
+          "maximum_extra_incidence_capacity": 33,
+          "required_extra_incidence": 9,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p25.json",
+      "status": "UNKNOWN"
+    },
+    {
+      "profile": {
+        "id": "n11-a41-t102-p26",
+        "n": 11,
+        "A": 41,
+        "T": 102,
+        "W": 245,
+        "K": 735,
+        "outdegrees": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          6
+        ],
+        "degree_multiplicity": {
+          "3": 5,
+          "4": 5,
+          "6": 1
+        },
+        "star_count": 60,
+        "extra_missing_triples": 3,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 18,
+          "full_vertex_cap": 30,
+          "maximum_extra_incidence_capacity": 33,
+          "required_extra_incidence": 9,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p26.json",
+      "status": "UNKNOWN"
+    },
+    {
+      "profile": {
+        "id": "n11-a41-t102-p27",
+        "n": 11,
+        "A": 41,
+        "T": 102,
+        "W": 245,
+        "K": 735,
+        "outdegrees": [
+          2,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5
+        ],
+        "degree_multiplicity": {
+          "2": 1,
+          "3": 2,
+          "4": 7,
+          "5": 1
+        },
+        "star_count": 59,
+        "extra_missing_triples": 4,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 18,
+          "full_vertex_cap": 30,
+          "maximum_extra_incidence_capacity": 44,
+          "required_extra_incidence": 12,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p27.json",
+      "status": "UNKNOWN"
+    },
+    {
+      "profile": {
+        "id": "n11-a41-t102-p28",
+        "n": 11,
+        "A": 41,
+        "T": 102,
+        "W": 245,
+        "K": 735,
+        "outdegrees": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          5,
+          5
+        ],
+        "degree_multiplicity": {
+          "3": 5,
+          "4": 4,
+          "5": 2
+        },
+        "star_count": 59,
+        "extra_missing_triples": 4,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 18,
+          "full_vertex_cap": 30,
+          "maximum_extra_incidence_capacity": 44,
+          "required_extra_incidence": 12,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p28.json",
+      "status": "UNKNOWN"
+    },
+    {
+      "profile": {
+        "id": "n11-a41-t102-p29",
+        "n": 11,
+        "A": 41,
+        "T": 102,
+        "W": 245,
+        "K": 735,
+        "outdegrees": [
+          2,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "degree_multiplicity": {
+          "2": 1,
+          "3": 1,
+          "4": 9
+        },
+        "star_count": 58,
+        "extra_missing_triples": 5,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 18,
+          "full_vertex_cap": 30,
+          "maximum_extra_incidence_capacity": 43,
+          "required_extra_incidence": 15,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p29.json",
+      "status": "UNKNOWN"
+    },
+    {
+      "profile": {
+        "id": "n11-a41-t102-p30",
+        "n": 11,
+        "A": 41,
+        "T": 102,
+        "W": 245,
+        "K": 735,
+        "outdegrees": [
+          3,
+          3,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          5
+        ],
+        "degree_multiplicity": {
+          "3": 4,
+          "4": 6,
+          "5": 1
+        },
+        "star_count": 58,
+        "extra_missing_triples": 5,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 18,
+          "full_vertex_cap": 30,
+          "maximum_extra_incidence_capacity": 49,
+          "required_extra_incidence": 15,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p30.json",
+      "status": "UNKNOWN"
+    },
+    {
+      "profile": {
+        "id": "n11-a41-t102-p31",
+        "n": 11,
+        "A": 41,
+        "T": 102,
+        "W": 245,
+        "K": 735,
+        "outdegrees": [
+          3,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "degree_multiplicity": {
+          "3": 3,
+          "4": 8
+        },
+        "star_count": 57,
+        "extra_missing_triples": 6,
+        "vertex_filter": {
+          "ordinary_vertex_cap": 18,
+          "full_vertex_cap": 30,
+          "maximum_extra_incidence_capacity": 48,
+          "required_extra_incidence": 18,
+          "survives": true
+        },
+        "ready_for_solver": true
+      },
+      "result": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p31.json",
+      "status": "UNKNOWN"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "degrees": [
+    2,
+    1,
+    1,
+    1
+  ],
+  "extra_deletions": 0,
+  "symmetry": true,
+  "variables": 66,
+  "star_count": 1,
+  "minimum_distinct_edges": 3,
+  "minimum_K": 33,
+  "solver": {
+    "command": [
+      "/opt/homebrew/bin/cadical",
+      "-t",
+      "5",
+      "research/weighted-template-counterexample/work/eleven-label-defect/calibration2.cnf",
+      "research/weighted-template-counterexample/work/eleven-label-defect/calibration2.drat"
+    ],
+    "returncode": 10,
+    "wall_seconds": 0.00508495801477693,
+    "cpu_seconds": 0.0028939999999999973,
+    "censor_reason": null,
+    "log": "calibration2.log"
+  },
+  "status": "SAT",
+  "cnf": "calibration2.cnf",
+  "cnf_sha256": "dd8d80fbd6aaae2380abcd0ffa1a0cc3c91b8cb35ea678d96e627aa94424dd96",
+  "clauses": 177,
+  "source_sha256": "f195564ea911a714a1774366f082e9679703b9fd8e6a8f0873bab1ed6d76ed57",
+  "orientation_source_sha256": "257c2a7636d0b6eb601ea1d26844c627fe93e96f495a9d14cc8b589c652854a8",
+  "raw_proof_bytes": 23,
+  "template": {
+    "weights": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "edges": [
+      [
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        1,
+        1,
+        3
+      ],
+      [
+        1,
+        2,
+        2
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        2,
+        3,
+        3
+      ]
+    ]
+  },
+  "reception": {
+    "valid": true,
+    "checked_four_label_multisets": 35,
+    "violation_count": 0,
+    "first_violation": null,
+    "Q": 4,
+    "K": 33,
+    "density": "33/64",
+    "margin_9K_minus_5Q3": -23,
+    "double_edge_correction_L": 5,
+    "counterexample": false
+  },
+  "extra_missing_triples": []
+}

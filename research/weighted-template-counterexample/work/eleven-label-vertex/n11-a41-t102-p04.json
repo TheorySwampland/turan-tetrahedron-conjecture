@@ -1,0 +1,81 @@
+{
+  "degrees": [
+    2,
+    2,
+    2,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    5
+  ],
+  "extra_deletions": 0,
+  "symmetry": true,
+  "variables": 11344,
+  "star_count": 63,
+  "minimum_distinct_edges": 102,
+  "minimum_K": 735,
+  "ordinary_previous_bound": 75,
+  "vertex_weighted_caps": [
+    17,
+    17,
+    17,
+    12,
+    12,
+    12,
+    12,
+    12,
+    8,
+    8,
+    8
+  ],
+  "vertex_clauses": 19137,
+  "solver": {
+    "command": [
+      "/opt/homebrew/bin/cadical",
+      "-t",
+      "3",
+      "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p04.cnf",
+      "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p04.drat"
+    ],
+    "returncode": 20,
+    "wall_seconds": 0.37582541702431627,
+    "cpu_seconds": 0.3210780000000003,
+    "censor_reason": null,
+    "log": "n11-a41-t102-p04.log"
+  },
+  "status": "UNSAT",
+  "cnf": "n11-a41-t102-p04.cnf",
+  "cnf_sha256": "d2e1a9194b37def4170db30af3e6433b4c7503dd37fd888b4e53be62ffb2e6e9",
+  "clauses": 27496,
+  "source_sha256": "ae4a3b43624132d32543f5f16d60ab89832b95cff033e4634f42fe616cfa633b",
+  "defect_source_sha256": "f195564ea911a714a1774366f082e9679703b9fd8e6a8f0873bab1ed6d76ed57",
+  "orientation_source_sha256": "257c2a7636d0b6eb601ea1d26844c627fe93e96f495a9d14cc8b589c652854a8",
+  "raw_proof_bytes": 779047,
+  "checker": {
+    "command": [
+      "/Users/Reiko/.local/bin/drat-trim",
+      "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p04.cnf",
+      "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p04.drat",
+      "-l",
+      "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p04.trim.drat",
+      "-C",
+      "-t",
+      "3"
+    ],
+    "returncode": 0,
+    "wall_seconds": 0.22980845801066607,
+    "cpu_seconds": 0.199496000000001,
+    "censor_reason": null,
+    "log": "n11-a41-t102-p04.check.log"
+  },
+  "proof_verified": true,
+  "raw_proof_sha256": "0b988a6a22ac4a46b7eb421cbce024f7f74dd9d7513efc32c5b669b96537ee53",
+  "retained_proof_sha256": "a1f5699c24b7da0a487c6e99ffd94584b0d6e6cbee58dc3f6a9a5901fdc23380",
+  "retained_raw_proof_bytes": 327740,
+  "proof": "n11-a41-t102-p04.drat.gz",
+  "compressed_proof_bytes": 167128
+}

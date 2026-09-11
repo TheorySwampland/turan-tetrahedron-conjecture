@@ -1,0 +1,108 @@
+{
+  "degrees": [
+    1,
+    1,
+    1,
+    1
+  ],
+  "extra_deletions": 1,
+  "symmetry": true,
+  "variables": 119,
+  "star_count": 0,
+  "minimum_distinct_edges": 3,
+  "minimum_K": 30,
+  "ordinary_previous_bound": 1,
+  "vertex_weighted_caps": [
+    1,
+    1,
+    1,
+    1
+  ],
+  "vertex_clauses": 36,
+  "solver": {
+    "command": [
+      "/opt/homebrew/bin/cadical",
+      "-t",
+      "5",
+      "research/weighted-template-counterexample/work/eleven-label-vertex/calibration.cnf",
+      "research/weighted-template-counterexample/work/eleven-label-vertex/calibration.drat"
+    ],
+    "returncode": 10,
+    "wall_seconds": 0.009649166982853785,
+    "cpu_seconds": 0.0035819999999999997,
+    "censor_reason": null,
+    "log": "calibration.log"
+  },
+  "status": "SAT",
+  "cnf": "calibration.cnf",
+  "cnf_sha256": "bf2111627ab817924fc9379f77c3ff40f029ec3504e6662850bc27e4509e6963",
+  "clauses": 308,
+  "source_sha256": "ae4a3b43624132d32543f5f16d60ab89832b95cff033e4634f42fe616cfa633b",
+  "defect_source_sha256": "f195564ea911a714a1774366f082e9679703b9fd8e6a8f0873bab1ed6d76ed57",
+  "orientation_source_sha256": "257c2a7636d0b6eb601ea1d26844c627fe93e96f495a9d14cc8b589c652854a8",
+  "raw_proof_bytes": 24,
+  "template": {
+    "weights": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "edges": [
+      [
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        1,
+        1,
+        3
+      ],
+      [
+        1,
+        2,
+        2
+      ],
+      [
+        2,
+        3,
+        3
+      ]
+    ]
+  },
+  "reception": {
+    "valid": true,
+    "checked_four_label_multisets": 35,
+    "violation_count": 0,
+    "first_violation": null,
+    "Q": 4,
+    "K": 30,
+    "density": "15/32",
+    "margin_9K_minus_5Q3": -50,
+    "double_edge_correction_L": 4,
+    "counterexample": false
+  },
+  "extra_missing_triples": [
+    [
+      1,
+      2,
+      3
+    ]
+  ]
+}

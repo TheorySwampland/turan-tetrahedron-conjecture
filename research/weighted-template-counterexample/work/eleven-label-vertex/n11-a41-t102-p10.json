@@ -1,0 +1,58 @@
+{
+  "degrees": [
+    1,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    5
+  ],
+  "extra_deletions": 1,
+  "symmetry": true,
+  "variables": 11614,
+  "star_count": 62,
+  "minimum_distinct_edges": 102,
+  "minimum_K": 735,
+  "ordinary_previous_bound": 75,
+  "vertex_weighted_caps": [
+    18,
+    15,
+    15,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    8,
+    8
+  ],
+  "vertex_clauses": 19272,
+  "solver": {
+    "command": [
+      "/opt/homebrew/bin/cadical",
+      "-t",
+      "3",
+      "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p10.cnf",
+      "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p10.drat"
+    ],
+    "returncode": 0,
+    "wall_seconds": 3.019126209022943,
+    "cpu_seconds": 2.9874509999999965,
+    "censor_reason": "Native solver returned UNKNOWN at its configured limit; see log.",
+    "log": "n11-a41-t102-p10.log"
+  },
+  "status": "UNKNOWN",
+  "cnf": "n11-a41-t102-p10.cnf",
+  "cnf_sha256": "18b98f80acb20f4c87e346e58fadd7231a8436adad601f3f15f56371ac4559f1",
+  "clauses": 28190,
+  "source_sha256": "ae4a3b43624132d32543f5f16d60ab89832b95cff033e4634f42fe616cfa633b",
+  "defect_source_sha256": "f195564ea911a714a1774366f082e9679703b9fd8e6a8f0873bab1ed6d76ed57",
+  "orientation_source_sha256": "257c2a7636d0b6eb601ea1d26844c627fe93e96f495a9d14cc8b589c652854a8",
+  "raw_proof_bytes": 5342384
+}

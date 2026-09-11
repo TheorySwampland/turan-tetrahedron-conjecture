@@ -1,0 +1,6338 @@
+{
+  "method": "exact integer relaxation and sorted degree-profile enumeration; no native solver",
+  "conditional_input": {
+    "full_uniform_eleven_W_at_most": 246,
+    "certificate": "eleven-label/eleven-sym.json",
+    "certificate_review_required": true,
+    "certificate_replayed_by_this_script": false
+  },
+  "ordinary_bound_source": "finite-bound-transfer.md",
+  "current_bound_rows": [
+    {
+      "n": 12,
+      "ordinary_T_bound": 136,
+      "full_W_bound": 322,
+      "full_K_bound": 966,
+      "first_counterexample_W": 321,
+      "counterexample_excluded": false,
+      "counterexample_count_pair_count": 3,
+      "counterexample_count_pairs": [
+        {
+          "A": 49,
+          "T": 136,
+          "W": 321
+        },
+        {
+          "A": 50,
+          "T": 136,
+          "W": 322
+        },
+        {
+          "A": 51,
+          "T": 135,
+          "W": 321
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "ordinary_T_bound": 174,
+      "full_W_bound": 408,
+      "full_K_bound": 1224,
+      "first_counterexample_W": 407,
+      "counterexample_excluded": false,
+      "counterexample_count_pair_count": 2,
+      "counterexample_count_pairs": [
+        {
+          "A": 59,
+          "T": 174,
+          "W": 407
+        },
+        {
+          "A": 60,
+          "T": 174,
+          "W": 408
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "ordinary_T_bound": 221,
+      "full_W_bound": 512,
+      "full_K_bound": 1536,
+      "first_counterexample_W": 509,
+      "counterexample_excluded": false,
+      "counterexample_count_pair_count": 7,
+      "counterexample_count_pairs": null
+    },
+    {
+      "n": 15,
+      "ordinary_T_bound": 276,
+      "full_W_bound": 632,
+      "full_K_bound": 1896,
+      "first_counterexample_W": 626,
+      "counterexample_excluded": false,
+      "counterexample_count_pair_count": 19,
+      "counterexample_count_pairs": null
+    },
+    {
+      "n": 16,
+      "ordinary_T_bound": 339,
+      "full_W_bound": 770,
+      "full_K_bound": 2310,
+      "first_counterexample_W": 759,
+      "counterexample_excluded": false,
+      "counterexample_count_pair_count": 45,
+      "counterexample_count_pairs": null
+    },
+    {
+      "n": 17,
+      "ordinary_T_bound": 411,
+      "full_W_bound": 926,
+      "full_K_bound": 2778,
+      "first_counterexample_W": 910,
+      "counterexample_excluded": false,
+      "counterexample_count_pair_count": 86,
+      "counterexample_count_pairs": null
+    },
+    {
+      "n": 18,
+      "ordinary_T_bound": 493,
+      "full_W_bound": 1102,
+      "full_K_bound": 3306,
+      "first_counterexample_W": 1081,
+      "counterexample_excluded": false,
+      "counterexample_count_pair_count": 148,
+      "counterexample_count_pairs": null
+    },
+    {
+      "n": 19,
+      "ordinary_T_bound": 585,
+      "full_W_bound": 1300,
+      "full_K_bound": 3900,
+      "first_counterexample_W": 1271,
+      "counterexample_excluded": false,
+      "counterexample_count_pair_count": 262,
+      "counterexample_count_pairs": null
+    },
+    {
+      "n": 20,
+      "ordinary_T_bound": 688,
+      "full_W_bound": 1520,
+      "full_K_bound": 4560,
+      "first_counterexample_W": 1482,
+      "counterexample_excluded": false,
+      "counterexample_count_pair_count": 432,
+      "counterexample_count_pairs": null
+    }
+  ],
+  "degree_branch_family": [
+    {
+      "n": 11,
+      "A": 42,
+      "T": 102,
+      "W": 246,
+      "ordinary_previous_bound": 75,
+      "full_previous_W_bound": 185,
+      "profile_count_before_filter": 8,
+      "profile_count_after_filter": 8,
+      "surviving_defect_histogram": {
+        "0": 3,
+        "1": 2,
+        "2": 2,
+        "3": 1
+      },
+      "profiles": [
+        {
+          "id": "n11-a42-t102-p01",
+          "n": 11,
+          "A": 42,
+          "T": 102,
+          "W": 246,
+          "K": 738,
+          "outdegrees": [
+            2,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "2": 1,
+            "3": 2,
+            "4": 6,
+            "5": 2
+          },
+          "star_count": 63,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 18,
+            "full_vertex_cap": 29,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n11-a42-t102-p02",
+          "n": 11,
+          "A": 42,
+          "T": 102,
+          "W": 246,
+          "K": 738,
+          "outdegrees": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "3": 5,
+            "4": 3,
+            "5": 3
+          },
+          "star_count": 63,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 18,
+            "full_vertex_cap": 29,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n11-a42-t102-p03",
+          "n": 11,
+          "A": 42,
+          "T": 102,
+          "W": 246,
+          "K": 738,
+          "outdegrees": [
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            6
+          ],
+          "degree_multiplicity": {
+            "3": 4,
+            "4": 6,
+            "6": 1
+          },
+          "star_count": 63,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 18,
+            "full_vertex_cap": 29,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n11-a42-t102-p04",
+          "n": 11,
+          "A": 42,
+          "T": 102,
+          "W": 246,
+          "K": 738,
+          "outdegrees": [
+            2,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5
+          ],
+          "degree_multiplicity": {
+            "2": 1,
+            "3": 1,
+            "4": 8,
+            "5": 1
+          },
+          "star_count": 62,
+          "extra_missing_triples": 1,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 18,
+            "full_vertex_cap": 29,
+            "maximum_extra_incidence_capacity": 11,
+            "required_extra_incidence": 3,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n11-a42-t102-p05",
+          "n": 11,
+          "A": 42,
+          "T": 102,
+          "W": 246,
+          "K": 738,
+          "outdegrees": [
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "3": 4,
+            "4": 5,
+            "5": 2
+          },
+          "star_count": 62,
+          "extra_missing_triples": 1,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 18,
+            "full_vertex_cap": 29,
+            "maximum_extra_incidence_capacity": 11,
+            "required_extra_incidence": 3,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n11-a42-t102-p06",
+          "n": 11,
+          "A": 42,
+          "T": 102,
+          "W": 246,
+          "K": 738,
+          "outdegrees": [
+            2,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "degree_multiplicity": {
+            "2": 1,
+            "4": 10
+          },
+          "star_count": 61,
+          "extra_missing_triples": 2,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 18,
+            "full_vertex_cap": 29,
+            "maximum_extra_incidence_capacity": 22,
+            "required_extra_incidence": 6,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n11-a42-t102-p07",
+          "n": 11,
+          "A": 42,
+          "T": 102,
+          "W": 246,
+          "K": 738,
+          "outdegrees": [
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5
+          ],
+          "degree_multiplicity": {
+            "3": 3,
+            "4": 7,
+            "5": 1
+          },
+          "star_count": 61,
+          "extra_missing_triples": 2,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 18,
+            "full_vertex_cap": 29,
+            "maximum_extra_incidence_capacity": 22,
+            "required_extra_incidence": 6,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n11-a42-t102-p08",
+          "n": 11,
+          "A": 42,
+          "T": 102,
+          "W": 246,
+          "K": 738,
+          "outdegrees": [
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "degree_multiplicity": {
+            "3": 2,
+            "4": 9
+          },
+          "star_count": 60,
+          "extra_missing_triples": 3,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 18,
+            "full_vertex_cap": 29,
+            "maximum_extra_incidence_capacity": 26,
+            "required_extra_incidence": 9,
+            "survives": true
+          },
+          "ready_for_solver": true
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "A": 43,
+      "T": 101,
+      "W": 245,
+      "ordinary_previous_bound": 75,
+      "full_previous_W_bound": 185,
+      "profile_count_before_filter": 2,
+      "profile_count_after_filter": 2,
+      "surviving_defect_histogram": {
+        "0": 1,
+        "1": 1
+      },
+      "profiles": [
+        {
+          "id": "n11-a43-t101-p01",
+          "n": 11,
+          "A": 43,
+          "T": 101,
+          "W": 245,
+          "K": 735,
+          "outdegrees": [
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5
+          ],
+          "degree_multiplicity": {
+            "3": 2,
+            "4": 8,
+            "5": 1
+          },
+          "star_count": 64,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 19,
+            "full_vertex_cap": 30,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n11-a43-t101-p02",
+          "n": 11,
+          "A": 43,
+          "T": 101,
+          "W": 245,
+          "K": 735,
+          "outdegrees": [
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "degree_multiplicity": {
+            "3": 1,
+            "4": 10
+          },
+          "star_count": 63,
+          "extra_missing_triples": 1,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 19,
+            "full_vertex_cap": 30,
+            "maximum_extra_incidence_capacity": 11,
+            "required_extra_incidence": 3,
+            "survives": true
+          },
+          "ready_for_solver": true
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "A": 41,
+      "T": 102,
+      "W": 245,
+      "ordinary_previous_bound": 75,
+      "full_previous_W_bound": 185,
+      "profile_count_before_filter": 31,
+      "profile_count_after_filter": 30,
+      "surviving_defect_histogram": {
+        "0": 8,
+        "1": 6,
+        "2": 6,
+        "3": 5,
+        "4": 2,
+        "5": 2,
+        "6": 1
+      },
+      "profiles": [
+        {
+          "id": "n11-a41-t102-p01",
+          "n": 11,
+          "A": 41,
+          "T": 102,
+          "W": 245,
+          "K": 735,
+          "outdegrees": [
+            1,
+            2,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "1": 1,
+            "2": 1,
+            "4": 7,
+            "5": 2
+          },
+          "star_count": 63,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 18,
+            "full_vertex_cap": 30,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n11-a41-t102-p02",
+          "n": 11,
+          "A": 41,
+          "T": 102,
+          "W": 245,
+          "K": 735,
+          "outdegrees": [
+            1,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "1": 1,
+            "3": 3,
+            "4": 4,
+            "5": 3
+          },
+          "star_count": 63,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 18,
+            "full_vertex_cap": 30,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n11-a41-t102-p03",
+          "n": 11,
+          "A": 41,
+          "T": 102,
+          "W": 245,
+          "K": 735,
+          "outdegrees": [
+            1,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            6
+          ],
+          "degree_multiplicity": {
+            "1": 1,
+            "3": 2,
+            "4": 7,
+            "6": 1
+          },
+          "star_count": 63,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 18,
+            "full_vertex_cap": 30,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n11-a41-t102-p04",
+          "n": 11,
+          "A": 41,
+          "T": 102,
+          "W": 245,
+          "K": 735,
+          "outdegrees": [
+            2,
+            2,
+            2,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "2": 3,
+            "4": 5,
+            "5": 3
+          },
+          "star_count": 63,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 18,
+            "full_vertex_cap": 30,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n11-a41-t102-p05",
+          "n": 11,
+          "A": 41,
+          "T": 102,
+          "W": 245,
+          "K": 735,
+          "outdegrees": [
+            2,
+            2,
+            3,
+            3,
+            3,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "2": 2,
+            "3": 3,
+            "4": 2,
+            "5": 4
+          },
+          "star_count": 63,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 18,
+            "full_vertex_cap": 30,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n11-a41-t102-p06",
+          "n": 11,
+          "A": 41,
+          "T": 102,
+          "W": 245,
+          "K": 735,
+          "outdegrees": [
+            2,
+            2,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            6
+          ],
+          "degree_multiplicity": {
+            "2": 2,
+            "3": 2,
+            "4": 5,
+            "5": 1,
+            "6": 1
+          },
+          "star_count": 63,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 18,
+            "full_vertex_cap": 30,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n11-a41-t102-p07",
+          "n": 11,
+          "A": 41,
+          "T": 102,
+          "W": 245,
+          "K": 735,
+          "outdegrees": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            5,
+            5,
+            6
+          ],
+          "degree_multiplicity": {
+            "2": 1,
+            "3": 5,
+            "4": 2,
+            "5": 2,
+            "6": 1
+          },
+          "star_count": 63,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 18,
+            "full_vertex_cap": 30,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n11-a41-t102-p08",
+          "n": 11,
+          "A": 41,
+          "T": 102,
+          "W": 245,
+          "K": 735,
+          "outdegrees": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            6,
+            6
+          ],
+          "degree_multiplicity": {
+            "3": 7,
+            "4": 2,
+            "6": 2
+          },
+          "star_count": 63,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 18,
+            "full_vertex_cap": 30,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n11-a41-t102-p09",
+          "n": 11,
+          "A": 41,
+          "T": 102,
+          "W": 245,
+          "K": 735,
+          "outdegrees": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            7
+          ],
+          "degree_multiplicity": {
+            "3": 6,
+            "4": 4,
+            "7": 1
+          },
+          "star_count": 63,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 18,
+            "full_vertex_cap": 30,
+            "maximum_extra_incidence_capacity": -1,
+            "required_extra_incidence": 0,
+            "survives": false
+          },
+          "ready_for_solver": false
+        },
+        {
+          "id": "n11-a41-t102-p10",
+          "n": 11,
+          "A": 41,
+          "T": 102,
+          "W": 245,
+          "K": 735,
+          "outdegrees": [
+            1,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "1": 1,
+            "3": 2,
+            "4": 6,
+            "5": 2
+          },
+          "star_count": 62,
+          "extra_missing_triples": 1,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 18,
+            "full_vertex_cap": 30,
+            "maximum_extra_incidence_capacity": 11,
+            "required_extra_incidence": 3,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n11-a41-t102-p11",
+          "n": 11,
+          "A": 41,
+          "T": 102,
+          "W": 245,
+          "K": 735,
+          "outdegrees": [
+            2,
+            2,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "2": 2,
+            "3": 2,
+            "4": 4,
+            "5": 3
+          },
+          "star_count": 62,
+          "extra_missing_triples": 1,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 18,
+            "full_vertex_cap": 30,
+            "maximum_extra_incidence_capacity": 11,
+            "required_extra_incidence": 3,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n11-a41-t102-p12",
+          "n": 11,
+          "A": 41,
+          "T": 102,
+          "W": 245,
+          "K": 735,
+          "outdegrees": [
+            2,
+            2,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            6
+          ],
+          "degree_multiplicity": {
+            "2": 2,
+            "3": 1,
+            "4": 7,
+            "6": 1
+          },
+          "star_count": 62,
+          "extra_missing_triples": 1,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 18,
+            "full_vertex_cap": 30,
+            "maximum_extra_incidence_capacity": 11,
+            "required_extra_incidence": 3,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n11-a41-t102-p13",
+          "n": 11,
+          "A": 41,
+          "T": 102,
+          "W": 245,
+          "K": 735,
+          "outdegrees": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            4,
+            5,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "2": 1,
+            "3": 5,
+            "4": 1,
+            "5": 4
+          },
+          "star_count": 62,
+          "extra_missing_triples": 1,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 18,
+            "full_vertex_cap": 30,
+            "maximum_extra_incidence_capacity": 11,
+            "required_extra_incidence": 3,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n11-a41-t102-p14",
+          "n": 11,
+          "A": 41,
+          "T": 102,
+          "W": 245,
+          "K": 735,
+          "outdegrees": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            5,
+            6
+          ],
+          "degree_multiplicity": {
+            "2": 1,
+            "3": 4,
+            "4": 4,
+            "5": 1,
+            "6": 1
+          },
+          "star_count": 62,
+          "extra_missing_triples": 1,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 18,
+            "full_vertex_cap": 30,
+            "maximum_extra_incidence_capacity": 11,
+            "required_extra_incidence": 3,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n11-a41-t102-p15",
+          "n": 11,
+          "A": 41,
+          "T": 102,
+          "W": 245,
+          "K": 735,
+          "outdegrees": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            4,
+            5,
+            5,
+            6
+          ],
+          "degree_multiplicity": {
+            "3": 7,
+            "4": 1,
+            "5": 2,
+            "6": 1
+          },
+          "star_count": 62,
+          "extra_missing_triples": 1,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 18,
+            "full_vertex_cap": 30,
+            "maximum_extra_incidence_capacity": 11,
+            "required_extra_incidence": 3,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n11-a41-t102-p16",
+          "n": 11,
+          "A": 41,
+          "T": 102,
+          "W": 245,
+          "K": 735,
+          "outdegrees": [
+            1,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5
+          ],
+          "degree_multiplicity": {
+            "1": 1,
+            "3": 1,
+            "4": 8,
+            "5": 1
+          },
+          "star_count": 61,
+          "extra_missing_triples": 2,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 18,
+            "full_vertex_cap": 30,
+            "maximum_extra_incidence_capacity": 22,
+            "required_extra_incidence": 6,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n11-a41-t102-p17",
+          "n": 11,
+          "A": 41,
+          "T": 102,
+          "W": 245,
+          "K": 735,
+          "outdegrees": [
+            2,
+            2,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "2": 2,
+            "3": 1,
+            "4": 6,
+            "5": 2
+          },
+          "star_count": 61,
+          "extra_missing_triples": 2,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 18,
+            "full_vertex_cap": 30,
+            "maximum_extra_incidence_capacity": 22,
+            "required_extra_incidence": 6,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n11-a41-t102-p18",
+          "n": 11,
+          "A": 41,
+          "T": 102,
+          "W": 245,
+          "K": 735,
+          "outdegrees": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "2": 1,
+            "3": 4,
+            "4": 3,
+            "5": 3
+          },
+          "star_count": 61,
+          "extra_missing_triples": 2,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 18,
+            "full_vertex_cap": 30,
+            "maximum_extra_incidence_capacity": 22,
+            "required_extra_incidence": 6,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n11-a41-t102-p19",
+          "n": 11,
+          "A": 41,
+          "T": 102,
+          "W": 245,
+          "K": 735,
+          "outdegrees": [
+            2,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            6
+          ],
+          "degree_multiplicity": {
+            "2": 1,
+            "3": 3,
+            "4": 6,
+            "6": 1
+          },
+          "star_count": 61,
+          "extra_missing_triples": 2,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 18,
+            "full_vertex_cap": 30,
+            "maximum_extra_incidence_capacity": 22,
+            "required_extra_incidence": 6,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n11-a41-t102-p20",
+          "n": 11,
+          "A": 41,
+          "T": 102,
+          "W": 245,
+          "K": 735,
+          "outdegrees": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            5,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "3": 7,
+            "5": 4
+          },
+          "star_count": 61,
+          "extra_missing_triples": 2,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 18,
+            "full_vertex_cap": 30,
+            "maximum_extra_incidence_capacity": 22,
+            "required_extra_incidence": 6,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n11-a41-t102-p21",
+          "n": 11,
+          "A": 41,
+          "T": 102,
+          "W": 245,
+          "K": 735,
+          "outdegrees": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            5,
+            6
+          ],
+          "degree_multiplicity": {
+            "3": 6,
+            "4": 3,
+            "5": 1,
+            "6": 1
+          },
+          "star_count": 61,
+          "extra_missing_triples": 2,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 18,
+            "full_vertex_cap": 30,
+            "maximum_extra_incidence_capacity": 22,
+            "required_extra_incidence": 6,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n11-a41-t102-p22",
+          "n": 11,
+          "A": 41,
+          "T": 102,
+          "W": 245,
+          "K": 735,
+          "outdegrees": [
+            1,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "degree_multiplicity": {
+            "1": 1,
+            "4": 10
+          },
+          "star_count": 60,
+          "extra_missing_triples": 3,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 18,
+            "full_vertex_cap": 30,
+            "maximum_extra_incidence_capacity": 33,
+            "required_extra_incidence": 9,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n11-a41-t102-p23",
+          "n": 11,
+          "A": 41,
+          "T": 102,
+          "W": 245,
+          "K": 735,
+          "outdegrees": [
+            2,
+            2,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5
+          ],
+          "degree_multiplicity": {
+            "2": 2,
+            "4": 8,
+            "5": 1
+          },
+          "star_count": 60,
+          "extra_missing_triples": 3,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 18,
+            "full_vertex_cap": 30,
+            "maximum_extra_incidence_capacity": 33,
+            "required_extra_incidence": 9,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n11-a41-t102-p24",
+          "n": 11,
+          "A": 41,
+          "T": 102,
+          "W": 245,
+          "K": 735,
+          "outdegrees": [
+            2,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "2": 1,
+            "3": 3,
+            "4": 5,
+            "5": 2
+          },
+          "star_count": 60,
+          "extra_missing_triples": 3,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 18,
+            "full_vertex_cap": 30,
+            "maximum_extra_incidence_capacity": 33,
+            "required_extra_incidence": 9,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n11-a41-t102-p25",
+          "n": 11,
+          "A": 41,
+          "T": 102,
+          "W": 245,
+          "K": 735,
+          "outdegrees": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "3": 6,
+            "4": 2,
+            "5": 3
+          },
+          "star_count": 60,
+          "extra_missing_triples": 3,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 18,
+            "full_vertex_cap": 30,
+            "maximum_extra_incidence_capacity": 33,
+            "required_extra_incidence": 9,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n11-a41-t102-p26",
+          "n": 11,
+          "A": 41,
+          "T": 102,
+          "W": 245,
+          "K": 735,
+          "outdegrees": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            6
+          ],
+          "degree_multiplicity": {
+            "3": 5,
+            "4": 5,
+            "6": 1
+          },
+          "star_count": 60,
+          "extra_missing_triples": 3,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 18,
+            "full_vertex_cap": 30,
+            "maximum_extra_incidence_capacity": 33,
+            "required_extra_incidence": 9,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n11-a41-t102-p27",
+          "n": 11,
+          "A": 41,
+          "T": 102,
+          "W": 245,
+          "K": 735,
+          "outdegrees": [
+            2,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5
+          ],
+          "degree_multiplicity": {
+            "2": 1,
+            "3": 2,
+            "4": 7,
+            "5": 1
+          },
+          "star_count": 59,
+          "extra_missing_triples": 4,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 18,
+            "full_vertex_cap": 30,
+            "maximum_extra_incidence_capacity": 44,
+            "required_extra_incidence": 12,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n11-a41-t102-p28",
+          "n": 11,
+          "A": 41,
+          "T": 102,
+          "W": 245,
+          "K": 735,
+          "outdegrees": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "3": 5,
+            "4": 4,
+            "5": 2
+          },
+          "star_count": 59,
+          "extra_missing_triples": 4,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 18,
+            "full_vertex_cap": 30,
+            "maximum_extra_incidence_capacity": 44,
+            "required_extra_incidence": 12,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n11-a41-t102-p29",
+          "n": 11,
+          "A": 41,
+          "T": 102,
+          "W": 245,
+          "K": 735,
+          "outdegrees": [
+            2,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "degree_multiplicity": {
+            "2": 1,
+            "3": 1,
+            "4": 9
+          },
+          "star_count": 58,
+          "extra_missing_triples": 5,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 18,
+            "full_vertex_cap": 30,
+            "maximum_extra_incidence_capacity": 43,
+            "required_extra_incidence": 15,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n11-a41-t102-p30",
+          "n": 11,
+          "A": 41,
+          "T": 102,
+          "W": 245,
+          "K": 735,
+          "outdegrees": [
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5
+          ],
+          "degree_multiplicity": {
+            "3": 4,
+            "4": 6,
+            "5": 1
+          },
+          "star_count": 58,
+          "extra_missing_triples": 5,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 18,
+            "full_vertex_cap": 30,
+            "maximum_extra_incidence_capacity": 49,
+            "required_extra_incidence": 15,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n11-a41-t102-p31",
+          "n": 11,
+          "A": 41,
+          "T": 102,
+          "W": 245,
+          "K": 735,
+          "outdegrees": [
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "degree_multiplicity": {
+            "3": 3,
+            "4": 8
+          },
+          "star_count": 57,
+          "extra_missing_triples": 6,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 18,
+            "full_vertex_cap": 30,
+            "maximum_extra_incidence_capacity": 48,
+            "required_extra_incidence": 18,
+            "survives": true
+          },
+          "ready_for_solver": true
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "A": 49,
+      "T": 136,
+      "W": 321,
+      "ordinary_previous_bound": 102,
+      "full_previous_W_bound": 246,
+      "profile_count_before_filter": 50,
+      "profile_count_after_filter": 50,
+      "surviving_defect_histogram": {
+        "0": 13,
+        "1": 11,
+        "2": 9,
+        "3": 6,
+        "4": 4,
+        "5": 3,
+        "6": 2,
+        "7": 1,
+        "8": 1
+      },
+      "profiles": [
+        {
+          "id": "n12-a49-t136-p01",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            1,
+            3,
+            3,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "1": 1,
+            "3": 2,
+            "4": 3,
+            "5": 6
+          },
+          "star_count": 84,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p02",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            1,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            6
+          ],
+          "degree_multiplicity": {
+            "1": 1,
+            "3": 1,
+            "4": 6,
+            "5": 3,
+            "6": 1
+          },
+          "star_count": 84,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p03",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            1,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            6,
+            6
+          ],
+          "degree_multiplicity": {
+            "1": 1,
+            "4": 9,
+            "6": 2
+          },
+          "star_count": 84,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p04",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            2,
+            2,
+            3,
+            3,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "2": 2,
+            "3": 2,
+            "4": 1,
+            "5": 7
+          },
+          "star_count": 84,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p05",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            2,
+            2,
+            3,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            6
+          ],
+          "degree_multiplicity": {
+            "2": 2,
+            "3": 1,
+            "4": 4,
+            "5": 4,
+            "6": 1
+          },
+          "star_count": 84,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p06",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            2,
+            2,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            6,
+            6
+          ],
+          "degree_multiplicity": {
+            "2": 2,
+            "4": 7,
+            "5": 1,
+            "6": 2
+          },
+          "star_count": 84,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p07",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6
+          ],
+          "degree_multiplicity": {
+            "2": 1,
+            "3": 4,
+            "4": 1,
+            "5": 5,
+            "6": 1
+          },
+          "star_count": 84,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p08",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            2,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            6,
+            6
+          ],
+          "degree_multiplicity": {
+            "2": 1,
+            "3": 3,
+            "4": 4,
+            "5": 2,
+            "6": 2
+          },
+          "star_count": 84,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p09",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            2,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            7
+          ],
+          "degree_multiplicity": {
+            "2": 1,
+            "3": 2,
+            "4": 6,
+            "5": 2,
+            "7": 1
+          },
+          "star_count": 84,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p10",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            4,
+            5,
+            5,
+            5,
+            6,
+            6
+          ],
+          "degree_multiplicity": {
+            "3": 6,
+            "4": 1,
+            "5": 3,
+            "6": 2
+          },
+          "star_count": 84,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p11",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            6,
+            6,
+            6
+          ],
+          "degree_multiplicity": {
+            "3": 5,
+            "4": 4,
+            "6": 3
+          },
+          "star_count": 84,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p12",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            7
+          ],
+          "degree_multiplicity": {
+            "3": 5,
+            "4": 3,
+            "5": 3,
+            "7": 1
+          },
+          "star_count": 84,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p13",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            6,
+            7
+          ],
+          "degree_multiplicity": {
+            "3": 4,
+            "4": 6,
+            "6": 1,
+            "7": 1
+          },
+          "star_count": 84,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p14",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            1,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "1": 1,
+            "3": 1,
+            "4": 5,
+            "5": 5
+          },
+          "star_count": 83,
+          "extra_missing_triples": 1,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 12,
+            "required_extra_incidence": 3,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p15",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            1,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            6
+          ],
+          "degree_multiplicity": {
+            "1": 1,
+            "4": 8,
+            "5": 2,
+            "6": 1
+          },
+          "star_count": 83,
+          "extra_missing_triples": 1,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 12,
+            "required_extra_incidence": 3,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p16",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            2,
+            2,
+            3,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "2": 2,
+            "3": 1,
+            "4": 3,
+            "5": 6
+          },
+          "star_count": 83,
+          "extra_missing_triples": 1,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 12,
+            "required_extra_incidence": 3,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p17",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            2,
+            2,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            6
+          ],
+          "degree_multiplicity": {
+            "2": 2,
+            "4": 6,
+            "5": 3,
+            "6": 1
+          },
+          "star_count": 83,
+          "extra_missing_triples": 1,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 12,
+            "required_extra_incidence": 3,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p18",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "2": 1,
+            "3": 4,
+            "5": 7
+          },
+          "star_count": 83,
+          "extra_missing_triples": 1,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 12,
+            "required_extra_incidence": 3,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p19",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            2,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            6
+          ],
+          "degree_multiplicity": {
+            "2": 1,
+            "3": 3,
+            "4": 3,
+            "5": 4,
+            "6": 1
+          },
+          "star_count": 83,
+          "extra_missing_triples": 1,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 12,
+            "required_extra_incidence": 3,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p20",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            2,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            6,
+            6
+          ],
+          "degree_multiplicity": {
+            "2": 1,
+            "3": 2,
+            "4": 6,
+            "5": 1,
+            "6": 2
+          },
+          "star_count": 83,
+          "extra_missing_triples": 1,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 12,
+            "required_extra_incidence": 3,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p21",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            2,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            7
+          ],
+          "degree_multiplicity": {
+            "2": 1,
+            "3": 1,
+            "4": 8,
+            "5": 1,
+            "7": 1
+          },
+          "star_count": 83,
+          "extra_missing_triples": 1,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 11,
+            "required_extra_incidence": 3,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p22",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6
+          ],
+          "degree_multiplicity": {
+            "3": 6,
+            "5": 5,
+            "6": 1
+          },
+          "star_count": 83,
+          "extra_missing_triples": 1,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 12,
+            "required_extra_incidence": 3,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p23",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            5,
+            5,
+            6,
+            6
+          ],
+          "degree_multiplicity": {
+            "3": 5,
+            "4": 3,
+            "5": 2,
+            "6": 2
+          },
+          "star_count": 83,
+          "extra_missing_triples": 1,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 12,
+            "required_extra_incidence": 3,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p24",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            7
+          ],
+          "degree_multiplicity": {
+            "3": 4,
+            "4": 5,
+            "5": 2,
+            "7": 1
+          },
+          "star_count": 83,
+          "extra_missing_triples": 1,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 11,
+            "required_extra_incidence": 3,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p25",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            1,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "1": 1,
+            "4": 7,
+            "5": 4
+          },
+          "star_count": 82,
+          "extra_missing_triples": 2,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 24,
+            "required_extra_incidence": 6,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p26",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            2,
+            2,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "2": 2,
+            "4": 5,
+            "5": 5
+          },
+          "star_count": 82,
+          "extra_missing_triples": 2,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 24,
+            "required_extra_incidence": 6,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p27",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            2,
+            3,
+            3,
+            3,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "2": 1,
+            "3": 3,
+            "4": 2,
+            "5": 6
+          },
+          "star_count": 82,
+          "extra_missing_triples": 2,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 24,
+            "required_extra_incidence": 6,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p28",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            2,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            6
+          ],
+          "degree_multiplicity": {
+            "2": 1,
+            "3": 2,
+            "4": 5,
+            "5": 3,
+            "6": 1
+          },
+          "star_count": 82,
+          "extra_missing_triples": 2,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 24,
+            "required_extra_incidence": 6,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p29",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            2,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            6,
+            6
+          ],
+          "degree_multiplicity": {
+            "2": 1,
+            "3": 1,
+            "4": 8,
+            "6": 2
+          },
+          "star_count": 82,
+          "extra_missing_triples": 2,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 24,
+            "required_extra_incidence": 6,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p30",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            2,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            7
+          ],
+          "degree_multiplicity": {
+            "2": 1,
+            "4": 10,
+            "7": 1
+          },
+          "star_count": 82,
+          "extra_missing_triples": 2,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 22,
+            "required_extra_incidence": 6,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p31",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            6
+          ],
+          "degree_multiplicity": {
+            "3": 5,
+            "4": 2,
+            "5": 4,
+            "6": 1
+          },
+          "star_count": 82,
+          "extra_missing_triples": 2,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 24,
+            "required_extra_incidence": 6,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p32",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            6,
+            6
+          ],
+          "degree_multiplicity": {
+            "3": 4,
+            "4": 5,
+            "5": 1,
+            "6": 2
+          },
+          "star_count": 82,
+          "extra_missing_triples": 2,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 24,
+            "required_extra_incidence": 6,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p33",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            7
+          ],
+          "degree_multiplicity": {
+            "3": 3,
+            "4": 7,
+            "5": 1,
+            "7": 1
+          },
+          "star_count": 82,
+          "extra_missing_triples": 2,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 22,
+            "required_extra_incidence": 6,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p34",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            2,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "2": 1,
+            "3": 2,
+            "4": 4,
+            "5": 5
+          },
+          "star_count": 81,
+          "extra_missing_triples": 3,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 36,
+            "required_extra_incidence": 9,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p35",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            2,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            6
+          ],
+          "degree_multiplicity": {
+            "2": 1,
+            "3": 1,
+            "4": 7,
+            "5": 2,
+            "6": 1
+          },
+          "star_count": 81,
+          "extra_missing_triples": 3,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 36,
+            "required_extra_incidence": 9,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p36",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "3": 5,
+            "4": 1,
+            "5": 6
+          },
+          "star_count": 81,
+          "extra_missing_triples": 3,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 36,
+            "required_extra_incidence": 9,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p37",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            6
+          ],
+          "degree_multiplicity": {
+            "3": 4,
+            "4": 4,
+            "5": 3,
+            "6": 1
+          },
+          "star_count": 81,
+          "extra_missing_triples": 3,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 36,
+            "required_extra_incidence": 9,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p38",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            6,
+            6
+          ],
+          "degree_multiplicity": {
+            "3": 3,
+            "4": 7,
+            "6": 2
+          },
+          "star_count": 81,
+          "extra_missing_triples": 3,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 36,
+            "required_extra_incidence": 9,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p39",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            7
+          ],
+          "degree_multiplicity": {
+            "3": 2,
+            "4": 9,
+            "7": 1
+          },
+          "star_count": 81,
+          "extra_missing_triples": 3,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 30,
+            "required_extra_incidence": 9,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p40",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            2,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "2": 1,
+            "3": 1,
+            "4": 6,
+            "5": 4
+          },
+          "star_count": 80,
+          "extra_missing_triples": 4,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 45,
+            "required_extra_incidence": 12,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p41",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            2,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            6
+          ],
+          "degree_multiplicity": {
+            "2": 1,
+            "4": 9,
+            "5": 1,
+            "6": 1
+          },
+          "star_count": 80,
+          "extra_missing_triples": 4,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 40,
+            "required_extra_incidence": 12,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p42",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "3": 4,
+            "4": 3,
+            "5": 5
+          },
+          "star_count": 80,
+          "extra_missing_triples": 4,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 48,
+            "required_extra_incidence": 12,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p43",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            6
+          ],
+          "degree_multiplicity": {
+            "3": 3,
+            "4": 6,
+            "5": 2,
+            "6": 1
+          },
+          "star_count": 80,
+          "extra_missing_triples": 4,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 45,
+            "required_extra_incidence": 12,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p44",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            2,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "2": 1,
+            "4": 8,
+            "5": 3
+          },
+          "star_count": 79,
+          "extra_missing_triples": 5,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 48,
+            "required_extra_incidence": 15,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p45",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "3": 3,
+            "4": 5,
+            "5": 4
+          },
+          "star_count": 79,
+          "extra_missing_triples": 5,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 56,
+            "required_extra_incidence": 15,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p46",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            6
+          ],
+          "degree_multiplicity": {
+            "3": 2,
+            "4": 8,
+            "5": 1,
+            "6": 1
+          },
+          "star_count": 79,
+          "extra_missing_triples": 5,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 48,
+            "required_extra_incidence": 15,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p47",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "3": 2,
+            "4": 7,
+            "5": 3
+          },
+          "star_count": 78,
+          "extra_missing_triples": 6,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 49,
+            "required_extra_incidence": 18,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p48",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            6
+          ],
+          "degree_multiplicity": {
+            "3": 1,
+            "4": 10,
+            "6": 1
+          },
+          "star_count": 78,
+          "extra_missing_triples": 6,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 38,
+            "required_extra_incidence": 18,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p49",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "3": 1,
+            "4": 9,
+            "5": 2
+          },
+          "star_count": 77,
+          "extra_missing_triples": 7,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 39,
+            "required_extra_incidence": 21,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a49-t136-p50",
+          "n": 12,
+          "A": 49,
+          "T": 136,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5
+          ],
+          "degree_multiplicity": {
+            "4": 11,
+            "5": 1
+          },
+          "star_count": 76,
+          "extra_missing_triples": 8,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 29,
+            "required_extra_incidence": 24,
+            "survives": true
+          },
+          "ready_for_solver": true
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "A": 50,
+      "T": 136,
+      "W": 322,
+      "ordinary_previous_bound": 102,
+      "full_previous_W_bound": 246,
+      "profile_count_before_filter": 14,
+      "profile_count_after_filter": 13,
+      "surviving_defect_histogram": {
+        "0": 5,
+        "1": 3,
+        "2": 2,
+        "3": 2,
+        "4": 1
+      },
+      "profiles": [
+        {
+          "id": "n12-a50-t136-p01",
+          "n": 12,
+          "A": 50,
+          "T": 136,
+          "W": 322,
+          "K": 966,
+          "outdegrees": [
+            2,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "2": 1,
+            "3": 1,
+            "4": 5,
+            "5": 5
+          },
+          "star_count": 84,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 34,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a50-t136-p02",
+          "n": 12,
+          "A": 50,
+          "T": 136,
+          "W": 322,
+          "K": 966,
+          "outdegrees": [
+            2,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            6
+          ],
+          "degree_multiplicity": {
+            "2": 1,
+            "4": 8,
+            "5": 2,
+            "6": 1
+          },
+          "star_count": 84,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 34,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a50-t136-p03",
+          "n": 12,
+          "A": 50,
+          "T": 136,
+          "W": 322,
+          "K": 966,
+          "outdegrees": [
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "3": 4,
+            "4": 2,
+            "5": 6
+          },
+          "star_count": 84,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 34,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a50-t136-p04",
+          "n": 12,
+          "A": 50,
+          "T": 136,
+          "W": 322,
+          "K": 966,
+          "outdegrees": [
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            6
+          ],
+          "degree_multiplicity": {
+            "3": 3,
+            "4": 5,
+            "5": 3,
+            "6": 1
+          },
+          "star_count": 84,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 34,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a50-t136-p05",
+          "n": 12,
+          "A": 50,
+          "T": 136,
+          "W": 322,
+          "K": 966,
+          "outdegrees": [
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            6,
+            6
+          ],
+          "degree_multiplicity": {
+            "3": 2,
+            "4": 8,
+            "6": 2
+          },
+          "star_count": 84,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 34,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a50-t136-p06",
+          "n": 12,
+          "A": 50,
+          "T": 136,
+          "W": 322,
+          "K": 966,
+          "outdegrees": [
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            7
+          ],
+          "degree_multiplicity": {
+            "3": 1,
+            "4": 10,
+            "7": 1
+          },
+          "star_count": 84,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 34,
+            "maximum_extra_incidence_capacity": -1,
+            "required_extra_incidence": 0,
+            "survives": false
+          },
+          "ready_for_solver": false
+        },
+        {
+          "id": "n12-a50-t136-p07",
+          "n": 12,
+          "A": 50,
+          "T": 136,
+          "W": 322,
+          "K": 966,
+          "outdegrees": [
+            2,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "2": 1,
+            "4": 7,
+            "5": 4
+          },
+          "star_count": 83,
+          "extra_missing_triples": 1,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 34,
+            "maximum_extra_incidence_capacity": 12,
+            "required_extra_incidence": 3,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a50-t136-p08",
+          "n": 12,
+          "A": 50,
+          "T": 136,
+          "W": 322,
+          "K": 966,
+          "outdegrees": [
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "3": 3,
+            "4": 4,
+            "5": 5
+          },
+          "star_count": 83,
+          "extra_missing_triples": 1,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 34,
+            "maximum_extra_incidence_capacity": 12,
+            "required_extra_incidence": 3,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a50-t136-p09",
+          "n": 12,
+          "A": 50,
+          "T": 136,
+          "W": 322,
+          "K": 966,
+          "outdegrees": [
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            6
+          ],
+          "degree_multiplicity": {
+            "3": 2,
+            "4": 7,
+            "5": 2,
+            "6": 1
+          },
+          "star_count": 83,
+          "extra_missing_triples": 1,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 34,
+            "maximum_extra_incidence_capacity": 12,
+            "required_extra_incidence": 3,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a50-t136-p10",
+          "n": 12,
+          "A": 50,
+          "T": 136,
+          "W": 322,
+          "K": 966,
+          "outdegrees": [
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "3": 2,
+            "4": 6,
+            "5": 4
+          },
+          "star_count": 82,
+          "extra_missing_triples": 2,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 34,
+            "maximum_extra_incidence_capacity": 24,
+            "required_extra_incidence": 6,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a50-t136-p11",
+          "n": 12,
+          "A": 50,
+          "T": 136,
+          "W": 322,
+          "K": 966,
+          "outdegrees": [
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            6
+          ],
+          "degree_multiplicity": {
+            "3": 1,
+            "4": 9,
+            "5": 1,
+            "6": 1
+          },
+          "star_count": 82,
+          "extra_missing_triples": 2,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 34,
+            "maximum_extra_incidence_capacity": 19,
+            "required_extra_incidence": 6,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a50-t136-p12",
+          "n": 12,
+          "A": 50,
+          "T": 136,
+          "W": 322,
+          "K": 966,
+          "outdegrees": [
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "3": 1,
+            "4": 8,
+            "5": 3
+          },
+          "star_count": 81,
+          "extra_missing_triples": 3,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 34,
+            "maximum_extra_incidence_capacity": 28,
+            "required_extra_incidence": 9,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a50-t136-p13",
+          "n": 12,
+          "A": 50,
+          "T": 136,
+          "W": 322,
+          "K": 966,
+          "outdegrees": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            6
+          ],
+          "degree_multiplicity": {
+            "4": 11,
+            "6": 1
+          },
+          "star_count": 81,
+          "extra_missing_triples": 3,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 34,
+            "maximum_extra_incidence_capacity": 21,
+            "required_extra_incidence": 9,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a50-t136-p14",
+          "n": 12,
+          "A": 50,
+          "T": 136,
+          "W": 322,
+          "K": 966,
+          "outdegrees": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "4": 10,
+            "5": 2
+          },
+          "star_count": 80,
+          "extra_missing_triples": 4,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 21,
+            "full_vertex_cap": 34,
+            "maximum_extra_incidence_capacity": 22,
+            "required_extra_incidence": 12,
+            "survives": true
+          },
+          "ready_for_solver": true
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "A": 51,
+      "T": 135,
+      "W": 321,
+      "ordinary_previous_bound": 102,
+      "full_previous_W_bound": 246,
+      "profile_count_before_filter": 3,
+      "profile_count_after_filter": 3,
+      "surviving_defect_histogram": {
+        "0": 2,
+        "1": 1
+      },
+      "profiles": [
+        {
+          "id": "n12-a51-t135-p01",
+          "n": 12,
+          "A": 51,
+          "T": 135,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "3": 1,
+            "4": 7,
+            "5": 4
+          },
+          "star_count": 85,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 22,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a51-t135-p02",
+          "n": 12,
+          "A": 51,
+          "T": 135,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            6
+          ],
+          "degree_multiplicity": {
+            "4": 10,
+            "5": 1,
+            "6": 1
+          },
+          "star_count": 85,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 22,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n12-a51-t135-p03",
+          "n": 12,
+          "A": 51,
+          "T": 135,
+          "W": 321,
+          "K": 963,
+          "outdegrees": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "4": 9,
+            "5": 3
+          },
+          "star_count": 84,
+          "extra_missing_triples": 1,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 22,
+            "full_vertex_cap": 35,
+            "maximum_extra_incidence_capacity": 12,
+            "required_extra_incidence": 3,
+            "survives": true
+          },
+          "ready_for_solver": true
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "A": 59,
+      "T": 174,
+      "W": 407,
+      "ordinary_previous_bound": 136,
+      "full_previous_W_bound": 322,
+      "profile_count_before_filter": 41,
+      "profile_count_after_filter": 40,
+      "surviving_defect_histogram": {
+        "0": 13,
+        "1": 8,
+        "2": 7,
+        "3": 6,
+        "4": 3,
+        "5": 2,
+        "6": 1
+      },
+      "profiles": [
+        {
+          "id": "n13-a59-t174-p01",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            1,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "1": 1,
+            "4": 2,
+            "5": 10
+          },
+          "star_count": 112,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a59-t174-p02",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            2,
+            2,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "2": 2,
+            "5": 11
+          },
+          "star_count": 112,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a59-t174-p03",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            2,
+            3,
+            3,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6
+          ],
+          "degree_multiplicity": {
+            "2": 1,
+            "3": 2,
+            "5": 9,
+            "6": 1
+          },
+          "star_count": 112,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a59-t174-p04",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            2,
+            3,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6,
+            6
+          ],
+          "degree_multiplicity": {
+            "2": 1,
+            "3": 1,
+            "4": 3,
+            "5": 6,
+            "6": 2
+          },
+          "star_count": 112,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a59-t174-p05",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            2,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            6,
+            6,
+            6
+          ],
+          "degree_multiplicity": {
+            "2": 1,
+            "4": 6,
+            "5": 3,
+            "6": 3
+          },
+          "star_count": 112,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a59-t174-p06",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            2,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            7
+          ],
+          "degree_multiplicity": {
+            "2": 1,
+            "4": 5,
+            "5": 6,
+            "7": 1
+          },
+          "star_count": 112,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a59-t174-p07",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            3,
+            3,
+            3,
+            3,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6,
+            6
+          ],
+          "degree_multiplicity": {
+            "3": 4,
+            "5": 7,
+            "6": 2
+          },
+          "star_count": 112,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a59-t174-p08",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            6,
+            6,
+            6
+          ],
+          "degree_multiplicity": {
+            "3": 3,
+            "4": 3,
+            "5": 4,
+            "6": 3
+          },
+          "star_count": 112,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a59-t174-p09",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            3,
+            3,
+            3,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            7
+          ],
+          "degree_multiplicity": {
+            "3": 3,
+            "4": 2,
+            "5": 7,
+            "7": 1
+          },
+          "star_count": 112,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a59-t174-p10",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            6,
+            6,
+            6,
+            6
+          ],
+          "degree_multiplicity": {
+            "3": 2,
+            "4": 6,
+            "5": 1,
+            "6": 4
+          },
+          "star_count": 112,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a59-t174-p11",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            6,
+            7
+          ],
+          "degree_multiplicity": {
+            "3": 2,
+            "4": 5,
+            "5": 4,
+            "6": 1,
+            "7": 1
+          },
+          "star_count": 112,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a59-t174-p12",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            6,
+            6,
+            7
+          ],
+          "degree_multiplicity": {
+            "3": 1,
+            "4": 8,
+            "5": 1,
+            "6": 2,
+            "7": 1
+          },
+          "star_count": 112,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a59-t174-p13",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            7,
+            7
+          ],
+          "degree_multiplicity": {
+            "4": 10,
+            "5": 1,
+            "7": 2
+          },
+          "star_count": 112,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a59-t174-p14",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            8
+          ],
+          "degree_multiplicity": {
+            "4": 9,
+            "5": 3,
+            "8": 1
+          },
+          "star_count": 112,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": -1,
+            "required_extra_incidence": 0,
+            "survives": false
+          },
+          "ready_for_solver": false
+        },
+        {
+          "id": "n13-a59-t174-p15",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            2,
+            3,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6
+          ],
+          "degree_multiplicity": {
+            "2": 1,
+            "3": 1,
+            "4": 2,
+            "5": 8,
+            "6": 1
+          },
+          "star_count": 111,
+          "extra_missing_triples": 1,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 13,
+            "required_extra_incidence": 3,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a59-t174-p16",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            2,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6,
+            6
+          ],
+          "degree_multiplicity": {
+            "2": 1,
+            "4": 5,
+            "5": 5,
+            "6": 2
+          },
+          "star_count": 111,
+          "extra_missing_triples": 1,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 13,
+            "required_extra_incidence": 3,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a59-t174-p17",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            3,
+            3,
+            3,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6,
+            6
+          ],
+          "degree_multiplicity": {
+            "3": 3,
+            "4": 2,
+            "5": 6,
+            "6": 2
+          },
+          "star_count": 111,
+          "extra_missing_triples": 1,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 13,
+            "required_extra_incidence": 3,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a59-t174-p18",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            6,
+            6,
+            6
+          ],
+          "degree_multiplicity": {
+            "3": 2,
+            "4": 5,
+            "5": 3,
+            "6": 3
+          },
+          "star_count": 111,
+          "extra_missing_triples": 1,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 13,
+            "required_extra_incidence": 3,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a59-t174-p19",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            7
+          ],
+          "degree_multiplicity": {
+            "3": 2,
+            "4": 4,
+            "5": 6,
+            "7": 1
+          },
+          "star_count": 111,
+          "extra_missing_triples": 1,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 13,
+            "required_extra_incidence": 3,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a59-t174-p20",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            6,
+            6,
+            6,
+            6
+          ],
+          "degree_multiplicity": {
+            "3": 1,
+            "4": 8,
+            "6": 4
+          },
+          "star_count": 111,
+          "extra_missing_triples": 1,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 13,
+            "required_extra_incidence": 3,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a59-t174-p21",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            6,
+            7
+          ],
+          "degree_multiplicity": {
+            "3": 1,
+            "4": 7,
+            "5": 3,
+            "6": 1,
+            "7": 1
+          },
+          "star_count": 111,
+          "extra_missing_triples": 1,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 13,
+            "required_extra_incidence": 3,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a59-t174-p22",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            6,
+            6,
+            7
+          ],
+          "degree_multiplicity": {
+            "4": 10,
+            "6": 2,
+            "7": 1
+          },
+          "star_count": 111,
+          "extra_missing_triples": 1,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 13,
+            "required_extra_incidence": 3,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a59-t174-p23",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            2,
+            3,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 10
+          },
+          "star_count": 110,
+          "extra_missing_triples": 2,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 26,
+            "required_extra_incidence": 6,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a59-t174-p24",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            2,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6
+          ],
+          "degree_multiplicity": {
+            "2": 1,
+            "4": 4,
+            "5": 7,
+            "6": 1
+          },
+          "star_count": 110,
+          "extra_missing_triples": 2,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 26,
+            "required_extra_incidence": 6,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a59-t174-p25",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            3,
+            3,
+            3,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6
+          ],
+          "degree_multiplicity": {
+            "3": 3,
+            "4": 1,
+            "5": 8,
+            "6": 1
+          },
+          "star_count": 110,
+          "extra_missing_triples": 2,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 26,
+            "required_extra_incidence": 6,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a59-t174-p26",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6,
+            6
+          ],
+          "degree_multiplicity": {
+            "3": 2,
+            "4": 4,
+            "5": 5,
+            "6": 2
+          },
+          "star_count": 110,
+          "extra_missing_triples": 2,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 26,
+            "required_extra_incidence": 6,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a59-t174-p27",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            6,
+            6,
+            6
+          ],
+          "degree_multiplicity": {
+            "3": 1,
+            "4": 7,
+            "5": 2,
+            "6": 3
+          },
+          "star_count": 110,
+          "extra_missing_triples": 2,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 26,
+            "required_extra_incidence": 6,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a59-t174-p28",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            7
+          ],
+          "degree_multiplicity": {
+            "3": 1,
+            "4": 6,
+            "5": 5,
+            "7": 1
+          },
+          "star_count": 110,
+          "extra_missing_triples": 2,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 26,
+            "required_extra_incidence": 6,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a59-t174-p29",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            6,
+            7
+          ],
+          "degree_multiplicity": {
+            "4": 9,
+            "5": 2,
+            "6": 1,
+            "7": 1
+          },
+          "star_count": 110,
+          "extra_missing_triples": 2,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 26,
+            "required_extra_incidence": 6,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a59-t174-p30",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            2,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "2": 1,
+            "4": 3,
+            "5": 9
+          },
+          "star_count": 109,
+          "extra_missing_triples": 3,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 39,
+            "required_extra_incidence": 9,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a59-t174-p31",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            3,
+            3,
+            3,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "3": 3,
+            "5": 10
+          },
+          "star_count": 109,
+          "extra_missing_triples": 3,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 39,
+            "required_extra_incidence": 9,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a59-t174-p32",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            3,
+            3,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6
+          ],
+          "degree_multiplicity": {
+            "3": 2,
+            "4": 3,
+            "5": 7,
+            "6": 1
+          },
+          "star_count": 109,
+          "extra_missing_triples": 3,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 39,
+            "required_extra_incidence": 9,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a59-t174-p33",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            6,
+            6
+          ],
+          "degree_multiplicity": {
+            "3": 1,
+            "4": 6,
+            "5": 4,
+            "6": 2
+          },
+          "star_count": 109,
+          "extra_missing_triples": 3,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 39,
+            "required_extra_incidence": 9,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a59-t174-p34",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            6,
+            6,
+            6
+          ],
+          "degree_multiplicity": {
+            "4": 9,
+            "5": 1,
+            "6": 3
+          },
+          "star_count": 109,
+          "extra_missing_triples": 3,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 39,
+            "required_extra_incidence": 9,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a59-t174-p35",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            7
+          ],
+          "degree_multiplicity": {
+            "4": 8,
+            "5": 4,
+            "7": 1
+          },
+          "star_count": 109,
+          "extra_missing_triples": 3,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 39,
+            "required_extra_incidence": 9,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a59-t174-p36",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            3,
+            3,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "3": 2,
+            "4": 2,
+            "5": 9
+          },
+          "star_count": 108,
+          "extra_missing_triples": 4,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 52,
+            "required_extra_incidence": 12,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a59-t174-p37",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6
+          ],
+          "degree_multiplicity": {
+            "3": 1,
+            "4": 5,
+            "5": 6,
+            "6": 1
+          },
+          "star_count": 108,
+          "extra_missing_triples": 4,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 52,
+            "required_extra_incidence": 12,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a59-t174-p38",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            6,
+            6
+          ],
+          "degree_multiplicity": {
+            "4": 8,
+            "5": 3,
+            "6": 2
+          },
+          "star_count": 108,
+          "extra_missing_triples": 4,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 52,
+            "required_extra_incidence": 12,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a59-t174-p39",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            3,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "3": 1,
+            "4": 4,
+            "5": 8
+          },
+          "star_count": 107,
+          "extra_missing_triples": 5,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 64,
+            "required_extra_incidence": 15,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a59-t174-p40",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6
+          ],
+          "degree_multiplicity": {
+            "4": 7,
+            "5": 5,
+            "6": 1
+          },
+          "star_count": 107,
+          "extra_missing_triples": 5,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 63,
+            "required_extra_incidence": 15,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a59-t174-p41",
+          "n": 13,
+          "A": 59,
+          "T": 174,
+          "W": 407,
+          "K": 1221,
+          "outdegrees": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "4": 6,
+            "5": 7
+          },
+          "star_count": 106,
+          "extra_missing_triples": 6,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 47,
+            "maximum_extra_incidence_capacity": 75,
+            "required_extra_incidence": 18,
+            "survives": true
+          },
+          "ready_for_solver": true
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "A": 60,
+      "T": 174,
+      "W": 408,
+      "ordinary_previous_bound": 136,
+      "full_previous_W_bound": 322,
+      "profile_count_before_filter": 6,
+      "profile_count_after_filter": 6,
+      "surviving_defect_histogram": {
+        "0": 3,
+        "1": 2,
+        "2": 1
+      },
+      "profiles": [
+        {
+          "id": "n13-a60-t174-p01",
+          "n": 13,
+          "A": 60,
+          "T": 174,
+          "W": 408,
+          "K": 1224,
+          "outdegrees": [
+            3,
+            3,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "3": 2,
+            "4": 1,
+            "5": 10
+          },
+          "star_count": 112,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 46,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a60-t174-p02",
+          "n": 13,
+          "A": 60,
+          "T": 174,
+          "W": 408,
+          "K": 1224,
+          "outdegrees": [
+            3,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6
+          ],
+          "degree_multiplicity": {
+            "3": 1,
+            "4": 4,
+            "5": 7,
+            "6": 1
+          },
+          "star_count": 112,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 46,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a60-t174-p03",
+          "n": 13,
+          "A": 60,
+          "T": 174,
+          "W": 408,
+          "K": 1224,
+          "outdegrees": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            6,
+            6
+          ],
+          "degree_multiplicity": {
+            "4": 7,
+            "5": 4,
+            "6": 2
+          },
+          "star_count": 112,
+          "extra_missing_triples": 0,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 46,
+            "maximum_extra_incidence_capacity": 0,
+            "required_extra_incidence": 0,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a60-t174-p04",
+          "n": 13,
+          "A": 60,
+          "T": 174,
+          "W": 408,
+          "K": 1224,
+          "outdegrees": [
+            3,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "3": 1,
+            "4": 3,
+            "5": 9
+          },
+          "star_count": 111,
+          "extra_missing_triples": 1,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 46,
+            "maximum_extra_incidence_capacity": 13,
+            "required_extra_incidence": 3,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a60-t174-p05",
+          "n": 13,
+          "A": 60,
+          "T": 174,
+          "W": 408,
+          "K": 1224,
+          "outdegrees": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6
+          ],
+          "degree_multiplicity": {
+            "4": 6,
+            "5": 6,
+            "6": 1
+          },
+          "star_count": 111,
+          "extra_missing_triples": 1,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 46,
+            "maximum_extra_incidence_capacity": 13,
+            "required_extra_incidence": 3,
+            "survives": true
+          },
+          "ready_for_solver": true
+        },
+        {
+          "id": "n13-a60-t174-p06",
+          "n": 13,
+          "A": 60,
+          "T": 174,
+          "W": 408,
+          "K": 1224,
+          "outdegrees": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "degree_multiplicity": {
+            "4": 5,
+            "5": 8
+          },
+          "star_count": 110,
+          "extra_missing_triples": 2,
+          "vertex_filter": {
+            "ordinary_vertex_cap": 28,
+            "full_vertex_cap": 46,
+            "maximum_extra_incidence_capacity": 26,
+            "required_extra_incidence": 6,
+            "survives": true
+          },
+          "ready_for_solver": true
+        }
+      ]
+    }
+  ],
+  "eleven_solver_priority": [
+    "n11-a42-t102",
+    "n11-a43-t101",
+    "n11-a41-t102"
+  ],
+  "conditional_stronger_scenario": {
+    "if_eleven_W_at_most_245": [
+      {
+        "n": 12,
+        "ordinary_T_bound": 136,
+        "full_W_bound": 321,
+        "full_K_bound": 963,
+        "first_counterexample_W": 321,
+        "counterexample_excluded": false,
+        "counterexample_count_pair_count": 2,
+        "counterexample_count_pairs": [
+          {
+            "A": 49,
+            "T": 136,
+            "W": 321
+          },
+          {
+            "A": 51,
+            "T": 135,
+            "W": 321
+          }
+        ]
+      },
+      {
+        "n": 13,
+        "ordinary_T_bound": 174,
+        "full_W_bound": 408,
+        "full_K_bound": 1224,
+        "first_counterexample_W": 407,
+        "counterexample_excluded": false,
+        "counterexample_count_pair_count": 2,
+        "counterexample_count_pairs": [
+          {
+            "A": 59,
+            "T": 174,
+            "W": 407
+          },
+          {
+            "A": 60,
+            "T": 174,
+            "W": 408
+          }
+        ]
+      },
+      {
+        "n": 14,
+        "ordinary_T_bound": 221,
+        "full_W_bound": 512,
+        "full_K_bound": 1536,
+        "first_counterexample_W": 509,
+        "counterexample_excluded": false,
+        "counterexample_count_pair_count": 7,
+        "counterexample_count_pairs": null
+      },
+      {
+        "n": 15,
+        "ordinary_T_bound": 276,
+        "full_W_bound": 632,
+        "full_K_bound": 1896,
+        "first_counterexample_W": 626,
+        "counterexample_excluded": false,
+        "counterexample_count_pair_count": 19,
+        "counterexample_count_pairs": null
+      },
+      {
+        "n": 16,
+        "ordinary_T_bound": 339,
+        "full_W_bound": 770,
+        "full_K_bound": 2310,
+        "first_counterexample_W": 759,
+        "counterexample_excluded": false,
+        "counterexample_count_pair_count": 45,
+        "counterexample_count_pairs": null
+      },
+      {
+        "n": 17,
+        "ordinary_T_bound": 411,
+        "full_W_bound": 926,
+        "full_K_bound": 2778,
+        "first_counterexample_W": 910,
+        "counterexample_excluded": false,
+        "counterexample_count_pair_count": 86,
+        "counterexample_count_pairs": null
+      },
+      {
+        "n": 18,
+        "ordinary_T_bound": 493,
+        "full_W_bound": 1102,
+        "full_K_bound": 3306,
+        "first_counterexample_W": 1081,
+        "counterexample_excluded": false,
+        "counterexample_count_pair_count": 148,
+        "counterexample_count_pairs": null
+      },
+      {
+        "n": 19,
+        "ordinary_T_bound": 585,
+        "full_W_bound": 1300,
+        "full_K_bound": 3900,
+        "first_counterexample_W": 1271,
+        "counterexample_excluded": false,
+        "counterexample_count_pair_count": 262,
+        "counterexample_count_pairs": null
+      },
+      {
+        "n": 20,
+        "ordinary_T_bound": 688,
+        "full_W_bound": 1520,
+        "full_K_bound": 4560,
+        "first_counterexample_W": 1482,
+        "counterexample_excluded": false,
+        "counterexample_count_pair_count": 432,
+        "counterexample_count_pairs": null
+      }
+    ],
+    "if_eleven_W_at_most_244": [
+      {
+        "n": 12,
+        "ordinary_T_bound": 136,
+        "full_W_bound": 320,
+        "full_K_bound": 960,
+        "first_counterexample_W": 321,
+        "counterexample_excluded": true,
+        "counterexample_count_pair_count": 0,
+        "counterexample_count_pairs": []
+      },
+      {
+        "n": 13,
+        "ordinary_T_bound": 174,
+        "full_W_bound": 408,
+        "full_K_bound": 1224,
+        "first_counterexample_W": 407,
+        "counterexample_excluded": false,
+        "counterexample_count_pair_count": 2,
+        "counterexample_count_pairs": [
+          {
+            "A": 59,
+            "T": 174,
+            "W": 407
+          },
+          {
+            "A": 60,
+            "T": 174,
+            "W": 408
+          }
+        ]
+      },
+      {
+        "n": 14,
+        "ordinary_T_bound": 221,
+        "full_W_bound": 512,
+        "full_K_bound": 1536,
+        "first_counterexample_W": 509,
+        "counterexample_excluded": false,
+        "counterexample_count_pair_count": 7,
+        "counterexample_count_pairs": null
+      },
+      {
+        "n": 15,
+        "ordinary_T_bound": 276,
+        "full_W_bound": 632,
+        "full_K_bound": 1896,
+        "first_counterexample_W": 626,
+        "counterexample_excluded": false,
+        "counterexample_count_pair_count": 19,
+        "counterexample_count_pairs": null
+      },
+      {
+        "n": 16,
+        "ordinary_T_bound": 339,
+        "full_W_bound": 770,
+        "full_K_bound": 2310,
+        "first_counterexample_W": 759,
+        "counterexample_excluded": false,
+        "counterexample_count_pair_count": 45,
+        "counterexample_count_pairs": null
+      },
+      {
+        "n": 17,
+        "ordinary_T_bound": 411,
+        "full_W_bound": 926,
+        "full_K_bound": 2778,
+        "first_counterexample_W": 910,
+        "counterexample_excluded": false,
+        "counterexample_count_pair_count": 86,
+        "counterexample_count_pairs": null
+      },
+      {
+        "n": 18,
+        "ordinary_T_bound": 493,
+        "full_W_bound": 1102,
+        "full_K_bound": 3306,
+        "first_counterexample_W": 1081,
+        "counterexample_excluded": false,
+        "counterexample_count_pair_count": 148,
+        "counterexample_count_pairs": null
+      },
+      {
+        "n": 19,
+        "ordinary_T_bound": 585,
+        "full_W_bound": 1300,
+        "full_K_bound": 3900,
+        "first_counterexample_W": 1271,
+        "counterexample_excluded": false,
+        "counterexample_count_pair_count": 262,
+        "counterexample_count_pairs": null
+      },
+      {
+        "n": 20,
+        "ordinary_T_bound": 688,
+        "full_W_bound": 1520,
+        "full_K_bound": 4560,
+        "first_counterexample_W": 1482,
+        "counterexample_excluded": false,
+        "counterexample_count_pair_count": 432,
+        "counterexample_count_pairs": null
+      }
+    ],
+    "these_stronger_inputs_are_not_established_by_this_scan": true
+  },
+  "script_sha256": "aabe5c2314b5e906f8fb20db0ada3e7f07ff6b691f0ca936c3c0824377d7e55f"
+}

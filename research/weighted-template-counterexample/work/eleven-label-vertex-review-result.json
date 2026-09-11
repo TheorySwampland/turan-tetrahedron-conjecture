@@ -1,0 +1,5488 @@
+{
+  "status": "passed",
+  "encoder_sha256": "ae4a3b43624132d32543f5f16d60ab89832b95cff033e4634f42fe616cfa633b",
+  "weighted_counter_cases": 4727,
+  "fixed_assignment_cases": 23444,
+  "direct_vertex_cut_checks": 92346,
+  "native_case_count": 440,
+  "native_cases": [
+    {
+      "degrees": [
+        0
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        0
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        0,
+        0
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        0,
+        0
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        0,
+        1
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        0,
+        1
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        1,
+        1
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        1,
+        1
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 0
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        1,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        2,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        1,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        1,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        2,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        2,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        3,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        3,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        3,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        3,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        3,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        3,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        3,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        3,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        3,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        3,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "status": "SAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        2,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "status": "UNSAT",
+      "ordinary_previous_bound": 1
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "UNSAT",
+      "exact_minimum_extra": 3,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "UNSAT",
+      "exact_minimum_extra": 3,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "UNSAT",
+      "exact_minimum_extra": 3,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "UNSAT",
+      "exact_minimum_extra": 3,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "status": "UNSAT",
+      "exact_minimum_extra": 3,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "status": "UNSAT",
+      "exact_minimum_extra": 3,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "status": "SAT",
+      "exact_minimum_extra": 3,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "status": "SAT",
+      "exact_minimum_extra": 3,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "status": "SAT",
+      "exact_minimum_extra": 3,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "status": "SAT",
+      "exact_minimum_extra": 3,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 5,
+      "symmetry": false,
+      "status": "SAT",
+      "exact_minimum_extra": 3,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 5,
+      "symmetry": true,
+      "status": "SAT",
+      "exact_minimum_extra": 3,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 6,
+      "symmetry": false,
+      "status": "SAT",
+      "exact_minimum_extra": 3,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "limit": 6,
+      "symmetry": true,
+      "status": "SAT",
+      "exact_minimum_extra": 3,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "UNSAT",
+      "exact_minimum_extra": 2,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "UNSAT",
+      "exact_minimum_extra": 2,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "UNSAT",
+      "exact_minimum_extra": 2,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "UNSAT",
+      "exact_minimum_extra": 2,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "status": "SAT",
+      "exact_minimum_extra": 2,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "status": "SAT",
+      "exact_minimum_extra": 2,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "status": "SAT",
+      "exact_minimum_extra": 2,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "status": "SAT",
+      "exact_minimum_extra": 2,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "status": "SAT",
+      "exact_minimum_extra": 2,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "status": "SAT",
+      "exact_minimum_extra": 2,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 5,
+      "symmetry": false,
+      "status": "SAT",
+      "exact_minimum_extra": 2,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 5,
+      "symmetry": true,
+      "status": "SAT",
+      "exact_minimum_extra": 2,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 6,
+      "symmetry": false,
+      "status": "SAT",
+      "exact_minimum_extra": 2,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "limit": 6,
+      "symmetry": true,
+      "status": "SAT",
+      "exact_minimum_extra": 2,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 0,
+      "symmetry": false,
+      "status": "UNSAT",
+      "exact_minimum_extra": 1,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 0,
+      "symmetry": true,
+      "status": "UNSAT",
+      "exact_minimum_extra": 1,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 1,
+      "symmetry": false,
+      "status": "SAT",
+      "exact_minimum_extra": 1,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 1,
+      "symmetry": true,
+      "status": "SAT",
+      "exact_minimum_extra": 1,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 2,
+      "symmetry": false,
+      "status": "SAT",
+      "exact_minimum_extra": 1,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 2,
+      "symmetry": true,
+      "status": "SAT",
+      "exact_minimum_extra": 1,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 3,
+      "symmetry": false,
+      "status": "SAT",
+      "exact_minimum_extra": 1,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 3,
+      "symmetry": true,
+      "status": "SAT",
+      "exact_minimum_extra": 1,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 4,
+      "symmetry": false,
+      "status": "SAT",
+      "exact_minimum_extra": 1,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 4,
+      "symmetry": true,
+      "status": "SAT",
+      "exact_minimum_extra": 1,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 5,
+      "symmetry": false,
+      "status": "SAT",
+      "exact_minimum_extra": 1,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 5,
+      "symmetry": true,
+      "status": "SAT",
+      "exact_minimum_extra": 1,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 6,
+      "symmetry": false,
+      "status": "SAT",
+      "exact_minimum_extra": 1,
+      "ordinary_previous_bound": 3
+    },
+    {
+      "degrees": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "limit": 6,
+      "symmetry": true,
+      "status": "SAT",
+      "exact_minimum_extra": 1,
+      "ordinary_previous_bound": 3
+    }
+  ],
+  "wall_seconds": 3.2029352079844102,
+  "review_python_cpu_seconds": 2.180383,
+  "native_cpu_seconds": 0.9470339999999999,
+  "isolated_cut_review": {
+    "status": "passed",
+    "isolated_vertex_clause_cases": 18710,
+    "rejected_assignments": 5712,
+    "wall_seconds": 1.7565121250227094,
+    "python_cpu_seconds": 1.746216
+  },
+  "certificate_review": {
+    "status": "passed",
+    "campaign": "research/weighted-template-counterexample/work/eleven-label-vertex-result.json",
+    "source_hashes": {
+      "source_sha256": "ae4a3b43624132d32543f5f16d60ab89832b95cff033e4634f42fe616cfa633b",
+      "defect_source_sha256": "f195564ea911a714a1774366f082e9679703b9fd8e6a8f0873bab1ed6d76ed57",
+      "orientation_source_sha256": "257c2a7636d0b6eb601ea1d26844c627fe93e96f495a9d14cc8b589c652854a8"
+    },
+    "expected_certificate_count": 16,
+    "verified_certificate_count": 16,
+    "verified_certificates": [
+      {
+        "profile_id": "n11-a42-t102-p01",
+        "manifest": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a42-t102-p01.json",
+        "status": "verified",
+        "cnf_sha256": "519b8023850eac32610b2ad8937252639f418c3202e7123b09cb993cb7fafb3c",
+        "retained_proof_sha256": "577fdfd08376ddfd3ee838f2ea41ed73130d776e4daed061b79e4a528909ddec",
+        "native_cpu_seconds": 0.241609,
+        "checker_output": "\nc turning on binary mode checking\n\nc parsing input formula with 11521 variables and 28090 clauses\n\nc finished parsing, read 564083 bytes from proof file\n\nc detected empty clause; start verification via backward checking\n\nc 6855 of 28090 clauses in core                            \n\nc 16606 of 16910 lemmas in core using 596008 resolution steps\n\nc 0 RAT lemmas in core; 1527 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.240 seconds\n"
+      },
+      {
+        "profile_id": "n11-a42-t102-p02",
+        "manifest": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a42-t102-p02.json",
+        "status": "verified",
+        "cnf_sha256": "4b4fca80d69d2f19fb566ef780785fe58002dac9a7db005269eeb07c916533ea",
+        "retained_proof_sha256": "4f932dbb32599e3271fc1d9bcb158c7f85ef9acbf1a6e8e6d46508c4734a563d",
+        "native_cpu_seconds": 0.5265729999999998,
+        "checker_output": "\nc turning on binary mode checking\n\nc parsing input formula with 11477 variables and 27903 clauses\n\nc finished parsing, read 1209683 bytes from proof file\n\nc detected empty clause; start verification via backward checking\n\nc 8095 of 27903 clauses in core                            \n\nc 29795 of 30249 lemmas in core using 1252617 resolution steps\n\nc 0 RAT lemmas in core; 3644 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.544 seconds\n"
+      },
+      {
+        "profile_id": "n11-a42-t102-p03",
+        "manifest": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a42-t102-p03.json",
+        "status": "verified",
+        "cnf_sha256": "b31b8fc28fbbf681bc6a0ffdc14be4ebbd9766f28def5a44f0393b25c49d32b6",
+        "retained_proof_sha256": "97035ab572c88df1bdd37f6cd62afac383aa1394fac751895523a16a7bb33107",
+        "native_cpu_seconds": 0.185556,
+        "checker_output": "\nc turning on binary mode checking\n\nc parsing input formula with 11658 variables and 28428 clauses\n\nc finished parsing, read 384148 bytes from proof file\n\nc detected empty clause; start verification via backward checking\n\nc 6341 of 28428 clauses in core                            \n\nc 10730 of 10990 lemmas in core using 423760 resolution steps\n\nc 0 RAT lemmas in core; 951 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.200 seconds\n"
+      },
+      {
+        "profile_id": "n11-a42-t102-p04",
+        "manifest": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a42-t102-p04.json",
+        "status": "verified",
+        "cnf_sha256": "aa1be9e964e3adf4d72c84dbf3173a73413273ae138c6a85cf771ba1fd942c20",
+        "retained_proof_sha256": "77ee89a2c59f46b2f5374ea8b43eef9ba7ed6e641349f75d5ca10e4c952772b8",
+        "native_cpu_seconds": 1.057753,
+        "checker_output": "\nc turning on binary mode checking\n\nc parsing input formula with 12169 variables and 29871 clauses\n\nc finished parsing, read 2337150 bytes from proof file\n\nc detected empty clause; start verification via backward checking\n\nc 9821 of 29871 clauses in core                            \n\nc 52410 of 53209 lemmas in core using 3994014 resolution steps\n\nc 0 RAT lemmas in core; 7023 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 1.111 seconds\n"
+      },
+      {
+        "profile_id": "n11-a42-t102-p06",
+        "manifest": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a42-t102-p06.json",
+        "status": "verified",
+        "cnf_sha256": "84704aadd95a45a935eecaad57ee0e58b9f3067d5b2caaaaeffadc71da662a94",
+        "retained_proof_sha256": "6747061f1a4f2f6702c2c417af945dd3288b5da3cc835228e073dd2853256fc6",
+        "native_cpu_seconds": 0.387512,
+        "checker_output": "\nc turning on binary mode checking\n\nc parsing input formula with 13044 variables and 32334 clauses\n\nc finished parsing, read 913403 bytes from proof file\n\nc detected empty clause; start verification via backward checking\n\nc 7665 of 32334 clauses in core                            \n\nc 22866 of 23302 lemmas in core using 1469147 resolution steps\n\nc 0 RAT lemmas in core; 2487 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.386 seconds\n"
+      },
+      {
+        "profile_id": "n11-a43-t101-p01",
+        "manifest": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a43-t101-p01.json",
+        "status": "verified",
+        "cnf_sha256": "9aedb3836e6f7f95dfc70f029dc07648d2319cba521c89d2b5f48a9bfa6005f4",
+        "retained_proof_sha256": "09ac37dbc929fd4649f38e181d7dd283529c065b33010fb4191cda51f807ce8d",
+        "native_cpu_seconds": 0.1682220000000003,
+        "checker_output": "\nc turning on binary mode checking\n\nc parsing input formula with 12725 variables and 31138 clauses\n\nc finished parsing, read 340219 bytes from proof file\n\nc detected empty clause; start verification via backward checking\n\nc 6761 of 31138 clauses in core                            \n\nc 9419 of 9597 lemmas in core using 328869 resolution steps\n\nc 0 RAT lemmas in core; 844 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.167 seconds\n"
+      },
+      {
+        "profile_id": "n11-a43-t101-p02",
+        "manifest": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a43-t101-p02.json",
+        "status": "verified",
+        "cnf_sha256": "ee9790d92b86628322686adc1659d6ddfdcdc8483d0e50226cee0b2ebedd3091",
+        "retained_proof_sha256": "378116bb4420cb4143fcd62aec76fbb59d4f5e73373e49518597283cb11394a3",
+        "native_cpu_seconds": 0.3235540000000001,
+        "checker_output": "\nc turning on binary mode checking\n\nc parsing input formula with 13563 variables and 33489 clauses\n\nc finished parsing, read 669350 bytes from proof file\n\nc detected empty clause; start verification via backward checking\n\nc 6920 of 33489 clauses in core                            \n\nc 16801 of 17179 lemmas in core using 1031217 resolution steps\n\nc 0 RAT lemmas in core; 2165 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.324 seconds\n"
+      },
+      {
+        "profile_id": "n11-a41-t102-p01",
+        "manifest": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p01.json",
+        "status": "verified",
+        "cnf_sha256": "0cf94efe790aa249420714a94743ca9777fd4c2c8c89ef4ff0242510a40e7d63",
+        "retained_proof_sha256": "f30d6433c627ffd06c08e016a000902770235f38c737619fd1c31d348787abbc",
+        "native_cpu_seconds": 0.09576099999999976,
+        "checker_output": "\nc turning on binary mode checking\n\nc parsing input formula with 11581 variables and 28308 clauses\n\nc finished parsing, read 176496 bytes from proof file\n\nc detected empty clause; start verification via backward checking\n\nc 5270 of 28308 clauses in core                            \n\nc 4987 of 5115 lemmas in core using 185427 resolution steps\n\nc 0 RAT lemmas in core; 281 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.094 seconds\n"
+      },
+      {
+        "profile_id": "n11-a41-t102-p02",
+        "manifest": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p02.json",
+        "status": "verified",
+        "cnf_sha256": "513f7212bf14c4be96f8df5b04214359f3589b7b3a188163899b7c4a4bfd243f",
+        "retained_proof_sha256": "c66bc59dce9fb6ec205e7b5219b45b77f183eb7d4f1bc215e08b1c075d3bc6a0",
+        "native_cpu_seconds": 0.42427800000000004,
+        "checker_output": "\nc turning on binary mode checking\n\nc parsing input formula with 11195 variables and 27095 clauses\n\nc finished parsing, read 1034733 bytes from proof file\n\nc detected empty clause; start verification via backward checking\n\nc 7585 of 27095 clauses in core                            \n\nc 28988 of 29497 lemmas in core using 1058448 resolution steps\n\nc 0 RAT lemmas in core; 3495 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.426 seconds\n"
+      },
+      {
+        "profile_id": "n11-a41-t102-p03",
+        "manifest": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p03.json",
+        "status": "verified",
+        "cnf_sha256": "9fcc280d492af8ef350a25934c695895a25988901309ff1cfdfca64a92e90ae8",
+        "retained_proof_sha256": "130b51f8fd5cc34b0e10a2e201d1b6d98bef5fd78e97a2b8454a75290319bd92",
+        "native_cpu_seconds": 0.10234899999999986,
+        "checker_output": "\nc turning on binary mode checking\n\nc parsing input formula with 11566 variables and 28190 clauses\n\nc finished parsing, read 214898 bytes from proof file\n\nc detected empty clause; start verification via backward checking\n\nc 5140 of 28190 clauses in core                            \n\nc 6337 of 6514 lemmas in core using 196806 resolution steps\n\nc 0 RAT lemmas in core; 654 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.100 seconds\n"
+      },
+      {
+        "profile_id": "n11-a41-t102-p04",
+        "manifest": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p04.json",
+        "status": "verified",
+        "cnf_sha256": "d2e1a9194b37def4170db30af3e6433b4c7503dd37fd888b4e53be62ffb2e6e9",
+        "retained_proof_sha256": "a1f5699c24b7da0a487c6e99ffd94584b0d6e6cbee58dc3f6a9a5901fdc23380",
+        "native_cpu_seconds": 0.153468,
+        "checker_output": "\nc turning on binary mode checking\n\nc parsing input formula with 11344 variables and 27496 clauses\n\nc finished parsing, read 327740 bytes from proof file\n\nc detected empty clause; start verification via backward checking\n\nc 6212 of 27496 clauses in core                            \n\nc 10857 of 11063 lemmas in core using 388396 resolution steps\n\nc 0 RAT lemmas in core; 701 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.152 seconds\n"
+      },
+      {
+        "profile_id": "n11-a41-t102-p05",
+        "manifest": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p05.json",
+        "status": "verified",
+        "cnf_sha256": "6fa920f8aeeee4c3f784d6b2829747f225405b145c5d93a5493a77edf9869628",
+        "retained_proof_sha256": "5b4e88ae8848bee6a1aefee5bc099c3c9f531e6a0f47982ad3fde7e45dd5d213",
+        "native_cpu_seconds": 0.46194100000000066,
+        "checker_output": "\nc turning on binary mode checking\n\nc parsing input formula with 11148 variables and 26853 clauses\n\nc finished parsing, read 1128634 bytes from proof file\n\nc detected empty clause; start verification via backward checking\n\nc 7133 of 26853 clauses in core                            \n\nc 31126 of 31630 lemmas in core using 1209671 resolution steps\n\nc 0 RAT lemmas in core; 3276 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.461 seconds\n"
+      },
+      {
+        "profile_id": "n11-a41-t102-p06",
+        "manifest": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p06.json",
+        "status": "verified",
+        "cnf_sha256": "dc1738af63c2c99440999d1fd622cf1794d77d612a5da3550fdbb0a1ab8107fd",
+        "retained_proof_sha256": "8d5726e5510a60fb639fa4106a2654f237070c29a9f3384e89057f96638d12c9",
+        "native_cpu_seconds": 0.33268699999999946,
+        "checker_output": "\nc turning on binary mode checking\n\nc parsing input formula with 11177 variables and 26922 clauses\n\nc finished parsing, read 872206 bytes from proof file\n\nc detected empty clause; start verification via backward checking\n\nc 7278 of 26922 clauses in core                            \n\nc 22231 of 22570 lemmas in core using 821376 resolution steps\n\nc 0 RAT lemmas in core; 2694 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.331 seconds\n"
+      },
+      {
+        "profile_id": "n11-a41-t102-p07",
+        "manifest": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p07.json",
+        "status": "verified",
+        "cnf_sha256": "c1c4ad6688ff461fa950f3fcf3915075bc9f81250cc2be5ec32fa3a260e905a5",
+        "retained_proof_sha256": "58e7385c23238835647459142adcc4225a072440be891fac9e2c4b167ac7ec35",
+        "native_cpu_seconds": 0.16876299999999994,
+        "checker_output": "\nc turning on binary mode checking\n\nc parsing input formula with 11171 variables and 26849 clauses\n\nc finished parsing, read 402313 bytes from proof file\n\nc detected empty clause; start verification via backward checking\n\nc 6268 of 26849 clauses in core                            \n\nc 10380 of 10566 lemmas in core using 389755 resolution steps\n\nc 0 RAT lemmas in core; 1059 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.170 seconds\n"
+      },
+      {
+        "profile_id": "n11-a41-t102-p08",
+        "manifest": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p08.json",
+        "status": "verified",
+        "cnf_sha256": "472887d1f74aa13b420df9fcea2e88fc98db0786d352a297840505a7f7c57928",
+        "retained_proof_sha256": "a8f60930ea6a807130a3298689f6dae8f16cec7c964c82e44c7a82ba5d534298",
+        "native_cpu_seconds": 0.04836700000000002,
+        "checker_output": "\nc turning on binary mode checking\n\nc parsing input formula with 11574 variables and 27985 clauses\n\nc finished parsing, read 44776 bytes from proof file\n\nc detected empty clause; start verification via backward checking\n\nc 1357 of 27985 clauses in core                            \n\nc 496 of 498 lemmas in core using 58288 resolution steps\n\nc 0 RAT lemmas in core; 105 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.046 seconds\n"
+      },
+      {
+        "profile_id": "n11-a41-t102-p15",
+        "manifest": "research/weighted-template-counterexample/work/eleven-label-vertex/n11-a41-t102-p15.json",
+        "status": "verified",
+        "cnf_sha256": "b5eac255ceaa06659cfb454bbf51da816e3af3b738afee63a2bf6b1e4167d98b",
+        "retained_proof_sha256": "029e8b7b421e043bef06e0455f686c9586c1cc784d526ffb55057d4337aed01e",
+        "native_cpu_seconds": 0.9580929999999999,
+        "checker_output": "\nc turning on binary mode checking\n\nc parsing input formula with 11774 variables and 28441 clauses\n\nc finished parsing, read 2602516 bytes from proof file\n\nc detected empty clause; start verification via backward checking\n\nc 9398 of 28441 clauses in core                            \n\nc 50906 of 51655 lemmas in core using 3932528 resolution steps\n\nc 0 RAT lemmas in core; 7421 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 0.965 seconds\n"
+      }
+    ],
+    "unreplayed_profiles": [],
+    "native_cpu_budget": 20.0,
+    "wall_seconds": 6.14148412499344,
+    "python_cpu_seconds": 0.33348,
+    "native_cpu_seconds": 5.636486
+  }
+}
