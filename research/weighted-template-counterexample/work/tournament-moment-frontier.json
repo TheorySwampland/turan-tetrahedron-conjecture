@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "symbolic_identity_count": 9,
+  "weighted_tournament_fixtures": 6132,
+  "high_q_frontier_fixtures": 1228,
+  "stability_equality_fixtures": 4,
+  "rational_tangent_fixtures": 336,
+  "below_threshold_obstruction": {
+    "q": "29/50",
+    "pair_weights": [
+      7,
+      3
+    ],
+    "pair_energy": "559/1000",
+    "transitive_weights": [
+      135,
+      52,
+      3
+    ],
+    "transitive_energy": "3827539/6859000",
+    "energy_decrease": "3321/3429500"
+  },
+  "optimal_stability_coefficient": "5/4",
+  "exact_frontier_interval": [
+    "3/5",
+    "1"
+  ],
+  "full_frontier_below_three_fifths_claimed": false,
+  "source_sha256": "6b354102faa4709e413abd2b0e7e15489ba7411afb01a5f1b32856e41dd5c005",
+  "cpu_seconds": 0.398183,
+  "peak_rss_bytes": 23150592
+}

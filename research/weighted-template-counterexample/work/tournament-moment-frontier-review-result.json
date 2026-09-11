@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "count": {
+    "composition_tournaments": 7680,
+    "strict_source_flips": 384,
+    "scaled_tangent_gap_identities": 234,
+    "exact_two_atom_minima": 234,
+    "radical_comparator_cases": 12,
+    "derivative_interval_cases": 19
+  },
+  "equality_cases": "Singleton and balanced directed C3, with zero padding",
+  "tangent_gap_factor": "3*h^3*(u-v)^2*(2*u*v+1+v^2)/(16*v)",
+  "below_threshold_obstruction": {
+    "q": "29/50",
+    "energy": "3827539/6859000",
+    "pair_energy": "559/1000",
+    "decrease": "3321/3429500"
+  },
+  "source_sha256": {
+    "tournament-moment-frontier.py": "6b354102faa4709e413abd2b0e7e15489ba7411afb01a5f1b32856e41dd5c005",
+    "tournament-moment-frontier.json": "eb2628b600f0ac7bc5949675cdae5411e002c7f5b9fc1b79493711891d879e5e",
+    "tail-moment-bound.py": "cd6ac42a79e3e75159270f706d8c3a89f06953c8a04586717a2b1b1b89adbd4f"
+  },
+  "review_source_sha256": "50658c34a64b0f5d9c11bfb06d67d5233801e78da8a98a9ae694649f3e0218ef",
+  "cpu_seconds": 0.40354500000000004,
+  "peak_rss_bytes": 25362432,
+  "producer_fixture_functions_called": false,
+  "numerical_search_performed": false
+}
