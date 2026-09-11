@@ -1,0 +1,1142 @@
+{
+  "status": "PASS",
+  "scope": "Original assembled relaxation, one positive tail incidence type; all eight patterns.",
+  "proof_method": "Analytic piecewise scalar optimization and exact polynomial positivity certificates.",
+  "finite_fixtures_prove_universal_bound": false,
+  "stochastic_search_used": false,
+  "native_solver_used": false,
+  "counts": {
+    "bernstein_coefficients": 72,
+    "cubic_positivity_checks": 63,
+    "nonnegative_monomial_remainders": 8,
+    "rational_I_branch_checks": 324,
+    "radical_comparisons_exact": 3,
+    "exact_translation_checks": 3240,
+    "four_label_orientation_weight_cases": 648,
+    "full_multiset_checks": 22680
+  },
+  "polynomial_certificates": {
+    "001": {
+      "first_three_C_A_B_D": [
+        [
+          "0",
+          "15",
+          "-12",
+          "5"
+        ],
+        [
+          "0",
+          "11",
+          "-19/2",
+          "5"
+        ],
+        [
+          "11/12",
+          "6",
+          "-7",
+          "5"
+        ]
+      ],
+      "last_factorization": "(r-3/5)^2*(5*r+3/2)+567/200"
+    },
+    "010": [
+      [
+        [
+          "0",
+          "15",
+          "-12",
+          "5"
+        ],
+        [
+          "0",
+          "15",
+          "-12",
+          "5"
+        ],
+        [
+          "0",
+          "15",
+          "-12",
+          "5"
+        ]
+      ],
+      [
+        [
+          "0",
+          "20",
+          "-14",
+          "5"
+        ],
+        [
+          "0",
+          "31/2",
+          "-47/4",
+          "5"
+        ],
+        [
+          "0",
+          "11",
+          "-19/2",
+          "5"
+        ]
+      ],
+      [
+        [
+          "11/12",
+          "105/4",
+          "-16",
+          "5"
+        ],
+        [
+          "11/12",
+          "15",
+          "-23/2",
+          "5"
+        ],
+        [
+          "11/12",
+          "33/4",
+          "-7",
+          "5"
+        ]
+      ],
+      [
+        [
+          "27/8",
+          "135/4",
+          "-18",
+          "5"
+        ],
+        [
+          "27/8",
+          "27/2",
+          "-45/4",
+          "5"
+        ],
+        [
+          "27/8",
+          "27/4",
+          "-9/2",
+          "5"
+        ]
+      ]
+    ],
+    "100": [
+      [
+        [
+          "0",
+          "15",
+          "-12",
+          "5"
+        ],
+        [
+          "0",
+          "15",
+          "-12",
+          "5"
+        ],
+        [
+          "0",
+          "15",
+          "-12",
+          "5"
+        ],
+        [
+          "0",
+          "15",
+          "-12",
+          "5"
+        ]
+      ],
+      [
+        [
+          "0",
+          "11",
+          "-19/2",
+          "5"
+        ],
+        [
+          "0",
+          "11",
+          "-19/2",
+          "5"
+        ],
+        [
+          "0",
+          "11",
+          "-19/2",
+          "5"
+        ],
+        [
+          "0",
+          "11",
+          "-19/2",
+          "5"
+        ]
+      ],
+      [
+        [
+          "11/12",
+          "33/4",
+          "-7",
+          "5"
+        ],
+        [
+          "11/12",
+          "27/4",
+          "-7",
+          "5"
+        ],
+        [
+          "11/12",
+          "27/4",
+          "-7",
+          "5"
+        ],
+        [
+          "11/12",
+          "33/4",
+          "-7",
+          "5"
+        ]
+      ],
+      [
+        [
+          "27/8",
+          "27/4",
+          "-9/2",
+          "5"
+        ],
+        [
+          "27/8",
+          "9/4",
+          "-9/2",
+          "5"
+        ],
+        [
+          "9/4",
+          "9/4",
+          "-9/2",
+          "5"
+        ],
+        [
+          "27/8",
+          "27/4",
+          "-9/2",
+          "5"
+        ]
+      ]
+    ],
+    "011": {
+      "first_half": [
+        [
+          [
+            "0",
+            "15",
+            "-12",
+            "5"
+          ],
+          [
+            "0",
+            "15",
+            "-3",
+            "5"
+          ],
+          [
+            "0",
+            "15",
+            "3/2",
+            "11/4"
+          ],
+          [
+            "0",
+            "15",
+            "3/2",
+            "13/8"
+          ]
+        ],
+        [
+          [
+            "0",
+            "11",
+            "-19/2",
+            "5"
+          ],
+          [
+            "0",
+            "11",
+            "-2",
+            "5"
+          ],
+          [
+            "0",
+            "11",
+            "7/4",
+            "11/4"
+          ],
+          [
+            "0",
+            "11",
+            "7/4",
+            "13/8"
+          ]
+        ],
+        [
+          [
+            "11/12",
+            "33/4",
+            "-7",
+            "5"
+          ],
+          [
+            "11/12",
+            "33/4",
+            "-1",
+            "5"
+          ],
+          [
+            "11/12",
+            "33/4",
+            "2",
+            "11/4"
+          ],
+          [
+            "11/12",
+            "33/4",
+            "2",
+            "13/8"
+          ]
+        ],
+        [
+          [
+            "27/8",
+            "27/4",
+            "-9/2",
+            "5"
+          ],
+          [
+            "27/8",
+            "27/4",
+            "0",
+            "5"
+          ],
+          [
+            "27/8",
+            "27/4",
+            "9/4",
+            "11/4"
+          ],
+          [
+            "27/8",
+            "27/4",
+            "9/4",
+            "13/8"
+          ]
+        ]
+      ],
+      "second_half": [
+        [
+          [
+            "0",
+            "15",
+            "3/2",
+            "13/8"
+          ],
+          [
+            "0",
+            "15",
+            "3/2",
+            "1/2"
+          ],
+          [
+            "0",
+            "15",
+            "-3",
+            "1/2"
+          ],
+          [
+            "0",
+            "15",
+            "-12",
+            "5"
+          ]
+        ],
+        [
+          [
+            "0",
+            "11",
+            "7/4",
+            "13/8"
+          ],
+          [
+            "0",
+            "11",
+            "7/4",
+            "1/2"
+          ],
+          [
+            "0",
+            "11",
+            "-2",
+            "1/2"
+          ],
+          [
+            "0",
+            "11",
+            "-19/2",
+            "5"
+          ]
+        ],
+        [
+          [
+            "11/12",
+            "33/4",
+            "2",
+            "13/8"
+          ],
+          [
+            "11/12",
+            "33/4",
+            "2",
+            "1/2"
+          ],
+          [
+            "11/12",
+            "33/4",
+            "-1",
+            "1/2"
+          ],
+          [
+            "11/12",
+            "33/4",
+            "-7",
+            "5"
+          ]
+        ],
+        [
+          [
+            "27/8",
+            "27/4",
+            "9/4",
+            "13/8"
+          ],
+          [
+            "27/8",
+            "27/4",
+            "9/4",
+            "1/2"
+          ],
+          [
+            "27/8",
+            "27/4",
+            "0",
+            "1/2"
+          ],
+          [
+            "27/8",
+            "27/4",
+            "-9/2",
+            "5"
+          ]
+        ]
+      ]
+    },
+    "110": {
+      "r_le_one_discriminant": "20*A-B^2=75*(l-4/5)^2+108",
+      "r_ge_one_lower_bound": "l^2*(11+5*l)+81/20"
+    },
+    "101": {
+      "x_larger": {
+        "coefficients": [
+          [
+            {
+              "powers": [
+                0,
+                0,
+                0
+              ],
+              "coefficient": "8"
+            },
+            {
+              "powers": [
+                0,
+                0,
+                1
+              ],
+              "coefficient": "6"
+            },
+            {
+              "powers": [
+                0,
+                0,
+                2
+              ],
+              "coefficient": "3"
+            },
+            {
+              "powers": [
+                0,
+                0,
+                3
+              ],
+              "coefficient": "5"
+            },
+            {
+              "powers": [
+                0,
+                1,
+                0
+              ],
+              "coefficient": "6"
+            },
+            {
+              "powers": [
+                0,
+                1,
+                1
+              ],
+              "coefficient": "6"
+            },
+            {
+              "powers": [
+                0,
+                1,
+                2
+              ],
+              "coefficient": "15"
+            },
+            {
+              "powers": [
+                0,
+                2,
+                0
+              ],
+              "coefficient": "3"
+            },
+            {
+              "powers": [
+                0,
+                2,
+                1
+              ],
+              "coefficient": "15"
+            },
+            {
+              "powers": [
+                0,
+                3,
+                0
+              ],
+              "coefficient": "5"
+            }
+          ],
+          [
+            {
+              "powers": [
+                0,
+                0,
+                0
+              ],
+              "coefficient": "13/2"
+            },
+            {
+              "powers": [
+                0,
+                0,
+                1
+              ],
+              "coefficient": "7"
+            },
+            {
+              "powers": [
+                0,
+                0,
+                2
+              ],
+              "coefficient": "11/2"
+            },
+            {
+              "powers": [
+                0,
+                0,
+                3
+              ],
+              "coefficient": "5"
+            },
+            {
+              "powers": [
+                0,
+                1,
+                0
+              ],
+              "coefficient": "7"
+            },
+            {
+              "powers": [
+                0,
+                1,
+                1
+              ],
+              "coefficient": "2"
+            },
+            {
+              "powers": [
+                0,
+                1,
+                2
+              ],
+              "coefficient": "15"
+            },
+            {
+              "powers": [
+                0,
+                2,
+                0
+              ],
+              "coefficient": "11/2"
+            },
+            {
+              "powers": [
+                0,
+                2,
+                1
+              ],
+              "coefficient": "15"
+            },
+            {
+              "powers": [
+                0,
+                3,
+                0
+              ],
+              "coefficient": "5"
+            }
+          ],
+          [
+            {
+              "powers": [
+                0,
+                0,
+                0
+              ],
+              "coefficient": "43/6"
+            },
+            {
+              "powers": [
+                0,
+                0,
+                1
+              ],
+              "coefficient": "7"
+            },
+            {
+              "powers": [
+                0,
+                0,
+                2
+              ],
+              "coefficient": "8"
+            },
+            {
+              "powers": [
+                0,
+                0,
+                3
+              ],
+              "coefficient": "5"
+            },
+            {
+              "powers": [
+                0,
+                1,
+                0
+              ],
+              "coefficient": "37/4"
+            },
+            {
+              "powers": [
+                0,
+                1,
+                1
+              ],
+              "coefficient": "-2"
+            },
+            {
+              "powers": [
+                0,
+                1,
+                2
+              ],
+              "coefficient": "15"
+            },
+            {
+              "powers": [
+                0,
+                2,
+                0
+              ],
+              "coefficient": "8"
+            },
+            {
+              "powers": [
+                0,
+                2,
+                1
+              ],
+              "coefficient": "15"
+            },
+            {
+              "powers": [
+                0,
+                3,
+                0
+              ],
+              "coefficient": "5"
+            }
+          ],
+          [
+            {
+              "powers": [
+                0,
+                0,
+                0
+              ],
+              "coefficient": "85/8"
+            },
+            {
+              "powers": [
+                0,
+                0,
+                1
+              ],
+              "coefficient": "6"
+            },
+            {
+              "powers": [
+                0,
+                0,
+                2
+              ],
+              "coefficient": "21/2"
+            },
+            {
+              "powers": [
+                0,
+                0,
+                3
+              ],
+              "coefficient": "5"
+            },
+            {
+              "powers": [
+                0,
+                1,
+                0
+              ],
+              "coefficient": "51/4"
+            },
+            {
+              "powers": [
+                0,
+                1,
+                1
+              ],
+              "coefficient": "-6"
+            },
+            {
+              "powers": [
+                0,
+                1,
+                2
+              ],
+              "coefficient": "15"
+            },
+            {
+              "powers": [
+                0,
+                2,
+                0
+              ],
+              "coefficient": "21/2"
+            },
+            {
+              "powers": [
+                0,
+                2,
+                1
+              ],
+              "coefficient": "15"
+            },
+            {
+              "powers": [
+                0,
+                3,
+                0
+              ],
+              "coefficient": "5"
+            }
+          ]
+        ],
+        "square_multipliers": [
+          "0",
+          "0",
+          "1",
+          "3"
+        ]
+      },
+      "z_larger": {
+        "coefficients": [
+          [
+            {
+              "powers": [
+                0,
+                0,
+                0
+              ],
+              "coefficient": "8"
+            },
+            {
+              "powers": [
+                0,
+                0,
+                1
+              ],
+              "coefficient": "6"
+            },
+            {
+              "powers": [
+                0,
+                0,
+                2
+              ],
+              "coefficient": "3"
+            },
+            {
+              "powers": [
+                0,
+                0,
+                3
+              ],
+              "coefficient": "5"
+            },
+            {
+              "powers": [
+                0,
+                1,
+                0
+              ],
+              "coefficient": "6"
+            },
+            {
+              "powers": [
+                0,
+                1,
+                1
+              ],
+              "coefficient": "6"
+            },
+            {
+              "powers": [
+                0,
+                1,
+                2
+              ],
+              "coefficient": "15"
+            },
+            {
+              "powers": [
+                0,
+                2,
+                0
+              ],
+              "coefficient": "3"
+            },
+            {
+              "powers": [
+                0,
+                2,
+                1
+              ],
+              "coefficient": "15"
+            },
+            {
+              "powers": [
+                0,
+                3,
+                0
+              ],
+              "coefficient": "5"
+            }
+          ],
+          [
+            {
+              "powers": [
+                0,
+                0,
+                0
+              ],
+              "coefficient": "13/2"
+            },
+            {
+              "powers": [
+                0,
+                0,
+                1
+              ],
+              "coefficient": "7"
+            },
+            {
+              "powers": [
+                0,
+                0,
+                2
+              ],
+              "coefficient": "11/2"
+            },
+            {
+              "powers": [
+                0,
+                0,
+                3
+              ],
+              "coefficient": "5"
+            },
+            {
+              "powers": [
+                0,
+                1,
+                0
+              ],
+              "coefficient": "7"
+            },
+            {
+              "powers": [
+                0,
+                1,
+                1
+              ],
+              "coefficient": "2"
+            },
+            {
+              "powers": [
+                0,
+                1,
+                2
+              ],
+              "coefficient": "15"
+            },
+            {
+              "powers": [
+                0,
+                2,
+                0
+              ],
+              "coefficient": "11/2"
+            },
+            {
+              "powers": [
+                0,
+                2,
+                1
+              ],
+              "coefficient": "15"
+            },
+            {
+              "powers": [
+                0,
+                3,
+                0
+              ],
+              "coefficient": "5"
+            }
+          ],
+          [
+            {
+              "powers": [
+                0,
+                0,
+                0
+              ],
+              "coefficient": "59/12"
+            },
+            {
+              "powers": [
+                0,
+                0,
+                1
+              ],
+              "coefficient": "37/4"
+            },
+            {
+              "powers": [
+                0,
+                0,
+                2
+              ],
+              "coefficient": "8"
+            },
+            {
+              "powers": [
+                0,
+                0,
+                3
+              ],
+              "coefficient": "5"
+            },
+            {
+              "powers": [
+                0,
+                1,
+                0
+              ],
+              "coefficient": "7"
+            },
+            {
+              "powers": [
+                0,
+                1,
+                1
+              ],
+              "coefficient": "-2"
+            },
+            {
+              "powers": [
+                0,
+                1,
+                2
+              ],
+              "coefficient": "15"
+            },
+            {
+              "powers": [
+                0,
+                2,
+                0
+              ],
+              "coefficient": "8"
+            },
+            {
+              "powers": [
+                0,
+                2,
+                1
+              ],
+              "coefficient": "15"
+            },
+            {
+              "powers": [
+                0,
+                3,
+                0
+              ],
+              "coefficient": "5"
+            }
+          ],
+          [
+            {
+              "powers": [
+                0,
+                0,
+                0
+              ],
+              "coefficient": "31/8"
+            },
+            {
+              "powers": [
+                0,
+                0,
+                1
+              ],
+              "coefficient": "51/4"
+            },
+            {
+              "powers": [
+                0,
+                0,
+                2
+              ],
+              "coefficient": "21/2"
+            },
+            {
+              "powers": [
+                0,
+                0,
+                3
+              ],
+              "coefficient": "5"
+            },
+            {
+              "powers": [
+                0,
+                1,
+                0
+              ],
+              "coefficient": "6"
+            },
+            {
+              "powers": [
+                0,
+                1,
+                1
+              ],
+              "coefficient": "-6"
+            },
+            {
+              "powers": [
+                0,
+                1,
+                2
+              ],
+              "coefficient": "15"
+            },
+            {
+              "powers": [
+                0,
+                2,
+                0
+              ],
+              "coefficient": "21/2"
+            },
+            {
+              "powers": [
+                0,
+                2,
+                1
+              ],
+              "coefficient": "15"
+            },
+            {
+              "powers": [
+                0,
+                3,
+                0
+              ],
+              "coefficient": "5"
+            }
+          ]
+        ],
+        "square_multipliers": [
+          "0",
+          "0",
+          "1",
+          "3"
+        ]
+      }
+    }
+  },
+  "dependencies_sha256": {
+    "adjacent-one-type-check.py": "2543eaee01951c69b79fff38bb6efa7acd28ccc5a87a128fcf19af84cb3eccff",
+    "adjacent-type-energy-check.py": "e3af83d996073f6bcbd1a1e4f03091d0be7fd23bd6e7a0f471a26516b2d31cac",
+    "template.py": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db",
+    "adjacent-flow-obstacle.md": "51cae5a2d3a4811581f8e1c083b68e015409f66d4c8cf45009696567473f07a2",
+    "four-label-bound.md": "b3566687326b64af313f77647fae86602323797d40255a977c5d51ee058595a0",
+    "sink-template.md": "2fe6378a9a2dfc69ae90d6e4c307ae918c5fea5db19899a835103283c2677a68",
+    "missing-pair.md": "7bdfeeb7b4281321e36d7622504d4c9f874826be6334b8df6bfda5bbe2f23726",
+    "adjacent-type-energy.md": "47d63a2f5592ad6b013508a92dbca6f3967a18a320c34b1c68665a9804991d8b"
+  },
+  "resource": {
+    "cpu_seconds": 0.183697,
+    "peak_rss_mib": 25.40625,
+    "python": "3.14.6"
+  }
+}
