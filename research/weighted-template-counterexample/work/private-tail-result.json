@@ -1,0 +1,836 @@
+{
+  "counts": {
+    "ab_completion": 432,
+    "ac_completion": 1466,
+    "actual_extension_checks": 2047,
+    "actual_stability_checks": 2047,
+    "four_label_multisets": 3356275,
+    "large_y_completion": 874,
+    "no_101": 455,
+    "nonpositive_mixed": 1910,
+    "original_templates": 10913,
+    "positive_mixed": 136,
+    "receiver_templates": 16484,
+    "repair_local_ab": 432,
+    "repair_local_ac": 1466,
+    "repair_local_bc": 2920,
+    "repair_no_repair": 683,
+    "repair_shared_abc": 5412,
+    "shared_completion": 2343,
+    "strict_completions": 5570,
+    "strict_private_moment_checks": 2046,
+    "weighted_tail_fixtures": 1099,
+    "zero_core": 3297
+  },
+  "identities": [
+    "actual_tournament_extension",
+    "completed_actual_moment_square",
+    "nonpositive_mixed_y_coefficient",
+    "nonpositive_mixed_z_endpoint",
+    "positive_mixed_first_endpoint",
+    "positive_mixed_second_endpoint",
+    "positive_mixed_shifted_squares",
+    "positive_mixed_z_coefficient",
+    "positive_cubic"
+  ],
+  "preliminary_helpers": [
+    {
+      "cpu_seconds": 0.000194,
+      "peak_rss_bytes": 21741568,
+      "purpose": "Selected actual marked-bound diagnostic",
+      "status": "PASS"
+    },
+    {
+      "failure": "Unsupported Poly/2 operation after three successful assertions; process CPU not retained.",
+      "purpose": "Polynomial helper",
+      "status": "FAIL"
+    },
+    {
+      "cpu_seconds": 0.001312,
+      "identities": 7,
+      "peak_rss_bytes": 21626880,
+      "purpose": "Corrected polynomial helper",
+      "status": "PASS"
+    }
+  ],
+  "primary_resource": {
+    "cpu_allocation_seconds": 20,
+    "cpu_seconds_before_json_export": 2.615414,
+    "memory_allocation_mib": 200,
+    "peak_rss_mib_before_json_export": 22.359375
+  },
+  "retained": {
+    "ab_completion": {
+      "certificate": {
+        "edges": [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            2,
+            2,
+            3
+          ]
+        ],
+        "weights": [
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      "completed_certificate": {
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            2,
+            2,
+            3
+          ]
+        ],
+        "weights": [
+          1,
+          2,
+          2,
+          1
+        ]
+      },
+      "gain": 6,
+      "numerator": 105,
+      "total": 6
+    },
+    "ac_completion": {
+      "certificate": {
+        "edges": [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            2,
+            2,
+            3
+          ]
+        ],
+        "weights": [
+          2,
+          3,
+          1,
+          1
+        ]
+      },
+      "completed_certificate": {
+        "edges": [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            2,
+            2,
+            3
+          ]
+        ],
+        "weights": [
+          2,
+          3,
+          1,
+          1
+        ]
+      },
+      "gain": 12,
+      "numerator": 141,
+      "total": 7
+    },
+    "large_y_completion": {
+      "certificate": {
+        "edges": [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            4
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            1,
+            4,
+            4
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            3,
+            4,
+            4
+          ]
+        ],
+        "weights": [
+          4,
+          3,
+          1,
+          1,
+          2
+        ]
+      },
+      "completed_certificate": {
+        "edges": [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            4
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            1,
+            4,
+            4
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            3,
+            4,
+            4
+          ]
+        ],
+        "weights": [
+          4,
+          3,
+          1,
+          1,
+          2
+        ]
+      },
+      "gain": 36,
+      "numerator": 597,
+      "total": 11
+    },
+    "marked_diagnostic": {
+      "actual_tournament_energy": 6025,
+      "certificate": {
+        "edges": [
+          [
+            0,
+            0,
+            4
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            1,
+            4,
+            4
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            3,
+            4,
+            4
+          ]
+        ],
+        "weights": [
+          11,
+          1,
+          1,
+          1,
+          10
+        ]
+      },
+      "conditional_density_upper": "4135/8448",
+      "conditional_lower": "62465/11",
+      "marked_density_upper": "241/432",
+      "marked_lower": "4733",
+      "numerator": 6420,
+      "total": 24
+    },
+    "no_101": {
+      "certificate": {
+        "edges": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        "weights": [
+          1,
+          1,
+          1
+        ]
+      },
+      "completed_certificate": {
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        "weights": [
+          1,
+          1,
+          1
+        ]
+      },
+      "gain": 3,
+      "numerator": 9,
+      "total": 3
+    },
+    "nonpositive_mixed": {
+      "certificate": {
+        "edges": [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            2,
+            2,
+            3
+          ]
+        ],
+        "weights": [
+          2,
+          1,
+          1,
+          1
+        ]
+      },
+      "normalized_gap_lower_bound": "254/5",
+      "numerator": 57,
+      "total": 5
+    },
+    "positive_mixed": {
+      "certificate": {
+        "edges": [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            4
+          ],
+          [
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            2,
+            5
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            1,
+            4,
+            4
+          ],
+          [
+            1,
+            5,
+            5
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            2,
+            2,
+            5
+          ],
+          [
+            3,
+            4,
+            4
+          ],
+          [
+            3,
+            5,
+            5
+          ],
+          [
+            4,
+            5,
+            5
+          ]
+        ],
+        "weights": [
+          7,
+          1,
+          1,
+          1,
+          2,
+          3
+        ]
+      },
+      "normalized_gap_lower_bound": "4121/4320",
+      "numerator": 1584,
+      "total": 15
+    },
+    "shared_completion": {
+      "certificate": {
+        "edges": [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            2,
+            2,
+            3
+          ]
+        ],
+        "weights": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "completed_certificate": {
+        "edges": [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            2,
+            2,
+            3
+          ]
+        ],
+        "weights": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "gain": 3,
+      "numerator": 30,
+      "total": 4
+    }
+  },
+  "scope": "Exact identities and actual-template implementation fixtures for the independently proved arbitrary-support001/101 exclusion.",
+  "sha256": {
+    "adjacent-two-type-check.py": "e677581e09756f47c3c57e1ae2e41c8edadc4896130eabb1d2a1004c3387d478",
+    "matching-theorem.md": "5b8eff8b0d7f1e25ceeda1e4236b217944e99481382ff4f5e5a89e0fc0835e74",
+    "private-repair-frontier.md": "b2fd66c90e8aee94f6e4c88af4fb98814a8aa4f2edbe3ec65ee639af76b7a8b6",
+    "private-tail-check.py": "ed40ab96905e6df175329574609301f0714f2fe9020571bfac65b78e15ba70d7",
+    "template.py": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db",
+    "tournament-moment-frontier.md": "b883f4fa9835461cd3136001d29f5d8e5f1f7d2cef930a1cabdf62ba103de023"
+  },
+  "status": "PASS"
+}

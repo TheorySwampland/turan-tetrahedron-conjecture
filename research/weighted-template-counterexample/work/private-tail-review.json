@@ -1,0 +1,96 @@
+{
+  "analytic_checks": [
+    "Domination by optimal repaired saturation and strict safe completions, including repair ties and empty101type",
+    "Zero-core matching reduction and all-zero homogeneous convention",
+    "Actual tournament extension and homogeneous5/4moment stability",
+    "Exact moment-square decomposition without assuming attainability of its center",
+    "Both mixed-coefficient sign cases and strict positivity, includingy=2z",
+    "Actual marked-bound diagnostic and stronger conditional-moment comparison"
+  ],
+  "counts": {
+    "ab_completion": 432,
+    "ac_completion": 1466,
+    "actual_extension_checks": 2047,
+    "actual_stability_checks": 2047,
+    "four_label_multisets": 3356275,
+    "large_y_completion": 874,
+    "no_101": 455,
+    "nonpositive_mixed": 1910,
+    "original_templates": 10913,
+    "positive_mixed": 136,
+    "receiver_templates": 16484,
+    "repair_local_ab": 432,
+    "repair_local_ac": 1466,
+    "repair_local_bc": 2920,
+    "repair_no_repair": 683,
+    "repair_shared_abc": 5412,
+    "shared_completion": 2343,
+    "strict_completions": 5570,
+    "strict_private_moment_checks": 2046,
+    "weighted_tail_fixtures": 1099,
+    "zero_core": 3297
+  },
+  "dependencies_installed": false,
+  "final_note_clarifications": [
+    "Density is defined only for positive total mass; the homogeneous inequality includes zero total mass.",
+    "The diagnostic marked upper estimate is insufficient, not mathematically false."
+  ],
+  "identities": [
+    "actual_tournament_extension",
+    "completed_actual_moment_square",
+    "nonpositive_mixed_y_coefficient",
+    "nonpositive_mixed_z_endpoint",
+    "positive_mixed_first_endpoint",
+    "positive_mixed_second_endpoint",
+    "positive_mixed_shifted_squares",
+    "positive_mixed_z_coefficient",
+    "positive_cubic"
+  ],
+  "independent_second_analytic_review": "PASS with no outstanding issue after explicit all-zero convention.",
+  "measured_successful_review_cpu_seconds": 2.597419,
+  "native_solver": false,
+  "preliminary_helpers": [
+    {
+      "cpu_seconds": 0.000194,
+      "peak_rss_bytes": 21741568,
+      "purpose": "Selected actual marked-bound diagnostic",
+      "status": "PASS"
+    },
+    {
+      "failure": "Unsupported Poly/2 operation after three successful assertions; process CPU not retained.",
+      "purpose": "Polynomial helper",
+      "status": "FAIL"
+    },
+    {
+      "cpu_seconds": 0.001312,
+      "identities": 7,
+      "peak_rss_bytes": 21626880,
+      "purpose": "Corrected polynomial helper",
+      "status": "PASS"
+    }
+  ],
+  "primary_result_unchanged": true,
+  "recorded_dependency_hashes_match": true,
+  "replay_cpu_seconds": 2.595913,
+  "replay_measurement_scope": "CPU interval covers symbolic_checks and actual_checks, excluding module import and review export; RSS is process peak.",
+  "replay_peak_rss_bytes": 23822336,
+  "replay_peak_rss_mib": 22.71875,
+  "retained_primary_fixtures_match": true,
+  "scope": "Independent proof audit and exact implementation replay of the full arbitrary-support001/101 exclusion, strict for positive core weights.",
+  "sha256": {
+    "adjacent-two-type-check.py": "e677581e09756f47c3c57e1ae2e41c8edadc4896130eabb1d2a1004c3387d478",
+    "matching-theorem.md": "5b8eff8b0d7f1e25ceeda1e4236b217944e99481382ff4f5e5a89e0fc0835e74",
+    "missing-pair.md": "7bdfeeb7b4281321e36d7622504d4c9f874826be6334b8df6bfda5bbe2f23726",
+    "private-repair-frontier.md": "b2fd66c90e8aee94f6e4c88af4fb98814a8aa4f2edbe3ec65ee639af76b7a8b6",
+    "private-tail-bound.md": "0d3de33a33eb83a8a04cd8deb1fee7f87f21037de3abe4bbb71e6c6d70672dca",
+    "private-tail-check.py": "ed40ab96905e6df175329574609301f0714f2fe9020571bfac65b78e15ba70d7",
+    "private-tail-result.json": "b44f4f6c27e88e25f4e3a787cfc3d349431278efae767fb52a5c81e5a5149ddf",
+    "private-tail-review.md": "7b1c0baceaecaec1d37d48a81418102004c9aed6b4a1ee467e8282c35219a5d9",
+    "template.py": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db",
+    "tournament-moment-frontier.md": "b883f4fa9835461cd3136001d29f5d8e5f1f7d2cef930a1cabdf62ba103de023"
+  },
+  "status": "PASS",
+  "stochastic_search": false,
+  "theorem_note_local_links_resolve": true,
+  "unmeasured_resource_exclusion": "The failed polynomial helper and metadata work are not included in the measured successful CPU sum."
+}
