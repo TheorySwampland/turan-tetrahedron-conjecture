@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "counter": {
+    "partition_bounds_checked": 865,
+    "frontier_improvement_over_old": 392,
+    "variance_improvement_over_frontier": 348,
+    "existing_actual_adjacent_cases": 476,
+    "strongest_partition_improved_by_variance": 0,
+    "actual_block_variance_checks": 1174,
+    "earlier_obstruction_case": 1
+  },
+  "full_type_energy_checks": {
+    "actual_orientation_weight_cases": 476,
+    "full_multiset_checks": 35955,
+    "exhausted_orientations_through_five": 137,
+    "positive_type_checks": 784,
+    "positive_mixed_corrections": 7,
+    "pair_atom_checks": 353
+  },
+  "earlier_obstruction": {
+    "old_upper": "201244825018301/367534080000000",
+    "frontier_upper": "66620089064041/122511360000000",
+    "variance_upper": "66620089064041/122511360000000"
+  },
+  "best_variance_witness": null,
+  "arithmetic": "fractions.Fraction",
+  "numerical_search_used": false,
+  "universal_adjacent_pair_exclusion_claimed": false,
+  "source_sha256": {
+    "tail-variance-bound.py": "e65c1a7d0b53a7d42df16dba4aa823f6b1baad5c80a63473ce864b91bb622f2d",
+    "tail-moment-bound.py": "cd6ac42a79e3e75159270f706d8c3a89f06953c8a04586717a2b1b1b89adbd4f",
+    "tournament-moment-frontier.py": "6b354102faa4709e413abd2b0e7e15489ba7411afb01a5f1b32856e41dd5c005",
+    "adjacent-type-energy-check.py": "e3af83d996073f6bcbd1a1e4f03091d0be7fd23bd6e7a0f471a26516b2d31cac",
+    "adjacent-flow-obstacle-check.py": "2d54752189717fbcd59b857d5c9332e48f0ff36ef76e804afc0f202cb8a8c340",
+    "adjacent-flow-obstacle-result.json": "ea280bf92446d10e00e55d0dfd6745f8977c57358b02cb0e687fc65e0f0084dc",
+    "template.py": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db"
+  },
+  "cpu_seconds": 0.7052039999999999,
+  "peak_rss_bytes": 23281664
+}

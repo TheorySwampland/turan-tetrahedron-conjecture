@@ -1,0 +1,176 @@
+{
+  "status": "PASS",
+  "counter": {
+    "partition_comparisons": 2427,
+    "variance_partition_improvements": 238,
+    "max_partition_improvements": 0,
+    "fixtures": 158,
+    "all_partition_fixtures": 157,
+    "zero_tail_fixtures": 2,
+    "block_anova_checks": 1736,
+    "positive_between_variance": 1204,
+    "positive_within_type_variance": 214,
+    "external_branch_checks": 7049,
+    "selected_partition_fixtures": 1
+  },
+  "large_and_boundary_fixture": [
+    {
+      "types": [],
+      "partition_count": 1,
+      "gain": "0",
+      "max_new": "0",
+      "max_frontier": "0",
+      "actual_energy": "0",
+      "improved_partition_count": 0
+    },
+    {
+      "types": [
+        0,
+        1,
+        2
+      ],
+      "partition_count": 5,
+      "gain": "0",
+      "max_new": "663",
+      "max_frontier": "663",
+      "actual_energy": "663",
+      "improved_partition_count": 2
+    },
+    {
+      "types": [
+        0
+      ],
+      "partition_count": 1,
+      "gain": "0",
+      "max_new": "109",
+      "max_frontier": "109",
+      "actual_energy": "109",
+      "improved_partition_count": 0
+    },
+    {
+      "types": [],
+      "partition_count": 1,
+      "gain": "0",
+      "max_new": "0",
+      "max_frontier": "0",
+      "actual_energy": "0",
+      "improved_partition_count": 0
+    },
+    {
+      "types": [
+        0,
+        3,
+        7
+      ],
+      "partition_count": 5,
+      "gain": "0",
+      "max_new": "2941",
+      "max_frontier": "2941",
+      "actual_energy": "2949",
+      "improved_partition_count": 0
+    },
+    {
+      "types": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "partition_count": 52,
+      "gain": "0",
+      "max_new": "4305",
+      "max_frontier": "4305",
+      "actual_energy": "4305",
+      "improved_partition_count": 1
+    },
+    {
+      "types": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "partition_count": 203,
+      "gain": "0",
+      "max_new": "9507",
+      "max_frontier": "9507",
+      "actual_energy": "9507",
+      "improved_partition_count": 1
+    },
+    {
+      "types": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "partition_count": 877,
+      "gain": "0",
+      "max_new": "20518",
+      "max_frontier": "20518",
+      "actual_energy": "20518",
+      "improved_partition_count": 0
+    },
+    {
+      "types": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "partition_count": 129,
+      "gain": "0",
+      "max_new": "36672",
+      "max_frontier": "36672",
+      "actual_energy": "36672",
+      "improved_partition_count": 0
+    }
+  ],
+  "independent_partition_counts_through_eight": [
+    1,
+    1,
+    2,
+    5,
+    15,
+    52,
+    203,
+    877,
+    4140
+  ],
+  "scope": "Analytic partition lift; independent actual atom fixtures, all partitions through seven types and one/two/singleton partitions on eight types; no optimization search",
+  "eight_type_partition_count": 129,
+  "integer_dictionary_interfaces_checked": 3,
+  "homogeneous_partition_checks": 2,
+  "source_sha256": {
+    "tail-variance-review.py": "212ee24b5181bd27c36c148a68243ea9fa403faebf01ad5c07b67c5119dbdb15",
+    "tail-variance-bound.py": "e65c1a7d0b53a7d42df16dba4aa823f6b1baad5c80a63473ce864b91bb622f2d",
+    "tail-variance-bound-result.json": "38e783aa1b9a8be268ba10e97689e1b521bfd51338abb925e5899519ad99a8cf",
+    "marked-variance.py": "75960781a4f274e269348ddb440dc8a9206e2f92577cd0c03d7533e6afa10e9e",
+    "marked-variance.md": "6b2300f23f87e4a3a692fac1489ff3624b520594ec775595c92fbb280353917c",
+    "tournament-moment-frontier.py": "6b354102faa4709e413abd2b0e7e15489ba7411afb01a5f1b32856e41dd5c005",
+    "tail-moment-bound.py": "cd6ac42a79e3e75159270f706d8c3a89f06953c8a04586717a2b1b1b89adbd4f",
+    "adjacent-type-energy-check.py": "e3af83d996073f6bcbd1a1e4f03091d0be7fd23bd6e7a0f471a26516b2d31cac",
+    "adjacent-flow-obstacle-check.py": "2d54752189717fbcd59b857d5c9332e48f0ff36ef76e804afc0f202cb8a8c340"
+  },
+  "primary_record_counter": {
+    "partition_bounds_checked": 865,
+    "frontier_improvement_over_old": 392,
+    "variance_improvement_over_frontier": 348,
+    "existing_actual_adjacent_cases": 476,
+    "strongest_partition_improved_by_variance": 0,
+    "actual_block_variance_checks": 1174,
+    "earlier_obstruction_case": 1
+  },
+  "cpu_seconds": 1.884854,
+  "max_rss_bytes": 28868608
+}
