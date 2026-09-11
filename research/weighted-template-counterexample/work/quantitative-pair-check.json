@@ -1,0 +1,156 @@
+{
+  "status": "PASS",
+  "scope": "analytic small-part-moment theorem and two scalar-relaxation obstructions; no search",
+  "source_sha256": "19be901e7f383737a1be3559fa05c93d5c1e3e5bbc40a3e6e524f3bad8b5b797",
+  "coefficient_identities": [
+    "global_part_moment_factorization",
+    "fixed_part_moment_expansion",
+    "marked_square_completion",
+    "first_branch_ratio",
+    "amgm_remainder",
+    "first_bracket_remainder",
+    "second_bracket_remainder",
+    "positive_derivative_numerator"
+  ],
+  "fixtures": [
+    {
+      "status": "infeasible score summary, not a template counterexample",
+      "weights": [
+        "1/2",
+        "1/6",
+        "1/3"
+      ],
+      "part_q": "5/9",
+      "part_r": "1/3",
+      "pair_mean": "2/9",
+      "marked_score": "1/6",
+      "other_relaxed_score": "5/18",
+      "pair_energy": "17/324",
+      "target_gap": "-1/108",
+      "tail_square_moment": "1/9",
+      "row_atom_upper_bound": "1/18",
+      "completed_tournament_relaxed_scores": [
+        "1/3",
+        "5/18",
+        "5/18"
+      ],
+      "completed_tournament_cube_moment": "1/6",
+      "completed_tournament_energy": "61/648",
+      "completed_tournament_S": "97/216",
+      "completed_tournament_variance": "1/1296",
+      "stability_slack": "1/1296",
+      "joint_variance_slack": "1/1152"
+    },
+    {
+      "status": "realizable masses and marked score; infeasible other relaxed scores",
+      "weights": [
+        "2/5",
+        "1/20",
+        "8/25",
+        "23/100"
+      ],
+      "part_masses": [
+        "9/20",
+        "8/25",
+        "23/100"
+      ],
+      "part_q": "1789/5000",
+      "part_r": "6803/50000",
+      "pair_mean": "3211/10000",
+      "marked_score": "8/25",
+      "other_relaxed_score": "1931/6000",
+      "relaxed_energy": "6186361/60000000",
+      "relaxed_target_gap": "-4751/180000000",
+      "tail_square_moment": "1553/10000",
+      "row_atom_upper_bound": "1553/10000",
+      "incoming_label_score_lower_bound": "2/5",
+      "actual_scores": [
+        "8/25",
+        "11/20",
+        "23/100",
+        "2/5"
+      ],
+      "actual_energy": "109813/1000000",
+      "actual_target_gap": "180851/9000000",
+      "actual_template": {
+        "integer_weights": [
+          40,
+          5,
+          32,
+          23
+        ],
+        "arcs": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            2,
+            2,
+            3
+          ]
+        ],
+        "ordered_numerator": 534501,
+        "total_mass": 100,
+        "four_multisets_checked": 35
+      }
+    }
+  ],
+  "independent_analytic_review": "sparse_review checked both proof branches and every boundary hypothesis; no execution",
+  "process_cpu_seconds": 0.023413,
+  "peak_rss_bytes": 22642688,
+  "failed_or_discarded_executions": 0
+}
