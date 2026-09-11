@@ -1,0 +1,79 @@
+{
+  "analytic_checks": [
+    "Both general private-bc core polynomials and domination of arbitrary admissible subtemplates",
+    "010/101 clipped completed-square frontier, concavity, unique possible interior root, and boundary exclusion",
+    "001/101 upper-clip exclusion, positive-part frontier, quartic derivative, and complete stationary candidate list",
+    "General optimal-repair reversal formula and both private-cover specializations",
+    "All four fixture covers, constrained vertices, exact boundary maximum, and unique real global core maximum"
+  ],
+  "counts": {
+    "four_label_multisets": 68264,
+    "general_reversal_identities": 224,
+    "integer_core_boundary_splits": 66,
+    "integer_core_splits": 276,
+    "repair_local_ab": 25,
+    "repair_local_ac": 23,
+    "repair_local_bc": 50,
+    "repair_no_repair": 338,
+    "repair_shared_abc": 291,
+    "templates": 727
+  },
+  "dependencies_installed": false,
+  "identities": [
+    "general_private_core_1",
+    "general_private_core_2",
+    "010_completed_square",
+    "010_scalar_second_derivative",
+    "010_boundary_comparison",
+    "001_quadratic_in_y",
+    "001_upper_clip_identity",
+    "001_frontier_derivative",
+    "fixture_cover_bc",
+    "fixture_cover_abc",
+    "fixture_cover_ab",
+    "fixture_cover_ac",
+    "fixture_bc_derivative",
+    "fixture_ab_derivative",
+    "fixture_bc_vertex",
+    "fixture_ab_vertex",
+    "fixture_ac_endpoint_derivative",
+    "fixture_x_zero_abc",
+    "fixture_x_zero_ab",
+    "fixture_x_zero_ac"
+  ],
+  "independent_analytic_second_review": "PASS after the candidate-list correction; no computation or edits.",
+  "measured_successful_review_cpu_seconds": 0.069739,
+  "native_solver": false,
+  "preliminary_review_helper": {
+    "startup_failure": "Local module import-path failure before any fixture check; process CPU was not retained.",
+    "startup_failures": 1,
+    "successful_cpu_seconds": 0.004471,
+    "successful_peak_rss_bytes": 21889024
+  },
+  "primary_result_unchanged": true,
+  "recorded_dependency_hashes_match": true,
+  "replay_cpu_seconds": 0.065268,
+  "replay_measurement_scope": "CPU interval covers symbolic_checks and actual_checks, excluding module import and review export; RSS is process peak.",
+  "replay_peak_rss_bytes": 23724032,
+  "replay_peak_rss_mib": 22.625,
+  "retained_primary_fixtures_match": true,
+  "review_correction": {
+    "independently_identified_by_both_analytic_reviewers": true,
+    "issue": "The initial 001/101 candidate enumeration omitted the quadratic stationary point on an ell<=0 interval.",
+    "resolution": "The final note includes z=A0/(2u) when it lies on that interval and states that y=0 cannot violate the bound.",
+    "source_or_result_change_required": false
+  },
+  "scope": "Independent analytic audit and exact implementation replay of private-cover core reductions and the strict interior obstruction; no universal bound for either remaining family.",
+  "sha256": {
+    "adjacent-two-type-check.py": "e677581e09756f47c3c57e1ae2e41c8edadc4896130eabb1d2a1004c3387d478",
+    "adjacent-two-type.md": "eed24ea99f1e925d4c130d884e767c5b40c64ab9597662a141e04729fc2747ba",
+    "private-repair-frontier-check.py": "fbea8865aee7f77f8883ea2cb16414006b01be890c1e1127acdd286fd9a3a8f0",
+    "private-repair-frontier-result.json": "4ba3a118eeb96d31c41135039949e800fd85cde6791420a16ff8cf5e962ef773",
+    "private-repair-frontier-review.md": "c8e318ca8f5890368366c2b644619b6abbe5ff36f436c48f359952acb6d6dd98",
+    "private-repair-frontier.md": "b2fd66c90e8aee94f6e4c88af4fb98814a8aa4f2edbe3ec65ee639af76b7a8b6",
+    "template.py": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db"
+  },
+  "status": "PASS",
+  "stochastic_search": false,
+  "unmeasured_resource_exclusion": "The failed preliminary import startup and later metadata work are not included in the measured successful CPU sum."
+}
