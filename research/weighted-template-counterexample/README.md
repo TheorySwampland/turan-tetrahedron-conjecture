@@ -2,24 +2,26 @@
 
 ## Status
 
-The counterexample goal remains unresolved. The best verified limiting density is exactly \(5/9\). Read the [latest six-label report](output/six-label-report.md); the [overlap](output/overlap-report.md), [extension](output/extension-report.md), [refinement](output/refinement-report.md), [previous continuation](output/continuation-report.md), and [first campaign](output/report.md) are preserved as historical records. The [entry](ENTRY.md) defines the task and the [statement](input/statement.md) gives the exact certificate criterion.
+The counterexample goal remains unresolved. The best verified limiting density is exactly \(5/9\). Read the [latest recursive-base and seven-label report](output/recursive-report.md); the [six-label](output/six-label-report.md), [overlap](output/overlap-report.md), [extension](output/extension-report.md), [refinement](output/refinement-report.md), [previous continuation](output/continuation-report.md), and [first campaign](output/report.md) are preserved as historical records. The [entry](ENTRY.md) defines the task and the [statement](input/statement.md) gives the exact certificate criterion.
 
 ## Established scope
 
 * Arbitrary real weights on at most six positive-weight labels cannot exceed \(5/9\). The proof combines the independently reviewed five-label boundary, all missing-pair layers on six labels, and a complete maximality reduction for the sparsest orientations.
+* Every seven-label template with at most two missing pairs has density at most \(5/9\), for arbitrary real weights. The adjacent-pair classification covers 31,340 classes; the matching theorem handles the other patterns.
 * Every template whose missing pairs form a matching has density at most \(5/9\), for arbitrary real weights and support size. The proof is self-contained and characterizes equality, which has at most six positive labels.
 * Uniform templates through nine labels, and rational templates with primitive integer denominator at most nine, cannot exceed \(5/9\), using locally checked certificates and counting arguments.
 * The published ordinary ten-vertex bound extends the primitive-denominator exclusion through ten, by a separate elementary degree-counting argument. A further independently replayed SAT certificate tightens the uniform ten-label bound to \(K\le552\), with cyclic lower bound \(549\).
 * A new independently replayed orientation SAT certificate, combined with the published ordinary eleven-vertex bound, extends the primitive-denominator exclusion through eleven.
-* For two adjacent missing pairs at arbitrary support, an exact deletion formula and score inequalities give partial exclusions. Exact joint-incidence, atom-flow, and score-energy constraints reject identified relaxation false positives, but do not close the density bound.
-* Every base with at most five labels and designated sinks obeys \(F+(5/9)\sum_{i\in I}w_i^3\le5/9\). This excludes arbitrary finite hierarchies built from such bases by filling only sink classes with terminal constructions of density at most \(5/9\).
+* For two adjacent missing pairs at arbitrary support, an exact deletion formula and score inequalities give partial exclusions. Joint-incidence, atom-flow, and score-energy bounds are strengthened by applying the energy bound to every partition of tail types. The displayed relaxation false positives are rejected, but the universal density bound remains open.
+* Every base with at most six labels and designated sinks obeys \(F+(5/9)\sum_{i\in I}w_i^3\le5/9\). This excludes arbitrary finite hierarchies built from such bases by filling only sink classes with terminal constructions of density at most \(5/9\).
 * Every single-edge insertion at the balanced 30-label split construction loses density under an optimal deletion repair that retains the inserted edge.
 * Every individual source-pair change at a balanced outregular tripartite Fon-der-Flaass seed strictly lowers the density at fixed positive weights.
 * The original 612 weighted restarts, 108 oriented-graph runs, and 11,486,442 matching-remainder evaluations found no strict improvement. These heuristic results are not exclusion theorems.
 * A further 72 adjacent-pair restarts on seven through twelve positive labels found no strict improvement; all saved templates passed independent exact-score and full multiset checks.
 * A variable missing-graph search completed 48 restarts on seven through ten positive labels. All 96 saved candidates passed independent checks; none improved on \(5/9\).
+* A recursive search completed 72 restarts with six through nine base labels and one through three designated sinks. All saved bases and their finite expansions passed independent checks; none gave a positive augmented gap.
 
-A counterexample template therefore needs at least seven positive-weight labels and two missing pairs sharing a label. If its weights are rational, its primitive denominator must be at least twelve. The complete objective remains the strict integer test \(9K>5Q^3\) on a fully legal rational template, or another complete counterexample meeting the entry's objective.
+A counterexample template therefore needs at least seven positive-weight labels and two missing pairs sharing a label. On exactly seven positive labels, it needs at least three missing pairs. If its weights are rational, its primitive denominator must be at least twelve. The complete objective remains the strict integer test \(9K>5Q^3\) on a fully legal rational template, or another complete counterexample meeting the entry's objective.
 
 ## Artifact
 
@@ -37,7 +39,9 @@ A counterexample template therefore needs at least seven positive-weight labels 
 * [Six-label four-missing theorem](work/six-label-four-missing.md), with [independent review](work/six-label-four-missing-review.md): all nine four-edge missing graphs, covering 51,757 classes.
 * [Six-label five-missing theorem](work/six-label-five-missing.md), with [independent review](work/six-label-five-missing-review.md): 145,978 classes, including 132,749 reductions by legal repeated-edge addition.
 * [Complete six-label theorem](work/six-label-complete.md), with [independent review](work/six-label-complete-review.md): all remaining missing-pair counts, closing arbitrary real weights on at most six positive labels.
+* [Seven-label adjacent-pair theorem](work/seven-label-adjacent.md), with [independent review](work/seven-label-adjacent-review.md): 31,340 classes, extending the at-most-two-missing-pair exclusion through seven labels.
 * [Sink-substitution theorem](work/sink-template.md), with [independent review](work/sink-template-review.md): all 658 marked classes on at most five base labels and their arbitrary finite sink hierarchies.
+* [Six-label sink theorem](work/sink-six.md), with [independent review](work/sink-six-review.md): all 90,078 marked classes on six base labels, extending the recursive hierarchy exclusion.
 * [Uniform enumeration](work/enumeration.md): all templates through six labels, analytic upper bounds and denominator corollary.
 * [Exact solver](work/exact-solver.md), with [independent review](work/exact-solver-review.md): certified uniform optima through nine, five selected nonuniform optima, retained proofs and explicit timeout records.
 * [Finite-bound transfer](work/finite-bound-transfer.md): literature-dependent exclusion at denominator ten and the remaining integer relaxation through twenty.
@@ -51,8 +55,10 @@ A counterexample template therefore needs at least seven positive-weight labels 
 * [Adjacent-pair score bound](work/adjacent-score-bound.md): the sharp overlap defect, sufficient exclusions, and an exact false positive in a score relaxation.
 * [Joint tail-type criterion](work/adjacent-type-bound.md), with [independent review](work/adjacent-type-review.md): exact incidence and second-moment feasibility, with its density limitation.
 * [Tail-type energy](work/adjacent-type-energy.md): coupled moments, directed atom-flow constraints, and a stronger necessary density bound.
+* [Partition refinement](work/adjacent-flow-obstacle.md): a jointly realizable rational obstruction to the previous bound, a stronger inequality across all type partitions, and analytic one-type exclusions.
 * [Adjacent-pair search](work/adjacent-search.md): 72 positive-support restarts, exact integer coordinate optimization, and complete checked incumbents.
 * [Overlapping missing-graph search](work/overlap-search.md): 48 restarts with exact joint protected-edge repair and checked positive-weight incumbents.
+* [Recursive sink search](work/sink-search.md): 72 restarts with exact augmented coordinates and independently checked finite expansions.
 * [Heavy-part score bound](work/matching-bound.md): an exact pointwise upper bound for arbitrary-support missing matchings, with tail-concentration proof.
 * [Matching remainder](work/matching_survivor.md): screened positive-weight searches and exact score-variance decomposition.
 * [Oriented-graph route](work/fdf-search.md): Fon-der-Flaass translation, local obstruction and search record.
@@ -77,4 +83,4 @@ For a proposed counterexample, add `--require-counterexample` to the checker com
 
 ## Campaign boundary
 
-The [first report](output/report.md) records its campaign's limits. The [previous continuation](output/continuation-report.md) kept native SAT solves at 120 wall seconds or less; solver work and its own proof checks used 533.88 CPU seconds, excluding independent audit and Python overhead. Its full five-label grid used 16.32 CPU seconds, the 108 oriented-graph runs used 57.54, and the three sequential matching-remainder runs used 138.64. Those recorded searches are terminal. The [refinement](output/refinement-report.md), [extension](output/extension-report.md), [overlap](output/overlap-report.md), and [latest six-label report](output/six-label-report.md) record subsequent work, with detailed costs in their linked notes. The overlap report explicitly records a memory-cap overrun and its exporter correction. Later compact certificate batches remain within their recorded limits. These local limits do not instantiate the nonbinding resource scenario archived in `input/atlas/`.
+The [first report](output/report.md) records its campaign's limits. The [previous continuation](output/continuation-report.md) kept native SAT solves at 120 wall seconds or less; solver work and its own proof checks used 533.88 CPU seconds, excluding independent audit and Python overhead. Its full five-label grid used 16.32 CPU seconds, the 108 oriented-graph runs used 57.54, and the three sequential matching-remainder runs used 138.64. Those recorded searches are terminal. The [refinement](output/refinement-report.md), [extension](output/extension-report.md), [overlap](output/overlap-report.md), [six-label report](output/six-label-report.md), and [latest recursive report](output/recursive-report.md) record subsequent work, with detailed costs in their linked notes. The overlap report explicitly records a memory-cap overrun and its exporter correction. The latest sink audit records its capped initial replay and separately allocated optimized replay. Other compact certificate batches remain within their recorded limits. These local limits do not instantiate the nonbinding resource scenario archived in `input/atlas/`.
