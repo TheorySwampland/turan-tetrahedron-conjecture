@@ -1,0 +1,2929 @@
+{
+  "scope": "Feasibility: exhaustive missing-graph/Burnside catalog, not a full template or arithmetic review",
+  "helper_sha256": "d31315e5b1907350f5da41043f0ee82357bf896aea7aa649d75dddba5feb763d",
+  "catalog": {
+    "all_four_edge_missing_graphs_partitioned": true,
+    "labeled_missing_graph_count": 5985,
+    "missing_graph_class_count": 10,
+    "family": [
+      {
+        "family": "star4",
+        "graph_mask": 15,
+        "missing_pair": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        "component_degree_signature": [
+          [
+            1,
+            1,
+            1,
+            1,
+            4
+          ]
+        ],
+        "labeled_missing_graph_count": 105,
+        "automorphism_count": 48,
+        "labeled_orientation_count": 131072,
+        "orientation_class_count": 2816,
+        "fixed_orientation_count_histogram": {
+          "0": 39,
+          "512": 8,
+          "131072": 1
+        }
+      },
+      {
+        "family": "paw",
+        "graph_mask": 71,
+        "missing_pair": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "component_degree_signature": [
+          [
+            1,
+            2,
+            2,
+            3
+          ]
+        ],
+        "labeled_missing_graph_count": 420,
+        "automorphism_count": 12,
+        "labeled_orientation_count": 131072,
+        "orientation_class_count": 11632,
+        "fixed_orientation_count_histogram": {
+          "0": 6,
+          "32": 2,
+          "128": 2,
+          "8192": 1,
+          "131072": 1
+        }
+      },
+      {
+        "family": "fork",
+        "graph_mask": 77,
+        "missing_pair": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "component_degree_signature": [
+          [
+            1,
+            1,
+            1,
+            2,
+            3
+          ]
+        ],
+        "labeled_missing_graph_count": 1260,
+        "automorphism_count": 4,
+        "labeled_orientation_count": 131072,
+        "orientation_class_count": 32768,
+        "fixed_orientation_count_histogram": {
+          "0": 3,
+          "131072": 1
+        }
+      },
+      {
+        "family": "star_pair",
+        "graph_mask": 92,
+        "missing_pair": [
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "component_degree_signature": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            3
+          ]
+        ],
+        "labeled_missing_graph_count": 420,
+        "automorphism_count": 12,
+        "labeled_orientation_count": 131072,
+        "orientation_class_count": 11360,
+        "fixed_orientation_count_histogram": {
+          "0": 6,
+          "64": 2,
+          "512": 2,
+          "4096": 1,
+          "131072": 1
+        }
+      },
+      {
+        "family": "cycle4",
+        "graph_mask": 198,
+        "missing_pair": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "component_degree_signature": [
+          [
+            2,
+            2,
+            2,
+            2
+          ]
+        ],
+        "labeled_missing_graph_count": 105,
+        "automorphism_count": 48,
+        "labeled_orientation_count": 131072,
+        "orientation_class_count": 2780,
+        "fixed_orientation_count_histogram": {
+          "0": 39,
+          "16": 4,
+          "128": 2,
+          "1024": 2,
+          "131072": 1
+        }
+      },
+      {
+        "family": "path5",
+        "graph_mask": 202,
+        "missing_pair": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "component_degree_signature": [
+          [
+            1,
+            1,
+            2,
+            2,
+            2
+          ]
+        ],
+        "labeled_missing_graph_count": 1260,
+        "automorphism_count": 4,
+        "labeled_orientation_count": 131072,
+        "orientation_class_count": 32768,
+        "fixed_orientation_count_histogram": {
+          "0": 3,
+          "131072": 1
+        }
+      },
+      {
+        "family": "two_path",
+        "graph_mask": 216,
+        "missing_pair": [
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "component_degree_signature": [
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        "labeled_missing_graph_count": 630,
+        "automorphism_count": 8,
+        "labeled_orientation_count": 131072,
+        "orientation_class_count": 16384,
+        "fixed_orientation_count_histogram": {
+          "0": 7,
+          "131072": 1
+        }
+      },
+      {
+        "family": "triangle_pair",
+        "graph_mask": 2248,
+        "missing_pair": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "component_degree_signature": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2,
+            2
+          ]
+        ],
+        "labeled_missing_graph_count": 210,
+        "automorphism_count": 24,
+        "labeled_orientation_count": 131072,
+        "orientation_class_count": 6832,
+        "fixed_orientation_count_histogram": {
+          "0": 12,
+          "64": 2,
+          "512": 2,
+          "1024": 3,
+          "4096": 1,
+          "8192": 3,
+          "131072": 1
+        }
+      },
+      {
+        "family": "path_pair",
+        "graph_mask": 2321,
+        "missing_pair": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "component_degree_signature": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            2,
+            2
+          ]
+        ],
+        "labeled_missing_graph_count": 1260,
+        "automorphism_count": 4,
+        "labeled_orientation_count": 131072,
+        "orientation_class_count": 33792,
+        "fixed_orientation_count_histogram": {
+          "0": 2,
+          "4096": 1,
+          "131072": 1
+        }
+      },
+      {
+        "family": "path_two_pair",
+        "graph_mask": 2352,
+        "missing_pair": [
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "component_degree_signature": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        "labeled_missing_graph_count": 315,
+        "automorphism_count": 16,
+        "labeled_orientation_count": 131072,
+        "orientation_class_count": 8740,
+        "fixed_orientation_count_histogram": {
+          "0": 10,
+          "32": 2,
+          "512": 1,
+          "4096": 2,
+          "131072": 1
+        }
+      }
+    ]
+  },
+  "run": [
+    {
+      "phase": "catalog",
+      "cpu_seconds": 0.056706,
+      "max_rss_bytes": 29130752
+    },
+    {
+      "phase": "sample",
+      "cpu_seconds": 0.866647,
+      "max_rss_bytes": 65339392
+    },
+    {
+      "phase": "pilot",
+      "cpu_seconds": 1.874542,
+      "max_rss_bytes": 79298560
+    },
+    {
+      "phase": "manifest",
+      "cpu_seconds": 0.019463,
+      "max_rss_bytes": 66191360
+    }
+  ],
+  "campaign_cpu_seconds": 2.817358,
+  "max_rss_bytes": 79298560,
+  "class_review": {
+    "fork": {
+      "metadata": {
+        "schema": "compact-seven-four-missing-class-v1",
+        "family": "fork",
+        "m": 7,
+        "missing_pair": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "automorphism_count": 4,
+        "canonical_convention": "Minimum signed orientation code under missing-graph automorphisms, then minimum H under the orientation stabilizer",
+        "record_schema": [
+          "mask",
+          "full_fixed_missing_graph_orbit_size",
+          "extension_or_null"
+        ],
+        "class_count": 953037,
+        "maximal_H_labeled_count": 3812148,
+        "survivor_class_count": 539913,
+        "extension_class_count": 413124,
+        "orientation_class_count": 32768,
+        "orientation_class_total": 32768,
+        "labeled_orientation_examined": 131072,
+        "unexamined_orientation_count": 0,
+        "orientation_orbit_size_histogram": {
+          "4": 32768
+        },
+        "labeled_conflict_count_histogram": {
+          "0": 15700,
+          "1": 22080,
+          "2": 31884,
+          "3": 31048,
+          "4": 20972,
+          "5": 8048,
+          "6": 1204,
+          "7": 136
+        },
+        "all_classes_examined": true,
+        "last_completed_orientation_code": 65527,
+        "direct_literal_sample_count": 64,
+        "primary_legality_basis": "Outgoing-fan eligibility, complete generic minimal K4-face covers, and missing-arc blocker criterion; literal sample is corroboration only",
+        "record_sha256": "038ddb5e5e27e97f4fd124c4c11c0028f11cdfd43726b07591a9966b31986fcf",
+        "cpu_seconds": 3.231685,
+        "max_rss_bytes": 371097600
+      },
+      "file_sha256": "15efd043e0630b922f687768a91e5f45362aa97812e09c8a0736c6e5aef1fbb8",
+      "all_record_tokens_counts_orbit_sums_and_digest_checked": true,
+      "all_record_masks_strictly_increasing": true,
+      "streamed_record_count": 953037,
+      "extension_record_count": 413124,
+      "survivor_record_count": 539913,
+      "file_bytes": 35582640,
+      "sample_count": 128,
+      "sample": [
+        {
+          "record_index": 0,
+          "mask": 41334543894231262293896,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            3,
+            4
+          ],
+          "generic_deletion_membership_checked": true
+        },
+        {
+          "record_index": 7504,
+          "mask": 41371774417088168666504,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            0,
+            1
+          ],
+          "generic_deletion_membership_checked": true
+        },
+        {
+          "record_index": 15008,
+          "mask": 41408373333902118208424,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": true
+        },
+        {
+          "record_index": 22512,
+          "mask": 41445224449336264205976,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": true
+        },
+        {
+          "record_index": 30016,
+          "mask": 41445231065535992406440,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            0,
+            1
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 37521,
+          "mask": 41445264701228864881944,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 45025,
+          "mask": 41445549985841822393224,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 52529,
+          "mask": 41445561385861751303864,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 60033,
+          "mask": 41445590806105087627176,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 67537,
+          "mask": 41446886699733811326392,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 75042,
+          "mask": 41447010981957454278320,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            0,
+            2
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 82546,
+          "mask": 41514399668911071947672,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            3,
+            4
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 90050,
+          "mask": 41588186627718137114264,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 97554,
+          "mask": 41588202247792805882808,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 105059,
+          "mask": 41588226896410958998184,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 112563,
+          "mask": 41588238096095000756624,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            0,
+            1
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 120067,
+          "mask": 41588516763825929316120,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 127571,
+          "mask": 41588553080412063785880,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 135075,
+          "mask": 41590061199395414467888,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 142580,
+          "mask": 42169259087101601605048,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 150084,
+          "mask": 42169288197463396413328,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            0,
+            2
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 157588,
+          "mask": 42169294834157355919160,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            3,
+            4
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 165092,
+          "mask": 42169323964849921060248,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 172597,
+          "mask": 42169589194149907509168,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 180101,
+          "mask": 42169639029394980530616,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            1,
+            0
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 187605,
+          "mask": 42171138140256167651768,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 195109,
+          "mask": 42284920036617469379464,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            3,
+            4
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 202613,
+          "mask": 42321451425002264588200,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 210118,
+          "mask": 42321469446062919757360,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 217622,
+          "mask": 42321500689334511988520,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 225126,
+          "mask": 42321781718358714265008,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 232630,
+          "mask": 42321811149967066754336,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 240135,
+          "mask": 42321829164416849235624,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            3,
+            0
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 247639,
+          "mask": 42323323779414118678920,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            0,
+            1
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 255143,
+          "mask": 44915086818406790129432,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            4,
+            3
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 262647,
+          "mask": 44986999240666895953816,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            0,
+            2
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 270151,
+          "mask": 44987005927572109389752,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            0,
+            3
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 277656,
+          "mask": 44987111626344025129888,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            0,
+            1
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 285160,
+          "mask": 44987289091132410913576,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 292664,
+          "mask": 44987296007959388998968,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 300168,
+          "mask": 44987331757609672107672,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 307673,
+          "mask": 44988609917808336986504,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            0,
+            1
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 315177,
+          "mask": 44988878298065057164728,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            2,
+            0
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 322681,
+          "mask": 45019404467481668865816,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 330185,
+          "mask": 45093070116925625724696,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 337689,
+          "mask": 45093083718345270545840,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 345194,
+          "mask": 45093182436865040297272,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 352698,
+          "mask": 45093355779578933404568,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 360202,
+          "mask": 45093396008234334055336,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 367706,
+          "mask": 45094910771968255586104,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 375211,
+          "mask": 45094956090521854010152,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 382715,
+          "mask": 45674151576051744370104,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 390219,
+          "mask": 45674174091434917146296,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 397723,
+          "mask": 45674252858921489641384,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            3,
+            4
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 405227,
+          "mask": 45674281975604015574840,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 412732,
+          "mask": 45674452846518903336368,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 420236,
+          "mask": 45674488596757710448000,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            0,
+            1
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 427740,
+          "mask": 45826346208524543847696,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            3,
+            4
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 435244,
+          "mask": 45863219655024059172240,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            0,
+            2
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 442749,
+          "mask": 45863244214018733616568,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 450253,
+          "mask": 45863331984990086737832,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 457757,
+          "mask": 45863507328996326893208,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 465261,
+          "mask": 45863531951807208220440,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            0,
+            3
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 472765,
+          "mask": 45863563195529532565800,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            2,
+            0
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 480270,
+          "mask": 45865092026629430308664,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            3,
+            0
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 487774,
+          "mask": 61441501578148649446832,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 495278,
+          "mask": 61478390562833708214672,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            0,
+            1
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 502782,
+          "mask": 61515281926541163753096,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 510286,
+          "mask": 61515288613901138513584,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            0,
+            3
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 517791,
+          "mask": 61515538424733554814904,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 525295,
+          "mask": 61515571779033650457512,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            4,
+            3
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 532799,
+          "mask": 61515578691496432201376,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            0,
+            3
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 540303,
+          "mask": 61515763040051686376880,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 547808,
+          "mask": 61517012366658507238832,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 555312,
+          "mask": 61517124678897558735272,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 562816,
+          "mask": 61549292058416818545568,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            0,
+            1
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 570320,
+          "mask": 61621361836428163934496,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 577824,
+          "mask": 61621602722309239333656,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            1,
+            0
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 585329,
+          "mask": 61621618319697091855792,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 592833,
+          "mask": 61621645062035639756184,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 600337,
+          "mask": 61621824940572032214672,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 607841,
+          "mask": 61623097049140344710064,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            0,
+            1
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 615346,
+          "mask": 62128636181460457967544,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 622850,
+          "mask": 62128665285217028501432,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            3,
+            4
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 630354,
+          "mask": 62128888101281146433464,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            3,
+            4
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 637858,
+          "mask": 62128917223208515366456,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            4,
+            3
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 645362,
+          "mask": 62128930539135083327280,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 652867,
+          "mask": 62129110402431299743416,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 660371,
+          "mask": 62130472303028675077784,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            1,
+            0
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 667875,
+          "mask": 62281314054943871446320,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 675379,
+          "mask": 62317735433638133493136,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            0,
+            3
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 682884,
+          "mask": 62317969399844865698232,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 690388,
+          "mask": 62317991857372110114072,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 697892,
+          "mask": 62318012065162232980120,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            1,
+            0
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 705396,
+          "mask": 62318191905921463349176,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            3,
+            0
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 712900,
+          "mask": 62319195083009192208816,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 720405,
+          "mask": 67344637512501612619184,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 727909,
+          "mask": 67381712894993163430568,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 735413,
+          "mask": 67418240122712474840240,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 742917,
+          "mask": 67418246738328185316776,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            0,
+            1
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 750422,
+          "mask": 67418426521043049228712,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 757926,
+          "mask": 67418606446910713193352,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            0,
+            3
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 765430,
+          "mask": 67418712076715378454424,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 772934,
+          "mask": 67418721161223494509960,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            0,
+            1
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 780438,
+          "mask": 67419974977057653048600,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 787943,
+          "mask": 67420026626744864590248,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 795447,
+          "mask": 67489183902622759595184,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 802951,
+          "mask": 67561213505046161747760,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 810455,
+          "mask": 67561386669298173717408,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 817960,
+          "mask": 67561397858269939216176,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 825464,
+          "mask": 67561568727291420552736,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 832968,
+          "mask": 67561676534818556128432,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            2,
+            0
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 840472,
+          "mask": 67562948658300169022896,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 847976,
+          "mask": 68068487835934233324064,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            3,
+            0
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 855481,
+          "mask": 68068516905863624813744,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            0,
+            2
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 862985,
+          "mask": 68068672121674778135992,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 870489,
+          "mask": 68068696846665483316152,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            1,
+            0
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 877993,
+          "mask": 68068867686307855688328,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 885498,
+          "mask": 68068975507231962686872,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 893002,
+          "mask": 68070256358778464421768,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            3,
+            4
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 900506,
+          "mask": 68184272160330391301928,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 908010,
+          "mask": 68220693536293499759528,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 915514,
+          "mask": 68220853337052445207208,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 923019,
+          "mask": 68220877896755576680088,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 930523,
+          "mask": 68221042206727458341288,
+          "orbit_size": 4,
+          "extension": [
+            "extend",
+            0,
+            1
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 938027,
+          "mask": 68221147556083480242104,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 945531,
+          "mask": 68222148682309143752632,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 953036,
+          "mask": 68222444108165440906640,
+          "orbit_size": 4,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        }
+      ],
+      "sample_full_literal_legality_and_H_maximality_checked": true,
+      "sample_all_eight_missing_arc_additions_checked": true,
+      "sample_full_orbit_size_and_staged_canonical_convention_checked": true,
+      "generic_deletion_sample_orientation_count": 4,
+      "full_classification_independently_reproduced": false,
+      "cpu_seconds": 0.691866
+    },
+    "path5": {
+      "metadata": {
+        "schema": "compact-seven-four-missing-class-v1",
+        "family": "path5",
+        "m": 7,
+        "missing_pair": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "automorphism_count": 4,
+        "canonical_convention": "Minimum signed orientation code under missing-graph automorphisms, then minimum H under the orientation stabilizer",
+        "record_schema": [
+          "mask",
+          "full_fixed_missing_graph_orbit_size",
+          "extension_or_null"
+        ],
+        "class_count": 0,
+        "orientation_class_count": 0,
+        "orientation_class_total": 32768,
+        "labeled_orientation_examined": 0,
+        "unexamined_orientation_count": 131072,
+        "orientation_orbit_size_histogram": {},
+        "labeled_conflict_count_histogram": {},
+        "all_classes_examined": false,
+        "last_completed_orientation_code": null,
+        "direct_literal_sample_count": 0,
+        "primary_legality_basis": "Outgoing-fan eligibility, complete generic minimal K4-face covers, and missing-arc blocker criterion; literal sample is corroboration only",
+        "record_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "cpu_seconds": 0.005291,
+        "max_rss_bytes": 371146752
+      },
+      "file_sha256": "cd59be1cfed7e311aea2e9f76017a6bc64a29ce07a0ed09a9c3f8d10eca182cb",
+      "all_record_tokens_counts_orbit_sums_and_digest_checked": true,
+      "all_record_masks_strictly_increasing": true,
+      "streamed_record_count": 0,
+      "extension_record_count": 0,
+      "survivor_record_count": 0,
+      "file_bytes": 992,
+      "sample_count": 0,
+      "sample": [],
+      "sample_full_literal_legality_and_H_maximality_checked": true,
+      "sample_all_eight_missing_arc_additions_checked": true,
+      "sample_full_orbit_size_and_staged_canonical_convention_checked": true,
+      "generic_deletion_sample_orientation_count": 0,
+      "full_classification_independently_reproduced": false,
+      "cpu_seconds": 0.003518
+    },
+    "star4": {
+      "metadata": {
+        "schema": "compact-seven-four-missing-class-v1",
+        "family": "star4",
+        "m": 7,
+        "missing_pair": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        "automorphism_count": 48,
+        "canonical_convention": "Minimum signed orientation code under missing-graph automorphisms, then minimum H under the orientation stabilizer",
+        "record_schema": [
+          "mask",
+          "full_fixed_missing_graph_orbit_size",
+          "extension_or_null"
+        ],
+        "class_count": 137407,
+        "maximal_H_labeled_count": 6588176,
+        "survivor_class_count": 74595,
+        "extension_class_count": 62812,
+        "orientation_class_count": 2816,
+        "orientation_class_total": 2816,
+        "labeled_orientation_examined": 131072,
+        "unexamined_orientation_count": 0,
+        "orientation_orbit_size_histogram": {
+          "48": 2688,
+          "16": 128
+        },
+        "labeled_conflict_count_histogram": {
+          "0": 21168,
+          "1": 17600,
+          "2": 31344,
+          "3": 20640,
+          "4": 24688,
+          "5": 8832,
+          "6": 5136,
+          "7": 1568,
+          "8": 96
+        },
+        "all_classes_examined": true,
+        "last_completed_orientation_code": 63095,
+        "direct_literal_sample_count": 64,
+        "primary_legality_basis": "Outgoing-fan eligibility, complete generic minimal K4-face covers, and missing-arc blocker criterion; literal sample is corroboration only",
+        "record_sha256": "d9ec330b6f1e69469dfe23b10171311447b64dfd45bd5ee29ca35297adcf96b1",
+        "cpu_seconds": 1.256781,
+        "max_rss_bytes": 75268096
+      },
+      "file_sha256": "f8cf6b610f5aa0ad643bb29b4d93048c5d6d7b75b8832f6a73e7201176439947",
+      "all_record_tokens_counts_orbit_sums_and_digest_checked": true,
+      "all_record_masks_strictly_increasing": true,
+      "streamed_record_count": 137407,
+      "extension_record_count": 62812,
+      "survivor_record_count": 74595,
+      "file_bytes": 5301151,
+      "sample_count": 128,
+      "sample": [
+        {
+          "record_index": 0,
+          "mask": 41336849737240392101808,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": true
+        },
+        {
+          "record_index": 1081,
+          "mask": 41336849835643453173424,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": true
+        },
+        {
+          "record_index": 2163,
+          "mask": 41336885600077744040992,
+          "orbit_size": 16,
+          "extension": null,
+          "generic_deletion_membership_checked": true
+        },
+        {
+          "record_index": 3245,
+          "mask": 41337137424597520347056,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": true
+        },
+        {
+          "record_index": 4327,
+          "mask": 41337139623564270235440,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 5409,
+          "mask": 41337146527350929608496,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 6491,
+          "mask": 41337175364408688044976,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            2,
+            0
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 7573,
+          "mask": 41337177753995489961648,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 8655,
+          "mask": 41337182260554211616560,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 9737,
+          "mask": 41337186754597238981520,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            0,
+            1
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 10819,
+          "mask": 41337186765588616310704,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            0,
+            3
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 11901,
+          "mask": 41337186777349047742128,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            0,
+            2
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 12983,
+          "mask": 41337209571423094154768,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 14065,
+          "mask": 41337211665407454046640,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 15147,
+          "mask": 41337211682210439867312,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 16229,
+          "mask": 41337218559839148255152,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 17310,
+          "mask": 41337218572265159240880,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            1,
+            0
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 18392,
+          "mask": 41337218584944967519152,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 19474,
+          "mask": 41338361349687966819120,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            0,
+            1
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 20556,
+          "mask": 41338435517506680582064,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 21638,
+          "mask": 41338507574559553122096,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            0,
+            2
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 22720,
+          "mask": 41338514472745580212144,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 23802,
+          "mask": 41338532486735678226848,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            0,
+            1
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 24884,
+          "mask": 41338580196241845118768,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 25966,
+          "mask": 41338613837819000252080,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 27048,
+          "mask": 41338618336599405866672,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 28130,
+          "mask": 41338631858153417172912,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            0,
+            3
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 29212,
+          "mask": 41338636357355104413200,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 30294,
+          "mask": 41338722201695138721712,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 31376,
+          "mask": 41338724311979676198704,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 32458,
+          "mask": 41338740213486037296784,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 33540,
+          "mask": 41338740225985083721648,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            0,
+            4
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 34621,
+          "mask": 41480135438490912288656,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 35703,
+          "mask": 41480139942086378893200,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 36785,
+          "mask": 41480171820448462251664,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 37867,
+          "mask": 41481395672465840926128,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 38949,
+          "mask": 41481542462765714501040,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 40031,
+          "mask": 41481580619535285594928,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            1,
+            0
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 41113,
+          "mask": 41481598627761524354224,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            1,
+            0
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 42195,
+          "mask": 41481695585183345722000,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            0,
+            1
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 43277,
+          "mask": 41481702492040941356464,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 44359,
+          "mask": 41496276428060759026608,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 45441,
+          "mask": 41497471130456407763872,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 46523,
+          "mask": 41497610741911826263984,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 47605,
+          "mask": 41497626651987321571216,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            0,
+            2
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 48687,
+          "mask": 41497692367868638621360,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 49769,
+          "mask": 41497699266938895462192,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            3,
+            0
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 50851,
+          "mask": 41497719121202741110576,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 51932,
+          "mask": 41497728129089461939632,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            0,
+            3
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 53014,
+          "mask": 41497735024560533530160,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            3,
+            0
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 54096,
+          "mask": 41497827489769260378544,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 55178,
+          "mask": 41497836492548852246320,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 56260,
+          "mask": 41497840990672534654896,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            0,
+            2
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 57342,
+          "mask": 41497841006036038774704,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 58424,
+          "mask": 41497843388673039370160,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 59506,
+          "mask": 41497843406266314370464,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            0,
+            3
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 60588,
+          "mask": 41517028998306621319840,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            0,
+            2
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 61670,
+          "mask": 41517031109312956452272,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 62752,
+          "mask": 41517031126932074620288,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            0,
+            1
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 63834,
+          "mask": 41517033501631454750608,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            0,
+            3
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 64916,
+          "mask": 41517033516978748894896,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 65998,
+          "mask": 41517033525753517780128,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 67080,
+          "mask": 41517065310438722743216,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            0,
+            3
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 68162,
+          "mask": 41517065325866778488624,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 69243,
+          "mask": 41518185296067819319216,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 70325,
+          "mask": 41518291272775205709712,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 71407,
+          "mask": 41518363330377720391472,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            0,
+            4
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 72489,
+          "mask": 41518379243463861904784,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            1,
+            0
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 73571,
+          "mask": 41518444956922548940592,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            1,
+            0
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 74653,
+          "mask": 41518451863866421398960,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 75735,
+          "mask": 41518471708981712251696,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 76817,
+          "mask": 41518480710683409878960,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 77899,
+          "mask": 41518487611368591911712,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            0,
+            2
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 78981,
+          "mask": 41518492111510888033968,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 80063,
+          "mask": 41518577953986751868208,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 81145,
+          "mask": 41518580075718313094576,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 82227,
+          "mask": 41518589073309053824816,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            2,
+            0
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 83309,
+          "mask": 41518589084051539805072,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            0,
+            1
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 84391,
+          "mask": 41518595968221884745616,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            0,
+            3
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 85473,
+          "mask": 41518595979195928863632,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            0,
+            1
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 86554,
+          "mask": 41518595992395470925104,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 87636,
+          "mask": 42136327144689694975632,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 88718,
+          "mask": 42214518641290884534064,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            1,
+            0
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 89800,
+          "mask": 42214734821057420428976,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            2,
+            0
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 90882,
+          "mask": 42214838689343647591856,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 91964,
+          "mask": 42230729207798931483568,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 93046,
+          "mask": 42230866718908118575024,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 94128,
+          "mask": 42230875717586157367216,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 95210,
+          "mask": 42230975087208181850512,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            0,
+            1
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 96292,
+          "mask": 42288377677362135658160,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 97374,
+          "mask": 42288512794147150423824,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            0,
+            4
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 98456,
+          "mask": 42288521791046705269936,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 99538,
+          "mask": 42288621150875834773424,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 100620,
+          "mask": 42288623273479404119728,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 101702,
+          "mask": 42288625665647074725168,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            1,
+            0
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 102784,
+          "mask": 42288729525919429273392,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            0,
+            3
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 103865,
+          "mask": 45021874639632128667568,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 104947,
+          "mask": 45021914872290792558384,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 106029,
+          "mask": 45023066670218410551968,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 107111,
+          "mask": 45023315210424347913904,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 108193,
+          "mask": 45023326353829483898784,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            0,
+            1
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 109275,
+          "mask": 45023362076961719840688,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            0,
+            3
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 110357,
+          "mask": 45023423024012113340832,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 111439,
+          "mask": 45023434135929607540656,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 112521,
+          "mask": 45023441039510122294448,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            1,
+            0
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 113603,
+          "mask": 45023445543092648985472,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            0,
+            1
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 114685,
+          "mask": 45023461436700518886320,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 115767,
+          "mask": 45023470447030414189472,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            0,
+            1
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 116849,
+          "mask": 45023470467935227932448,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            0,
+            2
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 117931,
+          "mask": 45023477342260970236704,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            1,
+            0
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 119013,
+          "mask": 45023477365433511546544,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 120095,
+          "mask": 45756293503284338872240,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 121176,
+          "mask": 45756613538288722890544,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 122258,
+          "mask": 45756717404792404371632,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 123340,
+          "mask": 45772578526680112245168,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 124422,
+          "mask": 45809463000622232891312,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            1,
+            0
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 125504,
+          "mask": 45809472008247100410800,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            2,
+            0
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 126586,
+          "mask": 45809715490566097920384,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            0,
+            1
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 127668,
+          "mask": 45830215585915106552752,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 128750,
+          "mask": 45830224601497868545456,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 129832,
+          "mask": 45830398130718200424240,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 130914,
+          "mask": 45830470179653315047216,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 131996,
+          "mask": 45830472572177611336608,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 133078,
+          "mask": 45830472596346045837232,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 134160,
+          "mask": 45830504398762239962800,
+          "orbit_size": 48,
+          "extension": null,
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 135242,
+          "mask": 68072305199190502835600,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            2,
+            0
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 136324,
+          "mask": 68187606354646362058672,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            1,
+            0
+          ],
+          "generic_deletion_membership_checked": false
+        },
+        {
+          "record_index": 137406,
+          "mask": 68187854336743279485968,
+          "orbit_size": 48,
+          "extension": [
+            "extend",
+            1,
+            0
+          ],
+          "generic_deletion_membership_checked": false
+        }
+      ],
+      "sample_full_literal_legality_and_H_maximality_checked": true,
+      "sample_all_eight_missing_arc_additions_checked": true,
+      "sample_full_orbit_size_and_staged_canonical_convention_checked": true,
+      "generic_deletion_sample_orientation_count": 4,
+      "full_classification_independently_reproduced": false,
+      "cpu_seconds": 0.170497
+    }
+  },
+  "arithmetic_fixture": {
+    "rational_determinant_comparison_count": 84,
+    "positive_copositivity_fixture_count": 2,
+    "negative_copositivity_fixture_count": 3
+  },
+  "pilot_review": {
+    "pilot_sha256": "6f518dae7e2f401d675da17b60c8da92d28e4c75fd459181280a9f2b4a87987d",
+    "producer_source_sha256": "92b576a30faf2739d11c103cf140018a6371eaf5c6e1e9a0aabf14250597d6b3",
+    "family": {
+      "star4": {
+        "all_stored_survivors_scanned_for_transfer_convexity": true,
+        "merge_count": 199,
+        "nonmerge_count": 74396,
+        "sample_selection_exactly_reproduced": true,
+        "sample_count": 128,
+        "all_sample_templates_literal_checked_and_fully_maximal": true,
+        "all_sample_proofs_independently_checked": true,
+        "method_count": {
+          "ray": 128
+        },
+        "ray_maximum_coordinate_count": {
+          "1": 128
+        },
+        "remainder_count": 569
+      },
+      "fork": {
+        "all_stored_survivors_scanned_for_transfer_convexity": true,
+        "merge_count": 7607,
+        "nonmerge_count": 532306,
+        "sample_selection_exactly_reproduced": true,
+        "sample_count": 128,
+        "all_sample_templates_literal_checked_and_fully_maximal": true,
+        "all_sample_proofs_independently_checked": true,
+        "method_count": {
+          "ray": 125,
+          "merge": 3
+        },
+        "ray_maximum_coordinate_count": {
+          "1": 124,
+          "2": 1
+        },
+        "remainder_count": 509
+      }
+    },
+    "sample_proof_count": 256,
+    "remainder_count": 1078,
+    "distinct_sample_matrix_count": 1076,
+    "distinct_sample_matrix_method_count": {
+      "psd": 9,
+      "psd_plus_nonnegative": 587,
+      "principal_system": 468,
+      "nonnegative": 12
+    },
+    "singular_principal_face_count": 9526,
+    "nonsingular_principal_face_count": 49910,
+    "negative_principal_face_count": 0,
+    "full_family_weight_bound_reviewed": false,
+    "cpu_seconds": 1.868406
+  },
+  "review_source_sha256": "f7f08a16c6e42f5f8f0f08243630da004d5b2e579699ca0ff17b4aa1e188c7bb",
+  "manifest_review": {
+    "manifest_sha256": "412eaf275fc122c35eb22ac8ffcc496ae20e7928b34afab02d90dce6166fbbff",
+    "complete_catalog_exactly_matches": true,
+    "all_source_and_data_hashes_rechecked": true,
+    "partial_classification_scope_exactly_matches": true,
+    "historical_memory_overrun_explicitly_preserved": true,
+    "conservative_producer_cpu_charge_exactly_reconciles": true,
+    "whole_family_weight_bound_claimed": false
+  }
+}

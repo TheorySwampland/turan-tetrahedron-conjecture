@@ -1,0 +1,466 @@
+{
+  "scope": "Four-missing feasibility only; no new whole-family weighted theorem",
+  "catalog": {
+    "all_graphs_classified": true,
+    "labeled_four_edge_graph_count": 5985,
+    "missing_graph_class_count": 10,
+    "family": {
+      "star4": {
+        "missing_pair": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        "missing_graph_orbit_size": 105,
+        "automorphism_count": 48,
+        "orientation_class_count": 2816,
+        "signed_action_fixed_count_histogram": {
+          "0": 39,
+          "512": 8,
+          "131072": 1
+        }
+      },
+      "paw": {
+        "missing_pair": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "missing_graph_orbit_size": 420,
+        "automorphism_count": 12,
+        "orientation_class_count": 11632,
+        "signed_action_fixed_count_histogram": {
+          "0": 6,
+          "32": 2,
+          "128": 2,
+          "8192": 1,
+          "131072": 1
+        }
+      },
+      "fork": {
+        "missing_pair": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "missing_graph_orbit_size": 1260,
+        "automorphism_count": 4,
+        "orientation_class_count": 32768,
+        "signed_action_fixed_count_histogram": {
+          "0": 3,
+          "131072": 1
+        }
+      },
+      "star_pair": {
+        "missing_pair": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "missing_graph_orbit_size": 420,
+        "automorphism_count": 12,
+        "orientation_class_count": 11360,
+        "signed_action_fixed_count_histogram": {
+          "0": 6,
+          "64": 2,
+          "512": 2,
+          "4096": 1,
+          "131072": 1
+        }
+      },
+      "cycle4": {
+        "missing_pair": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "missing_graph_orbit_size": 105,
+        "automorphism_count": 48,
+        "orientation_class_count": 2780,
+        "signed_action_fixed_count_histogram": {
+          "0": 39,
+          "16": 4,
+          "128": 2,
+          "1024": 2,
+          "131072": 1
+        }
+      },
+      "path5": {
+        "missing_pair": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "missing_graph_orbit_size": 1260,
+        "automorphism_count": 4,
+        "orientation_class_count": 32768,
+        "signed_action_fixed_count_histogram": {
+          "0": 3,
+          "131072": 1
+        }
+      },
+      "two_paths": {
+        "missing_pair": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "missing_graph_orbit_size": 630,
+        "automorphism_count": 8,
+        "orientation_class_count": 16384,
+        "signed_action_fixed_count_histogram": {
+          "0": 7,
+          "131072": 1
+        }
+      },
+      "triangle_pair": {
+        "missing_pair": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "missing_graph_orbit_size": 210,
+        "automorphism_count": 24,
+        "orientation_class_count": 6832,
+        "signed_action_fixed_count_histogram": {
+          "0": 12,
+          "64": 2,
+          "512": 2,
+          "1024": 3,
+          "4096": 1,
+          "8192": 3,
+          "131072": 1
+        }
+      },
+      "path_pair": {
+        "missing_pair": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "missing_graph_orbit_size": 1260,
+        "automorphism_count": 4,
+        "orientation_class_count": 33792,
+        "signed_action_fixed_count_histogram": {
+          "0": 2,
+          "4096": 1,
+          "131072": 1
+        }
+      },
+      "path_two_pairs": {
+        "missing_pair": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "missing_graph_orbit_size": 315,
+        "automorphism_count": 16,
+        "orientation_class_count": 8740,
+        "signed_action_fixed_count_histogram": {
+          "0": 10,
+          "32": 2,
+          "512": 1,
+          "4096": 2,
+          "131072": 1
+        }
+      }
+    },
+    "cpu_seconds": 0.105249
+  },
+  "family": {
+    "star4": {
+      "status": "complete producer classification",
+      "metadata": {
+        "class_count": 137407,
+        "maximal_H_labeled_count": 6588176,
+        "survivor_class_count": 74595,
+        "extension_class_count": 62812,
+        "orientation_class_count": 2816,
+        "orientation_class_total": 2816,
+        "labeled_orientation_examined": 131072,
+        "unexamined_orientation_count": 0,
+        "orientation_orbit_size_histogram": {
+          "48": 2688,
+          "16": 128
+        },
+        "labeled_conflict_count_histogram": {
+          "0": 21168,
+          "1": 17600,
+          "2": 31344,
+          "3": 20640,
+          "4": 24688,
+          "5": 8832,
+          "6": 5136,
+          "7": 1568,
+          "8": 96
+        },
+        "all_classes_examined": true,
+        "last_completed_orientation_code": 63095,
+        "direct_literal_sample_count": 64,
+        "primary_legality_basis": "Outgoing-fan eligibility, complete generic minimal K4-face covers, and missing-arc blocker criterion; literal sample is corroboration only",
+        "record_sha256": "d9ec330b6f1e69469dfe23b10171311447b64dfd45bd5ee29ca35297adcf96b1",
+        "cpu_seconds": 1.256781,
+        "max_rss_bytes": 75268096
+      },
+      "file": "seven-label-four-missing-star4-class.json",
+      "bytes": 5301151,
+      "sha256": "f8cf6b610f5aa0ad643bb29b4d93048c5d6d7b75b8832f6a73e7201176439947"
+    },
+    "fork": {
+      "status": "complete producer classification",
+      "metadata": {
+        "class_count": 953037,
+        "maximal_H_labeled_count": 3812148,
+        "survivor_class_count": 539913,
+        "extension_class_count": 413124,
+        "orientation_class_count": 32768,
+        "orientation_class_total": 32768,
+        "labeled_orientation_examined": 131072,
+        "unexamined_orientation_count": 0,
+        "orientation_orbit_size_histogram": {
+          "4": 32768
+        },
+        "labeled_conflict_count_histogram": {
+          "0": 15700,
+          "1": 22080,
+          "2": 31884,
+          "3": 31048,
+          "4": 20972,
+          "5": 8048,
+          "6": 1204,
+          "7": 136
+        },
+        "all_classes_examined": true,
+        "last_completed_orientation_code": 65527,
+        "direct_literal_sample_count": 64,
+        "primary_legality_basis": "Outgoing-fan eligibility, complete generic minimal K4-face covers, and missing-arc blocker criterion; literal sample is corroboration only",
+        "record_sha256": "038ddb5e5e27e97f4fd124c4c11c0028f11cdfd43726b07591a9966b31986fcf",
+        "cpu_seconds": 3.231685,
+        "max_rss_bytes": 371097600
+      },
+      "file": "seven-label-four-missing-fork-class.json",
+      "bytes": 35582640,
+      "sha256": "15efd043e0630b922f687768a91e5f45362aa97812e09c8a0736c6e5aef1fbb8"
+    },
+    "path5": {
+      "status": "partial producer classification",
+      "metadata": {
+        "class_count": 0,
+        "orientation_class_count": 0,
+        "orientation_class_total": 32768,
+        "labeled_orientation_examined": 0,
+        "unexamined_orientation_count": 131072,
+        "orientation_orbit_size_histogram": {},
+        "labeled_conflict_count_histogram": {},
+        "all_classes_examined": false,
+        "last_completed_orientation_code": null,
+        "direct_literal_sample_count": 0,
+        "primary_legality_basis": "Outgoing-fan eligibility, complete generic minimal K4-face covers, and missing-arc blocker criterion; literal sample is corroboration only",
+        "record_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "cpu_seconds": 0.005291,
+        "max_rss_bytes": 371146752
+      },
+      "file": "seven-label-four-missing-path5-class.json",
+      "bytes": 992,
+      "sha256": "cd59be1cfed7e311aea2e9f76017a6bc64a29ce07a0ed09a9c3f8d10eca182cb"
+    },
+    "cycle4": {
+      "status": "unexamined",
+      "orientation_class_total": 2780
+    },
+    "paw": {
+      "status": "unexamined",
+      "orientation_class_total": 11632
+    },
+    "triangle_pair": {
+      "status": "unexamined",
+      "orientation_class_total": 6832
+    },
+    "star_pair": {
+      "status": "unexamined",
+      "orientation_class_total": 11360
+    },
+    "path_pair": {
+      "status": "unexamined",
+      "orientation_class_total": 33792
+    },
+    "two_paths": {
+      "status": "unexamined",
+      "orientation_class_total": 16384
+    },
+    "path_two_pairs": {
+      "status": "unexamined",
+      "orientation_class_total": 8740
+    }
+  },
+  "initial_attempt": {
+    "source": "seven-label-four-missing-initial.py",
+    "source_sha256": "9bbddb222dc11337e9a263af5ae31a4cb5da7f1e5f135d0306a2f496cbef0ddf",
+    "command": "UV_CACHE_DIR=/private/tmp/weighted-template-uv-cache uv run --no-project research/weighted-template-counterexample/work/seven-label-four-missing-initial.py --cpu-limit 35 --classify-limit 25 --search-reserve 2",
+    "exit_status": 1,
+    "cause": "In-memory serialization for record hashing exceeded RSS cap; next empty partial-family progress formatting raised KeyError maximal_H_labeled_count",
+    "actual_end_to_end_cpu_seconds": null,
+    "conservative_cpu_charge_seconds": 25,
+    "recorded_classification_cpu_seconds": 4.4937570000000004,
+    "wall_interval_note": "The original source creation and final empty partial checkpoint differ by 14.251253 seconds. The frozen copy has a later modification time; the original nanosecond stamps are preserved below.",
+    "original_source_mtime_ns": 1789142167483863712,
+    "last_checkpoint_mtime_ns": 1789142181735117130,
+    "historical_peak_rss_bytes": 371146752,
+    "rss_cap_bytes": 300000000,
+    "peak_exceeded_cap": true,
+    "completed_family_preserved": [
+      "star4",
+      "fork"
+    ],
+    "empty_partial_family_preserved": "path5",
+    "classification_not_resumed": true,
+    "certificate_pilot_not_started": true
+  },
+  "pilot_file": "seven-label-four-missing-pilot.json",
+  "pilot_sha256": "6f518dae7e2f401d675da17b60c8da92d28e4c75fd459181280a9f2b4a87987d",
+  "pilot_cpu_seconds": 5.077863,
+  "pilot_peak_rss_bytes": 47366144,
+  "catalog_recovery_and_manifest_cpu_seconds": 0.145817,
+  "conservative_total_producer_cpu_charge_seconds": 30.22368,
+  "approved_producer_cpu_seconds": 35,
+  "producer_classification_scope_complete": false,
+  "whole_family_continuous_bound_claimed": false,
+  "independent_review_file": "seven-label-four-missing-review.json",
+  "dependency_sha256": {
+    "seven_label_adjacent.py": "9e73a66dec9637ced6f496705e2432d2ffac4eff0c5600311b5255439489e942",
+    "seven_label_three_missing.py": "a9f468c21efc30327f4653151c8486b3e04125b6816434715004be668114c3fc",
+    "six_label_three_missing.py": "d784b0f4d27aa7f8c538aa3ca23f3a2870b11f1f11a812c05e2e21db5878c70f",
+    "six-label-sparse-review.py": "365b13bdc9472c9ead5dbb879873bd0d97909499298e082627e280d8aebf6ec7",
+    "five-label-bound.py": "d7f279bc30643545647c185720107501427e6c1bce62386b8114a93e46e8a6e7"
+  }
+}
