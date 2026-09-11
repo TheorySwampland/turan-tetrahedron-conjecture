@@ -6,15 +6,15 @@
 
 | 工具                         | 本机入口                                                   | 类别与用途                       |
 | -------------------------- | ------------------------------------------------------ | --------------------------- |
-| Wolfram Language / Wolfram | `/Users/Reiko/Project/Home/LocalEnv/bin/WolframKernel` | 计算代数；符号运算、精确矩阵、方程求解、组合与数值计算 |
-| Lean                       | `/Users/Reiko/.elan/bin/lean`                          | 形式化证明；定理、引理及计算证书的形式化核验      |
-| Lake                       | `/Users/Reiko/.elan/bin/lake`                          | Lean 项目的构建和依赖管理             |
+| Wolfram Language / Wolfram | `$HOME/Project/Home/LocalEnv/bin/WolframKernel` | 计算代数；符号运算、精确矩阵、方程求解、组合与数值计算 |
+| Lean                       | `$HOME/.elan/bin/lean`                          | 形式化证明；定理、引理及计算证书的形式化核验      |
+| Lake                       | `$HOME/.elan/bin/lake`                          | Lean 项目的构建和依赖管理             |
 | CaDiCaL                    | `/opt/homebrew/bin/cadical`                            | SAT 求解器；求解布尔约束与输出无解证明       |
 | SageMath（命令行）              | `/usr/local/bin/sage`                                  | 计算代数；有限域、子空间、群、图、格与精确线性代数   |
 | GAP（Sage 内嵌）               | Sage 中的 `libgap`                                       | 群与代数计算                      |
 | Singular（Sage 自带）          | Sage 的 `singular` 接口及内嵌 `libSingular`                  | 多项式、理想与 Gröbner 基           |
 | NumericalSgps              | Sage 中的 `libgap.LoadPackage("numericalsgps")`          | 数值半群、不变量和 Apéry 集           |
-| DRAT-trim                  | `/Users/Reiko/.local/bin/drat-trim`                    | 独立检查 SAT 求解器输出的 DRAT 无解证书   |
+| DRAT-trim                  | `$HOME/.local/bin/drat-trim`                    | 独立检查 SAT 求解器输出的 DRAT 无解证书   |
 
 Lean 项目的 mathlib 依赖需在具体项目内配置。
 
