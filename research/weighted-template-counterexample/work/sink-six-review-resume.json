@@ -1,0 +1,131 @@
+{
+  "status": "passed_selected_families",
+  "family": {
+    "6:3": {
+      "classification_exactly_matches": true,
+      "class_count": 7628,
+      "labeled_count": 258534,
+      "method_count": {
+        "convex_transfer": 207,
+        "ray": 7421
+      },
+      "unresolved_count": 0,
+      "unexamined_count": 0,
+      "all_classes_covered": true,
+      "direction_support_size_count": {
+        "6": 6644,
+        "2": 55,
+        "3": 722
+      },
+      "nonuniform_direction_class_count": 0,
+      "cpu_seconds": 3.5183730000000004
+    },
+    "6:4": {
+      "classification_exactly_matches": true,
+      "class_count": 1225,
+      "labeled_count": 50612,
+      "method_count": {
+        "convex_transfer": 16,
+        "ray": 1209
+      },
+      "unresolved_count": 0,
+      "unexamined_count": 0,
+      "all_classes_covered": true,
+      "direction_support_size_count": {
+        "6": 1110,
+        "3": 87,
+        "2": 12
+      },
+      "nonuniform_direction_class_count": 0,
+      "cpu_seconds": 0.38702499999999995
+    },
+    "6:5": {
+      "classification_exactly_matches": true,
+      "class_count": 119,
+      "labeled_count": 9890,
+      "method_count": {
+        "ray": 119
+      },
+      "unresolved_count": 0,
+      "unexamined_count": 0,
+      "all_classes_covered": true,
+      "direction_support_size_count": {
+        "6": 112,
+        "3": 5,
+        "2": 2
+      },
+      "nonuniform_direction_class_count": 0,
+      "cpu_seconds": 0.030361000000000082
+    },
+    "6:6": {
+      "classification_exactly_matches": true,
+      "class_count": 9,
+      "labeled_count": 1896,
+      "method_count": {
+        "ray": 9
+      },
+      "unresolved_count": 0,
+      "unexamined_count": 0,
+      "all_classes_covered": true,
+      "direction_support_size_count": {
+        "6": 9
+      },
+      "nonuniform_direction_class_count": 0,
+      "cpu_seconds": 0.00899500000000053
+    }
+  },
+  "all_classifications_match": true,
+  "all_supplied_certificates_pass": true,
+  "all_classes_covered": true,
+  "scope": [
+    "6:3",
+    "6:4",
+    "6:5",
+    "6:6"
+  ],
+  "class_count": 8981,
+  "labeled_count": 320932,
+  "quadratic_remainder_count": 49830,
+  "unique_matrix_count": 46191,
+  "matrix_method_count": {
+    "negative_part_psd": 36321,
+    "nonnegative": 6354,
+    "principal_face": 3494,
+    "psd": 22
+  },
+  "sorted_matrix_key_sha256": "4d988499bf125a0a8ff3c2ae4029a238229c6f708a65dae8ae08497dce23bc6a",
+  "fallback_principal_face_count": {
+    "singular": 6778,
+    "nonsingular": 213344
+  },
+  "psd_comparison_fixture_count": 180,
+  "independent_system_comparison_fixture_count": 180,
+  "literal_expansion_comparison_fixture_count": 630,
+  "arithmetic_fixture": {
+    "positive_matrix_count": 2,
+    "negative_matrix_count": 3,
+    "direct_determinant_expansion_count": 6
+  },
+  "t3_substitution_cases": 8,
+  "t3_full_multisets_checked": 27212,
+  "class_comparison_cpu_seconds": 0.00035200000000046305,
+  "input_sha256": {
+    "sink-six-class.json": "f16b45e4f1dd3e566084a679e1b98df9572ae8a8266f971296c8bb0dc48a3a22",
+    "sink-six-bound.json": "af9f74acc098ec7dd508e936074e853132caf505fa3bd81eb0e3367a17513a95"
+  },
+  "producer_source_sha256": "5f78a47ac9efff87190bb6b5f9f4459740587681652e3bd06e8d5cccd11f8b20",
+  "certificate_source_sha256": "14e304d1f91ef544560b307d9ddd4916c959752ed8383d193a5dd46e372e1c42",
+  "independent_helper_sha256": {
+    "sink-template-review.py": "820de942d8f71ca88aec61bf9fcaaae42b7baa3011ba1c8b5f67bbef24d068fc",
+    "six-label-sparse-review.py": "365b13bdc9472c9ead5dbb879873bd0d97909499298e082627e280d8aebf6ec7"
+  },
+  "certificate_cpu_seconds": 4.222415,
+  "classification_cpu_seconds": 22.602822,
+  "prior_comparison_cpu_seconds": 0.057419,
+  "capped_attempt_record": "sink-six-review-capped.json",
+  "additional_optimized_replay_cpu_allocation": 60,
+  "total_cpu_seconds": 26.82524,
+  "peak_rss_bytes": 160284672,
+  "native_solves": 0,
+  "source_sha256": "f1b144bd81a106928832ff03c814a5c50683221bab1164a40b7cfff29d12e5e4"
+}

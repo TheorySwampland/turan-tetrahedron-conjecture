@@ -1,0 +1,92 @@
+{
+  "status": "partial_checkpoint",
+  "completed_family": {
+    "6:3": {
+      "classification_exactly_matches": true,
+      "class_count": 7628,
+      "labeled_count": 258534,
+      "method_count": {
+        "convex_transfer": 207,
+        "ray": 7421
+      },
+      "unresolved_count": 0,
+      "unexamined_count": 0,
+      "all_classes_covered": true,
+      "direction_support_size_count": {
+        "6": 6644,
+        "2": 55,
+        "3": 722
+      },
+      "nonuniform_direction_class_count": 0,
+      "cpu_seconds": 3.5183730000000004
+    },
+    "6:4": {
+      "classification_exactly_matches": true,
+      "class_count": 1225,
+      "labeled_count": 50612,
+      "method_count": {
+        "convex_transfer": 16,
+        "ray": 1209
+      },
+      "unresolved_count": 0,
+      "unexamined_count": 0,
+      "all_classes_covered": true,
+      "direction_support_size_count": {
+        "6": 1110,
+        "3": 87,
+        "2": 12
+      },
+      "nonuniform_direction_class_count": 0,
+      "cpu_seconds": 0.38702499999999995
+    },
+    "6:5": {
+      "classification_exactly_matches": true,
+      "class_count": 119,
+      "labeled_count": 9890,
+      "method_count": {
+        "ray": 119
+      },
+      "unresolved_count": 0,
+      "unexamined_count": 0,
+      "all_classes_covered": true,
+      "direction_support_size_count": {
+        "6": 112,
+        "3": 5,
+        "2": 2
+      },
+      "nonuniform_direction_class_count": 0,
+      "cpu_seconds": 0.030361000000000082
+    },
+    "6:6": {
+      "classification_exactly_matches": true,
+      "class_count": 9,
+      "labeled_count": 1896,
+      "method_count": {
+        "ray": 9
+      },
+      "unresolved_count": 0,
+      "unexamined_count": 0,
+      "all_classes_covered": true,
+      "direction_support_size_count": {
+        "6": 9
+      },
+      "nonuniform_direction_class_count": 0,
+      "cpu_seconds": 0.00899500000000053
+    }
+  },
+  "certificate_cpu_seconds": 4.195446,
+  "quadratic_remainder_count": 49830,
+  "unique_matrix_count": 46191,
+  "matrix_method_count": {
+    "negative_part_psd": 36321,
+    "nonnegative": 6354,
+    "principal_face": 3494,
+    "psd": 22
+  },
+  "source_sha256": "f1b144bd81a106928832ff03c814a5c50683221bab1164a40b7cfff29d12e5e4",
+  "input_sha256": {
+    "sink-six-class.json": "f16b45e4f1dd3e566084a679e1b98df9572ae8a8266f971296c8bb0dc48a3a22",
+    "sink-six-bound.json": "af9f74acc098ec7dd508e936074e853132caf505fa3bd81eb0e3367a17513a95"
+  },
+  "peak_rss_bytes": 160268288
+}

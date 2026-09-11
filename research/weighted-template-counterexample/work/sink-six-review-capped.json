@@ -1,0 +1,31 @@
+{
+  "status": "cpu_cap_after_first_family_pass",
+  "exit_code": 152,
+  "cpu_limit_seconds": 95,
+  "exact_total_cpu_seconds": null,
+  "peak_rss_bytes": null,
+  "source_sha256": "4a75928ecd4695229977946f08aa6e30cd99bce90bb16958f41aad007ed96cd9",
+  "input_sha256": {
+    "sink-six-class.json": "f16b45e4f1dd3e566084a679e1b98df9572ae8a8266f971296c8bb0dc48a3a22",
+    "sink-six-bound.json": "af9f74acc098ec7dd508e936074e853132caf505fa3bd81eb0e3367a17513a95"
+  },
+  "completed_family": {
+    "key": "6:1",
+    "class_count": 53330,
+    "labeled_count": 6295963,
+    "method_count": {
+      "convex_transfer": 3350,
+      "ray": 49980
+    },
+    "all_supplied_certificates_pass": true,
+    "cpu_seconds": 94.409964
+  },
+  "remaining_family": [
+    "6:2",
+    "6:3",
+    "6:4",
+    "6:5",
+    "6:6"
+  ],
+  "note": "The process reached the CPU cap before returning a complete result. This run alone is not a complete certificate review."
+}

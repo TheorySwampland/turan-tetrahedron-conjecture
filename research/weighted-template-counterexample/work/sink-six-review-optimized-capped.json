@@ -1,0 +1,70 @@
+{
+  "status": "cpu_cap_after_two_family_pass",
+  "completed_family": {
+    "6:1": {
+      "classification_exactly_matches": true,
+      "class_count": 53330,
+      "labeled_count": 6295963,
+      "method_count": {
+        "convex_transfer": 3350,
+        "ray": 49980
+      },
+      "unresolved_count": 0,
+      "unexamined_count": 0,
+      "all_classes_covered": true,
+      "direction_support_size_count": {
+        "6": 42108,
+        "2": 325,
+        "3": 7456,
+        "4": 33,
+        "5": 58
+      },
+      "nonuniform_direction_class_count": 13,
+      "cpu_seconds": 39.730023
+    },
+    "6:2": {
+      "classification_exactly_matches": true,
+      "class_count": 27767,
+      "labeled_count": 1301831,
+      "method_count": {
+        "convex_transfer": 1320,
+        "ray": 26447
+      },
+      "unresolved_count": 0,
+      "unexamined_count": 0,
+      "all_classes_covered": true,
+      "direction_support_size_count": {
+        "6": 22996,
+        "3": 3273,
+        "2": 169,
+        "5": 9
+      },
+      "nonuniform_direction_class_count": 0,
+      "cpu_seconds": 17.532612
+    }
+  },
+  "certificate_cpu_seconds": 57.511667,
+  "quadratic_remainder_count": 424266,
+  "unique_matrix_count": 387154,
+  "matrix_method_count": {
+    "negative_part_psd": 282982,
+    "principal_face": 72653,
+    "psd": 693,
+    "nonnegative": 30826
+  },
+  "source_sha256": "1b9477b9e206179fdb94b2c5eabd65132329cc9954a6b540da45db557b9bc141",
+  "input_sha256": {
+    "sink-six-class.json": "f16b45e4f1dd3e566084a679e1b98df9572ae8a8266f971296c8bb0dc48a3a22",
+    "sink-six-bound.json": "af9f74acc098ec7dd508e936074e853132caf505fa3bd81eb0e3367a17513a95"
+  },
+  "peak_rss_bytes": 315162624,
+  "exit_code": 152,
+  "cpu_limit_seconds": 60,
+  "exact_total_cpu_seconds": null,
+  "remaining_family": [
+    "6:3",
+    "6:4",
+    "6:5",
+    "6:6"
+  ]
+}
