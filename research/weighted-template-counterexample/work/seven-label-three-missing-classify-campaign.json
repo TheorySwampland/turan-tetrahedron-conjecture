@@ -1,0 +1,52 @@
+{
+  "scope": "Initial complete-classification feasibility campaign; no continuous bound claimed",
+  "family": {
+    "triangle": {
+      "class_count": 31608,
+      "maximal_H_labeled_count": 4440064,
+      "extension_class_count": 14112,
+      "survivor_class_count": 17496,
+      "orientation_class_count": 2208,
+      "orientation_class_total": 2208,
+      "all_classes_examined": true,
+      "cpu_seconds": 0.284316,
+      "max_rss_bytes": 38764544
+    },
+    "star": {
+      "class_count": 83280,
+      "maximal_H_labeled_count": 2993728,
+      "extension_class_count": 21602,
+      "survivor_class_count": 61678,
+      "orientation_class_count": 7360,
+      "orientation_class_total": 7360,
+      "all_classes_examined": true,
+      "cpu_seconds": 0.442544,
+      "max_rss_bytes": 60096512
+    },
+    "path": {
+      "class_count": 169846,
+      "maximal_H_labeled_count": 2036272,
+      "extension_class_count": 46812,
+      "survivor_class_count": 123034,
+      "orientation_class_count": 21888,
+      "orientation_class_total": 21888,
+      "all_classes_examined": true,
+      "cpu_seconds": 0.902401,
+      "max_rss_bytes": 100155392
+    },
+    "path_pair": {
+      "class_count": 151914,
+      "maximal_H_labeled_count": 1196608,
+      "extension_class_count": 34750,
+      "survivor_class_count": 117164,
+      "orientation_class_count": 33792,
+      "orientation_class_total": 33792,
+      "all_classes_examined": true,
+      "cpu_seconds": 1.181121,
+      "max_rss_bytes": 113033216
+    }
+  },
+  "cpu_seconds": 3.436628,
+  "max_rss_bytes": 113033216,
+  "all_families_complete": true
+}

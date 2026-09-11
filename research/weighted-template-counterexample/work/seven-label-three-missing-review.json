@@ -1,0 +1,493 @@
+{
+  "scope": "Seven-label templates with exactly three missing pairs: four nonmatching graphs",
+  "helper_sha256": "d31315e5b1907350f5da41043f0ee82357bf896aea7aa649d75dddba5feb763d",
+  "classification": {
+    "triangle": {
+      "classification_sha256": "3bcd5307f49205534705b334197b5676c8f63147ccd588b43cd9f24e68e4dc39",
+      "record_sha256": "9328a3ef32755e9862239d54d587fe2387d452e1ee3d2484fc63adbdd5c77cc4",
+      "missing_pair": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "automorphism_count": 144,
+      "burnside_orientation_class_count": 2208,
+      "orientation_orbit_size_histogram": {
+        "24": 64,
+        "72": 632,
+        "144": 1488,
+        "8": 8,
+        "48": 16
+      },
+      "labeled_conflict_count_histogram": {
+        "4": 16384,
+        "3": 65536,
+        "2": 98304,
+        "1": 65536,
+        "0": 16384
+      },
+      "class_count": 31608,
+      "extension_class_count": 14112,
+      "survivor_class_count": 17496,
+      "maximal_H_labeled_count": 4440064,
+      "all_class_masks_orbits_and_extension_proofs_exactly_match": true,
+      "all_representatives_literal_checked": true,
+      "all_H_sets_independently_checked_maximal": true,
+      "all_six_missing_arc_additions_literal_checked": true,
+      "cpu_seconds": 1.044042
+    },
+    "star": {
+      "classification_sha256": "ab115897c844907867804995d2a6ade9b998bd46f2f0a7b8ab300db96f2e2291",
+      "record_sha256": "170871af3c289174294ea6df96541f557de85d86d9b442a7e0a4ad5f158284a9",
+      "missing_pair": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "automorphism_count": 36,
+      "burnside_orientation_class_count": 7360,
+      "orientation_orbit_size_histogram": {
+        "36": 7244,
+        "12": 112,
+        "4": 4
+      },
+      "labeled_conflict_count_histogram": {
+        "0": 82944,
+        "1": 57472,
+        "2": 77184,
+        "4": 11520,
+        "3": 31488,
+        "6": 384,
+        "5": 1152
+      },
+      "class_count": 83280,
+      "extension_class_count": 21602,
+      "survivor_class_count": 61678,
+      "maximal_H_labeled_count": 2993728,
+      "all_class_masks_orbits_and_extension_proofs_exactly_match": true,
+      "all_representatives_literal_checked": true,
+      "all_H_sets_independently_checked_maximal": true,
+      "all_six_missing_arc_additions_literal_checked": true,
+      "cpu_seconds": 2.563819
+    },
+    "path": {
+      "classification_sha256": "175197c6f0b8d6eca42618f66cc249a10c43d41c9af01da7dff531a3e86ef192",
+      "record_sha256": "587447364d5a998535ff055bc2a6a2cb6b6571e7f92c7f5574708a576b0f7e79",
+      "missing_pair": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "automorphism_count": 12,
+      "burnside_orientation_class_count": 21888,
+      "orientation_orbit_size_histogram": {
+        "12": 21824,
+        "4": 64
+      },
+      "labeled_conflict_count_histogram": {
+        "0": 62800,
+        "1": 99168,
+        "2": 75120,
+        "3": 22080,
+        "4": 2864,
+        "5": 96,
+        "6": 16
+      },
+      "class_count": 169846,
+      "extension_class_count": 46812,
+      "survivor_class_count": 123034,
+      "maximal_H_labeled_count": 2036272,
+      "all_class_masks_orbits_and_extension_proofs_exactly_match": true,
+      "all_representatives_literal_checked": true,
+      "all_H_sets_independently_checked_maximal": true,
+      "all_six_missing_arc_additions_literal_checked": true,
+      "cpu_seconds": 5.067513
+    },
+    "path_pair": {
+      "classification_sha256": "92991d4c458ef3cfd4999ebc835dfe30008614cb5653b3338b5fb6e22b8a7dd9",
+      "record_sha256": "6401c0041745439b313e92fa6df1f57e6bdc2e77f3fe118f9b072ada67983fdd",
+      "missing_pair": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "automorphism_count": 8,
+      "burnside_orientation_class_count": 33792,
+      "orientation_orbit_size_histogram": {
+        "4": 2048,
+        "8": 31744
+      },
+      "labeled_conflict_count_histogram": {
+        "0": 122304,
+        "1": 91392,
+        "2": 40576,
+        "3": 7424,
+        "4": 448
+      },
+      "class_count": 151914,
+      "extension_class_count": 34750,
+      "survivor_class_count": 117164,
+      "maximal_H_labeled_count": 1196608,
+      "all_class_masks_orbits_and_extension_proofs_exactly_match": true,
+      "all_representatives_literal_checked": true,
+      "all_H_sets_independently_checked_maximal": true,
+      "all_six_missing_arc_additions_literal_checked": true,
+      "cpu_seconds": 4.754947
+    }
+  },
+  "run": [
+    {
+      "phase": "classification",
+      "family": [
+        "triangle",
+        "star",
+        "path",
+        "path_pair"
+      ],
+      "cpu_seconds": 13.47221,
+      "max_rss_bytes": 136757248
+    },
+    {
+      "phase": "certificate",
+      "family": [
+        "triangle"
+      ],
+      "cpu_seconds": 14.380199,
+      "max_rss_bytes": 95649792
+    },
+    {
+      "phase": "certificate",
+      "family": [
+        "star"
+      ],
+      "cpu_seconds": 61.03196,
+      "max_rss_bytes": 124780544
+    },
+    {
+      "phase": "certificate",
+      "family": [
+        "path"
+      ],
+      "cpu_seconds": 99.584753,
+      "max_rss_bytes": 192774144
+    },
+    {
+      "phase": "certificate",
+      "family": [
+        "path_pair"
+      ],
+      "cpu_seconds": 97.16954,
+      "max_rss_bytes": 189497344
+    }
+  ],
+  "initial_analytic_burnside_cpu_seconds": 0.017121,
+  "campaign_cpu_seconds": 285.655783,
+  "max_rss_bytes": 192774144,
+  "arithmetic_fixture": {
+    "rational_determinant_comparison_count": 84,
+    "positive_copositivity_fixture_count": 2,
+    "negative_copositivity_fixture_count": 3
+  },
+  "certificate": {
+    "triangle": {
+      "bound_sha256": "6e6daf6eb566b4751581245a0cf71e9f312cfac6bc56d956c523b80a4293b3f6",
+      "source_sha256": "a9f468c21efc30327f4653151c8486b3e04125b6816434715004be668114c3fc",
+      "dependency_sha256": {
+        "seven_label_adjacent.py": "9e73a66dec9637ced6f496705e2432d2ffac4eff0c5600311b5255439489e942",
+        "five-label-bound.py": "d7f279bc30643545647c185720107501427e6c1bce62386b8114a93e46e8a6e7",
+        "six-label-sparse-review.py": "365b13bdc9472c9ead5dbb879873bd0d97909499298e082627e280d8aebf6ec7"
+      },
+      "extension_survivor_and_proof_residual_partitions_exactly_match": true,
+      "audited_survivor_count": 17496,
+      "covered_and_audited_class_count": 31608,
+      "method_count": {
+        "ray": 16884,
+        "merge": 612
+      },
+      "ray_support_size_count": {
+        "2": 383,
+        "3": 13519,
+        "4": 253,
+        "5": 833,
+        "6": 167,
+        "7": 1729
+      },
+      "ray_maximum_coordinate_count": {
+        "1": 16803,
+        "2": 81
+      },
+      "remainder_count": 59605,
+      "remainder_method_occurrence_count": {
+        "principal_system": 31939,
+        "psd_plus_nonnegative": 26827,
+        "psd": 67,
+        "nonnegative": 772
+      },
+      "shared_expansion_comparison_count": 12,
+      "negative_principal_face_count": 0,
+      "true_unresolved_mask": [],
+      "unexamined_mask": [],
+      "unaudited_proof_mask": [],
+      "all_classes_covered_and_audited": true,
+      "audit_segment": [
+        {
+          "new_audited_survivor_count": 17496,
+          "matrix_check_cache_limit": 18000,
+          "matrix_check_cache_hits": 24877,
+          "matrix_check_cache_misses": 34728,
+          "matrix_check_cache_final_size": 18000,
+          "copositivity_execution_method_count": {
+            "nonnegative": 411,
+            "psd": 19,
+            "psd_plus_nonnegative": 20336,
+            "principal_system": 13962
+          },
+          "singular_principal_face_execution_count": 378039,
+          "nonsingular_principal_face_execution_count": 1395135,
+          "cpu_seconds": 14.343021
+        }
+      ]
+    },
+    "star": {
+      "bound_sha256": "8ebbfd79943f8d98887f6898de504c9bacdcf782ac237aaad3df316a9f26df78",
+      "source_sha256": "a9f468c21efc30327f4653151c8486b3e04125b6816434715004be668114c3fc",
+      "dependency_sha256": {
+        "seven_label_adjacent.py": "9e73a66dec9637ced6f496705e2432d2ffac4eff0c5600311b5255439489e942",
+        "five-label-bound.py": "d7f279bc30643545647c185720107501427e6c1bce62386b8114a93e46e8a6e7",
+        "six-label-sparse-review.py": "365b13bdc9472c9ead5dbb879873bd0d97909499298e082627e280d8aebf6ec7"
+      },
+      "extension_survivor_and_proof_residual_partitions_exactly_match": true,
+      "audited_survivor_count": 61678,
+      "covered_and_audited_class_count": 83280,
+      "method_count": {
+        "ray": 61222,
+        "merge": 456
+      },
+      "ray_support_size_count": {
+        "2": 1176,
+        "3": 43849,
+        "4": 812,
+        "5": 4521,
+        "6": 1019,
+        "7": 9845
+      },
+      "ray_maximum_coordinate_count": {
+        "1": 60918,
+        "2": 304
+      },
+      "remainder_count": 234781,
+      "remainder_method_occurrence_count": {
+        "psd": 460,
+        "principal_system": 118201,
+        "psd_plus_nonnegative": 113438,
+        "nonnegative": 2682
+      },
+      "shared_expansion_comparison_count": 49,
+      "negative_principal_face_count": 0,
+      "true_unresolved_mask": [],
+      "unexamined_mask": [],
+      "unaudited_proof_mask": [],
+      "all_classes_covered_and_audited": true,
+      "audit_segment": [
+        {
+          "new_audited_survivor_count": 61678,
+          "matrix_check_cache_limit": 18000,
+          "matrix_check_cache_hits": 88099,
+          "matrix_check_cache_misses": 146682,
+          "matrix_check_cache_final_size": 18000,
+          "copositivity_execution_method_count": {
+            "nonnegative": 741,
+            "psd": 108,
+            "psd_plus_nonnegative": 91368,
+            "principal_system": 54465
+          },
+          "singular_principal_face_execution_count": 1259953,
+          "nonsingular_principal_face_execution_count": 5657102,
+          "cpu_seconds": 60.986685
+        }
+      ]
+    },
+    "path": {
+      "bound_sha256": "d70f0fbd2ee85669b0777d8db3ee5b862dd48632dd0277f0239e3a7b72ae9bfa",
+      "source_sha256": "a9f468c21efc30327f4653151c8486b3e04125b6816434715004be668114c3fc",
+      "dependency_sha256": {
+        "seven_label_adjacent.py": "9e73a66dec9637ced6f496705e2432d2ffac4eff0c5600311b5255439489e942",
+        "five-label-bound.py": "d7f279bc30643545647c185720107501427e6c1bce62386b8114a93e46e8a6e7",
+        "six-label-sparse-review.py": "365b13bdc9472c9ead5dbb879873bd0d97909499298e082627e280d8aebf6ec7"
+      },
+      "extension_survivor_and_proof_residual_partitions_exactly_match": true,
+      "audited_survivor_count": 123034,
+      "covered_and_audited_class_count": 169846,
+      "method_count": {
+        "ray": 121070,
+        "merge": 1964
+      },
+      "ray_support_size_count": {
+        "2": 3077,
+        "3": 88131,
+        "4": 2392,
+        "5": 11166,
+        "6": 2900,
+        "7": 13404
+      },
+      "ray_maximum_coordinate_count": {
+        "1": 119960,
+        "2": 1110
+      },
+      "remainder_count": 447173,
+      "remainder_method_occurrence_count": {
+        "principal_system": 237890,
+        "psd_plus_nonnegative": 202173,
+        "psd": 816,
+        "nonnegative": 6294
+      },
+      "shared_expansion_comparison_count": 86,
+      "negative_principal_face_count": 0,
+      "true_unresolved_mask": [],
+      "unexamined_mask": [],
+      "unaudited_proof_mask": [],
+      "all_classes_covered_and_audited": true,
+      "audit_segment": [
+        {
+          "new_audited_survivor_count": 123034,
+          "matrix_check_cache_limit": 40000,
+          "matrix_check_cache_hits": 195770,
+          "matrix_check_cache_misses": 251403,
+          "matrix_check_cache_final_size": 40000,
+          "copositivity_execution_method_count": {
+            "nonnegative": 1616,
+            "psd": 141,
+            "psd_plus_nonnegative": 158566,
+            "principal_system": 91080
+          },
+          "singular_principal_face_execution_count": 2353046,
+          "nonsingular_principal_face_execution_count": 9214114,
+          "cpu_seconds": 99.523504
+        }
+      ]
+    },
+    "path_pair": {
+      "bound_sha256": "5a945804f03fc59fe56956f52933a79b12d3b0d71657b7967479950cc61775df",
+      "source_sha256": "a9f468c21efc30327f4653151c8486b3e04125b6816434715004be668114c3fc",
+      "dependency_sha256": {
+        "seven_label_adjacent.py": "9e73a66dec9637ced6f496705e2432d2ffac4eff0c5600311b5255439489e942",
+        "five-label-bound.py": "d7f279bc30643545647c185720107501427e6c1bce62386b8114a93e46e8a6e7",
+        "six-label-sparse-review.py": "365b13bdc9472c9ead5dbb879873bd0d97909499298e082627e280d8aebf6ec7"
+      },
+      "extension_survivor_and_proof_residual_partitions_exactly_match": true,
+      "audited_survivor_count": 117164,
+      "covered_and_audited_class_count": 151914,
+      "method_count": {
+        "merge": 6052,
+        "ray": 111112
+      },
+      "ray_support_size_count": {
+        "1": 4,
+        "2": 2692,
+        "3": 80026,
+        "4": 2359,
+        "5": 10275,
+        "6": 3174,
+        "7": 12582
+      },
+      "ray_maximum_coordinate_count": {
+        "1": 109924,
+        "2": 1188
+      },
+      "remainder_count": 413395,
+      "remainder_method_occurrence_count": {
+        "principal_system": 232749,
+        "psd": 642,
+        "psd_plus_nonnegative": 175210,
+        "nonnegative": 4794
+      },
+      "shared_expansion_comparison_count": 92,
+      "negative_principal_face_count": 0,
+      "true_unresolved_mask": [],
+      "unexamined_mask": [],
+      "unaudited_proof_mask": [],
+      "all_classes_covered_and_audited": true,
+      "audit_segment": [
+        {
+          "new_audited_survivor_count": 117164,
+          "matrix_check_cache_limit": 40000,
+          "matrix_check_cache_hits": 179244,
+          "matrix_check_cache_misses": 234151,
+          "matrix_check_cache_final_size": 40000,
+          "copositivity_execution_method_count": {
+            "nonnegative": 1719,
+            "psd": 190,
+            "psd_plus_nonnegative": 142651,
+            "principal_system": 89591
+          },
+          "singular_principal_face_execution_count": 2424382,
+          "nonsingular_principal_face_execution_count": 8953675,
+          "cpu_seconds": 97.084511
+        }
+      ]
+    }
+  },
+  "final_reconciliation": {
+    "all_families_covered_and_audited": true,
+    "all_source_and_data_hashes_rechecked": true,
+    "review_source_sha256": "f08f4e815e5ded9b4d64f8b713fc0f5fd8df19a308f41dcdb79318dd0c7c3636",
+    "method_count": {
+      "ray": 310288,
+      "merge": 9084,
+      "extend": 117276
+    },
+    "remainder_count": 1154954,
+    "remainder_method_occurrence_count": {
+      "principal_system": 620779,
+      "psd_plus_nonnegative": 517648,
+      "psd": 1985,
+      "nonnegative": 14542
+    },
+    "copositivity_execution_method_count": {
+      "nonnegative": 4487,
+      "psd": 458,
+      "psd_plus_nonnegative": 412921,
+      "principal_system": 249098
+    },
+    "singular_principal_face_execution_count": 6415420,
+    "nonsingular_principal_face_execution_count": 25220026,
+    "shared_expansion_comparison_count": 239,
+    "global_unique_matrix_count_not_tracked": true
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "scope": "Bounded exact continuous certificate campaign",
+  "family": {
+    "triangle": {
+      "class_count": 31608,
+      "extension_class_count": 14112,
+      "survivor_class_count": 17496,
+      "certified_survivor_count": 17496,
+      "method_count": {
+        "ray": 16884,
+        "merge": 612
+      },
+      "all_classes_covered": true,
+      "candidate_search_cpu_seconds": 0.0,
+      "cpu_seconds": 16.705369,
+      "max_rss_bytes": 165609472,
+      "true_unresolved_count": 0,
+      "unexamined_count": 0
+    },
+    "star": {
+      "class_count": 83280,
+      "extension_class_count": 21602,
+      "survivor_class_count": 61678,
+      "certified_survivor_count": 61678,
+      "method_count": {
+        "ray": 61222,
+        "merge": 456
+      },
+      "all_classes_covered": true,
+      "candidate_search_cpu_seconds": 0.0,
+      "cpu_seconds": 79.405846,
+      "max_rss_bytes": 188465152,
+      "true_unresolved_count": 0,
+      "unexamined_count": 0
+    }
+  },
+  "requested_family": [
+    "triangle",
+    "star"
+  ],
+  "cpu_limit_seconds": 600.0,
+  "initial_search_reserve_seconds": 30.0,
+  "cpu_seconds": 96.305165,
+  "search_used_seconds": 0.0,
+  "search_reserve_remaining_seconds": 30.0,
+  "max_rss_bytes": 188465152
+}
