@@ -1,0 +1,711 @@
+{
+  "method": "exact integer edge-count relaxation; no template existence claim",
+  "source": {
+    "url": "https://arxiv.org/html/0806.4208v1",
+    "location": "Section 1, Conjecture 1.2 and paragraph after Theorem 1.3",
+    "premise": "The displayed ordinary finite bound is verified for n <= 13.",
+    "original_finite_proof_locally_reproduced": false
+  },
+  "local_full_W_seed": {
+    "1": 0,
+    "2": 1,
+    "3": 5,
+    "4": 11,
+    "5": 22,
+    "6": 40,
+    "7": 62,
+    "8": 93,
+    "9": 135
+  },
+  "local_full_seed_reference": "exact-solver-review.md and enumeration.md",
+  "reported_ordinary_T_seed": {
+    "10": 75,
+    "11": 102,
+    "12": 136,
+    "13": 174
+  },
+  "maximum_n": 20,
+  "independent_degree_dp_checked_sums": 1221,
+  "rows": [
+    {
+      "n": 10,
+      "ordinary_T_bound": 75,
+      "ordinary_bound_basis": "reported finite theorem",
+      "ordinary_averaging_minimizers": [],
+      "full_restriction_sizes_used": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "full_W_bound": 185,
+      "full_K_bound": 555,
+      "density_upper_bound": "111/200",
+      "first_counterexample_W": 186,
+      "upper_margin_9K_minus_5n3": -5,
+      "counterexample_excluded": true,
+      "maximizing_count_pairs": [
+        {
+          "A": 35,
+          "T": 75,
+          "W": 185,
+          "minimum_star_count": 45
+        }
+      ],
+      "counterexample_count_pair_count": 0,
+      "first_counterexample_count_pairs": [],
+      "counterexample_count_pair_list_truncated": false
+    },
+    {
+      "n": 11,
+      "ordinary_T_bound": 102,
+      "ordinary_bound_basis": "reported finite theorem",
+      "ordinary_averaging_minimizers": [],
+      "full_restriction_sizes_used": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "full_W_bound": 247,
+      "full_K_bound": 741,
+      "density_upper_bound": "741/1331",
+      "first_counterexample_W": 247,
+      "upper_margin_9K_minus_5n3": 14,
+      "counterexample_excluded": false,
+      "maximizing_count_pairs": [
+        {
+          "A": 43,
+          "T": 102,
+          "W": 247,
+          "minimum_star_count": 63
+        }
+      ],
+      "counterexample_count_pair_count": 1,
+      "first_counterexample_count_pairs": [
+        {
+          "A": 43,
+          "T": 102,
+          "W": 247
+        }
+      ],
+      "counterexample_count_pair_list_truncated": false
+    },
+    {
+      "n": 12,
+      "ordinary_T_bound": 136,
+      "ordinary_bound_basis": "reported finite theorem",
+      "ordinary_averaging_minimizers": [
+        11
+      ],
+      "full_restriction_sizes_used": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "full_W_bound": 323,
+      "full_K_bound": 969,
+      "density_upper_bound": "323/576",
+      "first_counterexample_W": 321,
+      "upper_margin_9K_minus_5n3": 81,
+      "counterexample_excluded": false,
+      "maximizing_count_pairs": [
+        {
+          "A": 51,
+          "T": 136,
+          "W": 323,
+          "minimum_star_count": 84
+        }
+      ],
+      "counterexample_count_pair_count": 4,
+      "first_counterexample_count_pairs": [
+        {
+          "A": 49,
+          "T": 136,
+          "W": 321
+        },
+        {
+          "A": 50,
+          "T": 136,
+          "W": 322
+        },
+        {
+          "A": 51,
+          "T": 135,
+          "W": 321
+        },
+        {
+          "A": 51,
+          "T": 136,
+          "W": 323
+        }
+      ],
+      "counterexample_count_pair_list_truncated": false
+    },
+    {
+      "n": 13,
+      "ordinary_T_bound": 174,
+      "ordinary_bound_basis": "reported finite theorem",
+      "ordinary_averaging_minimizers": [],
+      "full_restriction_sizes_used": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "full_W_bound": 408,
+      "full_K_bound": 1224,
+      "density_upper_bound": "1224/2197",
+      "first_counterexample_W": 407,
+      "upper_margin_9K_minus_5n3": 31,
+      "counterexample_excluded": false,
+      "maximizing_count_pairs": [
+        {
+          "A": 60,
+          "T": 174,
+          "W": 408,
+          "minimum_star_count": 110
+        }
+      ],
+      "counterexample_count_pair_count": 2,
+      "first_counterexample_count_pairs": [
+        {
+          "A": 59,
+          "T": 174,
+          "W": 407
+        },
+        {
+          "A": 60,
+          "T": 174,
+          "W": 408
+        }
+      ],
+      "counterexample_count_pair_list_truncated": false
+    },
+    {
+      "n": 14,
+      "ordinary_T_bound": 221,
+      "ordinary_bound_basis": "restriction averaging",
+      "ordinary_averaging_minimizers": [
+        13
+      ],
+      "full_restriction_sizes_used": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "full_W_bound": 512,
+      "full_K_bound": 1536,
+      "density_upper_bound": "192/343",
+      "first_counterexample_W": 509,
+      "upper_margin_9K_minus_5n3": 104,
+      "counterexample_excluded": false,
+      "maximizing_count_pairs": [
+        {
+          "A": 70,
+          "T": 221,
+          "W": 512,
+          "minimum_star_count": 140
+        }
+      ],
+      "counterexample_count_pair_count": 7,
+      "first_counterexample_count_pairs": [
+        {
+          "A": 67,
+          "T": 221,
+          "W": 509
+        },
+        {
+          "A": 68,
+          "T": 221,
+          "W": 510
+        },
+        {
+          "A": 69,
+          "T": 220,
+          "W": 509
+        },
+        {
+          "A": 69,
+          "T": 221,
+          "W": 511
+        },
+        {
+          "A": 70,
+          "T": 220,
+          "W": 510
+        }
+      ],
+      "counterexample_count_pair_list_truncated": true
+    },
+    {
+      "n": 15,
+      "ordinary_T_bound": 276,
+      "ordinary_bound_basis": "restriction averaging",
+      "ordinary_averaging_minimizers": [
+        13,
+        14
+      ],
+      "full_restriction_sizes_used": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "full_W_bound": 632,
+      "full_K_bound": 1896,
+      "density_upper_bound": "632/1125",
+      "first_counterexample_W": 626,
+      "upper_margin_9K_minus_5n3": 189,
+      "counterexample_excluded": false,
+      "maximizing_count_pairs": [
+        {
+          "A": 80,
+          "T": 276,
+          "W": 632,
+          "minimum_star_count": 175
+        }
+      ],
+      "counterexample_count_pair_count": 19,
+      "first_counterexample_count_pairs": [
+        {
+          "A": 74,
+          "T": 276,
+          "W": 626
+        },
+        {
+          "A": 75,
+          "T": 276,
+          "W": 627
+        },
+        {
+          "A": 76,
+          "T": 275,
+          "W": 626
+        },
+        {
+          "A": 76,
+          "T": 276,
+          "W": 628
+        },
+        {
+          "A": 77,
+          "T": 275,
+          "W": 627
+        }
+      ],
+      "counterexample_count_pair_list_truncated": true
+    },
+    {
+      "n": 16,
+      "ordinary_T_bound": 339,
+      "ordinary_bound_basis": "restriction averaging",
+      "ordinary_averaging_minimizers": [
+        15
+      ],
+      "full_restriction_sizes_used": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "full_W_bound": 770,
+      "full_K_bound": 2310,
+      "density_upper_bound": "1155/2048",
+      "first_counterexample_W": 759,
+      "upper_margin_9K_minus_5n3": 310,
+      "counterexample_excluded": false,
+      "maximizing_count_pairs": [
+        {
+          "A": 92,
+          "T": 339,
+          "W": 770,
+          "minimum_star_count": 220
+        }
+      ],
+      "counterexample_count_pair_count": 45,
+      "first_counterexample_count_pairs": [
+        {
+          "A": 81,
+          "T": 339,
+          "W": 759
+        },
+        {
+          "A": 82,
+          "T": 339,
+          "W": 760
+        },
+        {
+          "A": 83,
+          "T": 338,
+          "W": 759
+        },
+        {
+          "A": 83,
+          "T": 339,
+          "W": 761
+        },
+        {
+          "A": 84,
+          "T": 338,
+          "W": 760
+        }
+      ],
+      "counterexample_count_pair_list_truncated": true
+    },
+    {
+      "n": 17,
+      "ordinary_T_bound": 411,
+      "ordinary_bound_basis": "restriction averaging",
+      "ordinary_averaging_minimizers": [
+        16
+      ],
+      "full_restriction_sizes_used": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "full_W_bound": 926,
+      "full_K_bound": 2778,
+      "density_upper_bound": "2778/4913",
+      "first_counterexample_W": 910,
+      "upper_margin_9K_minus_5n3": 437,
+      "counterexample_excluded": false,
+      "maximizing_count_pairs": [
+        {
+          "A": 104,
+          "T": 411,
+          "W": 926,
+          "minimum_star_count": 267
+        }
+      ],
+      "counterexample_count_pair_count": 86,
+      "first_counterexample_count_pairs": [
+        {
+          "A": 88,
+          "T": 411,
+          "W": 910
+        },
+        {
+          "A": 89,
+          "T": 411,
+          "W": 911
+        },
+        {
+          "A": 90,
+          "T": 410,
+          "W": 910
+        },
+        {
+          "A": 90,
+          "T": 411,
+          "W": 912
+        },
+        {
+          "A": 91,
+          "T": 410,
+          "W": 911
+        }
+      ],
+      "counterexample_count_pair_list_truncated": true
+    },
+    {
+      "n": 18,
+      "ordinary_T_bound": 493,
+      "ordinary_bound_basis": "restriction averaging",
+      "ordinary_averaging_minimizers": [
+        16,
+        17
+      ],
+      "full_restriction_sizes_used": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "full_W_bound": 1102,
+      "full_K_bound": 3306,
+      "density_upper_bound": "551/972",
+      "first_counterexample_W": 1081,
+      "upper_margin_9K_minus_5n3": 594,
+      "counterexample_excluded": false,
+      "maximizing_count_pairs": [
+        {
+          "A": 116,
+          "T": 493,
+          "W": 1102,
+          "minimum_star_count": 318
+        }
+      ],
+      "counterexample_count_pair_count": 148,
+      "first_counterexample_count_pairs": [
+        {
+          "A": 95,
+          "T": 493,
+          "W": 1081
+        },
+        {
+          "A": 96,
+          "T": 493,
+          "W": 1082
+        },
+        {
+          "A": 97,
+          "T": 492,
+          "W": 1081
+        },
+        {
+          "A": 97,
+          "T": 493,
+          "W": 1083
+        },
+        {
+          "A": 98,
+          "T": 492,
+          "W": 1082
+        }
+      ],
+      "counterexample_count_pair_list_truncated": true
+    },
+    {
+      "n": 19,
+      "ordinary_T_bound": 585,
+      "ordinary_bound_basis": "restriction averaging",
+      "ordinary_averaging_minimizers": [
+        17,
+        18
+      ],
+      "full_restriction_sizes_used": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "full_W_bound": 1300,
+      "full_K_bound": 3900,
+      "density_upper_bound": "3900/6859",
+      "first_counterexample_W": 1271,
+      "upper_margin_9K_minus_5n3": 805,
+      "counterexample_excluded": false,
+      "maximizing_count_pairs": [
+        {
+          "A": 130,
+          "T": 585,
+          "W": 1300,
+          "minimum_star_count": 381
+        }
+      ],
+      "counterexample_count_pair_count": 262,
+      "first_counterexample_count_pairs": [
+        {
+          "A": 101,
+          "T": 585,
+          "W": 1271
+        },
+        {
+          "A": 102,
+          "T": 585,
+          "W": 1272
+        },
+        {
+          "A": 103,
+          "T": 584,
+          "W": 1271
+        },
+        {
+          "A": 103,
+          "T": 585,
+          "W": 1273
+        },
+        {
+          "A": 104,
+          "T": 584,
+          "W": 1272
+        }
+      ],
+      "counterexample_count_pair_list_truncated": true
+    },
+    {
+      "n": 20,
+      "ordinary_T_bound": 688,
+      "ordinary_bound_basis": "restriction averaging",
+      "ordinary_averaging_minimizers": [
+        18,
+        19
+      ],
+      "full_restriction_sizes_used": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "full_W_bound": 1520,
+      "full_K_bound": 4560,
+      "density_upper_bound": "57/100",
+      "first_counterexample_W": 1482,
+      "upper_margin_9K_minus_5n3": 1040,
+      "counterexample_excluded": false,
+      "maximizing_count_pairs": [
+        {
+          "A": 144,
+          "T": 688,
+          "W": 1520,
+          "minimum_star_count": 448
+        }
+      ],
+      "counterexample_count_pair_count": 432,
+      "first_counterexample_count_pairs": [
+        {
+          "A": 106,
+          "T": 688,
+          "W": 1482
+        },
+        {
+          "A": 107,
+          "T": 688,
+          "W": 1483
+        },
+        {
+          "A": 108,
+          "T": 687,
+          "W": 1482
+        },
+        {
+          "A": 108,
+          "T": 688,
+          "W": 1484
+        },
+        {
+          "A": 109,
+          "T": 687,
+          "W": 1483
+        }
+      ],
+      "counterexample_count_pair_list_truncated": true
+    }
+  ],
+  "new_uniform_exclusion_sizes": [
+    10
+  ],
+  "rational_denominator_exclusion": {
+    "Q_at_most": 10,
+    "literature_dependent_increment": [
+      10
+    ],
+    "locally_replayed_DRAT_and_elementary_scope": 9
+  },
+  "eleven_label_necessary_branch": {
+    "A": 43,
+    "T": 102,
+    "W": 247,
+    "K": 741,
+    "sorted_outdegrees": [
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "star_count": 63,
+    "every_absent_distinct_triple_is_an_outgoing_two_star": true,
+    "realizability": "unresolved; these are necessary conditions only"
+  },
+  "script_sha256": "3d3a9dbabe22320d516e9df18df293283967637666aa5438a3bbd046c09cee84"
+}

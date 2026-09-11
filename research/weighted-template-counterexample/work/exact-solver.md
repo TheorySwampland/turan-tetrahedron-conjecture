@@ -2,6 +2,8 @@
 
 The 2026-09-11 continuation replaces deletion-only edge repair by an exact SAT formulation over every allowed template edge. It certifies the uniform maxima at seven, eight and nine labels, and five selected nonuniform optima. No positive exact margin was found. The finite result excludes every rational template whose primitive integer weights have total denominator at most nine; it does not impose a size or denominator ceiling on the research problem.
 
+A subsequent [finite-bound transfer](finite-bound-transfer.md) excludes denominator ten using the published ordinary ten-vertex extremal number. That external input resolves the denominator-ten question left by this route's recorded timeouts; it does not change their UNKNOWN status or supply a retained ten-label SAT proof.
+
 ## Encoding
 
 [exact_solver.py](exact_solver.py) assigns one Boolean variable to every three-label multiset other than `aaa`. For each four-label multiset whose four three-label submultisets are allowed variables, it adds the clause saying at least one of those edges is absent. Repeated occurrences of the same submultiset are deduplicated. Four-multisets containing an `aaa` submultiset already have an absent edge and add no clause. Thus these hard clauses encode the complete legality definition directly, including repeated labels.
