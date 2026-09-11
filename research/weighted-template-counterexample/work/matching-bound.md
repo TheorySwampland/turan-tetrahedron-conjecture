@@ -234,6 +234,40 @@ where \(P_{AB}\) is the cycle repair cost only when the two heavy parts themselv
 
 For two heavy parts of size two, encode cross arcs by the \(2\times2\) matrix whose entry is one when the first part sends the corresponding arc to the second. Permuting endpoints and exchanging the two parts leaves four types: all arcs in one direction, one exceptional arc, two arcs in one row, and a directed four-cycle. The first type is already covered by the earlier part-moment proof. The other three clipped-score inequalities remain unproved here. A singleton heavy part can be represented by a zero-weight endpoint.
 
+### Unclipped cycle case
+
+**Lemma.** Suppose the heavy cross-orientation is a directed four-cycle and every heavy score interval contains \(\mu_0=ab+c(a+b)\). Then the proposed universal inequality holds strictly. Equality of \(\mu_0\) with an interval endpoint is allowed.
+
+The constant score vector \(\mu_0\) is feasible, so \(E_0=\mu_0^2\). In a directed four-cycle the four lower score bounds are precisely the four endpoint weights, in some order. Their upper bounds therefore imply that every endpoint weight is at least
+
+\[
+\Delta=\mu_0-c=ab-c^2.
+\]
+
+Write \(a=1/3+x,b=1/3+y\), \(s=x+y\in(0,1/3]\), and \(p=xy\). Then
+
+\[
+\Delta=s+p-s^2\ge s(1-s)\ge\frac{2s}{3}.
+\]
+
+Order the four endpoint weights as \(u_1\le u_2\le u_3\le u_4\). The heavy part not containing \(u_4\) has both endpoints among the first three, so \(u_3\ge\min(a,b)/2>1/6\). Hence
+
+\[
+P_{AB}=6u_1u_2u_3>\Delta^2\ge\frac49s^2.
+\]
+
+The uncovered Jensen deficit satisfies
+
+\[
+J:=\frac49-(a^3+b^3+c^3+3\mu_0^2)
+=3\bigl(ps-(s^2-p)^2\bigr)
+\le\frac34s^3\le\frac14s^2.
+\]
+
+Consequently \(P_{AB}-J>7s^2/36>0\), proving the claim. If \(c=0\), the stated interval condition fixes all heavy scores at \(\mu_0\), and the same argument applies.
+
+This lemma passed independent analytic review; no additional numerical search or script certificate is claimed. Any remaining directed-cycle case must have at least one optimized heavy score different from the common clipping parameter. The two other nonuniform cross-orientation cases remain open.
+
 The primary probe sampled 120,000 parameter choices across all sixteen cross matrices, and an independent probe sampled 50,000 directed-cycle cases biased toward small endpoint weights; neither violated the proposed inequality. These probes consumed about 5.3 CPU seconds and supply only exploratory evidence. The persistent exact script certifies the six stated points, the global cycle-penalty threshold, and the pair-transfer obstruction; it does not certify this universal inequality. Omitting the heavy upper bounds produces counterexamples to the relaxation, so simplifying to lower outscore bounds alone is insufficient.
 
 ## Verification and reproduction
