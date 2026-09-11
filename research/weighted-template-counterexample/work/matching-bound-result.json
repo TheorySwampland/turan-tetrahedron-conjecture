@@ -1,0 +1,509 @@
+{
+  "source_sha256": {
+    "matching-bound.py": "7db9b722ab3e95b12b3878be73d3ec89a034f5a3b23092326f8620c048e66017",
+    "matching_survivor-result.json": "9ea592e68a820f94da2ca4553f14099ed20035f4e699731cdbec9d3652ef9315",
+    "missing_pair_search.py": "c247500e1add9299dd43824df4a1b20bd6e6c5067cc5cae705777a249302025b",
+    "search.py": "4aa7fbd69a22cd052f76f8059c9873f43d605befca87d73dbd8a67d108b3c1f8",
+    "template.py": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db"
+  },
+  "all_six_incumbents_excluded_by_exact_box_bound": true,
+  "case": [
+    {
+      "m": 6,
+      "incumbent": "basic",
+      "heavy_label_parts": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "a_b_c": [
+        "1201/3600",
+        "1201/3600",
+        "599/1800"
+      ],
+      "delta": "0",
+      "epsilon": "0",
+      "heavy_cross_outmasses": [
+        "1/3600",
+        "1/3",
+        "1/3600",
+        "1/3"
+      ],
+      "collapsed_lambda": "1439999/4318200",
+      "collapsed_scores": [
+        "1199/3600",
+        "1439999/4318200",
+        "1199/3600",
+        "1439999/4318200",
+        "1439999/4318200"
+      ],
+      "collapsed_energy": "4145467681201/37309248000000",
+      "cycle_penalty": "1/6480000",
+      "heavy_cycle_penalty": "1/6480000",
+      "cycles": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "collapsed_bound_with_heavy_cycle_only": "4145469986159/7461849600000",
+      "collapsed_bound_with_all_cycles": "4145469986159/7461849600000",
+      "collapsed_gap_below_five_ninths": "2013841/7461849600000",
+      "bound_after_tail_correction": "4145469986159/7461849600000",
+      "direct_lambda": "1439999/4318200",
+      "direct_scores": [
+        "1199/3600",
+        "1439999/4318200",
+        "1199/3600",
+        "1439999/4318200",
+        "1439999/4318200"
+      ],
+      "direct_box_bound": "4145469986159/7461849600000",
+      "actual_density": "959999467/1728000000",
+      "full_multiset_checker": {
+        "valid": true,
+        "checked_four_label_multisets": 126,
+        "violation_count": 0,
+        "first_violation": null,
+        "Q": 3600,
+        "K": 25919985609,
+        "density": "959999467/1728000000",
+        "margin_9K_minus_5Q3": -129519,
+        "double_edge_correction_L": 4319997,
+        "counterexample": false
+      }
+    },
+    {
+      "m": 6,
+      "incumbent": "post_cover_moment",
+      "heavy_label_parts": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "a_b_c": [
+        "1223/3600",
+        "301/900",
+        "391/1200"
+      ],
+      "delta": "0",
+      "epsilon": "0",
+      "heavy_cross_outmasses": [
+        "401/1200",
+        "0",
+        "13/1800",
+        "1223/3600"
+      ],
+      "collapsed_lambda": "949217/2851200",
+      "collapsed_scores": [
+        "401/1200",
+        "391/1200",
+        "949217/2851200",
+        "1223/3600",
+        "949217/2851200"
+      ],
+      "collapsed_energy": "1368181783873/12317184000000",
+      "cycle_penalty": "293/1944000000",
+      "heavy_cycle_penalty": "0",
+      "cycles": [
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "collapsed_bound_with_heavy_cycle_only": "2280951268703/4105728000000",
+      "collapsed_bound_with_all_cycles": "2280950649887/4105728000000",
+      "collapsed_gap_below_five_ninths": "9350113/4105728000000",
+      "bound_after_tail_correction": "2280950649887/4105728000000",
+      "direct_lambda": "949217/2851200",
+      "direct_scores": [
+        "401/1200",
+        "391/1200",
+        "949217/2851200",
+        "1223/3600",
+        "949217/2851200"
+      ],
+      "direct_box_bound": "2280950649887/4105728000000",
+      "actual_density": "959994661/1728000000",
+      "full_multiset_checker": {
+        "valid": true,
+        "checked_four_label_multisets": 126,
+        "violation_count": 0,
+        "first_violation": null,
+        "Q": 3600,
+        "K": 25919855847,
+        "density": "959994661/1728000000",
+        "margin_9K_minus_5Q3": -1297377,
+        "double_edge_correction_L": 4319363,
+        "counterexample": false
+      }
+    },
+    {
+      "m": 8,
+      "incumbent": "basic",
+      "heavy_label_parts": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "a_b_c": [
+        "1201/3600",
+        "26/75",
+        "1151/3600"
+      ],
+      "delta": "383/1080000",
+      "epsilon": "440833/2592000000",
+      "heavy_cross_outmasses": [
+        "0",
+        "1/72",
+        "1201/3600",
+        "1/144"
+      ],
+      "collapsed_lambda": "1395637/4188600",
+      "collapsed_scores": [
+        "1151/3600",
+        "1395637/4188600",
+        "1201/3600",
+        "49/150",
+        "1395637/4188600"
+      ],
+      "collapsed_energy": "12050237716997/108568512000000",
+      "cycle_penalty": "1/155520000",
+      "heavy_cycle_penalty": "0",
+      "cycles": [
+        [
+          2,
+          3,
+          6,
+          7
+        ]
+      ],
+      "collapsed_bound_with_heavy_cycle_only": "20105074721707/36189504000000",
+      "collapsed_bound_with_all_cycles": "20105074489007/36189504000000",
+      "collapsed_gap_below_five_ninths": "205510993/36189504000000",
+      "bound_after_tail_correction": "20098400704049/36189504000000",
+      "direct_lambda": "698393/2094300",
+      "direct_scores": [
+        "1151/3600",
+        "698393/2094300",
+        "1201/3600",
+        "49/150",
+        "698393/2094300"
+      ],
+      "direct_box_bound": "4019679084649/7237900800000",
+      "actual_density": "959670067/1728000000",
+      "full_multiset_checker": {
+        "valid": true,
+        "checked_four_label_multisets": 330,
+        "violation_count": 0,
+        "first_violation": null,
+        "Q": 3600,
+        "K": 25911091809,
+        "density": "959670067/1728000000",
+        "margin_9K_minus_5Q3": -80173719,
+        "double_edge_correction_L": 4319945,
+        "counterexample": false
+      }
+    },
+    {
+      "m": 8,
+      "incumbent": "post_cover_moment",
+      "heavy_label_parts": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "a_b_c": [
+        "147/400",
+        "437/1200",
+        "161/600"
+      ],
+      "delta": "241/810000",
+      "epsilon": "38801/324000000",
+      "heavy_cross_outmasses": [
+        "109/1800",
+        "437/1200",
+        "0",
+        "1213/3600"
+      ],
+      "collapsed_lambda": "401/1200",
+      "collapsed_scores": [
+        "74/225",
+        "437/1200",
+        "161/600",
+        "1213/3600",
+        "401/1200"
+      ],
+      "collapsed_energy": "5099148857/46656000000",
+      "cycle_penalty": "1/3888000000",
+      "heavy_cycle_penalty": "0",
+      "cycles": [
+        [
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "collapsed_bound_with_heavy_cycle_only": "1725879749/3110400000",
+      "collapsed_bound_with_all_cycles": "2876466247/5184000000",
+      "collapsed_gap_below_five_ninths": "3533753/5184000000",
+      "bound_after_tail_correction": "2875540807/5184000000",
+      "direct_lambda": "582013/1738800",
+      "direct_scores": [
+        "74/225",
+        "437/1200",
+        "161/600",
+        "1213/3600",
+        "582013/1738800"
+      ],
+      "direct_box_bound": "4166656770751/7511616000000",
+      "actual_density": "8626545809/15552000000",
+      "full_multiset_checker": {
+        "valid": true,
+        "checked_four_label_multisets": 330,
+        "violation_count": 0,
+        "first_violation": null,
+        "Q": 3600,
+        "K": 25879637427,
+        "density": "8626545809/15552000000",
+        "margin_9K_minus_5Q3": -363263157,
+        "double_edge_correction_L": 4280825,
+        "counterexample": false
+      }
+    },
+    {
+      "m": 10,
+      "incumbent": "basic",
+      "heavy_label_parts": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "a_b_c": [
+        "1201/3600",
+        "1267/3600",
+        "283/900"
+      ],
+      "delta": "1129/1620000",
+      "epsilon": "12769/38880000",
+      "heavy_cross_outmasses": [
+        "0",
+        "599/1800",
+        "1201/3600",
+        "23/1200"
+      ],
+      "collapsed_lambda": "692411/2077200",
+      "collapsed_scores": [
+        "283/900",
+        "692411/2077200",
+        "1201/3600",
+        "692411/2077200",
+        "692411/2077200"
+      ],
+      "collapsed_energy": "331671289139/2991168000000",
+      "cycle_penalty": "23/2592000000",
+      "heavy_cycle_penalty": "0",
+      "cycles": [
+        [
+          2,
+          3,
+          6,
+          7
+        ]
+      ],
+      "collapsed_bound_with_heavy_cycle_only": "4985098492961/8973504000000",
+      "collapsed_bound_with_all_cycles": "997019682667/1794700800000",
+      "collapsed_gap_below_five_ninths": "36317333/1794700800000",
+      "bound_after_tail_correction": "4981791642383/8973504000000",
+      "direct_lambda": "934351/2799600",
+      "direct_scores": [
+        "283/900",
+        "934351/2799600",
+        "934351/2799600",
+        "1201/3600",
+        "934351/2799600"
+      ],
+      "direct_box_bound": "20143001275003/36282816000000",
+      "actual_density": "63955109/115200000",
+      "full_multiset_checker": {
+        "valid": true,
+        "checked_four_label_multisets": 715,
+        "violation_count": 0,
+        "first_violation": null,
+        "Q": 3600,
+        "K": 25901819145,
+        "density": "63955109/115200000",
+        "margin_9K_minus_5Q3": -163627695,
+        "double_edge_correction_L": 4319959,
+        "counterexample": false
+      }
+    },
+    {
+      "m": 10,
+      "incumbent": "post_cover_moment",
+      "heavy_label_parts": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "a_b_c": [
+        "149/400",
+        "271/720",
+        "113/450"
+      ],
+      "delta": "901/1620000",
+      "epsilon": "203401/972000000",
+      "heavy_cross_outmasses": [
+        "1207/3600",
+        "0",
+        "137/1800",
+        "149/400"
+      ],
+      "collapsed_lambda": "2386229/7095600",
+      "collapsed_scores": [
+        "2386229/7095600",
+        "113/450",
+        "589/1800",
+        "149/400",
+        "2386229/7095600"
+      ],
+      "collapsed_energy": "9961298637001/91958976000000",
+      "cycle_penalty": "137/3888000000",
+      "heavy_cycle_penalty": "0",
+      "cycles": [
+        [
+          0,
+          1,
+          4,
+          5
+        ]
+      ],
+      "collapsed_bound_with_heavy_cycle_only": "16987480085279/30652992000000",
+      "collapsed_bound_with_all_cycles": "16987479005171/30652992000000",
+      "collapsed_gap_below_five_ninths": "41960994829/30652992000000",
+      "bound_after_tail_correction": "679067740819/1226119680000",
+      "direct_lambda": "265537/788400",
+      "direct_scores": [
+        "265537/788400",
+        "113/450",
+        "589/1800",
+        "149/400",
+        "265537/788400"
+      ],
+      "direct_box_bound": "209588648539/378432000000",
+      "actual_density": "8612619859/15552000000",
+      "full_multiset_checker": {
+        "valid": true,
+        "checked_four_label_multisets": 715,
+        "violation_count": 0,
+        "first_violation": null,
+        "Q": 3600,
+        "K": 25837859577,
+        "density": "8612619859/15552000000",
+        "margin_9K_minus_5Q3": -739263807,
+        "double_edge_correction_L": 4257843,
+        "counterexample": false
+      }
+    }
+  ],
+  "pair_transfer_obstruction": {
+    "cases": [
+      {
+        "weights": [
+          1,
+          3,
+          2,
+          2
+        ],
+        "density": "63/128"
+      },
+      {
+        "weights": [
+          0,
+          4,
+          2,
+          2
+        ],
+        "density": "15/32"
+      },
+      {
+        "weights": [
+          4,
+          0,
+          2,
+          2
+        ],
+        "density": "15/32"
+      },
+      {
+        "weights": [
+          1,
+          3,
+          0,
+          4
+        ],
+        "density": "57/128"
+      },
+      {
+        "weights": [
+          1,
+          3,
+          4,
+          0
+        ],
+        "density": "57/128"
+      },
+      {
+        "weights": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "density": "15/32"
+      }
+    ],
+    "cubic_identity_interpolation_points": 16
+  },
+  "global_penalty_corollary": {
+    "quartic_identity_interpolation_points": 25,
+    "formal_saturation_bound": "9/16",
+    "sufficient_total_cycle_penalty": "1/144"
+  },
+  "universal_box_inequality_proved": false
+}
