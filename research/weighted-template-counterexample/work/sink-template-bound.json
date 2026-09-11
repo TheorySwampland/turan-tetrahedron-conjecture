@@ -1,0 +1,6449 @@
+{
+  "scope": "Augmented sink substitution bound; incomplete families are not exclusions",
+  "source_sha256": "daa63870546c1cc6ab713511cc41915ae71435e109ada75d8e06884380d9ab98",
+  "classification_sha256": "d98e722dde638a513c8ea3da2e88d040946035ba83fa5de58bfaae79ac564534",
+  "family": {
+    "1:1": {
+      "m": 1,
+      "marked": 1,
+      "certificate_by_mask": {
+        "0": {
+          "method": "ray",
+          "direction": [
+            1
+          ]
+        }
+      },
+      "unresolved_mask": [],
+      "unexamined_mask": [],
+      "method_count": {
+        "ray": 1
+      },
+      "all_classes_covered": true
+    },
+    "2:1": {
+      "m": 2,
+      "marked": 1,
+      "certificate_by_mask": {
+        "2": {
+          "method": "ray",
+          "direction": [
+            1,
+            1
+          ]
+        }
+      },
+      "unresolved_mask": [],
+      "unexamined_mask": [],
+      "method_count": {
+        "ray": 1
+      },
+      "all_classes_covered": true
+    },
+    "2:2": {
+      "m": 2,
+      "marked": 2,
+      "certificate_by_mask": {
+        "0": {
+          "method": "convex_transfer",
+          "pair": [
+            0,
+            1
+          ]
+        }
+      },
+      "unresolved_mask": [],
+      "unexamined_mask": [],
+      "method_count": {
+        "convex_transfer": 1
+      },
+      "all_classes_covered": true
+    },
+    "3:1": {
+      "m": 3,
+      "marked": 1,
+      "certificate_by_mask": {
+        "28": {
+          "method": "convex_transfer",
+          "pair": [
+            1,
+            2
+          ]
+        },
+        "52": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            0
+          ]
+        },
+        "56": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "unresolved_mask": [],
+      "unexamined_mask": [],
+      "method_count": {
+        "convex_transfer": 1,
+        "ray": 2
+      },
+      "all_classes_covered": true
+    },
+    "3:2": {
+      "m": 3,
+      "marked": 2,
+      "certificate_by_mask": {
+        "24": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1
+          ]
+        },
+        "80": {
+          "method": "convex_transfer",
+          "pair": [
+            0,
+            1
+          ]
+        }
+      },
+      "unresolved_mask": [],
+      "unexamined_mask": [],
+      "method_count": {
+        "ray": 1,
+        "convex_transfer": 1
+      },
+      "all_classes_covered": true
+    },
+    "3:3": {
+      "m": 3,
+      "marked": 3,
+      "certificate_by_mask": {
+        "8": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "unresolved_mask": [],
+      "unexamined_mask": [],
+      "method_count": {
+        "ray": 1
+      },
+      "all_classes_covered": true
+    },
+    "4:1": {
+      "m": 4,
+      "marked": 1,
+      "certificate_by_mask": {
+        "504": {
+          "method": "convex_transfer",
+          "pair": [
+            1,
+            2
+          ]
+        },
+        "1992": {
+          "method": "convex_transfer",
+          "pair": [
+            2,
+            3
+          ]
+        },
+        "2032": {
+          "method": "convex_transfer",
+          "pair": [
+            2,
+            3
+          ]
+        },
+        "5096": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "7576": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        "7624": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "7648": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "14392": {
+          "method": "convex_transfer",
+          "pair": [
+            2,
+            3
+          ]
+        },
+        "14568": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "14792": {
+          "method": "convex_transfer",
+          "pair": [
+            2,
+            3
+          ]
+        },
+        "18248": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "18288": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "18312": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "18352": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "25264": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "29288": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        "29296": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        "29512": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "unresolved_mask": [],
+      "unexamined_mask": [],
+      "method_count": {
+        "convex_transfer": 5,
+        "ray": 13
+      },
+      "all_classes_covered": true
+    },
+    "4:2": {
+      "m": 4,
+      "marked": 2,
+      "certificate_by_mask": {
+        "496": {
+          "method": "convex_transfer",
+          "pair": [
+            2,
+            3
+          ]
+        },
+        "6624": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "14784": {
+          "method": "convex_transfer",
+          "pair": [
+            0,
+            1
+          ]
+        },
+        "18784": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "18864": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "20848": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "20896": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "26944": {
+          "method": "convex_transfer",
+          "pair": [
+            0,
+            1
+          ]
+        },
+        "27024": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "29072": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            1,
+            1
+          ]
+        }
+      },
+      "unresolved_mask": [],
+      "unexamined_mask": [],
+      "method_count": {
+        "convex_transfer": 3,
+        "ray": 7
+      },
+      "all_classes_covered": true
+    },
+    "4:3": {
+      "m": 4,
+      "marked": 3,
+      "certificate_by_mask": {
+        "432": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "4512": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "12688": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "41232": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "unresolved_mask": [],
+      "unexamined_mask": [],
+      "method_count": {
+        "ray": 4
+      },
+      "all_classes_covered": true
+    },
+    "4:4": {
+      "m": 4,
+      "marked": 4,
+      "certificate_by_mask": {
+        "176": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "unresolved_mask": [],
+      "unexamined_mask": [],
+      "method_count": {
+        "ray": 1
+      },
+      "all_classes_covered": true
+    },
+    "5:1": {
+      "m": 5,
+      "marked": 1,
+      "certificate_by_mask": {
+        "16368": {
+          "method": "convex_transfer",
+          "pair": [
+            1,
+            2
+          ]
+        },
+        "130832": {
+          "method": "convex_transfer",
+          "pair": [
+            2,
+            3
+          ]
+        },
+        "131040": {
+          "method": "convex_transfer",
+          "pair": [
+            2,
+            3
+          ]
+        },
+        "360384": {
+          "method": "convex_transfer",
+          "pair": [
+            2,
+            4
+          ]
+        },
+        "819152": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "900912": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "1031728": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "1031952": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "1032128": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "3063696": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "4079504": {
+          "method": "convex_transfer",
+          "pair": [
+            2,
+            3
+          ]
+        },
+        "4142192": {
+          "method": "convex_transfer",
+          "pair": [
+            2,
+            3
+          ]
+        },
+        "4142928": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "4144912": {
+          "method": "convex_transfer",
+          "pair": [
+            2,
+            3
+          ]
+        },
+        "4145024": {
+          "method": "convex_transfer",
+          "pair": [
+            2,
+            3
+          ]
+        },
+        "8257776": {
+          "method": "convex_transfer",
+          "pair": [
+            2,
+            3
+          ]
+        },
+        "8259536": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "8265616": {
+          "method": "convex_transfer",
+          "pair": [
+            2,
+            3
+          ]
+        },
+        "8273680": {
+          "method": "convex_transfer",
+          "pair": [
+            2,
+            3
+          ]
+        },
+        "9158192": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "9158240": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "9158336": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "11189904": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "11222640": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "11320720": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "11353456": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "12205712": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "12269168": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "12271152": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "12271232": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "12352912": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "12399984": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        "12401968": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "12402048": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "15351408": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "15376016": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "15384112": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "15384160": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "15482224": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "15498576": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "15498592": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "15506832": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "15514928": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "15514976": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "16391824": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "16397936": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "16399920": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "16528752": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "16530736": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "16532944": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "16539024": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            1,
+            0,
+            1
+          ]
+        },
+        "16545104": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "16545120": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "16547088": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "16547104": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "25295120": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "25295328": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "25296400": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "25296608": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "25541856": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "26065200": {
+          "method": "convex_transfer",
+          "pair": [
+            1,
+            2
+          ]
+        },
+        "26065376": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "26065568": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "26066624": {
+          "method": "convex_transfer",
+          "pair": [
+            1,
+            2
+          ]
+        },
+        "27328160": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "27441552": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "27442864": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "27621712": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "27621728": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            0,
+            0,
+            1
+          ]
+        },
+        "27622496": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "27622992": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "28096944": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "28097200": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "28098192": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "28407392": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "28520784": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "28522096": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "28522768": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "28522880": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "28524080": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "28524192": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "28668240": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        "28668256": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        "28669024": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        "28669520": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        "28670224": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            0,
+            0,
+            1
+          ]
+        },
+        "28670368": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "28671504": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "28671648": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "28915312": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "29112752": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "29113008": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "29129104": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        "29129120": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        "29129376": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        "29130384": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "29176176": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "29176944": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        "29177424": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "29178160": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "29178272": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "29178528": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "29179440": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "29179520": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "32524000": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "32637392": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "32638704": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "32643472": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "32644784": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "32651536": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "32652848": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "32769264": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "32775856": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "32785632": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "32792224": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "33292784": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "33298864": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "33299120": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "33306928": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "33308208": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "33309136": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "33309152": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "33310416": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "33315216": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        "33315232": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        "33315488": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        "33316496": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            1,
+            0,
+            1
+          ]
+        },
+        "33323280": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "33323296": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "33324560": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "33324576": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "53246352": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "53246368": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "53247120": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "53262768": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "53263504": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "53295472": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "53295520": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "53296240": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "53296256": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "53573200": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        "53573216": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "53573280": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "53687920": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "53687968": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "54032016": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "57424240": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "57425008": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "57432464": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "57432480": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "57433232": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "57440592": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "57440608": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        "57441360": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "57441376": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "57448880": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        "57449616": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            0,
+            0,
+            1
+          ]
+        },
+        "57456944": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "57456992": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            0,
+            0,
+            1
+          ]
+        },
+        "57457712": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "57457760": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        "57693856": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "57808560": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "57816688": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "58218128": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "58226256": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "58226272": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "73284144": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "73284368": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "78183824": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "79199632": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "79377520": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "79377744": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "79379504": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "79379728": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "79379840": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "81541680": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "81542448": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "81558032": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "81558048": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "81558800": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "81558816": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        "82368928": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            1,
+            0,
+            1
+          ]
+        },
+        "82369168": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            0,
+            0,
+            1
+          ]
+        },
+        "82369184": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        "82369936": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            0,
+            0,
+            1
+          ]
+        },
+        "82377232": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            1,
+            0,
+            1
+          ]
+        },
+        "82377312": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "82378000": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "82378080": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "82483888": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "82484624": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "82491952": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "82492000": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "82492464": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "82492512": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "82492688": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "82492736": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "83378656": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "83378912": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "83379664": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "83379920": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            0,
+            0,
+            1
+          ]
+        },
+        "83381904": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        "83384736": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "83384976": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            0,
+            0,
+            1
+          ]
+        },
+        "83384992": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "83385744": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            1,
+            0,
+            1
+          ]
+        },
+        "83387984": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "83388000": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "83389968": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "83389984": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "83391056": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "83391072": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "83391824": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "83391840": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "83393040": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "83393056": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "83393808": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "83393824": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "83493616": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "83494352": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "83494608": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "83496592": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "83499696": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "83500432": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "83502704": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "83504688": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "83505776": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "83506288": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "83506512": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "83507760": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "83508272": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "83508496": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "120681296": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        "120681312": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "120681376": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "120681552": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        "120681568": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "120682768": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "120682912": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "120683536": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "120683680": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "123782880": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "123784416": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "123788448": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "124158912": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        "124159664": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        "124159680": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "124160448": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        "124161248": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        "124162736": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        "124162960": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        "124164496": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        "124165296": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "124167728": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        "124167744": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        "124170800": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        "124171024": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        "124171072": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        "124172560": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        "124172608": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "124173360": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "124173408": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "124798688": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "124804256": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "124912592": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "124913392": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "124916400": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "124916624": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        "124918160": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "124918960": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "124921456": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "124924528": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "124924752": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        "124925040": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "124926224": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "124927024": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "125322192": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "125322208": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "125322960": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "125326224": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        "125326240": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "125327760": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "125327776": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "125328528": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "125331024": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "125331040": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "125334352": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "125334368": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "125334608": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            0,
+            1,
+            1
+          ]
+        },
+        "125334624": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        "125335824": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "125335840": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "125336592": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "125336608": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "175134544": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "175134560": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "175249008": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "175249232": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "242239440": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "242239456": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "242242448": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "242242464": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "242245008": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "242245024": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "242252048": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "242252064": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "293726480": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "293726688": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "293727760": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "293727968": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "293728528": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "293728736": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "293729808": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "293730016": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "294745824": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "295004432": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        "295004576": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "295005856": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        "295007456": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "297850592": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "297963968": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "297965280": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "298373600": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        "298373856": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "298374848": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "299389664": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "299398752": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "299649424": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        "299649440": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        "299649696": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        "299650704": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "299651536": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "299651552": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        "299651744": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "299652816": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "299657488": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        "299657504": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "299658768": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "299658784": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        "299659600": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        "299659616": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        "299660384": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        "299660832": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        "299660880": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "300059024": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "300059072": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "300060336": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "300060384": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "300067088": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "300068400": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        }
+      },
+      "unresolved_mask": [],
+      "unexamined_mask": [],
+      "method_count": {
+        "convex_transfer": 55,
+        "ray": 296
+      },
+      "all_classes_covered": true
+    },
+    "5:2": {
+      "m": 5,
+      "marked": 2,
+      "certificate_by_mask": {
+        "16352": {
+          "method": "convex_transfer",
+          "pair": [
+            2,
+            3
+          ]
+        },
+        "933824": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "4079488": {
+          "method": "convex_transfer",
+          "pair": [
+            2,
+            3
+          ]
+        },
+        "8273664": {
+          "method": "convex_transfer",
+          "pair": [
+            0,
+            1
+          ]
+        },
+        "9060032": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "12205696": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "12336512": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "15351392": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "15482208": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "16399904": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "25311680": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "25312992": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "25443552": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "25967072": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "25968320": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "28457344": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "28458656": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "28589728": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "29112736": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "29112992": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "29113984": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "32651520": {
+          "method": "convex_transfer",
+          "pair": [
+            0,
+            1
+          ]
+        },
+        "32652832": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "33308192": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "53229984": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "53230720": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "53622432": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "54015616": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "57424224": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "57424992": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "69090688": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "73284352": {
+          "method": "convex_transfer",
+          "pair": [
+            0,
+            1
+          ]
+        },
+        "75644128": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "75775456": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "76168640": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "76299712": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "77348224": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "78789792": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "78921120": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "79314304": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "80493120": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "80493920": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "81541664": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "81542432": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "82066784": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "82328928": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "82459232": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "82459744": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "82459968": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "83115296": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "83377440": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "83508480": {
+          "method": "convex_transfer",
+          "pair": [
+            0,
+            1
+          ]
+        },
+        "117846976": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        "117848512": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "117849312": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "118240160": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        "118240192": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "118241760": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "118242496": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "118633184": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "118633408": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        "118633696": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "119026656": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "119026880": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "119813024": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "119814560": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "119943840": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        "119944064": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        "119945600": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        "119946400": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "120730272": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "120730496": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        "120732032": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "120732832": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "121123744": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "121125280": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "121126016": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "122434336": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        "122434368": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        "122435936": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "122436704": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "124007200": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        "124008800": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "124138304": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        "124139840": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "124140640": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "124270944": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "124271712": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "124926208": {
+          "method": "convex_transfer",
+          "pair": [
+            0,
+            1
+          ]
+        },
+        "124927008": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "125320224": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "170670432": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "170801248": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "170801472": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "235669280": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "235674976": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "235682272": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "235800512": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "235805792": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "235806144": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "235813088": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "235813312": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "236467168": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "236590528": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "236597984": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "236598208": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "237251040": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "237253536": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "237255072": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "237381856": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "237382080": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "237384352": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "237384576": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        "237385888": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "237386112": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "238558496": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "238564192": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "238564256": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "238565792": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "238689664": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "238695232": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "238696608": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "238696832": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "242235680": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "242366720": {
+          "method": "convex_transfer",
+          "pair": [
+            0,
+            1
+          ]
+        },
+        "294791552": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "294792864": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "294793664": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "294794976": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "294923936": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        "294925536": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "294925984": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "295187168": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "295446944": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "295447200": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        "295448192": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "295449056": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "295449248": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "295450304": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "295840192": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "295841504": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "295842176": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "295843488": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "295972064": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "295972512": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "295974560": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "296233696": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "296495584": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "296495776": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "296496832": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "296497568": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "296497824": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "296498816": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "298985728": {
+          "method": "convex_transfer",
+          "pair": [
+            0,
+            1
+          ]
+        },
+        "298987040": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "298987840": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "298989152": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "299382368": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "299642400": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        "299643232": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "299644000": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "299644448": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "299644480": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "300036416": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "300037728": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "300430944": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "300693024": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "300693056": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "412751456": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "412751552": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "412882464": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "412882624": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "413931040": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "413936096": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "478940512": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        "478940608": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "478940864": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "478947808": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "478948032": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "479858048": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        "479858208": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        "479858304": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        "479860160": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        "479865216": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        "479865504": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "479867616": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "479989280": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        "479989376": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        "479991136": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        "479991232": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        "479996320": {
+          "method": "ray",
+          "direction": [
+            0,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        "483535104": {
+          "method": "convex_transfer",
+          "pair": [
+            0,
+            1
+          ]
+        }
+      },
+      "unresolved_mask": [],
+      "unexamined_mask": [],
+      "method_count": {
+        "convex_transfer": 26,
+        "ray": 166
+      },
+      "all_classes_covered": true
+    },
+    "5:3": {
+      "m": 5,
+      "marked": 3,
+      "certificate_by_mask": {
+        "16096": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "802496": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "3423904": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "3948160": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "8142368": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "36453504": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "36714144": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "37238400": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "40647776": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "70532256": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "73153056": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "74726432": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "103824544": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "104348800": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "107232352": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "108543008": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "242235424": {
+          "method": "convex_transfer",
+          "pair": [
+            3,
+            4
+          ]
+        },
+        "269760160": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "270284480": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "271331008": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "274478624": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "274478656": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "303049888": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "303052512": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "303574144": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "303576768": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "304096992": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "304360672": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "304363168": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "304883392": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "304884928": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "304887424": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "307768352": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "307770976": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "308819552": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "309081632": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "309081664": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "337653472": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "337915104": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "337915584": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "337917088": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "338177728": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "338179200": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "340536416": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "340536896": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "341324384": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "341585440": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "341586464": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "341586496": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "341587040": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "342111328": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "342373472": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        "441460768": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "441463392": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "442511968": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        "442774048": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "442774080": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        "476066400": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "476328512": {
+          "method": "ray",
+          "direction": [
+            1,
+            0,
+            0,
+            1,
+            1
+          ]
+        }
+      },
+      "unresolved_mask": [],
+      "unexamined_mask": [],
+      "method_count": {
+        "convex_transfer": 4,
+        "ray": 55
+      },
+      "all_classes_covered": true
+    },
+    "5:4": {
+      "m": 5,
+      "marked": 4,
+      "certificate_by_mask": {
+        "14048": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "800448": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "2897536": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "6829664": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "7091744": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "69743744": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "72102432": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "72103008": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "73938016": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "207630944": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "207893056": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "675291744": {
+          "method": "ray",
+          "direction": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "unresolved_mask": [],
+      "unexamined_mask": [],
+      "method_count": {
+        "ray": 12
+      },
+      "all_classes_covered": true
+    },
+    "5:5": {
+      "m": 5,
+      "marked": 5,
+      "certificate_by_mask": {
+        "5856": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "792256": {
+          "method": "ray",
+          "direction": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "unresolved_mask": [],
+      "unexamined_mask": [],
+      "method_count": {
+        "ray": 2
+      },
+      "all_classes_covered": true
+    }
+  },
+  "all_classes_covered": true,
+  "cpu_seconds": 0.6214700000000001,
+  "peak_rss_bytes": 28852224
+}

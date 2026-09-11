@@ -1,0 +1,2805 @@
+{
+  "scope": "All maximal templates with m<=5 and a nonempty designated sink set",
+  "source_sha256": "daa63870546c1cc6ab713511cc41915ae71435e109ada75d8e06884380d9ab98",
+  "family": {
+    "1:1": {
+      "m": 1,
+      "marked": 1,
+      "orientation_count": 1,
+      "maximal_distinct_candidates": 1,
+      "labeled_count": 1,
+      "class_count": 1,
+      "representative": [
+        {
+          "mask": 0,
+          "orbit_size": 1
+        }
+      ],
+      "cpu_seconds": 3.100000000000325e-05
+    },
+    "2:1": {
+      "m": 2,
+      "marked": 1,
+      "orientation_count": 2,
+      "maximal_distinct_candidates": 2,
+      "labeled_count": 1,
+      "class_count": 1,
+      "representative": [
+        {
+          "mask": 2,
+          "orbit_size": 1
+        }
+      ],
+      "cpu_seconds": 5.000000000000143e-05
+    },
+    "2:2": {
+      "m": 2,
+      "marked": 2,
+      "orientation_count": 1,
+      "maximal_distinct_candidates": 1,
+      "labeled_count": 1,
+      "class_count": 1,
+      "representative": [
+        {
+          "mask": 0,
+          "orbit_size": 1
+        }
+      ],
+      "cpu_seconds": 2.1999999999994246e-05
+    },
+    "3:1": {
+      "m": 3,
+      "marked": 1,
+      "orientation_count": 12,
+      "maximal_distinct_candidates": 12,
+      "labeled_count": 5,
+      "class_count": 3,
+      "representative": [
+        {
+          "mask": 28,
+          "orbit_size": 1
+        },
+        {
+          "mask": 52,
+          "orbit_size": 2
+        },
+        {
+          "mask": 56,
+          "orbit_size": 2
+        }
+      ],
+      "cpu_seconds": 0.00015699999999999742
+    },
+    "3:2": {
+      "m": 3,
+      "marked": 2,
+      "orientation_count": 4,
+      "maximal_distinct_candidates": 4,
+      "labeled_count": 3,
+      "class_count": 2,
+      "representative": [
+        {
+          "mask": 24,
+          "orbit_size": 2
+        },
+        {
+          "mask": 80,
+          "orbit_size": 1
+        }
+      ],
+      "cpu_seconds": 6.600000000000356e-05
+    },
+    "3:3": {
+      "m": 3,
+      "marked": 3,
+      "orientation_count": 1,
+      "maximal_distinct_candidates": 1,
+      "labeled_count": 1,
+      "class_count": 1,
+      "representative": [
+        {
+          "mask": 8,
+          "orbit_size": 1
+        }
+      ],
+      "cpu_seconds": 3.600000000000131e-05
+    },
+    "4:1": {
+      "m": 4,
+      "marked": 1,
+      "orientation_count": 216,
+      "maximal_distinct_candidates": 372,
+      "labeled_count": 83,
+      "class_count": 18,
+      "representative": [
+        {
+          "mask": 504,
+          "orbit_size": 1
+        },
+        {
+          "mask": 1992,
+          "orbit_size": 3
+        },
+        {
+          "mask": 2032,
+          "orbit_size": 3
+        },
+        {
+          "mask": 5096,
+          "orbit_size": 6
+        },
+        {
+          "mask": 7576,
+          "orbit_size": 6
+        },
+        {
+          "mask": 7624,
+          "orbit_size": 6
+        },
+        {
+          "mask": 7648,
+          "orbit_size": 6
+        },
+        {
+          "mask": 14392,
+          "orbit_size": 3
+        },
+        {
+          "mask": 14568,
+          "orbit_size": 6
+        },
+        {
+          "mask": 14792,
+          "orbit_size": 3
+        },
+        {
+          "mask": 18248,
+          "orbit_size": 6
+        },
+        {
+          "mask": 18288,
+          "orbit_size": 6
+        },
+        {
+          "mask": 18312,
+          "orbit_size": 6
+        },
+        {
+          "mask": 18352,
+          "orbit_size": 6
+        },
+        {
+          "mask": 25264,
+          "orbit_size": 2
+        },
+        {
+          "mask": 29288,
+          "orbit_size": 6
+        },
+        {
+          "mask": 29296,
+          "orbit_size": 6
+        },
+        {
+          "mask": 29512,
+          "orbit_size": 2
+        }
+      ],
+      "cpu_seconds": 0.004016000000000006
+    },
+    "4:2": {
+      "m": 4,
+      "marked": 2,
+      "orientation_count": 48,
+      "maximal_distinct_candidates": 93,
+      "labeled_count": 31,
+      "class_count": 10,
+      "representative": [
+        {
+          "mask": 496,
+          "orbit_size": 2
+        },
+        {
+          "mask": 6624,
+          "orbit_size": 4
+        },
+        {
+          "mask": 14784,
+          "orbit_size": 1
+        },
+        {
+          "mask": 18784,
+          "orbit_size": 4
+        },
+        {
+          "mask": 18864,
+          "orbit_size": 4
+        },
+        {
+          "mask": 20848,
+          "orbit_size": 4
+        },
+        {
+          "mask": 20896,
+          "orbit_size": 4
+        },
+        {
+          "mask": 26944,
+          "orbit_size": 2
+        },
+        {
+          "mask": 27024,
+          "orbit_size": 4
+        },
+        {
+          "mask": 29072,
+          "orbit_size": 2
+        }
+      ],
+      "cpu_seconds": 0.0013800000000000062
+    },
+    "4:3": {
+      "m": 4,
+      "marked": 3,
+      "orientation_count": 8,
+      "maximal_distinct_candidates": 20,
+      "labeled_count": 10,
+      "class_count": 4,
+      "representative": [
+        {
+          "mask": 432,
+          "orbit_size": 3
+        },
+        {
+          "mask": 4512,
+          "orbit_size": 3
+        },
+        {
+          "mask": 12688,
+          "orbit_size": 3
+        },
+        {
+          "mask": 41232,
+          "orbit_size": 1
+        }
+      ],
+      "cpu_seconds": 0.00038900000000000046
+    },
+    "4:4": {
+      "m": 4,
+      "marked": 4,
+      "orientation_count": 1,
+      "maximal_distinct_candidates": 4,
+      "labeled_count": 4,
+      "class_count": 1,
+      "representative": [
+        {
+          "mask": 176,
+          "orbit_size": 4
+        }
+      ],
+      "cpu_seconds": 0.00019100000000000367
+    },
+    "5:1": {
+      "m": 5,
+      "marked": 1,
+      "orientation_count": 11664,
+      "maximal_distinct_candidates": 79174,
+      "labeled_count": 7741,
+      "class_count": 351,
+      "representative": [
+        {
+          "mask": 16368,
+          "orbit_size": 1
+        },
+        {
+          "mask": 130832,
+          "orbit_size": 4
+        },
+        {
+          "mask": 131040,
+          "orbit_size": 4
+        },
+        {
+          "mask": 360384,
+          "orbit_size": 24
+        },
+        {
+          "mask": 819152,
+          "orbit_size": 12
+        },
+        {
+          "mask": 900912,
+          "orbit_size": 12
+        },
+        {
+          "mask": 1031728,
+          "orbit_size": 12
+        },
+        {
+          "mask": 1031952,
+          "orbit_size": 12
+        },
+        {
+          "mask": 1032128,
+          "orbit_size": 12
+        },
+        {
+          "mask": 3063696,
+          "orbit_size": 24
+        },
+        {
+          "mask": 4079504,
+          "orbit_size": 12
+        },
+        {
+          "mask": 4142192,
+          "orbit_size": 12
+        },
+        {
+          "mask": 4142928,
+          "orbit_size": 24
+        },
+        {
+          "mask": 4144912,
+          "orbit_size": 12
+        },
+        {
+          "mask": 4145024,
+          "orbit_size": 12
+        },
+        {
+          "mask": 8257776,
+          "orbit_size": 4
+        },
+        {
+          "mask": 8259536,
+          "orbit_size": 12
+        },
+        {
+          "mask": 8265616,
+          "orbit_size": 12
+        },
+        {
+          "mask": 8273680,
+          "orbit_size": 4
+        },
+        {
+          "mask": 9158192,
+          "orbit_size": 24
+        },
+        {
+          "mask": 9158240,
+          "orbit_size": 24
+        },
+        {
+          "mask": 9158336,
+          "orbit_size": 24
+        },
+        {
+          "mask": 11189904,
+          "orbit_size": 24
+        },
+        {
+          "mask": 11222640,
+          "orbit_size": 24
+        },
+        {
+          "mask": 11320720,
+          "orbit_size": 24
+        },
+        {
+          "mask": 11353456,
+          "orbit_size": 24
+        },
+        {
+          "mask": 12205712,
+          "orbit_size": 24
+        },
+        {
+          "mask": 12269168,
+          "orbit_size": 24
+        },
+        {
+          "mask": 12271152,
+          "orbit_size": 24
+        },
+        {
+          "mask": 12271232,
+          "orbit_size": 24
+        },
+        {
+          "mask": 12352912,
+          "orbit_size": 24
+        },
+        {
+          "mask": 12399984,
+          "orbit_size": 24
+        },
+        {
+          "mask": 12401968,
+          "orbit_size": 24
+        },
+        {
+          "mask": 12402048,
+          "orbit_size": 24
+        },
+        {
+          "mask": 15351408,
+          "orbit_size": 24
+        },
+        {
+          "mask": 15376016,
+          "orbit_size": 24
+        },
+        {
+          "mask": 15384112,
+          "orbit_size": 24
+        },
+        {
+          "mask": 15384160,
+          "orbit_size": 24
+        },
+        {
+          "mask": 15482224,
+          "orbit_size": 24
+        },
+        {
+          "mask": 15498576,
+          "orbit_size": 24
+        },
+        {
+          "mask": 15498592,
+          "orbit_size": 24
+        },
+        {
+          "mask": 15506832,
+          "orbit_size": 24
+        },
+        {
+          "mask": 15514928,
+          "orbit_size": 24
+        },
+        {
+          "mask": 15514976,
+          "orbit_size": 24
+        },
+        {
+          "mask": 16391824,
+          "orbit_size": 24
+        },
+        {
+          "mask": 16397936,
+          "orbit_size": 24
+        },
+        {
+          "mask": 16399920,
+          "orbit_size": 24
+        },
+        {
+          "mask": 16528752,
+          "orbit_size": 24
+        },
+        {
+          "mask": 16530736,
+          "orbit_size": 24
+        },
+        {
+          "mask": 16532944,
+          "orbit_size": 24
+        },
+        {
+          "mask": 16539024,
+          "orbit_size": 24
+        },
+        {
+          "mask": 16545104,
+          "orbit_size": 24
+        },
+        {
+          "mask": 16545120,
+          "orbit_size": 24
+        },
+        {
+          "mask": 16547088,
+          "orbit_size": 24
+        },
+        {
+          "mask": 16547104,
+          "orbit_size": 24
+        },
+        {
+          "mask": 25295120,
+          "orbit_size": 12
+        },
+        {
+          "mask": 25295328,
+          "orbit_size": 12
+        },
+        {
+          "mask": 25296400,
+          "orbit_size": 12
+        },
+        {
+          "mask": 25296608,
+          "orbit_size": 12
+        },
+        {
+          "mask": 25541856,
+          "orbit_size": 24
+        },
+        {
+          "mask": 26065200,
+          "orbit_size": 6
+        },
+        {
+          "mask": 26065376,
+          "orbit_size": 12
+        },
+        {
+          "mask": 26065568,
+          "orbit_size": 12
+        },
+        {
+          "mask": 26066624,
+          "orbit_size": 6
+        },
+        {
+          "mask": 27328160,
+          "orbit_size": 24
+        },
+        {
+          "mask": 27441552,
+          "orbit_size": 24
+        },
+        {
+          "mask": 27442864,
+          "orbit_size": 24
+        },
+        {
+          "mask": 27621712,
+          "orbit_size": 24
+        },
+        {
+          "mask": 27621728,
+          "orbit_size": 24
+        },
+        {
+          "mask": 27622496,
+          "orbit_size": 24
+        },
+        {
+          "mask": 27622992,
+          "orbit_size": 24
+        },
+        {
+          "mask": 28096944,
+          "orbit_size": 24
+        },
+        {
+          "mask": 28097200,
+          "orbit_size": 24
+        },
+        {
+          "mask": 28098192,
+          "orbit_size": 24
+        },
+        {
+          "mask": 28407392,
+          "orbit_size": 24
+        },
+        {
+          "mask": 28520784,
+          "orbit_size": 24
+        },
+        {
+          "mask": 28522096,
+          "orbit_size": 24
+        },
+        {
+          "mask": 28522768,
+          "orbit_size": 24
+        },
+        {
+          "mask": 28522880,
+          "orbit_size": 24
+        },
+        {
+          "mask": 28524080,
+          "orbit_size": 24
+        },
+        {
+          "mask": 28524192,
+          "orbit_size": 24
+        },
+        {
+          "mask": 28668240,
+          "orbit_size": 24
+        },
+        {
+          "mask": 28668256,
+          "orbit_size": 24
+        },
+        {
+          "mask": 28669024,
+          "orbit_size": 24
+        },
+        {
+          "mask": 28669520,
+          "orbit_size": 24
+        },
+        {
+          "mask": 28670224,
+          "orbit_size": 24
+        },
+        {
+          "mask": 28670368,
+          "orbit_size": 24
+        },
+        {
+          "mask": 28671504,
+          "orbit_size": 24
+        },
+        {
+          "mask": 28671648,
+          "orbit_size": 24
+        },
+        {
+          "mask": 28915312,
+          "orbit_size": 24
+        },
+        {
+          "mask": 29112752,
+          "orbit_size": 24
+        },
+        {
+          "mask": 29113008,
+          "orbit_size": 24
+        },
+        {
+          "mask": 29129104,
+          "orbit_size": 24
+        },
+        {
+          "mask": 29129120,
+          "orbit_size": 24
+        },
+        {
+          "mask": 29129376,
+          "orbit_size": 24
+        },
+        {
+          "mask": 29130384,
+          "orbit_size": 24
+        },
+        {
+          "mask": 29176176,
+          "orbit_size": 24
+        },
+        {
+          "mask": 29176944,
+          "orbit_size": 24
+        },
+        {
+          "mask": 29177424,
+          "orbit_size": 24
+        },
+        {
+          "mask": 29178160,
+          "orbit_size": 24
+        },
+        {
+          "mask": 29178272,
+          "orbit_size": 24
+        },
+        {
+          "mask": 29178528,
+          "orbit_size": 24
+        },
+        {
+          "mask": 29179440,
+          "orbit_size": 24
+        },
+        {
+          "mask": 29179520,
+          "orbit_size": 24
+        },
+        {
+          "mask": 32524000,
+          "orbit_size": 12
+        },
+        {
+          "mask": 32637392,
+          "orbit_size": 12
+        },
+        {
+          "mask": 32638704,
+          "orbit_size": 12
+        },
+        {
+          "mask": 32643472,
+          "orbit_size": 24
+        },
+        {
+          "mask": 32644784,
+          "orbit_size": 24
+        },
+        {
+          "mask": 32651536,
+          "orbit_size": 12
+        },
+        {
+          "mask": 32652848,
+          "orbit_size": 12
+        },
+        {
+          "mask": 32769264,
+          "orbit_size": 24
+        },
+        {
+          "mask": 32775856,
+          "orbit_size": 24
+        },
+        {
+          "mask": 32785632,
+          "orbit_size": 24
+        },
+        {
+          "mask": 32792224,
+          "orbit_size": 24
+        },
+        {
+          "mask": 33292784,
+          "orbit_size": 12
+        },
+        {
+          "mask": 33298864,
+          "orbit_size": 24
+        },
+        {
+          "mask": 33299120,
+          "orbit_size": 24
+        },
+        {
+          "mask": 33306928,
+          "orbit_size": 12
+        },
+        {
+          "mask": 33308208,
+          "orbit_size": 12
+        },
+        {
+          "mask": 33309136,
+          "orbit_size": 12
+        },
+        {
+          "mask": 33309152,
+          "orbit_size": 12
+        },
+        {
+          "mask": 33310416,
+          "orbit_size": 12
+        },
+        {
+          "mask": 33315216,
+          "orbit_size": 24
+        },
+        {
+          "mask": 33315232,
+          "orbit_size": 24
+        },
+        {
+          "mask": 33315488,
+          "orbit_size": 24
+        },
+        {
+          "mask": 33316496,
+          "orbit_size": 24
+        },
+        {
+          "mask": 33323280,
+          "orbit_size": 12
+        },
+        {
+          "mask": 33323296,
+          "orbit_size": 12
+        },
+        {
+          "mask": 33324560,
+          "orbit_size": 12
+        },
+        {
+          "mask": 33324576,
+          "orbit_size": 12
+        },
+        {
+          "mask": 53246352,
+          "orbit_size": 24
+        },
+        {
+          "mask": 53246368,
+          "orbit_size": 24
+        },
+        {
+          "mask": 53247120,
+          "orbit_size": 24
+        },
+        {
+          "mask": 53262768,
+          "orbit_size": 24
+        },
+        {
+          "mask": 53263504,
+          "orbit_size": 24
+        },
+        {
+          "mask": 53295472,
+          "orbit_size": 24
+        },
+        {
+          "mask": 53295520,
+          "orbit_size": 24
+        },
+        {
+          "mask": 53296240,
+          "orbit_size": 24
+        },
+        {
+          "mask": 53296256,
+          "orbit_size": 24
+        },
+        {
+          "mask": 53573200,
+          "orbit_size": 24
+        },
+        {
+          "mask": 53573216,
+          "orbit_size": 24
+        },
+        {
+          "mask": 53573280,
+          "orbit_size": 24
+        },
+        {
+          "mask": 53687920,
+          "orbit_size": 24
+        },
+        {
+          "mask": 53687968,
+          "orbit_size": 24
+        },
+        {
+          "mask": 54032016,
+          "orbit_size": 24
+        },
+        {
+          "mask": 57424240,
+          "orbit_size": 24
+        },
+        {
+          "mask": 57425008,
+          "orbit_size": 24
+        },
+        {
+          "mask": 57432464,
+          "orbit_size": 24
+        },
+        {
+          "mask": 57432480,
+          "orbit_size": 24
+        },
+        {
+          "mask": 57433232,
+          "orbit_size": 24
+        },
+        {
+          "mask": 57440592,
+          "orbit_size": 24
+        },
+        {
+          "mask": 57440608,
+          "orbit_size": 24
+        },
+        {
+          "mask": 57441360,
+          "orbit_size": 24
+        },
+        {
+          "mask": 57441376,
+          "orbit_size": 24
+        },
+        {
+          "mask": 57448880,
+          "orbit_size": 24
+        },
+        {
+          "mask": 57449616,
+          "orbit_size": 24
+        },
+        {
+          "mask": 57456944,
+          "orbit_size": 24
+        },
+        {
+          "mask": 57456992,
+          "orbit_size": 24
+        },
+        {
+          "mask": 57457712,
+          "orbit_size": 24
+        },
+        {
+          "mask": 57457760,
+          "orbit_size": 24
+        },
+        {
+          "mask": 57693856,
+          "orbit_size": 24
+        },
+        {
+          "mask": 57808560,
+          "orbit_size": 24
+        },
+        {
+          "mask": 57816688,
+          "orbit_size": 24
+        },
+        {
+          "mask": 58218128,
+          "orbit_size": 24
+        },
+        {
+          "mask": 58226256,
+          "orbit_size": 24
+        },
+        {
+          "mask": 58226272,
+          "orbit_size": 24
+        },
+        {
+          "mask": 73284144,
+          "orbit_size": 24
+        },
+        {
+          "mask": 73284368,
+          "orbit_size": 24
+        },
+        {
+          "mask": 78183824,
+          "orbit_size": 24
+        },
+        {
+          "mask": 79199632,
+          "orbit_size": 8
+        },
+        {
+          "mask": 79377520,
+          "orbit_size": 24
+        },
+        {
+          "mask": 79377744,
+          "orbit_size": 24
+        },
+        {
+          "mask": 79379504,
+          "orbit_size": 24
+        },
+        {
+          "mask": 79379728,
+          "orbit_size": 24
+        },
+        {
+          "mask": 79379840,
+          "orbit_size": 24
+        },
+        {
+          "mask": 81541680,
+          "orbit_size": 24
+        },
+        {
+          "mask": 81542448,
+          "orbit_size": 24
+        },
+        {
+          "mask": 81558032,
+          "orbit_size": 24
+        },
+        {
+          "mask": 81558048,
+          "orbit_size": 24
+        },
+        {
+          "mask": 81558800,
+          "orbit_size": 24
+        },
+        {
+          "mask": 81558816,
+          "orbit_size": 24
+        },
+        {
+          "mask": 82368928,
+          "orbit_size": 24
+        },
+        {
+          "mask": 82369168,
+          "orbit_size": 24
+        },
+        {
+          "mask": 82369184,
+          "orbit_size": 24
+        },
+        {
+          "mask": 82369936,
+          "orbit_size": 24
+        },
+        {
+          "mask": 82377232,
+          "orbit_size": 24
+        },
+        {
+          "mask": 82377312,
+          "orbit_size": 24
+        },
+        {
+          "mask": 82378000,
+          "orbit_size": 24
+        },
+        {
+          "mask": 82378080,
+          "orbit_size": 24
+        },
+        {
+          "mask": 82483888,
+          "orbit_size": 24
+        },
+        {
+          "mask": 82484624,
+          "orbit_size": 24
+        },
+        {
+          "mask": 82491952,
+          "orbit_size": 24
+        },
+        {
+          "mask": 82492000,
+          "orbit_size": 24
+        },
+        {
+          "mask": 82492464,
+          "orbit_size": 24
+        },
+        {
+          "mask": 82492512,
+          "orbit_size": 24
+        },
+        {
+          "mask": 82492688,
+          "orbit_size": 24
+        },
+        {
+          "mask": 82492736,
+          "orbit_size": 24
+        },
+        {
+          "mask": 83378656,
+          "orbit_size": 24
+        },
+        {
+          "mask": 83378912,
+          "orbit_size": 24
+        },
+        {
+          "mask": 83379664,
+          "orbit_size": 24
+        },
+        {
+          "mask": 83379920,
+          "orbit_size": 24
+        },
+        {
+          "mask": 83381904,
+          "orbit_size": 24
+        },
+        {
+          "mask": 83384736,
+          "orbit_size": 24
+        },
+        {
+          "mask": 83384976,
+          "orbit_size": 24
+        },
+        {
+          "mask": 83384992,
+          "orbit_size": 24
+        },
+        {
+          "mask": 83385744,
+          "orbit_size": 24
+        },
+        {
+          "mask": 83387984,
+          "orbit_size": 24
+        },
+        {
+          "mask": 83388000,
+          "orbit_size": 24
+        },
+        {
+          "mask": 83389968,
+          "orbit_size": 24
+        },
+        {
+          "mask": 83389984,
+          "orbit_size": 24
+        },
+        {
+          "mask": 83391056,
+          "orbit_size": 24
+        },
+        {
+          "mask": 83391072,
+          "orbit_size": 24
+        },
+        {
+          "mask": 83391824,
+          "orbit_size": 24
+        },
+        {
+          "mask": 83391840,
+          "orbit_size": 24
+        },
+        {
+          "mask": 83393040,
+          "orbit_size": 24
+        },
+        {
+          "mask": 83393056,
+          "orbit_size": 24
+        },
+        {
+          "mask": 83393808,
+          "orbit_size": 24
+        },
+        {
+          "mask": 83393824,
+          "orbit_size": 24
+        },
+        {
+          "mask": 83493616,
+          "orbit_size": 24
+        },
+        {
+          "mask": 83494352,
+          "orbit_size": 24
+        },
+        {
+          "mask": 83494608,
+          "orbit_size": 24
+        },
+        {
+          "mask": 83496592,
+          "orbit_size": 24
+        },
+        {
+          "mask": 83499696,
+          "orbit_size": 24
+        },
+        {
+          "mask": 83500432,
+          "orbit_size": 24
+        },
+        {
+          "mask": 83502704,
+          "orbit_size": 24
+        },
+        {
+          "mask": 83504688,
+          "orbit_size": 24
+        },
+        {
+          "mask": 83505776,
+          "orbit_size": 24
+        },
+        {
+          "mask": 83506288,
+          "orbit_size": 24
+        },
+        {
+          "mask": 83506512,
+          "orbit_size": 24
+        },
+        {
+          "mask": 83507760,
+          "orbit_size": 24
+        },
+        {
+          "mask": 83508272,
+          "orbit_size": 24
+        },
+        {
+          "mask": 83508496,
+          "orbit_size": 24
+        },
+        {
+          "mask": 120681296,
+          "orbit_size": 24
+        },
+        {
+          "mask": 120681312,
+          "orbit_size": 24
+        },
+        {
+          "mask": 120681376,
+          "orbit_size": 24
+        },
+        {
+          "mask": 120681552,
+          "orbit_size": 24
+        },
+        {
+          "mask": 120681568,
+          "orbit_size": 24
+        },
+        {
+          "mask": 120682768,
+          "orbit_size": 24
+        },
+        {
+          "mask": 120682912,
+          "orbit_size": 24
+        },
+        {
+          "mask": 120683536,
+          "orbit_size": 24
+        },
+        {
+          "mask": 120683680,
+          "orbit_size": 24
+        },
+        {
+          "mask": 123782880,
+          "orbit_size": 24
+        },
+        {
+          "mask": 123784416,
+          "orbit_size": 24
+        },
+        {
+          "mask": 123788448,
+          "orbit_size": 24
+        },
+        {
+          "mask": 124158912,
+          "orbit_size": 24
+        },
+        {
+          "mask": 124159664,
+          "orbit_size": 24
+        },
+        {
+          "mask": 124159680,
+          "orbit_size": 24
+        },
+        {
+          "mask": 124160448,
+          "orbit_size": 24
+        },
+        {
+          "mask": 124161248,
+          "orbit_size": 24
+        },
+        {
+          "mask": 124162736,
+          "orbit_size": 24
+        },
+        {
+          "mask": 124162960,
+          "orbit_size": 24
+        },
+        {
+          "mask": 124164496,
+          "orbit_size": 24
+        },
+        {
+          "mask": 124165296,
+          "orbit_size": 24
+        },
+        {
+          "mask": 124167728,
+          "orbit_size": 24
+        },
+        {
+          "mask": 124167744,
+          "orbit_size": 24
+        },
+        {
+          "mask": 124170800,
+          "orbit_size": 24
+        },
+        {
+          "mask": 124171024,
+          "orbit_size": 24
+        },
+        {
+          "mask": 124171072,
+          "orbit_size": 24
+        },
+        {
+          "mask": 124172560,
+          "orbit_size": 24
+        },
+        {
+          "mask": 124172608,
+          "orbit_size": 24
+        },
+        {
+          "mask": 124173360,
+          "orbit_size": 24
+        },
+        {
+          "mask": 124173408,
+          "orbit_size": 24
+        },
+        {
+          "mask": 124798688,
+          "orbit_size": 24
+        },
+        {
+          "mask": 124804256,
+          "orbit_size": 24
+        },
+        {
+          "mask": 124912592,
+          "orbit_size": 24
+        },
+        {
+          "mask": 124913392,
+          "orbit_size": 24
+        },
+        {
+          "mask": 124916400,
+          "orbit_size": 24
+        },
+        {
+          "mask": 124916624,
+          "orbit_size": 24
+        },
+        {
+          "mask": 124918160,
+          "orbit_size": 24
+        },
+        {
+          "mask": 124918960,
+          "orbit_size": 24
+        },
+        {
+          "mask": 124921456,
+          "orbit_size": 24
+        },
+        {
+          "mask": 124924528,
+          "orbit_size": 24
+        },
+        {
+          "mask": 124924752,
+          "orbit_size": 24
+        },
+        {
+          "mask": 124925040,
+          "orbit_size": 24
+        },
+        {
+          "mask": 124926224,
+          "orbit_size": 24
+        },
+        {
+          "mask": 124927024,
+          "orbit_size": 24
+        },
+        {
+          "mask": 125322192,
+          "orbit_size": 24
+        },
+        {
+          "mask": 125322208,
+          "orbit_size": 24
+        },
+        {
+          "mask": 125322960,
+          "orbit_size": 24
+        },
+        {
+          "mask": 125326224,
+          "orbit_size": 24
+        },
+        {
+          "mask": 125326240,
+          "orbit_size": 24
+        },
+        {
+          "mask": 125327760,
+          "orbit_size": 24
+        },
+        {
+          "mask": 125327776,
+          "orbit_size": 24
+        },
+        {
+          "mask": 125328528,
+          "orbit_size": 24
+        },
+        {
+          "mask": 125331024,
+          "orbit_size": 24
+        },
+        {
+          "mask": 125331040,
+          "orbit_size": 24
+        },
+        {
+          "mask": 125334352,
+          "orbit_size": 24
+        },
+        {
+          "mask": 125334368,
+          "orbit_size": 24
+        },
+        {
+          "mask": 125334608,
+          "orbit_size": 24
+        },
+        {
+          "mask": 125334624,
+          "orbit_size": 24
+        },
+        {
+          "mask": 125335824,
+          "orbit_size": 24
+        },
+        {
+          "mask": 125335840,
+          "orbit_size": 24
+        },
+        {
+          "mask": 125336592,
+          "orbit_size": 24
+        },
+        {
+          "mask": 125336608,
+          "orbit_size": 24
+        },
+        {
+          "mask": 175134544,
+          "orbit_size": 24
+        },
+        {
+          "mask": 175134560,
+          "orbit_size": 24
+        },
+        {
+          "mask": 175249008,
+          "orbit_size": 24
+        },
+        {
+          "mask": 175249232,
+          "orbit_size": 24
+        },
+        {
+          "mask": 242239440,
+          "orbit_size": 12
+        },
+        {
+          "mask": 242239456,
+          "orbit_size": 12
+        },
+        {
+          "mask": 242242448,
+          "orbit_size": 24
+        },
+        {
+          "mask": 242242464,
+          "orbit_size": 24
+        },
+        {
+          "mask": 242245008,
+          "orbit_size": 24
+        },
+        {
+          "mask": 242245024,
+          "orbit_size": 24
+        },
+        {
+          "mask": 242252048,
+          "orbit_size": 12
+        },
+        {
+          "mask": 242252064,
+          "orbit_size": 12
+        },
+        {
+          "mask": 293726480,
+          "orbit_size": 24
+        },
+        {
+          "mask": 293726688,
+          "orbit_size": 24
+        },
+        {
+          "mask": 293727760,
+          "orbit_size": 24
+        },
+        {
+          "mask": 293727968,
+          "orbit_size": 24
+        },
+        {
+          "mask": 293728528,
+          "orbit_size": 24
+        },
+        {
+          "mask": 293728736,
+          "orbit_size": 24
+        },
+        {
+          "mask": 293729808,
+          "orbit_size": 24
+        },
+        {
+          "mask": 293730016,
+          "orbit_size": 24
+        },
+        {
+          "mask": 294745824,
+          "orbit_size": 8
+        },
+        {
+          "mask": 295004432,
+          "orbit_size": 8
+        },
+        {
+          "mask": 295004576,
+          "orbit_size": 24
+        },
+        {
+          "mask": 295005856,
+          "orbit_size": 24
+        },
+        {
+          "mask": 295007456,
+          "orbit_size": 24
+        },
+        {
+          "mask": 297850592,
+          "orbit_size": 24
+        },
+        {
+          "mask": 297963968,
+          "orbit_size": 8
+        },
+        {
+          "mask": 297965280,
+          "orbit_size": 8
+        },
+        {
+          "mask": 298373600,
+          "orbit_size": 24
+        },
+        {
+          "mask": 298373856,
+          "orbit_size": 24
+        },
+        {
+          "mask": 298374848,
+          "orbit_size": 24
+        },
+        {
+          "mask": 299389664,
+          "orbit_size": 24
+        },
+        {
+          "mask": 299398752,
+          "orbit_size": 24
+        },
+        {
+          "mask": 299649424,
+          "orbit_size": 24
+        },
+        {
+          "mask": 299649440,
+          "orbit_size": 24
+        },
+        {
+          "mask": 299649696,
+          "orbit_size": 24
+        },
+        {
+          "mask": 299650704,
+          "orbit_size": 24
+        },
+        {
+          "mask": 299651536,
+          "orbit_size": 24
+        },
+        {
+          "mask": 299651552,
+          "orbit_size": 24
+        },
+        {
+          "mask": 299651744,
+          "orbit_size": 24
+        },
+        {
+          "mask": 299652816,
+          "orbit_size": 24
+        },
+        {
+          "mask": 299657488,
+          "orbit_size": 24
+        },
+        {
+          "mask": 299657504,
+          "orbit_size": 24
+        },
+        {
+          "mask": 299658768,
+          "orbit_size": 24
+        },
+        {
+          "mask": 299658784,
+          "orbit_size": 24
+        },
+        {
+          "mask": 299659600,
+          "orbit_size": 24
+        },
+        {
+          "mask": 299659616,
+          "orbit_size": 24
+        },
+        {
+          "mask": 299660384,
+          "orbit_size": 24
+        },
+        {
+          "mask": 299660832,
+          "orbit_size": 24
+        },
+        {
+          "mask": 299660880,
+          "orbit_size": 24
+        },
+        {
+          "mask": 300059024,
+          "orbit_size": 24
+        },
+        {
+          "mask": 300059072,
+          "orbit_size": 24
+        },
+        {
+          "mask": 300060336,
+          "orbit_size": 24
+        },
+        {
+          "mask": 300060384,
+          "orbit_size": 24
+        },
+        {
+          "mask": 300067088,
+          "orbit_size": 8
+        },
+        {
+          "mask": 300068400,
+          "orbit_size": 8
+        }
+      ],
+      "cpu_seconds": 0.414133
+    },
+    "5:2": {
+      "m": 5,
+      "marked": 2,
+      "orientation_count": 1728,
+      "maximal_distinct_candidates": 14141,
+      "labeled_count": 2067,
+      "class_count": 192,
+      "representative": [
+        {
+          "mask": 16352,
+          "orbit_size": 2
+        },
+        {
+          "mask": 933824,
+          "orbit_size": 6
+        },
+        {
+          "mask": 4079488,
+          "orbit_size": 6
+        },
+        {
+          "mask": 8273664,
+          "orbit_size": 1
+        },
+        {
+          "mask": 9060032,
+          "orbit_size": 12
+        },
+        {
+          "mask": 12205696,
+          "orbit_size": 12
+        },
+        {
+          "mask": 12336512,
+          "orbit_size": 12
+        },
+        {
+          "mask": 15351392,
+          "orbit_size": 12
+        },
+        {
+          "mask": 15482208,
+          "orbit_size": 12
+        },
+        {
+          "mask": 16399904,
+          "orbit_size": 12
+        },
+        {
+          "mask": 25311680,
+          "orbit_size": 6
+        },
+        {
+          "mask": 25312992,
+          "orbit_size": 6
+        },
+        {
+          "mask": 25443552,
+          "orbit_size": 12
+        },
+        {
+          "mask": 25967072,
+          "orbit_size": 6
+        },
+        {
+          "mask": 25968320,
+          "orbit_size": 6
+        },
+        {
+          "mask": 28457344,
+          "orbit_size": 12
+        },
+        {
+          "mask": 28458656,
+          "orbit_size": 12
+        },
+        {
+          "mask": 28589728,
+          "orbit_size": 12
+        },
+        {
+          "mask": 29112736,
+          "orbit_size": 12
+        },
+        {
+          "mask": 29112992,
+          "orbit_size": 12
+        },
+        {
+          "mask": 29113984,
+          "orbit_size": 12
+        },
+        {
+          "mask": 32651520,
+          "orbit_size": 3
+        },
+        {
+          "mask": 32652832,
+          "orbit_size": 6
+        },
+        {
+          "mask": 33308192,
+          "orbit_size": 3
+        },
+        {
+          "mask": 53229984,
+          "orbit_size": 12
+        },
+        {
+          "mask": 53230720,
+          "orbit_size": 12
+        },
+        {
+          "mask": 53622432,
+          "orbit_size": 12
+        },
+        {
+          "mask": 54015616,
+          "orbit_size": 12
+        },
+        {
+          "mask": 57424224,
+          "orbit_size": 12
+        },
+        {
+          "mask": 57424992,
+          "orbit_size": 12
+        },
+        {
+          "mask": 69090688,
+          "orbit_size": 12
+        },
+        {
+          "mask": 73284352,
+          "orbit_size": 6
+        },
+        {
+          "mask": 75644128,
+          "orbit_size": 12
+        },
+        {
+          "mask": 75775456,
+          "orbit_size": 12
+        },
+        {
+          "mask": 76168640,
+          "orbit_size": 12
+        },
+        {
+          "mask": 76299712,
+          "orbit_size": 12
+        },
+        {
+          "mask": 77348224,
+          "orbit_size": 12
+        },
+        {
+          "mask": 78789792,
+          "orbit_size": 12
+        },
+        {
+          "mask": 78921120,
+          "orbit_size": 12
+        },
+        {
+          "mask": 79314304,
+          "orbit_size": 12
+        },
+        {
+          "mask": 80493120,
+          "orbit_size": 12
+        },
+        {
+          "mask": 80493920,
+          "orbit_size": 12
+        },
+        {
+          "mask": 81541664,
+          "orbit_size": 12
+        },
+        {
+          "mask": 81542432,
+          "orbit_size": 12
+        },
+        {
+          "mask": 82066784,
+          "orbit_size": 12
+        },
+        {
+          "mask": 82328928,
+          "orbit_size": 12
+        },
+        {
+          "mask": 82459232,
+          "orbit_size": 12
+        },
+        {
+          "mask": 82459744,
+          "orbit_size": 12
+        },
+        {
+          "mask": 82459968,
+          "orbit_size": 12
+        },
+        {
+          "mask": 83115296,
+          "orbit_size": 12
+        },
+        {
+          "mask": 83377440,
+          "orbit_size": 12
+        },
+        {
+          "mask": 83508480,
+          "orbit_size": 6
+        },
+        {
+          "mask": 117846976,
+          "orbit_size": 12
+        },
+        {
+          "mask": 117848512,
+          "orbit_size": 12
+        },
+        {
+          "mask": 117849312,
+          "orbit_size": 12
+        },
+        {
+          "mask": 118240160,
+          "orbit_size": 12
+        },
+        {
+          "mask": 118240192,
+          "orbit_size": 12
+        },
+        {
+          "mask": 118241760,
+          "orbit_size": 12
+        },
+        {
+          "mask": 118242496,
+          "orbit_size": 12
+        },
+        {
+          "mask": 118633184,
+          "orbit_size": 12
+        },
+        {
+          "mask": 118633408,
+          "orbit_size": 12
+        },
+        {
+          "mask": 118633696,
+          "orbit_size": 12
+        },
+        {
+          "mask": 119026656,
+          "orbit_size": 12
+        },
+        {
+          "mask": 119026880,
+          "orbit_size": 12
+        },
+        {
+          "mask": 119813024,
+          "orbit_size": 12
+        },
+        {
+          "mask": 119814560,
+          "orbit_size": 12
+        },
+        {
+          "mask": 119943840,
+          "orbit_size": 12
+        },
+        {
+          "mask": 119944064,
+          "orbit_size": 12
+        },
+        {
+          "mask": 119945600,
+          "orbit_size": 12
+        },
+        {
+          "mask": 119946400,
+          "orbit_size": 12
+        },
+        {
+          "mask": 120730272,
+          "orbit_size": 12
+        },
+        {
+          "mask": 120730496,
+          "orbit_size": 12
+        },
+        {
+          "mask": 120732032,
+          "orbit_size": 12
+        },
+        {
+          "mask": 120732832,
+          "orbit_size": 12
+        },
+        {
+          "mask": 121123744,
+          "orbit_size": 12
+        },
+        {
+          "mask": 121125280,
+          "orbit_size": 12
+        },
+        {
+          "mask": 121126016,
+          "orbit_size": 12
+        },
+        {
+          "mask": 122434336,
+          "orbit_size": 12
+        },
+        {
+          "mask": 122434368,
+          "orbit_size": 12
+        },
+        {
+          "mask": 122435936,
+          "orbit_size": 12
+        },
+        {
+          "mask": 122436704,
+          "orbit_size": 12
+        },
+        {
+          "mask": 124007200,
+          "orbit_size": 12
+        },
+        {
+          "mask": 124008800,
+          "orbit_size": 12
+        },
+        {
+          "mask": 124138304,
+          "orbit_size": 6
+        },
+        {
+          "mask": 124139840,
+          "orbit_size": 12
+        },
+        {
+          "mask": 124140640,
+          "orbit_size": 12
+        },
+        {
+          "mask": 124270944,
+          "orbit_size": 12
+        },
+        {
+          "mask": 124271712,
+          "orbit_size": 12
+        },
+        {
+          "mask": 124926208,
+          "orbit_size": 6
+        },
+        {
+          "mask": 124927008,
+          "orbit_size": 12
+        },
+        {
+          "mask": 125320224,
+          "orbit_size": 6
+        },
+        {
+          "mask": 170670432,
+          "orbit_size": 12
+        },
+        {
+          "mask": 170801248,
+          "orbit_size": 12
+        },
+        {
+          "mask": 170801472,
+          "orbit_size": 12
+        },
+        {
+          "mask": 235669280,
+          "orbit_size": 6
+        },
+        {
+          "mask": 235674976,
+          "orbit_size": 12
+        },
+        {
+          "mask": 235682272,
+          "orbit_size": 6
+        },
+        {
+          "mask": 235800512,
+          "orbit_size": 3
+        },
+        {
+          "mask": 235805792,
+          "orbit_size": 12
+        },
+        {
+          "mask": 235806144,
+          "orbit_size": 12
+        },
+        {
+          "mask": 235813088,
+          "orbit_size": 6
+        },
+        {
+          "mask": 235813312,
+          "orbit_size": 6
+        },
+        {
+          "mask": 236467168,
+          "orbit_size": 12
+        },
+        {
+          "mask": 236590528,
+          "orbit_size": 12
+        },
+        {
+          "mask": 236597984,
+          "orbit_size": 12
+        },
+        {
+          "mask": 236598208,
+          "orbit_size": 12
+        },
+        {
+          "mask": 237251040,
+          "orbit_size": 12
+        },
+        {
+          "mask": 237253536,
+          "orbit_size": 12
+        },
+        {
+          "mask": 237255072,
+          "orbit_size": 12
+        },
+        {
+          "mask": 237381856,
+          "orbit_size": 12
+        },
+        {
+          "mask": 237382080,
+          "orbit_size": 12
+        },
+        {
+          "mask": 237384352,
+          "orbit_size": 12
+        },
+        {
+          "mask": 237384576,
+          "orbit_size": 12
+        },
+        {
+          "mask": 237385888,
+          "orbit_size": 12
+        },
+        {
+          "mask": 237386112,
+          "orbit_size": 12
+        },
+        {
+          "mask": 238558496,
+          "orbit_size": 12
+        },
+        {
+          "mask": 238564192,
+          "orbit_size": 12
+        },
+        {
+          "mask": 238564256,
+          "orbit_size": 12
+        },
+        {
+          "mask": 238565792,
+          "orbit_size": 12
+        },
+        {
+          "mask": 238689664,
+          "orbit_size": 6
+        },
+        {
+          "mask": 238695232,
+          "orbit_size": 12
+        },
+        {
+          "mask": 238696608,
+          "orbit_size": 12
+        },
+        {
+          "mask": 238696832,
+          "orbit_size": 12
+        },
+        {
+          "mask": 242235680,
+          "orbit_size": 6
+        },
+        {
+          "mask": 242366720,
+          "orbit_size": 3
+        },
+        {
+          "mask": 294791552,
+          "orbit_size": 12
+        },
+        {
+          "mask": 294792864,
+          "orbit_size": 12
+        },
+        {
+          "mask": 294793664,
+          "orbit_size": 12
+        },
+        {
+          "mask": 294794976,
+          "orbit_size": 12
+        },
+        {
+          "mask": 294923936,
+          "orbit_size": 12
+        },
+        {
+          "mask": 294925536,
+          "orbit_size": 12
+        },
+        {
+          "mask": 294925984,
+          "orbit_size": 12
+        },
+        {
+          "mask": 295187168,
+          "orbit_size": 12
+        },
+        {
+          "mask": 295446944,
+          "orbit_size": 12
+        },
+        {
+          "mask": 295447200,
+          "orbit_size": 12
+        },
+        {
+          "mask": 295448192,
+          "orbit_size": 12
+        },
+        {
+          "mask": 295449056,
+          "orbit_size": 12
+        },
+        {
+          "mask": 295449248,
+          "orbit_size": 12
+        },
+        {
+          "mask": 295450304,
+          "orbit_size": 12
+        },
+        {
+          "mask": 295840192,
+          "orbit_size": 12
+        },
+        {
+          "mask": 295841504,
+          "orbit_size": 12
+        },
+        {
+          "mask": 295842176,
+          "orbit_size": 12
+        },
+        {
+          "mask": 295843488,
+          "orbit_size": 12
+        },
+        {
+          "mask": 295972064,
+          "orbit_size": 12
+        },
+        {
+          "mask": 295972512,
+          "orbit_size": 12
+        },
+        {
+          "mask": 295974560,
+          "orbit_size": 12
+        },
+        {
+          "mask": 296233696,
+          "orbit_size": 12
+        },
+        {
+          "mask": 296495584,
+          "orbit_size": 12
+        },
+        {
+          "mask": 296495776,
+          "orbit_size": 12
+        },
+        {
+          "mask": 296496832,
+          "orbit_size": 12
+        },
+        {
+          "mask": 296497568,
+          "orbit_size": 12
+        },
+        {
+          "mask": 296497824,
+          "orbit_size": 12
+        },
+        {
+          "mask": 296498816,
+          "orbit_size": 12
+        },
+        {
+          "mask": 298985728,
+          "orbit_size": 6
+        },
+        {
+          "mask": 298987040,
+          "orbit_size": 12
+        },
+        {
+          "mask": 298987840,
+          "orbit_size": 12
+        },
+        {
+          "mask": 298989152,
+          "orbit_size": 12
+        },
+        {
+          "mask": 299382368,
+          "orbit_size": 12
+        },
+        {
+          "mask": 299642400,
+          "orbit_size": 6
+        },
+        {
+          "mask": 299643232,
+          "orbit_size": 12
+        },
+        {
+          "mask": 299644000,
+          "orbit_size": 12
+        },
+        {
+          "mask": 299644448,
+          "orbit_size": 12
+        },
+        {
+          "mask": 299644480,
+          "orbit_size": 12
+        },
+        {
+          "mask": 300036416,
+          "orbit_size": 6
+        },
+        {
+          "mask": 300037728,
+          "orbit_size": 12
+        },
+        {
+          "mask": 300430944,
+          "orbit_size": 12
+        },
+        {
+          "mask": 300693024,
+          "orbit_size": 6
+        },
+        {
+          "mask": 300693056,
+          "orbit_size": 6
+        },
+        {
+          "mask": 412751456,
+          "orbit_size": 12
+        },
+        {
+          "mask": 412751552,
+          "orbit_size": 12
+        },
+        {
+          "mask": 412882464,
+          "orbit_size": 12
+        },
+        {
+          "mask": 412882624,
+          "orbit_size": 12
+        },
+        {
+          "mask": 413931040,
+          "orbit_size": 6
+        },
+        {
+          "mask": 413936096,
+          "orbit_size": 4
+        },
+        {
+          "mask": 478940512,
+          "orbit_size": 12
+        },
+        {
+          "mask": 478940608,
+          "orbit_size": 12
+        },
+        {
+          "mask": 478940864,
+          "orbit_size": 12
+        },
+        {
+          "mask": 478947808,
+          "orbit_size": 12
+        },
+        {
+          "mask": 478948032,
+          "orbit_size": 12
+        },
+        {
+          "mask": 479858048,
+          "orbit_size": 6
+        },
+        {
+          "mask": 479858208,
+          "orbit_size": 12
+        },
+        {
+          "mask": 479858304,
+          "orbit_size": 12
+        },
+        {
+          "mask": 479860160,
+          "orbit_size": 12
+        },
+        {
+          "mask": 479865216,
+          "orbit_size": 12
+        },
+        {
+          "mask": 479865504,
+          "orbit_size": 12
+        },
+        {
+          "mask": 479867616,
+          "orbit_size": 12
+        },
+        {
+          "mask": 479989280,
+          "orbit_size": 6
+        },
+        {
+          "mask": 479989376,
+          "orbit_size": 6
+        },
+        {
+          "mask": 479991136,
+          "orbit_size": 12
+        },
+        {
+          "mask": 479991232,
+          "orbit_size": 12
+        },
+        {
+          "mask": 479996320,
+          "orbit_size": 12
+        },
+        {
+          "mask": 483535104,
+          "orbit_size": 2
+        }
+      ],
+      "cpu_seconds": 0.12186700000000006
+    },
+    "5:3": {
+      "m": 5,
+      "marked": 3,
+      "orientation_count": 192,
+      "maximal_distinct_candidates": 2187,
+      "labeled_count": 518,
+      "class_count": 59,
+      "representative": [
+        {
+          "mask": 16096,
+          "orbit_size": 3
+        },
+        {
+          "mask": 802496,
+          "orbit_size": 3
+        },
+        {
+          "mask": 3423904,
+          "orbit_size": 12
+        },
+        {
+          "mask": 3948160,
+          "orbit_size": 12
+        },
+        {
+          "mask": 8142368,
+          "orbit_size": 3
+        },
+        {
+          "mask": 36453504,
+          "orbit_size": 12
+        },
+        {
+          "mask": 36714144,
+          "orbit_size": 12
+        },
+        {
+          "mask": 37238400,
+          "orbit_size": 12
+        },
+        {
+          "mask": 40647776,
+          "orbit_size": 12
+        },
+        {
+          "mask": 70532256,
+          "orbit_size": 12
+        },
+        {
+          "mask": 73153056,
+          "orbit_size": 12
+        },
+        {
+          "mask": 74726432,
+          "orbit_size": 6
+        },
+        {
+          "mask": 103824544,
+          "orbit_size": 6
+        },
+        {
+          "mask": 104348800,
+          "orbit_size": 6
+        },
+        {
+          "mask": 107232352,
+          "orbit_size": 12
+        },
+        {
+          "mask": 108543008,
+          "orbit_size": 6
+        },
+        {
+          "mask": 242235424,
+          "orbit_size": 1
+        },
+        {
+          "mask": 269760160,
+          "orbit_size": 12
+        },
+        {
+          "mask": 270284480,
+          "orbit_size": 12
+        },
+        {
+          "mask": 271331008,
+          "orbit_size": 12
+        },
+        {
+          "mask": 274478624,
+          "orbit_size": 12
+        },
+        {
+          "mask": 274478656,
+          "orbit_size": 12
+        },
+        {
+          "mask": 303049888,
+          "orbit_size": 6
+        },
+        {
+          "mask": 303052512,
+          "orbit_size": 6
+        },
+        {
+          "mask": 303574144,
+          "orbit_size": 6
+        },
+        {
+          "mask": 303576768,
+          "orbit_size": 6
+        },
+        {
+          "mask": 304096992,
+          "orbit_size": 12
+        },
+        {
+          "mask": 304360672,
+          "orbit_size": 12
+        },
+        {
+          "mask": 304363168,
+          "orbit_size": 12
+        },
+        {
+          "mask": 304883392,
+          "orbit_size": 12
+        },
+        {
+          "mask": 304884928,
+          "orbit_size": 12
+        },
+        {
+          "mask": 304887424,
+          "orbit_size": 12
+        },
+        {
+          "mask": 307768352,
+          "orbit_size": 6
+        },
+        {
+          "mask": 307770976,
+          "orbit_size": 12
+        },
+        {
+          "mask": 308819552,
+          "orbit_size": 12
+        },
+        {
+          "mask": 309081632,
+          "orbit_size": 6
+        },
+        {
+          "mask": 309081664,
+          "orbit_size": 6
+        },
+        {
+          "mask": 337653472,
+          "orbit_size": 6
+        },
+        {
+          "mask": 337915104,
+          "orbit_size": 12
+        },
+        {
+          "mask": 337915584,
+          "orbit_size": 6
+        },
+        {
+          "mask": 337917088,
+          "orbit_size": 6
+        },
+        {
+          "mask": 338177728,
+          "orbit_size": 6
+        },
+        {
+          "mask": 338179200,
+          "orbit_size": 6
+        },
+        {
+          "mask": 340536416,
+          "orbit_size": 12
+        },
+        {
+          "mask": 340536896,
+          "orbit_size": 12
+        },
+        {
+          "mask": 341324384,
+          "orbit_size": 12
+        },
+        {
+          "mask": 341585440,
+          "orbit_size": 6
+        },
+        {
+          "mask": 341586464,
+          "orbit_size": 12
+        },
+        {
+          "mask": 341586496,
+          "orbit_size": 12
+        },
+        {
+          "mask": 341587040,
+          "orbit_size": 12
+        },
+        {
+          "mask": 342111328,
+          "orbit_size": 12
+        },
+        {
+          "mask": 342373472,
+          "orbit_size": 6
+        },
+        {
+          "mask": 441460768,
+          "orbit_size": 2
+        },
+        {
+          "mask": 441463392,
+          "orbit_size": 6
+        },
+        {
+          "mask": 442511968,
+          "orbit_size": 12
+        },
+        {
+          "mask": 442774048,
+          "orbit_size": 6
+        },
+        {
+          "mask": 442774080,
+          "orbit_size": 6
+        },
+        {
+          "mask": 476066400,
+          "orbit_size": 6
+        },
+        {
+          "mask": 476328512,
+          "orbit_size": 2
+        }
+      ],
+      "cpu_seconds": 0.025521999999999934
+    },
+    "5:4": {
+      "m": 5,
+      "marked": 4,
+      "orientation_count": 16,
+      "maximal_distinct_candidates": 297,
+      "labeled_count": 130,
+      "class_count": 12,
+      "representative": [
+        {
+          "mask": 14048,
+          "orbit_size": 4
+        },
+        {
+          "mask": 800448,
+          "orbit_size": 12
+        },
+        {
+          "mask": 2897536,
+          "orbit_size": 12
+        },
+        {
+          "mask": 6829664,
+          "orbit_size": 12
+        },
+        {
+          "mask": 7091744,
+          "orbit_size": 12
+        },
+        {
+          "mask": 69743744,
+          "orbit_size": 4
+        },
+        {
+          "mask": 72102432,
+          "orbit_size": 24
+        },
+        {
+          "mask": 72103008,
+          "orbit_size": 24
+        },
+        {
+          "mask": 73938016,
+          "orbit_size": 6
+        },
+        {
+          "mask": 207630944,
+          "orbit_size": 12
+        },
+        {
+          "mask": 207893056,
+          "orbit_size": 4
+        },
+        {
+          "mask": 675291744,
+          "orbit_size": 4
+        }
+      ],
+      "cpu_seconds": 0.004271000000000025
+    },
+    "5:5": {
+      "m": 5,
+      "marked": 5,
+      "orientation_count": 1,
+      "maximal_distinct_candidates": 35,
+      "labeled_count": 35,
+      "class_count": 2,
+      "representative": [
+        {
+          "mask": 5856,
+          "orbit_size": 5
+        },
+        {
+          "mask": 792256,
+          "orbit_size": 30
+        }
+      ],
+      "cpu_seconds": 0.0019159999999999178
+    }
+  },
+  "cpu_seconds": 0.574661,
+  "peak_rss_bytes": 28459008
+}
