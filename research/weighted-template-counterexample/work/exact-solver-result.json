@@ -1,0 +1,610 @@
+{
+  "date": "2026-09-11",
+  "objective": "Find a complete legal finite weighted template with exact margin 9K-5Q^3>0.",
+  "counterexample_found": false,
+  "uniform_exact_maximum": [
+    {
+      "m": 7,
+      "K": 186,
+      "density": "186/343",
+      "proof_result": "exact-solver/uniform7-upper-sym.json"
+    },
+    {
+      "m": 8,
+      "K": 279,
+      "density": "279/512",
+      "proof_result": "exact-solver/uniform8-degree-branch.json",
+      "requires_analytic_reduction": true
+    },
+    {
+      "m": 9,
+      "K": 405,
+      "density": "5/9",
+      "witness": "exact-solver/uniform9-witness.json",
+      "proof": "Averaging exact eight-label bound and distinct-edge nine-label bound; see exact-solver.md."
+    }
+  ],
+  "primitive_denominator_excluded_through": 9,
+  "scope_limit": "No unrestricted-denominator or arbitrary-support exclusion is asserted. Direct uniform8 and both distinct-only10 attempts remain UNKNOWN.",
+  "fixed_nonuniform_exact_optimum": [
+    {
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "result_file": "exact-solver/weight1111113-upper.json",
+      "valid": true,
+      "checked_four_label_multisets": 210,
+      "violation_count": 0,
+      "first_violation": null,
+      "Q": 9,
+      "K": 405,
+      "density": "5/9",
+      "margin_9K_minus_5Q3": 0,
+      "double_edge_correction_L": 27,
+      "counterexample": false
+    },
+    {
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "result_file": "exact-solver/weight111123-upper.json",
+      "valid": true,
+      "checked_four_label_multisets": 126,
+      "violation_count": 0,
+      "first_violation": null,
+      "Q": 9,
+      "K": 405,
+      "density": "5/9",
+      "margin_9K_minus_5Q3": 0,
+      "double_edge_correction_L": 27,
+      "counterexample": false
+    },
+    {
+      "weights": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        3
+      ],
+      "result_file": "exact-solver/weight111223-upper.json",
+      "valid": true,
+      "checked_four_label_multisets": 126,
+      "violation_count": 0,
+      "first_violation": null,
+      "Q": 10,
+      "K": 549,
+      "density": "549/1000",
+      "margin_9K_minus_5Q3": -59,
+      "double_edge_correction_L": 33,
+      "counterexample": false
+    },
+    {
+      "weights": [
+        1,
+        1,
+        2,
+        2,
+        3
+      ],
+      "result_file": "exact-solver/weight11223-upper.json",
+      "valid": true,
+      "checked_four_label_multisets": 70,
+      "violation_count": 0,
+      "first_violation": null,
+      "Q": 9,
+      "K": 405,
+      "density": "5/9",
+      "margin_9K_minus_5Q3": 0,
+      "double_edge_correction_L": 27,
+      "counterexample": false
+    },
+    {
+      "weights": [
+        1,
+        1,
+        2,
+        3,
+        4
+      ],
+      "result_file": "exact-solver/weight11234-upper.json",
+      "valid": true,
+      "checked_four_label_multisets": 70,
+      "violation_count": 0,
+      "first_violation": null,
+      "Q": 11,
+      "K": 732,
+      "density": "732/1331",
+      "margin_9K_minus_5Q3": -67,
+      "double_edge_correction_L": 40,
+      "counterexample": false
+    }
+  ],
+  "environment": {
+    "python": "3.14.6",
+    "uv": "0.11.24",
+    "platform": "macOS 26.5.2 arm64",
+    "cadical": "3.0.1",
+    "drat_trim_source_commit": "2e3b2dc0ecf938addbd779d42877b6ed69d9a985",
+    "python_dependencies": []
+  },
+  "resource": {
+    "native_solver_cpu_seconds": 479.061826,
+    "original_proof_checker_cpu_seconds": 48.881099,
+    "retained_proof_local_replay_cpu_seconds": 5.933999999999999,
+    "independent_review_and_python_overhead_included": false,
+    "max_individual_native_solver_wall_limit_seconds": 120,
+    "retained_compressed_proof_bytes": 5929370
+  },
+  "run_count": 15,
+  "status_count": {
+    "SAT": 1,
+    "UNSAT": 10,
+    "UNKNOWN": 4
+  },
+  "run": [
+    {
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "minimum_K": 456,
+      "effective_minimum_K": 456,
+      "status": "UNKNOWN",
+      "symmetry": true,
+      "distinct_only": true,
+      "outdegrees": null,
+      "solver_cpu_seconds": 115.86038300000001,
+      "wall_seconds": 120.02853745798348,
+      "censor_reason": "Native CaDiCaL returned UNKNOWN at its 120-second wall-clock limit.",
+      "cnf_sha256": "a6d1b55aab62d620da558ed99c2499953d246fea171b94f7f020340a38a05e90",
+      "result_file": "exact-solver/distinct10-upper.json",
+      "original_checker_cpu_seconds": 0
+    },
+    {
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "minimum_K": 462,
+      "effective_minimum_K": 462,
+      "status": "UNKNOWN",
+      "symmetry": true,
+      "distinct_only": true,
+      "outdegrees": null,
+      "solver_cpu_seconds": 88.538686,
+      "wall_seconds": 90.03891216701595,
+      "censor_reason": "Native CaDiCaL returned UNKNOWN at its 90-second wall-clock limit.",
+      "cnf_sha256": "a1c857ec053f55cd239c41df3d2570a244cc2a97e7f0a36cf064cdc2a05a755a",
+      "result_file": "exact-solver/distinct10-weak-upper.json",
+      "original_checker_cpu_seconds": 0
+    },
+    {
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "minimum_K": 144,
+      "effective_minimum_K": 144,
+      "status": "UNSAT",
+      "symmetry": true,
+      "distinct_only": true,
+      "solver_cpu_seconds": 0.014766,
+      "wall_seconds": 0.02046787500148639,
+      "proof_verified": true,
+      "proof": "distinct7-upper.drat.gz",
+      "censor_reason": null,
+      "cnf_sha256": "5c4764225fef0f6be556212ff8615b165e533325e536c33d5bd34a8551666918",
+      "result_file": "exact-solver/distinct7-upper.json",
+      "original_checker_cpu_seconds": 0.044947,
+      "retained_compressed_proof_bytes": 9599,
+      "retained_compressed_proof_sha256": "766b59d7bc6a26d79014b29b42206640d032635b0c5d3a7c0de16d2c61d004e9"
+    },
+    {
+      "weights": [
+        1,
+        1,
+        1
+      ],
+      "minimum_K": 15,
+      "effective_minimum_K": 15,
+      "status": "SAT",
+      "symmetry": true,
+      "distinct_only": false,
+      "outdegrees": null,
+      "solver_cpu_seconds": 0.00274,
+      "wall_seconds": 0.0051625829946715385,
+      "censor_reason": null,
+      "cnf_sha256": "70d40b4c88c3234eb93587f2cded853f821a5c67120cd1900c3aebddb2a555d7",
+      "result_file": "exact-solver/uniform3-sat-calibration.json",
+      "original_checker_cpu_seconds": 0
+    },
+    {
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "minimum_K": 67,
+      "effective_minimum_K": 69,
+      "status": "UNSAT",
+      "solver_cpu_seconds": 0.01351,
+      "wall_seconds": 0.020659333997173235,
+      "proof_verified": true,
+      "proof": "uniform5-upper.drat.gz",
+      "cnf_sha256": "7fd12fa675b4a70347228db0fade5f3fa5c1efa2e8e7059952286df3648f4510",
+      "result_file": "exact-solver/uniform5-upper.json",
+      "original_checker_cpu_seconds": 0.033,
+      "retained_compressed_proof_bytes": 13681,
+      "retained_compressed_proof_sha256": "ff35927f9ee656180e401aa4d6ba45f909f4de66e2ae62ce798d2d4c8f2b57c2"
+    },
+    {
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "minimum_K": 191,
+      "effective_minimum_K": 192,
+      "status": "UNSAT",
+      "solver_cpu_seconds": 38.015614,
+      "wall_seconds": 40.72499162500026,
+      "proof_verified": true,
+      "superseded_proof": {
+        "file": "uniform7-target.drat.gz",
+        "compressed_bytes": 41035935,
+        "raw_bytes": 80655059,
+        "reason": "Stronger uniform7-upper-sym upper bound has a much smaller retained proof independently replayed by sat_review; redundant preliminary proof removed after verification.",
+        "raw_sha256": "3f15df71e46856ceb151824140afbce551a1efa57e923166af82d25ddcb4c992"
+      },
+      "cnf_sha256": "18cf0dafc361b864fa1d4afeb492ad6aead64c86737cfc7829192f1f1cdb1acc",
+      "result_file": "exact-solver/uniform7-target.json",
+      "original_checker_cpu_seconds": 36.986
+    },
+    {
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "minimum_K": 187,
+      "effective_minimum_K": 189,
+      "status": "UNSAT",
+      "symmetry": true,
+      "solver_cpu_seconds": 5.828514,
+      "wall_seconds": 6.059966499975417,
+      "proof_verified": true,
+      "proof": "uniform7-upper-sym.drat.gz",
+      "censor_reason": null,
+      "cnf_sha256": "4f62a7ca82a4831f02dae196cd30994666a7ba45a4363b9730e9bc2a0697b5e3",
+      "result_file": "exact-solver/uniform7-upper-sym.json",
+      "original_checker_cpu_seconds": 3.4380310000000005,
+      "retained_compressed_proof_bytes": 1880141,
+      "retained_compressed_proof_sha256": "184ae54bf75440c3cb8daf125f984417d488bd6bf3e9244ed36cca05604a2275"
+    },
+    {
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "minimum_K": 187,
+      "effective_minimum_K": 189,
+      "status": "UNKNOWN",
+      "solver_cpu_seconds": 115.322057,
+      "wall_seconds": 120.03400883299764,
+      "censor_reason": "Native CaDiCaL returned UNKNOWN at its 120-second wall-clock limit.",
+      "cnf_sha256": "09082becd34e1c72956033ba8928791a686fae2701dadadbb26762b6e275422e",
+      "result_file": "exact-solver/uniform7-upper.json",
+      "original_checker_cpu_seconds": 0
+    },
+    {
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "minimum_K": 282,
+      "effective_minimum_K": 282,
+      "status": "UNSAT",
+      "symmetry": true,
+      "distinct_only": false,
+      "outdegrees": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2
+      ],
+      "solver_cpu_seconds": 7.305252,
+      "wall_seconds": 7.531096791004529,
+      "proof_verified": true,
+      "proof": "uniform8-degree-branch.drat.gz",
+      "censor_reason": null,
+      "cnf_sha256": "473f68bbb60bb103eebf0b2a1c39110866b341837d4df6df7b9734085cb3a493",
+      "result_file": "exact-solver/uniform8-degree-branch.json",
+      "original_checker_cpu_seconds": 5.7588029999999995,
+      "retained_compressed_proof_bytes": 2918467,
+      "retained_compressed_proof_sha256": "80f33e49670200e1e6cb43a8a32f897cd32e6cad9ced48d2e792ad68a01a4696"
+    },
+    {
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "minimum_K": 285,
+      "effective_minimum_K": 285,
+      "status": "UNKNOWN",
+      "symmetry": true,
+      "solver_cpu_seconds": 105.05071199999999,
+      "wall_seconds": 120.01823904097546,
+      "censor_reason": "Native CaDiCaL returned UNKNOWN at its 120-second wall-clock limit.",
+      "cnf_sha256": "d1e98820b450724d45f612daa9f7ff70c908a3c64d909811ede75c87eefbd675",
+      "result_file": "exact-solver/uniform8-target-sym.json",
+      "original_checker_cpu_seconds": 0
+    },
+    {
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "minimum_K": 406,
+      "effective_minimum_K": 408,
+      "status": "UNSAT",
+      "symmetry": true,
+      "distinct_only": false,
+      "solver_cpu_seconds": 2.2930129999999997,
+      "wall_seconds": 2.4094304159807507,
+      "proof_verified": true,
+      "proof": "weight1111113-upper.drat.gz",
+      "censor_reason": null,
+      "cnf_sha256": "60e06f242d2095ec00dd5f0e865934fe015b7c6b0fc4501b6b2b2f19919a7e98",
+      "result_file": "exact-solver/weight1111113-upper.json",
+      "original_checker_cpu_seconds": 1.8987900000000004,
+      "retained_compressed_proof_bytes": 854382,
+      "retained_compressed_proof_sha256": "85d6cf566eb443f658bbd0e8b2f437491a93835b96ab7a3b09e58a768ca8a689"
+    },
+    {
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "minimum_K": 406,
+      "effective_minimum_K": 408,
+      "status": "UNSAT",
+      "symmetry": true,
+      "solver_cpu_seconds": 0.197931,
+      "wall_seconds": 0.29209599999012426,
+      "proof_verified": true,
+      "proof": "weight111123-upper.drat.gz",
+      "censor_reason": null,
+      "cnf_sha256": "cebf07f6d46e82262e170347707a7ff4108783b22a4e76aeac2ecbf66840f9e7",
+      "result_file": "exact-solver/weight111123-upper.json",
+      "original_checker_cpu_seconds": 0.17980999999999994,
+      "retained_compressed_proof_bytes": 75090,
+      "retained_compressed_proof_sha256": "0bbe3c3d6774ea54c583df8cea98c04c0ad5383b0da1e08da505db7aef09400a"
+    },
+    {
+      "weights": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        3
+      ],
+      "minimum_K": 550,
+      "effective_minimum_K": 552,
+      "status": "UNSAT",
+      "symmetry": true,
+      "distinct_only": false,
+      "solver_cpu_seconds": 0.562157,
+      "wall_seconds": 0.6769208330078982,
+      "proof_verified": true,
+      "proof": "weight111223-upper.drat.gz",
+      "censor_reason": null,
+      "cnf_sha256": "4b156750c6ee8020fb019d68e92249255912dca607206ac3314fb9c1c9a00961",
+      "result_file": "exact-solver/weight111223-upper.json",
+      "original_checker_cpu_seconds": 0.40843199999999996,
+      "retained_compressed_proof_bytes": 163190,
+      "retained_compressed_proof_sha256": "e392dac051b8d65edcc7ce41b09d39bc213dab10a896d33f6c1bf1b3a0453228"
+    },
+    {
+      "weights": [
+        1,
+        1,
+        2,
+        2,
+        3
+      ],
+      "minimum_K": 406,
+      "effective_minimum_K": 408,
+      "status": "UNSAT",
+      "symmetry": true,
+      "solver_cpu_seconds": 0.021564999999999997,
+      "wall_seconds": 0.039885458012577146,
+      "proof_verified": true,
+      "proof": "weight11223-upper.drat.gz",
+      "censor_reason": null,
+      "cnf_sha256": "787f10abe17d662560b7af21fd0c64a0759c22608e6fe8719489a10b61f61d94",
+      "result_file": "exact-solver/weight11223-upper.json",
+      "original_checker_cpu_seconds": 0.054708999999999994,
+      "retained_compressed_proof_bytes": 7661,
+      "retained_compressed_proof_sha256": "7cd1c748b77f265f4af492bc0bcd86b73eaf30c5235b9b40edeaffcc1c22fa3c"
+    },
+    {
+      "weights": [
+        1,
+        1,
+        2,
+        3,
+        4
+      ],
+      "minimum_K": 733,
+      "effective_minimum_K": 735,
+      "status": "UNSAT",
+      "symmetry": true,
+      "distinct_only": false,
+      "solver_cpu_seconds": 0.034926,
+      "wall_seconds": 0.040521042014006525,
+      "proof_verified": true,
+      "proof": "weight11234-upper.drat.gz",
+      "censor_reason": null,
+      "cnf_sha256": "074c3034e261bfee9dfeee5488e19697ae3104d953d85e16d45f364316785a2a",
+      "result_file": "exact-solver/weight11234-upper.json",
+      "original_checker_cpu_seconds": 0.07857700000000001,
+      "retained_compressed_proof_bytes": 7159,
+      "retained_compressed_proof_sha256": "71e023a7abbba1f86029a51122cb5bd933a5106b80db9a0750e124fa5d55edd3"
+    }
+  ],
+  "source_sha256": "dcafdc4e92f25280c815247b242769d681546713704d697f8a41f5e184c96a86",
+  "conditional_next_branch": {
+    "unproved_prerequisite": "Every ordinary tetrahedron-free ten-label hypergraph has at most76 distinct edges. The T>=77 SAT attempt timed out and does not establish this prerequisite.",
+    "deduction_if_prerequisite_is_verified": "Any full uniform ten-label counterexample must have W=186, A=34, T=76 and star count at most44.",
+    "degree_multisets_if_prerequisite_is_verified": [
+      [
+        2,
+        2,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      [
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        5
+      ],
+      [
+        2,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        5,
+        5
+      ],
+      [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        5
+      ],
+      [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4
+      ]
+    ],
+    "degree_branches_run": false
+  }
+}

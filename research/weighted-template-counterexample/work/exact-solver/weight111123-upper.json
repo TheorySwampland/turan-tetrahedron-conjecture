@@ -1,0 +1,211 @@
+{
+  "weights": [
+    1,
+    1,
+    1,
+    1,
+    2,
+    3
+  ],
+  "score_divisor": 3,
+  "minimum_K": 406,
+  "effective_minimum_K": 408,
+  "variables": 1345,
+  "legality_clauses": 90,
+  "symmetry": true,
+  "symmetry_clauses": 540,
+  "status": "UNSAT",
+  "clauses": 18239,
+  "edge_variables": 50,
+  "command": [
+    "/opt/homebrew/bin/cadical",
+    "-t",
+    "120",
+    "research/weighted-template-counterexample/work/exact-solver/weight111123-upper.cnf",
+    "research/weighted-template-counterexample/work/exact-solver/weight111123-upper.drat"
+  ],
+  "returncode": 20,
+  "forced_termination": false,
+  "censor_reason": null,
+  "wall_seconds": 0.29209599999012426,
+  "solver_cpu_seconds": 0.197931,
+  "cnf": "weight111123-upper.cnf",
+  "cnf_sha256": "cebf07f6d46e82262e170347707a7ff4108783b22a4e76aeac2ecbf66840f9e7",
+  "solver_log": "weight111123-upper.log",
+  "solver_time_limit_seconds": 120,
+  "baseline": {
+    "template": {
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      "edges": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          0,
+          5,
+          5
+        ],
+        [
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          1,
+          4
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          5,
+          5
+        ],
+        [
+          2,
+          2,
+          3
+        ],
+        [
+          2,
+          2,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          2,
+          5,
+          5
+        ],
+        [
+          3,
+          3,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          4,
+          4,
+          5
+        ]
+      ]
+    },
+    "reception": {
+      "valid": true,
+      "checked_four_label_multisets": 126,
+      "violation_count": 0,
+      "first_violation": null,
+      "Q": 9,
+      "K": 405,
+      "density": "5/9",
+      "margin_9K_minus_5Q3": 0,
+      "double_edge_correction_L": 27,
+      "counterexample": false
+    },
+    "partition": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      2
+    ]
+  },
+  "proof_verified": true,
+  "checker_returncode": 0,
+  "checker_log": "weight111123-upper.check.log",
+  "checker_command": [
+    "/Users/Reiko/.local/bin/drat-trim",
+    "research/weighted-template-counterexample/work/exact-solver/weight111123-upper.cnf",
+    "research/weighted-template-counterexample/work/exact-solver/weight111123-upper.drat",
+    "-l",
+    "research/weighted-template-counterexample/work/exact-solver/weight111123-upper.trim.drat",
+    "-C",
+    "-t",
+    "120"
+  ],
+  "proof_sha256": "1689a93cdc59d94d7f8bbd23b460a23d991931882af2fa6d91dbac332c44d33d",
+  "checker_wall_seconds": 0.23360095798852853,
+  "checker_cpu_seconds": 0.17980999999999994,
+  "retained_proof_sha256": "c1036fff712697fb800c2a25a0c2f5dfc8b7eca93f97c81812d004db57760d28",
+  "retained_raw_proof_bytes": 146722,
+  "proof": "weight111123-upper.drat.gz",
+  "compressed_proof_bytes": 75090,
+  "raw_proof_bytes": 319705
+}

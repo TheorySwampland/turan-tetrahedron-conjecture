@@ -1,0 +1,275 @@
+{
+  "weights": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3
+  ],
+  "score_divisor": 3,
+  "minimum_K": 406,
+  "effective_minimum_K": 408,
+  "variables": 1986,
+  "legality_clauses": 161,
+  "symmetry": true,
+  "symmetry_clauses": 1890,
+  "distinct_only": false,
+  "status": "UNSAT",
+  "clauses": 20603,
+  "edge_variables": 77,
+  "command": [
+    "/opt/homebrew/bin/cadical",
+    "-t",
+    "120",
+    "research/weighted-template-counterexample/work/exact-solver/weight1111113-upper.cnf",
+    "research/weighted-template-counterexample/work/exact-solver/weight1111113-upper.drat"
+  ],
+  "returncode": 20,
+  "forced_termination": false,
+  "censor_reason": null,
+  "wall_seconds": 2.4094304159807507,
+  "solver_cpu_seconds": 2.2930129999999997,
+  "cnf": "weight1111113-upper.cnf",
+  "cnf_sha256": "60e06f242d2095ec00dd5f0e865934fe015b7c6b0fc4501b6b2b2f19919a7e98",
+  "solver_log": "weight1111113-upper.log",
+  "solver_time_limit_seconds": 120,
+  "baseline": {
+    "template": {
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "edges": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          5
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          0,
+          4,
+          6
+        ],
+        [
+          0,
+          5,
+          6
+        ],
+        [
+          0,
+          6,
+          6
+        ],
+        [
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          1,
+          4
+        ],
+        [
+          1,
+          1,
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          1,
+          6,
+          6
+        ],
+        [
+          2,
+          2,
+          3
+        ],
+        [
+          2,
+          2,
+          4
+        ],
+        [
+          2,
+          2,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          2,
+          6,
+          6
+        ],
+        [
+          3,
+          3,
+          6
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4,
+          4,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          5,
+          5,
+          6
+        ]
+      ]
+    },
+    "reception": {
+      "valid": true,
+      "checked_four_label_multisets": 210,
+      "violation_count": 0,
+      "first_violation": null,
+      "Q": 9,
+      "K": 405,
+      "density": "5/9",
+      "margin_9K_minus_5Q3": 0,
+      "double_edge_correction_L": 27,
+      "counterexample": false
+    },
+    "partition": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      2
+    ]
+  },
+  "proof_verified": true,
+  "checker_returncode": 0,
+  "checker_log": "weight1111113-upper.check.log",
+  "checker_command": [
+    "/Users/Reiko/.local/bin/drat-trim",
+    "research/weighted-template-counterexample/work/exact-solver/weight1111113-upper.cnf",
+    "research/weighted-template-counterexample/work/exact-solver/weight1111113-upper.drat",
+    "-l",
+    "research/weighted-template-counterexample/work/exact-solver/weight1111113-upper.trim.drat",
+    "-C",
+    "-t",
+    "120"
+  ],
+  "proof_sha256": "5684a958ef8c6634ec835a721299698617c2c32330e8fb84138c6ae50fedc3aa",
+  "checker_wall_seconds": 1.981865415989887,
+  "checker_cpu_seconds": 1.8987900000000004,
+  "retained_proof_sha256": "ac61ad71bec7b827f95e4c8adb3b5301ea0ed1b8a61cf724ed6c319823f39d5f",
+  "retained_raw_proof_bytes": 1999910,
+  "proof": "weight1111113-upper.drat.gz",
+  "compressed_proof_bytes": 854382,
+  "raw_proof_bytes": 4296753
+}

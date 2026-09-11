@@ -1,0 +1,394 @@
+{
+  "weights": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "score_divisor": 3,
+  "minimum_K": 282,
+  "effective_minimum_K": 282,
+  "variables": 2046,
+  "legality_clauses": 266,
+  "symmetry": true,
+  "symmetry_clauses": 2688,
+  "distinct_only": false,
+  "outdegrees": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2
+  ],
+  "status": "UNSAT",
+  "clauses": 14107,
+  "edge_variables": 112,
+  "command": [
+    "/opt/homebrew/bin/cadical",
+    "-t",
+    "120",
+    "research/weighted-template-counterexample/work/exact-solver/uniform8-degree-branch.cnf",
+    "research/weighted-template-counterexample/work/exact-solver/uniform8-degree-branch.drat"
+  ],
+  "returncode": 20,
+  "forced_termination": false,
+  "censor_reason": null,
+  "wall_seconds": 7.531096791004529,
+  "solver_cpu_seconds": 7.305252,
+  "cnf": "uniform8-degree-branch.cnf",
+  "cnf_sha256": "473f68bbb60bb103eebf0b2a1c39110866b341837d4df6df7b9734085cb3a493",
+  "solver_log": "uniform8-degree-branch.log",
+  "solver_time_limit_seconds": 120,
+  "baseline": {
+    "template": {
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "edges": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          5
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          0,
+          3,
+          7
+        ],
+        [
+          0,
+          4,
+          6
+        ],
+        [
+          0,
+          4,
+          7
+        ],
+        [
+          0,
+          5,
+          6
+        ],
+        [
+          0,
+          5,
+          7
+        ],
+        [
+          0,
+          6,
+          6
+        ],
+        [
+          0,
+          6,
+          7
+        ],
+        [
+          0,
+          7,
+          7
+        ],
+        [
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          1,
+          4
+        ],
+        [
+          1,
+          1,
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          3,
+          7
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          1,
+          4,
+          7
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          7
+        ],
+        [
+          1,
+          6,
+          6
+        ],
+        [
+          1,
+          6,
+          7
+        ],
+        [
+          1,
+          7,
+          7
+        ],
+        [
+          2,
+          2,
+          3
+        ],
+        [
+          2,
+          2,
+          4
+        ],
+        [
+          2,
+          2,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          3,
+          7
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          2,
+          4,
+          7
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          2,
+          5,
+          7
+        ],
+        [
+          2,
+          6,
+          6
+        ],
+        [
+          2,
+          6,
+          7
+        ],
+        [
+          2,
+          7,
+          7
+        ],
+        [
+          3,
+          3,
+          6
+        ],
+        [
+          3,
+          3,
+          7
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          7
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          3,
+          5,
+          7
+        ],
+        [
+          4,
+          4,
+          6
+        ],
+        [
+          4,
+          4,
+          7
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          4,
+          5,
+          7
+        ],
+        [
+          5,
+          5,
+          6
+        ],
+        [
+          5,
+          5,
+          7
+        ]
+      ]
+    },
+    "reception": {
+      "valid": true,
+      "checked_four_label_multisets": 330,
+      "violation_count": 0,
+      "first_violation": null,
+      "Q": 8,
+      "K": 279,
+      "density": "279/512",
+      "margin_9K_minus_5Q3": -49,
+      "double_edge_correction_L": 21,
+      "counterexample": false
+    },
+    "partition": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      2,
+      2
+    ],
+    "scope": "Unrestricted full-template lower bound for these weights; may not obey the auxiliary outdegree restriction."
+  },
+  "proof_verified": true,
+  "checker_returncode": 0,
+  "checker_log": "uniform8-degree-branch.check.log",
+  "checker_command": [
+    "/Users/Reiko/.local/bin/drat-trim",
+    "research/weighted-template-counterexample/work/exact-solver/uniform8-degree-branch.cnf",
+    "research/weighted-template-counterexample/work/exact-solver/uniform8-degree-branch.drat",
+    "-l",
+    "research/weighted-template-counterexample/work/exact-solver/uniform8-degree-branch.trim.drat",
+    "-C",
+    "-t",
+    "120"
+  ],
+  "proof_sha256": "56647af2a816cf35afe199a3a713d7b2d36ffe8c50cf0cccd24d22110e5f803b",
+  "checker_wall_seconds": 6.284996333997697,
+  "checker_cpu_seconds": 5.7588029999999995,
+  "retained_proof_sha256": "28907724a470fae0c56c85bc99d9acb7d6db28f84bf7d251630b3d0a2dd833df",
+  "retained_raw_proof_bytes": 7468572,
+  "proof": "uniform8-degree-branch.drat.gz",
+  "compressed_proof_bytes": 2918467,
+  "raw_proof_bytes": 16206152
+}

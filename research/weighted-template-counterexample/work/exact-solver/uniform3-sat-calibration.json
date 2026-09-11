@@ -1,0 +1,126 @@
+{
+  "weights": [
+    1,
+    1,
+    1
+  ],
+  "score_divisor": 3,
+  "minimum_K": 15,
+  "effective_minimum_K": 15,
+  "variables": 43,
+  "legality_clauses": 6,
+  "symmetry": true,
+  "symmetry_clauses": 54,
+  "distinct_only": false,
+  "outdegrees": null,
+  "status": "SAT",
+  "clauses": 100,
+  "edge_variables": 7,
+  "command": [
+    "/opt/homebrew/bin/cadical",
+    "-t",
+    "30",
+    "research/weighted-template-counterexample/work/exact-solver/uniform3-sat-calibration.cnf",
+    "research/weighted-template-counterexample/work/exact-solver/uniform3-sat-calibration.drat"
+  ],
+  "returncode": 10,
+  "forced_termination": false,
+  "censor_reason": null,
+  "wall_seconds": 0.0051625829946715385,
+  "solver_cpu_seconds": 0.00274,
+  "cnf": "uniform3-sat-calibration.cnf",
+  "cnf_sha256": "70d40b4c88c3234eb93587f2cded853f821a5c67120cd1900c3aebddb2a555d7",
+  "solver_log": "uniform3-sat-calibration.log",
+  "solver_time_limit_seconds": 30,
+  "baseline": {
+    "template": {
+      "weights": [
+        1,
+        1,
+        1
+      ],
+      "edges": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          2
+        ]
+      ]
+    },
+    "reception": {
+      "valid": true,
+      "checked_four_label_multisets": 15,
+      "violation_count": 0,
+      "first_violation": null,
+      "Q": 3,
+      "K": 15,
+      "density": "5/9",
+      "margin_9K_minus_5Q3": 0,
+      "double_edge_correction_L": 3,
+      "counterexample": false
+    },
+    "partition": [
+      0,
+      1,
+      2
+    ],
+    "scope": "Unrestricted full-template lower bound for these weights; may not obey the auxiliary outdegree restriction."
+  },
+  "template": {
+    "weights": [
+      1,
+      1,
+      1
+    ],
+    "edges": [
+      [
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        2
+      ]
+    ]
+  },
+  "reception": {
+    "valid": true,
+    "checked_four_label_multisets": 15,
+    "violation_count": 0,
+    "first_violation": null,
+    "Q": 3,
+    "K": 15,
+    "density": "5/9",
+    "margin_9K_minus_5Q3": 0,
+    "double_edge_correction_L": 3,
+    "counterexample": false
+  },
+  "raw_proof_bytes": 21
+}

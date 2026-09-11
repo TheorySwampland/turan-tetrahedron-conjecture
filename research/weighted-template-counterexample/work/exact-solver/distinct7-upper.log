@@ -1,0 +1,121 @@
+c --- [ banner ] -------------------------------------------------------------
+c 
+c CaDiCaL SAT Solver
+c Copyright (c) 2016-2026
+c A. Biere, M. Fleury, N. Froleyks, K. Fazekas, F. Pollitt, T. Faller
+c JKU Linz, University of Freiburg, TU Wien
+c 
+c Version 3.0.1
+c Apple clang version 21.0.0 (clang-2100.0.123.102) -Wall -Wextra -O3 -DNDEBUG -DNCLOSEFROM
+c Sun Jul 19 15:40:55 UTC 2026 Darwin Tahoe-arm64.local 25.4.0 arm64
+c 
+c --- [ limit ] --------------------------------------------------------------
+c 
+c setting time limit to 120 seconds real time (due to '-t 120')
+c 
+c --- [ proof tracing ] ------------------------------------------------------
+c 
+c opening file to write 'research/weighted-template-counterexample/work/exact-solver/distinct7-upper.drat'
+c writing binary proof trace to 'research/weighted-template-counterexample/work/exact-solver/distinct7-upper.drat'
+c 
+c --- [ parsing input ] ------------------------------------------------------
+c 
+c reading DIMACS file from 'research/weighted-template-counterexample/work/exact-solver/distinct7-upper.cnf'
+c opening file to read 'research/weighted-template-counterexample/work/exact-solver/distinct7-upper.cnf'
+c found 'p cnf 1630 8621' header
+c parsed 8621 clauses in 0.00 seconds process time
+c 
+c --- [ options ] ------------------------------------------------------------
+c 
+c all options are set to their default value
+c 
+c --- [ solving ] ------------------------------------------------------------
+c 
+c time measured in process time since initialization
+c 
+c  seconds  reduction conflicts       size tier2     variables
+c         MB    restarts   redundant    glue  trail       remaining
+c          level     rate       size/glu tier1 irredundant
+c 
+c *  0.00  0  0 0   0  0    0    0 0.0 0 0 2 6  0% 6041 1207 74%
+c )  0.00  0  0 0   0  0    0    0 0.0 1 0 2 6 27% 6041 1190 73%
+c {  0.00  0  0 0   0  0    0    0 0.0 1 0 2 6 27% 6041 1190 73%
+c i  0.00  0  0 0   0  0    0    0 0.0 1 0 2 6 27% 6041 1190 73%
+c i  0.00  0  1 0   0 11    1    0 0.0 1 0 2 6 28% 6041 1184 73%
+c i  0.00  0  1 0   0 13    2    0 0.0 1 0 2 6 29% 6041 1178 72%
+c -  0.01  0 19 1  50  3  301  247 1.7 6 4 2 6 50% 4404 1178 72%
+c i  0.01  0 15 1  86  3  482  397 1.7 7 4 2 6 50% 4404 1169 72%
+c i  0.01  0 12 1  91  2  713  564 1.7 7 4 2 6 50% 4404 1137 70%
+c i  0.01  0 12 1  91  2  719  567 1.7 6 4 2 6 50% 4404 1124 69%
+c }  0.01  0 12 1  91  2  722  568 1.7 6 4 2 6 50% 4404 1109 68%
+c 0  0.01  0 12 1  91  2  722  568 1.7 6 4 2 6 50% 4404 1109 68%
+c 
+c --- [ closing proof ] ------------------------------------------------------
+c 
+c DRAT proof file 'research/weighted-template-counterexample/work/exact-solver/distinct7-upper.drat' closed
+c DRAT 4398 added clauses 36.89%
+c DRAT 7525 deleted clauses 63.11%
+c DRAT 86487 bytes (0.08 MB)
+c 
+c --- [ result ] -------------------------------------------------------------
+c 
+s UNSATISFIABLE
+c 
+c --- [ run-time profiling ] -------------------------------------------------
+c 
+c process time taken by individual solving procedures
+c (percentage relative to process time for solving)
+c 
+c         0.01   99.61% search
+c         0.01   95.75% unstable
+c         0.00   21.11% parse
+c         0.00    3.72% lucky
+c         0.00    0.00% simplify
+c   =================================
+c         0.01   79.74% solve
+c 
+c last line shows process time for solving
+c (percentage relative to total process time)
+c 
+c --- [ statistics ] ---------------------------------------------------------
+c 
+c chronological:               237        32.83 %  of conflicts
+c conflicts:                   722     74927.36    per second
+c decisions:                  1613    167393.11    per second
+c fixed:                       521        31.96 %  of all variables
+c learned:                     686        95.01 %  per conflict
+c learned_lits:               6019       100.00 %  learned literals
+c minimized:                     0         0.00 %  learned literals
+c shrunken:                   1169        19.42 %  learned literals
+c minishrunken:                410         6.81 %  learned literals
+c otfs:                          7         0.97 %  of conflict
+c propagations:             105777        10.98 M  per second
+c reduced:                      17         2.35 %  per conflict
+c restarts:                     91         7.93    interval
+c subsumed:                     93         1.38 %  of all clauses
+c strengthened:                  7         0.10 %  of all clauses
+c ticks:                    584800         5.53    propagation
+c 
+c seconds are measured in process time for solving
+c 
+c --- [ glue usage ] ---------------------------------------------------------
+c 
+c focused glue 1 used 1204 clauses 55.17% accumulated 55.17% tier1
+c focused glue 2 used 493 clauses 22.59% accumulated 77.77% tier2
+c 
+c stable glue 2 used 0 clauses 0.000% accumulated 0.000% tier1
+c stable glue 3 used 0 clauses 0.000% accumulated 0.000%
+c stable glue 4 used 0 clauses 0.000% accumulated 0.000%
+c stable glue 5 used 0 clauses 0.000% accumulated 0.000%
+c stable glue 6 used 0 clauses 0.000% accumulated 0.000% tier2
+c 
+c 
+c --- [ resources ] ----------------------------------------------------------
+c 
+c total process time since initialization:         0.01    seconds
+c total real time since initialization:            0.01    seconds
+c maximum resident set size of process:            3.64    MB
+c 
+c --- [ shutting down ] ------------------------------------------------------
+c 
+c exit 20

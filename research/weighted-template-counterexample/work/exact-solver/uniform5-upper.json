@@ -1,0 +1,150 @@
+{
+  "weights": [
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "score_divisor": 3,
+  "minimum_K": 67,
+  "effective_minimum_K": 69,
+  "variables": 202,
+  "legality_clauses": 45,
+  "status": "UNSAT",
+  "clauses": 757,
+  "edge_variables": 30,
+  "command": [
+    "/opt/homebrew/bin/cadical",
+    "-t",
+    "30",
+    "research/weighted-template-counterexample/work/exact-solver/uniform5-upper.cnf",
+    "research/weighted-template-counterexample/work/exact-solver/uniform5-upper.drat"
+  ],
+  "returncode": 20,
+  "forced_termination": false,
+  "wall_seconds": 0.020659333997173235,
+  "solver_cpu_seconds": 0.01351,
+  "cnf": "uniform5-upper.cnf",
+  "cnf_sha256": "7fd12fa675b4a70347228db0fade5f3fa5c1efa2e8e7059952286df3648f4510",
+  "solver_log": "uniform5-upper.log",
+  "solver_time_limit_seconds": 30,
+  "baseline": {
+    "template": {
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "edges": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          4,
+          4
+        ],
+        [
+          2,
+          2,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          3,
+          4
+        ]
+      ]
+    },
+    "reception": {
+      "valid": true,
+      "checked_four_label_multisets": 70,
+      "violation_count": 0,
+      "first_violation": null,
+      "Q": 5,
+      "K": 66,
+      "density": "66/125",
+      "margin_9K_minus_5Q3": -31,
+      "double_edge_correction_L": 8,
+      "counterexample": false
+    },
+    "partition": [
+      0,
+      0,
+      1,
+      1,
+      2
+    ]
+  },
+  "proof_verified": true,
+  "checker_returncode": 0,
+  "checker_log": "uniform5-upper.check.log",
+  "checker_command": [
+    "/Users/Reiko/.local/bin/drat-trim",
+    "research/weighted-template-counterexample/work/exact-solver/uniform5-upper.cnf",
+    "research/weighted-template-counterexample/work/exact-solver/uniform5-upper.drat"
+  ],
+  "proof_sha256": "f87c3d72bfae5702622aaebd2737196d809037a383a02685cb9a7b67b217ae8a",
+  "proof": "uniform5-upper.drat.gz",
+  "raw_proof_bytes": 26478
+}

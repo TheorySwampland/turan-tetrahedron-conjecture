@@ -1,0 +1,7 @@
+{
+  "status": "UNSAT",
+  "cnf_regenerated": true,
+  "retained_proof_verified": true,
+  "wall_seconds": 3.8973365419951733,
+  "checker_log": "uniform8-degree-branch.recheck.log"
+}

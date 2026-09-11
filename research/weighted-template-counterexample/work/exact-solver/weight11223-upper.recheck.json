@@ -1,0 +1,7 @@
+{
+  "status": "UNSAT",
+  "cnf_regenerated": true,
+  "retained_proof_verified": true,
+  "wall_seconds": 0.07671345802373253,
+  "checker_log": "weight11223-upper.recheck.log"
+}

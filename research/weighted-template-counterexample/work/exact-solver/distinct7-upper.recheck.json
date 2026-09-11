@@ -1,0 +1,7 @@
+{
+  "status": "UNSAT",
+  "cnf_regenerated": true,
+  "retained_proof_verified": true,
+  "wall_seconds": 0.07503391700447537,
+  "checker_log": "distinct7-upper.recheck.log"
+}

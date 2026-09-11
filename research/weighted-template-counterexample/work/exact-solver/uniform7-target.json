@@ -1,0 +1,282 @@
+{
+  "weights": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "score_divisor": 3,
+  "minimum_K": 191,
+  "effective_minimum_K": 192,
+  "variables": 716,
+  "legality_clauses": 161,
+  "status": "UNSAT",
+  "clauses": 5029,
+  "edge_variables": 77,
+  "command": [
+    "/opt/homebrew/bin/cadical",
+    "-t",
+    "120",
+    "research/weighted-template-counterexample/work/exact-solver/uniform7-target.cnf",
+    "research/weighted-template-counterexample/work/exact-solver/uniform7-target.drat"
+  ],
+  "returncode": 20,
+  "forced_termination": false,
+  "wall_seconds": 40.72499162500026,
+  "solver_cpu_seconds": 38.015614,
+  "cnf": "uniform7-target.cnf",
+  "cnf_sha256": "18cf0dafc361b864fa1d4afeb492ad6aead64c86737cfc7829192f1f1cdb1acc",
+  "solver_log": "uniform7-target.log",
+  "solver_time_limit_seconds": 120,
+  "baseline": {
+    "template": {
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "edges": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          0,
+          4,
+          6
+        ],
+        [
+          0,
+          5,
+          5
+        ],
+        [
+          0,
+          5,
+          6
+        ],
+        [
+          0,
+          6,
+          6
+        ],
+        [
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          1,
+          4
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          1,
+          5,
+          5
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          1,
+          6,
+          6
+        ],
+        [
+          2,
+          2,
+          3
+        ],
+        [
+          2,
+          2,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          2,
+          5,
+          5
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          2,
+          6,
+          6
+        ],
+        [
+          3,
+          3,
+          5
+        ],
+        [
+          3,
+          3,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          4,
+          4,
+          5
+        ],
+        [
+          4,
+          4,
+          6
+        ]
+      ]
+    },
+    "reception": {
+      "valid": true,
+      "checked_four_label_multisets": 210,
+      "violation_count": 0,
+      "first_violation": null,
+      "Q": 7,
+      "K": 186,
+      "density": "186/343",
+      "margin_9K_minus_5Q3": -41,
+      "double_edge_correction_L": 16,
+      "counterexample": false
+    },
+    "partition": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ]
+  },
+  "proof_verified": true,
+  "checker_returncode": 0,
+  "checker_log": "uniform7-target.check.log",
+  "checker_command": [
+    "/Users/Reiko/.local/bin/drat-trim",
+    "research/weighted-template-counterexample/work/exact-solver/uniform7-target.cnf",
+    "research/weighted-template-counterexample/work/exact-solver/uniform7-target.drat"
+  ],
+  "proof_sha256": "3f15df71e46856ceb151824140afbce551a1efa57e923166af82d25ddcb4c992",
+  "raw_proof_bytes": 80655059,
+  "superseded_proof": {
+    "file": "uniform7-target.drat.gz",
+    "compressed_bytes": 41035935,
+    "raw_bytes": 80655059,
+    "reason": "Stronger uniform7-upper-sym upper bound has a much smaller retained proof independently replayed by sat_review; redundant preliminary proof removed after verification.",
+    "raw_sha256": "3f15df71e46856ceb151824140afbce551a1efa57e923166af82d25ddcb4c992"
+  }
+}
