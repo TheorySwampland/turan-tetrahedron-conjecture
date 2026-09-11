@@ -1,0 +1,234 @@
+{
+  "scope": "Evenly spaced 16-class direction-pool timing pilot; no complete class bound",
+  "sample_requested": 16,
+  "sample_examined": 16,
+  "sample": [
+    {
+      "mask": 41336849737240377683900,
+      "direction": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "directions_tried": 2,
+      "status": "certified"
+    },
+    {
+      "mask": 41336851938664788510392,
+      "direction": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "directions_tried": 60,
+      "status": "certified"
+    },
+    {
+      "mask": 41336890089485426092988,
+      "direction": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "directions_tried": 3,
+      "status": "certified"
+    },
+    {
+      "mask": 41337211665489200751532,
+      "direction": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "directions_tried": 12,
+      "status": "certified"
+    },
+    {
+      "mask": 41338507504059774201628,
+      "direction": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "directions_tried": 3,
+      "status": "certified"
+    },
+    {
+      "mask": 41338636361753036025784,
+      "direction": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "directions_tried": 3,
+      "status": "certified"
+    },
+    {
+      "mask": 41516705492654583049900,
+      "direction": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "directions_tried": 17,
+      "status": "certified"
+    },
+    {
+      "mask": 41516752458866047536824,
+      "direction": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "directions_tried": 12,
+      "status": "certified"
+    },
+    {
+      "mask": 42229210981806077243324,
+      "direction": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "directions_tried": 2,
+      "status": "certified"
+    },
+    {
+      "mask": 42229246830803705637408,
+      "direction": [
+        0,
+        1,
+        0,
+        0,
+        2,
+        1,
+        1
+      ],
+      "directions_tried": 402,
+      "status": "certified"
+    },
+    {
+      "mask": 42230873255781780900512,
+      "direction": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "directions_tried": 21,
+      "status": "certified"
+    },
+    {
+      "mask": 42286877272824980008892,
+      "direction": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "directions_tried": 10,
+      "status": "certified"
+    },
+    {
+      "mask": 42286912953079497355068,
+      "direction": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "directions_tried": 39,
+      "status": "certified"
+    },
+    {
+      "mask": 42287225812481854533524,
+      "direction": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "directions_tried": 1,
+      "status": "certified"
+    },
+    {
+      "mask": 42288514824525990580152,
+      "direction": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "directions_tried": 21,
+      "status": "certified"
+    },
+    {
+      "mask": 42288625665647083514536,
+      "direction": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "directions_tried": 48,
+      "status": "certified"
+    }
+  ],
+  "direction_pool_size": 2059,
+  "cpu_seconds": 0.363224,
+  "max_rss_bytes": 33308672
+}

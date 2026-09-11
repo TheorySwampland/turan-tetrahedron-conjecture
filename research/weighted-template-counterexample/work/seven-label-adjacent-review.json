@@ -1,0 +1,228 @@
+{
+  "m": 7,
+  "scope": "Exactly two adjacent missing pairs, arbitrary nonnegative real weights",
+  "classification_sha256": "ec608f270edc7095009dc2141ac6e1ffc3e951563b78b0b671fcc7be4b84ae41",
+  "record_sha256": "2dfb3aed8c7789aaad6894c4054627b032c9eaa6f1f7f5b9b8ab2c4b8f9f84ed",
+  "all_classes_independently_regenerated": true,
+  "all_legal_extensions_literal_checked": true,
+  "all_survivors_literal_checked_arc_maximal": true,
+  "family": [
+    {
+      "tail_tournament_code": 0,
+      "tail_arcs": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "tail_automorphism_count": 1,
+      "labeled_tail_tournament_count": 24,
+      "orientation_class_count": 4096,
+      "H_candidate_before_stabilizer_quotient": 11695,
+      "fully_maximal_survivor_class_count": 9982,
+      "maximal_H_labeled_count": 561360,
+      "extension_class_count": 1713
+    },
+    {
+      "tail_tournament_code": 2,
+      "tail_arcs": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "tail_automorphism_count": 3,
+      "labeled_tail_tournament_count": 8,
+      "orientation_class_count": 1408,
+      "H_candidate_before_stabilizer_quotient": 4135,
+      "fully_maximal_survivor_class_count": 3366,
+      "maximal_H_labeled_count": 187120,
+      "extension_class_count": 609
+    },
+    {
+      "tail_tournament_code": 4,
+      "tail_arcs": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "tail_automorphism_count": 1,
+      "labeled_tail_tournament_count": 24,
+      "orientation_class_count": 4096,
+      "H_candidate_before_stabilizer_quotient": 11695,
+      "fully_maximal_survivor_class_count": 9982,
+      "maximal_H_labeled_count": 561360,
+      "extension_class_count": 1713
+    },
+    {
+      "tail_tournament_code": 5,
+      "tail_arcs": [
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "tail_automorphism_count": 3,
+      "labeled_tail_tournament_count": 8,
+      "orientation_class_count": 1408,
+      "H_candidate_before_stabilizer_quotient": 4135,
+      "fully_maximal_survivor_class_count": 3366,
+      "maximal_H_labeled_count": 187120,
+      "extension_class_count": 609
+    }
+  ],
+  "orientation_orbit_size_histogram": {
+    "48": 10880,
+    "16": 128
+  },
+  "labeled_conflict_count_histogram": {
+    "0": 307328,
+    "1": 175616,
+    "2": 37632,
+    "3": 3584,
+    "4": 128
+  },
+  "class_count": 31340,
+  "extension_class_count": 4644,
+  "survivor_class_count": 26696,
+  "maximal_H_labeled_count": 1496960,
+  "classification_cpu_seconds": 1.06685,
+  "arithmetic_fixture": {
+    "rational_determinant_comparison_count": 84,
+    "positive_copositivity_fixture_count": 2,
+    "negative_copositivity_fixture_count": 3
+  },
+  "last_run_cpu_seconds": 20.505406,
+  "max_rss_bytes": 104595456,
+  "certificate_review": {
+    "bound_sha256": "d810705b9ba872a10a82f16bb0760c4092f01fdbad92a164c18670efe43dd8bf",
+    "proof_residual_partition_exactly_matches": true,
+    "audited_survivor_count": 26696,
+    "covered_and_audited_class_count": 31340,
+    "method_count": {
+      "ray": 26264,
+      "merge": 432
+    },
+    "ray_support_size_count": {
+      "2": 1242,
+      "3": 19165,
+      "4": 1038,
+      "5": 2796,
+      "6": 1127,
+      "7": 896
+    },
+    "ray_maximum_coordinate_count": {
+      "1": 25631,
+      "2": 633
+    },
+    "remainder_count": 91145,
+    "unique_matrix_count": 47103,
+    "unique_matrix_method_count": {
+      "psd": 38,
+      "principal_system": 16023,
+      "psd_plus_nonnegative": 29960,
+      "nonnegative": 1082
+    },
+    "singular_principal_face_count": 422141,
+    "nonsingular_principal_face_count": 1612780,
+    "negative_principal_face_count": 0,
+    "direct_cubic_evaluation_fixture_count": 588,
+    "true_unresolved_mask": [],
+    "unexamined_mask": [],
+    "unaudited_proof_mask": [],
+    "all_classes_covered_and_audited": true,
+    "certificate_cpu_seconds": 20.45381
+  },
+  "final_reconciliation": {
+    "all_source_and_data_hashes_rechecked": true,
+    "source_sha256": {
+      "seven_label_adjacent.py": "9e73a66dec9637ced6f496705e2432d2ffac4eff0c5600311b5255439489e942",
+      "seven-label-adjacent-review.py": "d31315e5b1907350f5da41043f0ee82357bf896aea7aa649d75dddba5feb763d",
+      "five-label-bound.py": "d7f279bc30643545647c185720107501427e6c1bce62386b8114a93e46e8a6e7",
+      "six-label-sparse-review.py": "365b13bdc9472c9ead5dbb879873bd0d97909499298e082627e280d8aebf6ec7"
+    },
+    "all_classes_covered_and_audited": true
+  },
+  "campaign_cpu_seconds": 21.52066
+}
