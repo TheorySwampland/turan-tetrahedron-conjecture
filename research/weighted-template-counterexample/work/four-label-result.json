@@ -1,0 +1,94 @@
+{
+  "status": "all 13 maximal four-label classes have exact density bounds at most 5/9",
+  "scope": "all nonnegative real weights; arbitrary subtemplates included by monotonicity",
+  "classification": {
+    "raw_edge_subset_count": 65536,
+    "admissible_labeled_template_count": 5689,
+    "inclusion_maximal_labeled_template_count": 224,
+    "inclusion_maximal_isomorphism_class_count": 13
+  },
+  "merge_pair_by_mask": {
+    "504": [
+      1,
+      2
+    ],
+    "1992": [
+      2,
+      3
+    ],
+    "2033": [
+      2,
+      3
+    ],
+    "14785": [
+      2,
+      3
+    ]
+  },
+  "bernstein_certificate_by_mask": {
+    "5089": {
+      "degree": 13,
+      "coefficient_count": 560,
+      "maximum_numerator": 948,
+      "argmax": [
+        4,
+        2,
+        2,
+        5
+      ],
+      "density_upper_bound": "79/143"
+    },
+    "5096": {
+      "degree": 12,
+      "coefficient_count": 455,
+      "maximum_numerator": 720,
+      "argmax": [
+        2,
+        4,
+        3,
+        3
+      ],
+      "density_upper_bound": "6/11"
+    },
+    "7624": {
+      "degree": 12,
+      "coefficient_count": 455,
+      "maximum_numerator": 720,
+      "argmax": [
+        0,
+        4,
+        6,
+        2
+      ],
+      "density_upper_bound": "6/11"
+    }
+  },
+  "tournament_masks": [
+    17927,
+    18005,
+    18289,
+    18314
+  ],
+  "mask_7578": {
+    "zero_polynomial_identities": [
+      "ternary_cyclic_invariance",
+      "strengthening_b_ge_c",
+      "positive_quadratic",
+      "strengthening_b_lt_c",
+      "C_merge",
+      "C_remaining_factorization"
+    ],
+    "C_equality_weight_numerator": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "C_density": "5/9"
+  },
+  "mask_7649": {
+    "zero_polynomial_identity_count": 6,
+    "last_remainder_coefficients_nonnegative": true
+  },
+  "analytic_dependency": "structure.md support-at-most-three and weighted-tournament theorems"
+}

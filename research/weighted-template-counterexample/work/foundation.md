@@ -48,6 +48,16 @@ Hence, for \(tQ\ge3\),
 
 The exact success test is therefore legality together with \(9K-5Q^3>0\). No floating-point evaluation enters it. A family on all sufficiently large orders can also be obtained by taking \(t=\lfloor n/Q\rfloor\) and adding fewer than \(Q\) isolated vertices; this preserves legality and the same limiting density.
 
+## Completeness with unbounded size
+
+Allowing arbitrary finite template size loses no possible strict ordinary-density refutation. Indeed, if a family of ordinary tetrahedron-free hypergraphs has limiting density greater than \(5/9\), then a sufficiently large member \(H\) on \(n\) vertices satisfies
+
+\[
+\frac{6|E(H)|}{n^3}=\frac{|E(H)|}{\binom n3}\left(1-\frac1n\right)\left(1-\frac2n\right)>\frac59.
+\]
+
+Take one unit-weight template label per vertex and include only the distinct-label edges of \(H\). Every repeated-label quadruple has an absent repeated-label face; every distinct-label quadruple is legal because \(H\) is tetrahedron-free. Thus this is an exact finite certificate with \(Q=n\) and \(K=6|E(H)|\). Together with the blow-up implication, this proves equivalence when all finite sizes are permitted. It gives no upper bound on the needed size or denominator, so each bounded search remains a restricted route. Repeated-label edges offer a compact representation rather than a necessary ingredient for logical completeness.
+
 ## Calibration and semantic verification
 
 The cyclic baseline has weights \((1,1,1)\) and edges `001`, `112`, `022`, `012`. Every pair has at most one directed repeated edge, no label has two outgoing arcs, and there are no four distinct labels. It is legal, \(Q=3\), \(K=15\), \(L=3\), and \(K/Q^3=5/9\).

@@ -282,7 +282,7 @@ Both cases with \(q>1/3\) are strict. Equality therefore requires \(q=1/3\) in t
 
 ## Limitation
 
-The support theorem settles support size at most three. The tournament theorem settles arbitrary support size only when every pair of positive-weight labels has a repeated-label edge in one direction. A prospective counterexample in this template model must therefore have at least four positive-weight labels and at least one unoriented pair among them.
+The support theorem settles support size at most three. The tournament theorem settles arbitrary support size only when every pair of positive-weight labels has a repeated-label edge in one direction. These two arguments alone require a prospective counterexample to have at least four positive-weight labels and at least one unoriented pair among them. The subsequent [four-label exclusion](four-label-bound.md), with independently checked exact certificates, strengthens the necessary support size to at least five.
 
 Templates with missing pair orientations can have additional distinct-label edges and are not reduced to tournament templates by adding arcs: adding an arc can make an existing distinct-label edge illegal. The fixed-orientation covering formulation identifies exactly where this remaining freedom enters.
 
