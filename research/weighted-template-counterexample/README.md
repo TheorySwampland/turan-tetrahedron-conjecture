@@ -2,7 +2,7 @@
 
 ## Status
 
-The counterexample goal remains unresolved. The best verified limiting density is exactly \(5/9\). Read the [latest extension report](output/extension-report.md); the [refinement](output/refinement-report.md), [previous continuation](output/continuation-report.md), and [first campaign](output/report.md) are preserved as historical records. The [entry](ENTRY.md) defines the task and the [statement](input/statement.md) gives the exact certificate criterion.
+The counterexample goal remains unresolved. The best verified limiting density is exactly \(5/9\). Read the [latest overlap report](output/overlap-report.md); the [extension](output/extension-report.md), [refinement](output/refinement-report.md), [previous continuation](output/continuation-report.md), and [first campaign](output/report.md) are preserved as historical records. The [entry](ENTRY.md) defines the task and the [statement](input/statement.md) gives the exact certificate criterion.
 
 ## Established scope
 
@@ -11,13 +11,14 @@ The counterexample goal remains unresolved. The best verified limiting density i
 * Uniform templates through nine labels, and rational templates with primitive integer denominator at most nine, cannot exceed \(5/9\), using locally checked certificates and counting arguments.
 * The published ordinary ten-vertex bound extends the primitive-denominator exclusion through ten, by a separate elementary degree-counting argument. A further independently replayed SAT certificate tightens the uniform ten-label bound to \(K\le552\), with cyclic lower bound \(549\).
 * A new independently replayed orientation SAT certificate, combined with the published ordinary eleven-vertex bound, extends the primitive-denominator exclusion through eleven.
-* An exact deletion formula describes the remaining arbitrary-support case of two adjacent missing pairs.
-* On six labels, arbitrary real weights cannot exceed \(5/9\) when there are at most three missing pairs. The latest four families comprise 12,618 independently certified classes, extending the earlier 2,588 sparse-family classes.
+* For two adjacent missing pairs at arbitrary support, an exact deletion formula and score inequalities give partial exclusions. An exact joint-incidence criterion determines feasible tail second moments, but does not close the density bound.
+* On six labels, arbitrary real weights cannot exceed \(5/9\) when there are at most four missing pairs. The latest nine families comprise 51,757 independently certified classes, extending the earlier 12,618 three-missing and 2,588 sparse-family classes.
 * Every single-edge insertion at the balanced 30-label split construction loses density under an optimal deletion repair that retains the inserted edge.
 * Every individual source-pair change at a balanced outregular tripartite Fon-der-Flaass seed strictly lowers the density at fixed positive weights.
 * The original 612 weighted restarts, 108 oriented-graph runs, and 11,486,442 matching-remainder evaluations found no strict improvement. These heuristic results are not exclusion theorems.
+* A further 72 adjacent-pair restarts on seven through twelve positive labels found no strict improvement; all saved templates passed independent exact-score and full multiset checks.
 
-A counterexample template therefore needs at least six positive-weight labels and two missing pairs sharing a label. If its weights are rational, its primitive denominator must be at least twelve. On exactly six positive labels, it needs at least four missing pairs. The complete objective remains the strict integer test \(9K>5Q^3\) on a fully legal rational template, or another complete counterexample meeting the entry's objective.
+A counterexample template therefore needs at least six positive-weight labels and two missing pairs sharing a label. If its weights are rational, its primitive denominator must be at least twelve. On exactly six positive labels, it needs at least five missing pairs. The complete objective remains the strict integer test \(9K>5Q^3\) on a fully legal rational template, or another complete counterexample meeting the entry's objective.
 
 ## Artifact
 
@@ -32,6 +33,7 @@ A counterexample template therefore needs at least six positive-weight labels an
 * [Five-label theorem](work/five-label-bound.md), with [independent review](work/five-label-review.md): exact quadratic certificates for arbitrary real weights.
 * [Six-label sparse theorem](work/six-label-sparse.md), with [independent review](work/six-label-sparse-review.md): complete exclusions for two adjacent missing pairs, two disjoint missing pairs, and a perfect matching.
 * [Six-label three-missing theorem](work/six-label-three-missing.md), with [independent review](work/six-label-three-missing-review.md): all four remaining three-edge missing graphs, covering 12,618 classes.
+* [Six-label four-missing theorem](work/six-label-four-missing.md), with [independent review](work/six-label-four-missing-review.md): all nine four-edge missing graphs, covering 51,757 classes.
 * [Uniform enumeration](work/enumeration.md): all templates through six labels, analytic upper bounds and denominator corollary.
 * [Exact solver](work/exact-solver.md), with [independent review](work/exact-solver-review.md): certified uniform optima through nine, five selected nonuniform optima, retained proofs and explicit timeout records.
 * [Finite-bound transfer](work/finite-bound-transfer.md): literature-dependent exclusion at denominator ten and the remaining integer relaxation through twenty.
@@ -42,6 +44,9 @@ A counterexample template therefore needs at least six positive-weight labels an
 * [Eleven-label residual search](work/eleven-label-defect.md), with [independent review](work/eleven-label-vertex-review.md): sixteen checked profile exclusions and twenty-four unresolved cases.
 * [Further finite restriction](work/eleven-label-restriction.md): stronger full vertex and ordinary pair constraints, exact additional deletions, and six censored mechanism probes.
 * [Missing-pair reduction](work/missing-pair.md): one-pair exclusion, two exact covering formulas and part-moment bounds.
+* [Adjacent-pair score bound](work/adjacent-score-bound.md): the sharp overlap defect, sufficient exclusions, and an exact false positive in a score relaxation.
+* [Joint tail-type criterion](work/adjacent-type-bound.md), with [independent review](work/adjacent-type-review.md): exact incidence and second-moment feasibility, with its density limitation.
+* [Adjacent-pair search](work/adjacent-search.md): 72 positive-support restarts, exact integer coordinate optimization, and complete checked incumbents.
 * [Heavy-part score bound](work/matching-bound.md): an exact pointwise upper bound for arbitrary-support missing matchings, with tail-concentration proof.
 * [Matching remainder](work/matching_survivor.md): screened positive-weight searches and exact score-variance decomposition.
 * [Oriented-graph route](work/fdf-search.md): Fon-der-Flaass translation, local obstruction and search record.
@@ -66,4 +71,4 @@ For a proposed counterexample, add `--require-counterexample` to the checker com
 
 ## Campaign boundary
 
-The [first report](output/report.md) records its campaign's limits. The [previous continuation](output/continuation-report.md) kept native SAT solves at 120 wall seconds or less; solver work and its own proof checks used 533.88 CPU seconds, excluding independent audit and Python overhead. Its full five-label grid used 16.32 CPU seconds, the 108 oriented-graph runs used 57.54, and the three sequential matching-remainder runs used 138.64. Those recorded searches are terminal. The [refinement report](output/refinement-report.md) and [latest extension](output/extension-report.md) record the subsequent work, with detailed costs in their linked notes. These local limits do not instantiate the nonbinding resource scenario archived in `input/atlas/`.
+The [first report](output/report.md) records its campaign's limits. The [previous continuation](output/continuation-report.md) kept native SAT solves at 120 wall seconds or less; solver work and its own proof checks used 533.88 CPU seconds, excluding independent audit and Python overhead. Its full five-label grid used 16.32 CPU seconds, the 108 oriented-graph runs used 57.54, and the three sequential matching-remainder runs used 138.64. Those recorded searches are terminal. The [refinement](output/refinement-report.md), [extension](output/extension-report.md), and [latest overlap report](output/overlap-report.md) record subsequent work, with detailed costs in their linked notes. The latest report explicitly records a memory-cap overrun and its exporter correction. These local limits do not instantiate the nonbinding resource scenario archived in `input/atlas/`.
