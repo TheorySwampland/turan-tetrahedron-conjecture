@@ -1,0 +1,432 @@
+{
+  "source_sha256": {
+    "adjacent-flow-obstacle-check.py": "2d54752189717fbcd59b857d5c9332e48f0ff36ef76e804afc0f202cb8a8c340",
+    "adjacent-type-energy-check.py": "e3af83d996073f6bcbd1a1e4f03091d0be7fd23bd6e7a0f471a26516b2d31cac",
+    "template.py": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db",
+    "adjacent-flow-obstacle-probe.py": "663f781d27e50ecb7e6adf6b700a70b50c4460a8cc97d9083be273bde8209610"
+  },
+  "exact_obstruction": {
+    "core_weights": [
+      "1/1000",
+      "1/1000",
+      "1/1000"
+    ],
+    "type_mass": {
+      "001": "1/50",
+      "010": "977/1000"
+    },
+    "type_second_moment": {
+      "001": "1/2500",
+      "010": "6681703/16000000"
+    },
+    "flow": {
+      "001->010": "2931/500000",
+      "010->001": "6839/500000"
+    },
+    "pair_atom_slack": "54408153/1000000000000",
+    "original_type_bound_upper": "2895711449373/5120000000000",
+    "original_margin_over_five_ninths": "461403044357/46080000000000",
+    "one_block_bound_upper": "1593230173/2880000000",
+    "one_block_margin_over_five_ninths": "-752203/320000000",
+    "original_type_branches": {
+      "001": {
+        "M": "1/125000",
+        "I": "1/125000",
+        "Psi": "8590761/5000000000",
+        "Gamma": "0",
+        "L": "2951/500000",
+        "jensen": "26165203/5000000000",
+        "expanded": "26165203/5000000000",
+        "B": "26165203/5000000000"
+      },
+      "010": {
+        "M": "45696166817/256000000000",
+        "I": "932574833/2250000000",
+        "Psi": "6839/25000000",
+        "Gamma": "60135327/20000000000",
+        "L": "1818197/6400000",
+        "jensen": "436559513543/1024000000000",
+        "expanded": "151812916301/360000000000",
+        "B": "436559513543/1024000000000"
+      }
+    },
+    "moment_and_flow_data_jointly_realized": true,
+    "realizing_template": {
+      "weights": [
+        40,
+        40,
+        40,
+        800,
+        5862,
+        5862,
+        24425,
+        977,
+        977,
+        977
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          1,
+          6
+        ],
+        [
+          0,
+          1,
+          7
+        ],
+        [
+          0,
+          1,
+          8
+        ],
+        [
+          0,
+          1,
+          9
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          0,
+          4,
+          4
+        ],
+        [
+          0,
+          5,
+          5
+        ],
+        [
+          0,
+          6,
+          6
+        ],
+        [
+          0,
+          7,
+          7
+        ],
+        [
+          0,
+          8,
+          8
+        ],
+        [
+          0,
+          9,
+          9
+        ],
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          4
+        ],
+        [
+          1,
+          1,
+          5
+        ],
+        [
+          1,
+          1,
+          6
+        ],
+        [
+          1,
+          1,
+          7
+        ],
+        [
+          1,
+          1,
+          8
+        ],
+        [
+          1,
+          1,
+          9
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          3,
+          7
+        ],
+        [
+          1,
+          3,
+          8
+        ],
+        [
+          1,
+          3,
+          9
+        ],
+        [
+          2,
+          2,
+          3
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          4
+        ],
+        [
+          2,
+          5,
+          5
+        ],
+        [
+          2,
+          6,
+          6
+        ],
+        [
+          2,
+          7,
+          7
+        ],
+        [
+          2,
+          8,
+          8
+        ],
+        [
+          2,
+          9,
+          9
+        ],
+        [
+          3,
+          3,
+          4
+        ],
+        [
+          3,
+          3,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          7
+        ],
+        [
+          3,
+          4,
+          8
+        ],
+        [
+          3,
+          4,
+          9
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          3,
+          5,
+          7
+        ],
+        [
+          3,
+          5,
+          8
+        ],
+        [
+          3,
+          5,
+          9
+        ],
+        [
+          3,
+          6,
+          6
+        ],
+        [
+          3,
+          7,
+          7
+        ],
+        [
+          3,
+          8,
+          8
+        ],
+        [
+          3,
+          9,
+          9
+        ],
+        [
+          4,
+          4,
+          5
+        ],
+        [
+          4,
+          4,
+          6
+        ],
+        [
+          4,
+          4,
+          7
+        ],
+        [
+          4,
+          4,
+          8
+        ],
+        [
+          4,
+          4,
+          9
+        ],
+        [
+          5,
+          5,
+          6
+        ],
+        [
+          5,
+          5,
+          7
+        ],
+        [
+          5,
+          5,
+          8
+        ],
+        [
+          5,
+          5,
+          9
+        ],
+        [
+          6,
+          6,
+          7
+        ],
+        [
+          6,
+          6,
+          8
+        ],
+        [
+          6,
+          6,
+          9
+        ],
+        [
+          7,
+          7,
+          8
+        ],
+        [
+          7,
+          7,
+          9
+        ],
+        [
+          8,
+          8,
+          9
+        ]
+      ]
+    },
+    "realizing_template_checker": {
+      "valid": true,
+      "checked_four_label_multisets": 715,
+      "violation_count": 0,
+      "first_violation": null,
+      "Q": 40000,
+      "K": 14667888610890,
+      "density": "1466788861089/6400000000000",
+      "margin_9K_minus_5Q3": -187989002501990,
+      "double_edge_correction_L": 465589250,
+      "counterexample": false
+    },
+    "counterexample_template": false
+  },
+  "actual_template_partition_review": {
+    "partition_checks": {
+      "actual_orientation_weight_cases": 476,
+      "partition_bounds_checked": 863,
+      "strict_improvements_over_original": 0
+    },
+    "reused_exact_fixture_coverage": {
+      "actual_orientation_weight_cases": 476,
+      "full_multiset_checks": 35955,
+      "exhausted_orientations_through_five": 137,
+      "positive_type_checks": 784,
+      "positive_mixed_corrections": 7,
+      "pair_atom_checks": 353
+    }
+  },
+  "arithmetic": "fractions.Fraction",
+  "numerical_search_used_by_checker": false,
+  "universal_adjacent_pair_exclusion_claimed": false
+}
