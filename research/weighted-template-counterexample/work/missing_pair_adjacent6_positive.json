@@ -1,0 +1,145 @@
+{
+  "m": 6,
+  "missing_graph": "adjacent",
+  "seed": 181813,
+  "Q": 360,
+  "minimum_weight": 1,
+  "all_orientation_count": 8192,
+  "searched_orientation_count": 8192,
+  "all_orientations_visited": true,
+  "weights_globally_optimized": false,
+  "best_K": 25876818,
+  "best_density": "1437601/2592000",
+  "best_margin": -388638,
+  "best_orientation_code": 150,
+  "best_certificate": {
+    "name": "missing-adjacent-m6-seed181813",
+    "weights": [
+      120,
+      1,
+      1,
+      120,
+      117,
+      1
+    ],
+    "edges": [
+      [
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        0,
+        1,
+        5
+      ],
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        2,
+        5
+      ],
+      [
+        0,
+        3,
+        4
+      ],
+      [
+        0,
+        3,
+        5
+      ],
+      [
+        0,
+        4,
+        4
+      ],
+      [
+        0,
+        5,
+        5
+      ],
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        1,
+        1,
+        4
+      ],
+      [
+        1,
+        1,
+        5
+      ],
+      [
+        1,
+        3,
+        3
+      ],
+      [
+        2,
+        2,
+        4
+      ],
+      [
+        2,
+        2,
+        5
+      ],
+      [
+        2,
+        3,
+        3
+      ],
+      [
+        3,
+        3,
+        4
+      ],
+      [
+        3,
+        3,
+        5
+      ],
+      [
+        4,
+        4,
+        5
+      ]
+    ]
+  },
+  "counter": {
+    "weight_proposals": 2861171,
+    "weight_improvements": 167464,
+    "orientation_weight_runs": 8192,
+    "terminal_cover_deletions": 2773
+  },
+  "cpu_seconds": 15.341178
+}

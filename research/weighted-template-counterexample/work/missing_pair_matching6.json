@@ -1,0 +1,140 @@
+{
+  "m": 6,
+  "missing_graph": "matching",
+  "seed": 181813,
+  "Q": 360,
+  "minimum_weight": 0,
+  "all_orientation_count": 4096,
+  "searched_orientation_count": 4096,
+  "all_orientations_visited": true,
+  "weights_globally_optimized": false,
+  "best_K": 25920000,
+  "best_density": "5/9",
+  "best_margin": 0,
+  "best_orientation_code": 4,
+  "best_certificate": {
+    "name": "missing-matching-m6-seed181813",
+    "weights": [
+      120,
+      0,
+      69,
+      51,
+      120,
+      0
+    ],
+    "edges": [
+      [
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        5
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        0,
+        1,
+        5
+      ],
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        3,
+        4
+      ],
+      [
+        0,
+        4,
+        4
+      ],
+      [
+        0,
+        4,
+        5
+      ],
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        1,
+        1,
+        3
+      ],
+      [
+        1,
+        1,
+        4
+      ],
+      [
+        1,
+        1,
+        5
+      ],
+      [
+        2,
+        2,
+        4
+      ],
+      [
+        2,
+        2,
+        5
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        2,
+        3,
+        5
+      ],
+      [
+        3,
+        3,
+        4
+      ],
+      [
+        3,
+        3,
+        5
+      ]
+    ]
+  },
+  "counter": {
+    "weight_proposals": 1362152,
+    "weight_improvements": 80105,
+    "orientation_weight_runs": 4096,
+    "terminal_cover_deletions": 1536
+  },
+  "cpu_seconds": 7.930179
+}
