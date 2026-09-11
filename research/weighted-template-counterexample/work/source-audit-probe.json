@@ -1,0 +1,48 @@
+{
+  "notebook_sha256": "a0ad9476a4a09ebb2d437aee9c315e57197411ebd8bff7ebabc00878ea27d28c",
+  "python": "3.14.6 (main, Jun 23 2026, 15:46:31) [Clang 22.1.3 ]",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "scope": "all binary templates on one through four labels; selected pure source functions only",
+  "checks": [
+    "decoder bijection",
+    "input preservation",
+    "deletion only",
+    "full multiset legality",
+    "idempotence",
+    "legal input fixed point"
+  ],
+  "result": [
+    {
+      "label_count": 1,
+      "edge_position_count": 0,
+      "four_multiset_count": 1,
+      "raw_template_count": 1,
+      "legal_input_count": 1,
+      "maximum_removed_count": 0
+    },
+    {
+      "label_count": 2,
+      "edge_position_count": 2,
+      "four_multiset_count": 5,
+      "raw_template_count": 4,
+      "legal_input_count": 3,
+      "maximum_removed_count": 1
+    },
+    {
+      "label_count": 3,
+      "edge_position_count": 7,
+      "four_multiset_count": 15,
+      "raw_template_count": 128,
+      "legal_input_count": 45,
+      "maximum_removed_count": 4
+    },
+    {
+      "label_count": 4,
+      "edge_position_count": 16,
+      "four_multiset_count": 35,
+      "raw_template_count": 65536,
+      "legal_input_count": 5689,
+      "maximum_removed_count": 10
+    }
+  ]
+}
