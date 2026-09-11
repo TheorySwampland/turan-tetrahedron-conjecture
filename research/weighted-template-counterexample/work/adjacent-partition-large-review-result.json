@@ -1,0 +1,79 @@
+{
+  "passed": true,
+  "exact_incumbent_count": 4,
+  "exact_partition_count": 5272,
+  "incumbent": [
+    {
+      "types": [
+        0,
+        1,
+        3,
+        5,
+        7
+      ],
+      "exact_partition_count": 52,
+      "exact_margin": "-29884163766296900092808326685545678257410686438558243825911809/1822130598235885747244546129347606416835769955192347781664242253821",
+      "maximum_cached_eager_float_difference": 0.0,
+      "all_saved_fields_reproduced": true
+    },
+    {
+      "types": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        7
+      ],
+      "exact_partition_count": 203,
+      "exact_margin": "-11233320009635454237784273468219046584891006632621988105773186667547531529282581068397123/422759301046648327498087081339956098305636415590057974365551194520018816093769765983012887375",
+      "maximum_cached_eager_float_difference": 1.1102230246251565e-16,
+      "all_saved_fields_reproduced": true
+    },
+    {
+      "types": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "exact_partition_count": 877,
+      "exact_margin": "-1446233695842364259987064678270110556450292642608465048634982139001206238/40243614087351878834675969560206778102517440723358482643426387440849857713913",
+      "maximum_cached_eager_float_difference": 1.1102230246251565e-16,
+      "all_saved_fields_reproduced": true
+    },
+    {
+      "types": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "exact_partition_count": 4140,
+      "exact_margin": "-14773062105880620002759216256267476864354058161/316598184691133717666161186077950000807449528636416",
+      "maximum_cached_eager_float_difference": 1.1102230246251565e-16,
+      "all_saved_fields_reproduced": true
+    }
+  ],
+  "started_restarts": 117,
+  "completed_restarts": 116,
+  "source_sha256": {
+    "adjacent-partition-large.py": "bf3d7b02d99894966c2b970dc9ff2557b5331cb9fa7c580822f550441395053d",
+    "adjacent-partition-probe.py": "e6174ccf60163376cd977e5bff1a7d8461252d18e2384774f3270f4678c3c3c0",
+    "adjacent-flow-obstacle-check.py": "2d54752189717fbcd59b857d5c9332e48f0ff36ef76e804afc0f202cb8a8c340",
+    "adjacent-type-energy-check.py": "e3af83d996073f6bcbd1a1e4f03091d0be7fd23bd6e7a0f471a26516b2d31cac"
+  },
+  "result_sha256": "e0e3d9ca5cbcea74718f7bdb594f8299c2e1f6547e3634d06c7a14a4451f3f08",
+  "review_source_sha256": "fd34300bb2e1311cbbca7c13fd643ffbb2213f83c48623f982e4523691e46aae",
+  "cpu_seconds": 1.897254,
+  "wall_seconds": 1.9578933749871794,
+  "peak_rss_bytes": 43728896,
+  "numerical_search_performed": false
+}
