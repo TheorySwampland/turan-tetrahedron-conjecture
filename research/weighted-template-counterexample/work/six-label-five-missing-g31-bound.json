@@ -1,0 +1,1 @@
+{"schema":"compact-weighted-bound-v1","graph_mask":31,"scope":"only arc-maximal survivors; extension proofs remain in the classification record","survivor_class_count":0,"certified_survivor_count":0,"proof_by_mask":{},"method_count":{},"true_unresolved_mask":[],"unexamined_mask":[],"all_classes_covered":true,"cpu_seconds":0.000504,"max_rss_bytes":28196864}
