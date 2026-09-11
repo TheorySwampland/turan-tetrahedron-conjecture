@@ -1,0 +1,140 @@
+{
+  "method": "complete exact vertex enumeration of the joint orientation-type mass polytope",
+  "scope": "tail incidence and second moment only; not full-template score or density feasibility",
+  "calibration": {
+    "boundary_cases": 4,
+    "seeded_actual_tail_cases": 128,
+    "every_retained_basis_inverse_checked": true,
+    "candidate_basis_count": 35,
+    "nonsingular_basis_count": 29
+  },
+  "obstruction_T_zero": {
+    "feasible": true,
+    "vertices": [
+      [
+        "0",
+        "4/25",
+        "0",
+        "0",
+        "4/25",
+        "0",
+        "0",
+        "4/25"
+      ]
+    ],
+    "upper_second_moment": "48/625",
+    "maximizing_vertex": [
+      "0",
+      "4/25",
+      "0",
+      "0",
+      "4/25",
+      "0",
+      "0",
+      "4/25"
+    ]
+  },
+  "obstruction_requested_second_moment": "16/125",
+  "obstruction_second_moment_excess": "32/625",
+  "same_marginal_with_T_eight_over_twentyfive": {
+    "feasible": true,
+    "vertices": [
+      [
+        "0",
+        "0",
+        "4/25",
+        "0",
+        "0",
+        "8/25",
+        "0",
+        "0"
+      ]
+    ],
+    "upper_second_moment": "16/125",
+    "maximizing_vertex": [
+      "0",
+      "0",
+      "4/25",
+      "0",
+      "0",
+      "8/25",
+      "0",
+      "0"
+    ]
+  },
+  "source_sha256": "a4145e21439d536eb5a5c66489263641d01145a0048f23c3a64d5c27268fdf79",
+  "saved_candidate": {
+    "core_order": [
+      0,
+      2,
+      1
+    ],
+    "tail_weight": 2396,
+    "marginal": [
+      1201,
+      1195,
+      1195
+    ],
+    "conflict_weight": 0,
+    "actual_tail_second_moment": 2865652,
+    "joint_bound": {
+      "feasible": true,
+      "vertices": [
+        [
+          "0",
+          "0",
+          "0",
+          "1195",
+          "1201",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1195/2",
+          "1195/2",
+          "0",
+          "1207/2",
+          "0",
+          "0",
+          "1195/2"
+        ],
+        [
+          "0",
+          "1195",
+          "0",
+          "0",
+          "6",
+          "0",
+          "1195",
+          "0"
+        ],
+        [
+          "1195",
+          "0",
+          "0",
+          "0",
+          "6",
+          "0",
+          "0",
+          "1195"
+        ]
+      ],
+      "upper_second_moment": "2870426",
+      "maximizing_vertex": [
+        "0",
+        "0",
+        "0",
+        "1195",
+        "1201",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    "density_exclusion_claimed": false
+  },
+  "candidate_record_sha256": "2f0a0d45c4acf2e7ce398c184add2eb3e695cc39322e1baa25c02173e692a9d2",
+  "cpu_seconds": 0.108036
+}
