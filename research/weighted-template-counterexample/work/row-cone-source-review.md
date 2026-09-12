@@ -1,0 +1,25 @@
+# Row cone source review
+
+Lacia records a **static PASS** for the frozen sources below on 2026-09-12. This review read source and checked file hashes; it did not import a program, generate a formula, execute a mathematical control, or run a native solver or checker. The prescribed preflight and pilot remain separate execution steps. No unresolved source blocker was found.
+
+| Source | SHA-256 |
+| --- | --- |
+| `row-cone-run.py` | `eedae295567190e3e7d22642f9901b7d0115194978e7ee9579519914e03d9a31` |
+| `row-cone-worker.py` | `bb1512408bbc40aa92200526075d7916de2ae040e8b66dd07071036daa64e863` |
+| `row-cone-model.py` | `88cf97410882c9b0b1ffb5b5a217b63884c4a8074d429ad27f38c46b142653d9` |
+| `row-cone-certificate.py` | `211fcd1813d8b1cee14f38c739e2076bb8642500916eef3d76060d25020a1702` |
+| `row-cone-preflight.py` | `99217c729854b356b77f92f54cfb7d3f72afcc566bbe3f508802b419945627d3` |
+
+The compact producer retains the original 78 link bits and 184 legality clauses, ten row counts, the score bound at 79, the stated necessary cuts, and 74 exact count thresholds. Its `row-cone-v1` record matches the independent checker. The checker reconstructs legality and the row matrix from actual Boolean primary values, checks the score and row-pair bounds, and independently recomputes all five support records with exact Gaussian arithmetic. A passing support raises `PositiveSupportError`; it cannot authorize a cone. The checker and the producer use different determinant algorithms.
+
+The cone transaction is sound at interruption boundaries: a fully checked certificate and its threshold clause are flushed and synchronized before the worker adds the clause. The controller independently checks every complete retained record, its exact cut specification, and its anchor against earlier cuts. Thus a durable cone logged immediately before an interrupted addition remains safe to replay. A partial trailing JSONL record is excluded; a censored worker cannot enter the final proof branch. Clean terminal states require matching profile, cut, solver-instance, and solve-call counters.
+
+The proof premise remains explicit. Exact rejection on all five supports, together with the established support-one and support-two bounds, certifies copositivity of the anchor matrix complement. Entrywise smaller row matrices are then safe by quadratic-form monotonicity on nonnegative weights. A final DRAT proof concerns the compact CNF augmented by these separately certified cones. The controller requires equality between the worker's final CNF and its independently reconstructed CNF, a complete successful native UNSAT run, and a successful checker result before reporting `UNSAT_VERIFIED_WITH_CERTIFIED_CONES`. The frozen theorem premises and dependencies must be included in the source manifest. Neither a profile limit nor an unchecked or censored native answer establishes this exclusion.
+
+A positive support follows the exact decoder and full receiver path. The controller can reconstruct it from the durable positive record even when the worker was interrupted during candidate export; malformed partial candidate JSON is retained, and a complete conflicting candidate is rejected. Positive records never become cone cuts.
+
+The prescribed preflight includes 364 independent old-edge comparisons and rejection of the illegal all-true link, 83 primary controls, 110 fixed raw-count controls, three safe cone anchors, nine dominance controls, four complete-assignment rejection controls, five certificate corruptions, two clone-score scope rejections, and three Gaussian matrix controls. Its only native backend exercise is one tiny MiniSat instance with four solve calls. Static inspection confirms the expected Gaussian values and the certificate, threshold, and scope-control interfaces. These are prescribed controls, not results of this review.
+
+The controller reserves and archives outputs, checks the manifest and runtime pins, rechecks native binary pins before admission, and retains output sizes and hashes before its final resource snapshot. The route allocates 40 CPU seconds, with one preflight limited to 4 CPU seconds and one pilot aggregate watchdog of 30.5 CPU seconds. The pilot permits one worker at 15 CPU seconds and 16 wall seconds, at most 128 returned profiles, and only conditionally admits a 6-CPU-second final solver at aggregate CPU at most 14 and an 8-CPU-second checker at most 22. Memory is bounded by the 200,000,000-byte aggregate peak upper-bound check, and individual files by 20,000,000 bytes. A file cap does not complete a proof. External complete-command measurements overlap the recorded body intervals and must not be added to them; actual MiniSat instance and solve counts come from the preflight result and worker state, separately from external process launch counts. The separately recorded package installation is outside this route allocation.
+
+This PASS is limited to the listed source hashes and the reviewed theorem premises. The final manifest, observed execution status, complete-command resource totals, retained artifact hashes, and any proof or exact candidate still require their execution review.
