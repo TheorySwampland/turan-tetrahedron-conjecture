@@ -1,0 +1,19 @@
+{
+  "status": "FAILED",
+  "failures": [
+    {
+      "exception": "AssertionError()",
+      "traceback": "Traceback (most recent call last):\n  File \"/Users/Reiko/Project/Research/turan-tetrahedron-conjecture/research/weighted-template-counterexample/work/endpoint-frontier-review.py\", line 304, in <module>\n    main()\n    ~~~~^^\n  File \"/Users/Reiko/Project/Research/turan-tetrahedron-conjecture/research/weighted-template-counterexample/work/endpoint-frontier-review.py\", line 273, in main\n    records.append(check_fixture(row, counts))\n                   ~~~~~~~~~~~~~^^^^^^^^^^^^^\n  File \"/Users/Reiko/Project/Research/turan-tetrahedron-conjecture/research/weighted-template-counterexample/work/endpoint-frontier-review.py\", line 242, in check_fixture\n    R.template(wrapper, counts)\n    ~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"/Users/Reiko/Project/Research/turan-tetrahedron-conjecture/research/weighted-template-counterexample/work/endpoint-feasibility-review.py\", line 132, in template\n    assert received[\"margin_9K_minus_5Q3\"] == cert[\"margin\"] == -H\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+      "process_cpu": 0.045346
+    }
+  ],
+  "counts": {
+    "all_cut_kkt_certificates": 1
+  },
+  "records": [],
+  "process_cpu_before_export": 0.045348,
+  "wall_before_export": 0.039724749978631735,
+  "peak_rss_bytes": 29999104,
+  "review_source_sha256": "b00f10c225fec401d0209e61089510ec2dc45e35931d4da994e448df46a5aa78",
+  "timing_scope": "Process CPU including startup through finally measurement; export and teardown follow."
+}

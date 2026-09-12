@@ -1,0 +1,175 @@
+{
+  "status": "PASS",
+  "failures": [],
+  "prior_failed_replay_sha256": "4b93f8067746132dd83f552c82d19e25b308c97dd50f35502bd160f8f4d5ee3a",
+  "prior_failed_replay_source_sha256": "b00f10c225fec401d0209e61089510ec2dc45e35931d4da994e448df46a5aa78",
+  "prior_failed_replay_process_cpu": 0.045348,
+  "counts": {
+    "all_cut_kkt_certificates": 5,
+    "retained_templates": 5,
+    "four_multisets": 926,
+    "completed_scalar_bounds": 45,
+    "completed_cheap_predicates": 73,
+    "orientation_switch_identities": 10,
+    "scalar_quadratic_pieces": 48,
+    "scalar_domain_replays": 21,
+    "classification_predicates": 213,
+    "saved_all_cut_bounds": 25,
+    "new_numeric_gaps": 30,
+    "additional_api_domains": 16
+  },
+  "records": [
+    {
+      "name": "near_cycle_unanimous",
+      "actual_gap": "2373",
+      "endpoint_gap": "-91/33",
+      "incoming_gap": "480771/4975",
+      "survives": false,
+      "kkt_certificate": {
+        "scores": [
+          "9800",
+          "9996"
+        ],
+        "prefixes": [
+          2,
+          3
+        ],
+        "base_mean": "98",
+        "multipliers": [
+          "4"
+        ],
+        "energy": "1979992"
+      }
+    },
+    {
+      "name": "near_cycle_alternating",
+      "actual_gap": "603",
+      "endpoint_gap": "299/33",
+      "incoming_gap": "480771/4975",
+      "survives": false,
+      "kkt_certificate": {
+        "scores": [
+          "9900",
+          "9898"
+        ],
+        "prefixes": [
+          2,
+          3
+        ],
+        "base_mean": "99",
+        "multipliers": [
+          "2"
+        ],
+        "energy": "1979798"
+      }
+    },
+    {
+      "name": "near_cycle_three_type",
+      "actual_gap": "2684547897",
+      "endpoint_gap": "1960126170601/6600",
+      "incoming_gap": "192171507979799/1990000",
+      "survives": false,
+      "kkt_certificate": {
+        "scores": [
+          "98000000",
+          "979603080501/9800",
+          "99969699/9800"
+        ],
+        "prefixes": [
+          6,
+          7
+        ],
+        "base_mean": "9800",
+        "multipliers": [
+          "3929699/9800"
+        ],
+        "energy": "19405860718150601/9800"
+      }
+    },
+    {
+      "name": "equal_endpoint_five_tail_atoms",
+      "actual_gap": "146595",
+      "endpoint_gap": "97995",
+      "incoming_gap": "-1075905/133",
+      "survives": false,
+      "kkt_certificate": {
+        "scores": [
+          "432",
+          "324",
+          "864",
+          "540"
+        ],
+        "prefixes": [
+          8,
+          13,
+          15
+        ],
+        "base_mean": "36",
+        "multipliers": [
+          "12",
+          "12"
+        ],
+        "energy": "106272"
+      }
+    },
+    {
+      "name": "attainable_continuous_center",
+      "actual_gap": "196737",
+      "endpoint_gap": "113469",
+      "incoming_gap": "-116487/95",
+      "survives": false,
+      "kkt_certificate": {
+        "scores": [
+          "1476/7",
+          "8856/7",
+          "792"
+        ],
+        "prefixes": [
+          4,
+          7
+        ],
+        "base_mean": "246/7",
+        "multipliers": [
+          "216/7"
+        ],
+        "energy": "729000/7"
+      }
+    }
+  ],
+  "producer_source_sha256": "3171a1b6a52f3ffe12ca9286c509127f96051210699dfe02506a4d7419ac5c0a",
+  "producer_result_sha256": "fa570d36f626886a5187f17ec31ea71566b022946eb5c0f25f3e77be71cc92bd",
+  "dependencies": {
+    "endpoint-frontier.py": "3171a1b6a52f3ffe12ca9286c509127f96051210699dfe02506a4d7419ac5c0a",
+    "two-mark-residual.py": "a3f9a67f39776ca446c45f8015b5c40ba36631d24632b42b61664586425395fe",
+    "two-endpoint-bound.py": "10d87b98081e126c423ba488819a684d235bc9dc030132e43e0cdfc0d2295eb1",
+    "arc-transfer-envelope-check.py": "6ceb3ffc70da9925688a7709ed8a60c2f9fa553dc27eb02cafc354b7760e0e89",
+    "pair-conditioned-check.py": "1e4b82f89628c2b391e0e6448b47e728ef2b78faefc7ea753f926d68fdbdc6f1",
+    "tournament-moment-frontier.py": "6b354102faa4709e413abd2b0e7e15489ba7411afb01a5f1b32856e41dd5c005",
+    "pair-variance-coefficient.md": "e6f97de3e308a75b03e0d309dee56fe795c9f22502237c0e1c1145206b277fae",
+    "pair-heavy-bound.md": "1a4a1d6522c6eba98c34e7c2efe78e532682683c8e38b9ab02c79f90b4b76023",
+    "alternating-closure.md": "4882e45eac8cbb8dbd1eb565cad81e791ed4e66104d83405b218d05761091129",
+    "private-closure.md": "8e563e9332d5fdf4cc2a93889356a1474ded9ad38e560e377482954598757b51",
+    "pair-conditioned.md": "55fcfbb47183b40e55fd6acc3f348a94031fadc1f7c30da7f6a5b8ae04be48e3",
+    "dominating-arc.md": "9ac0026501d60fb2e2cc581d66503800a5bfec5de911e2637fe27a9412e97e9a",
+    "arc-transfer-envelope.md": "3c81d64c96a3845182c9ef2e379879e6004f3948fbe320f40d5b0e1b1c1ad131",
+    "two-mark-exterior.py": "ef53bdf5260e0b1d34ca4f19aa0194aea26940757e7dd046d00f114c5ddd12fa",
+    "two-mark-search.py": "395b94aa8268b244c63c4071e2e2b00e1df6945231374de30fb26d7c11d6b5c2"
+  },
+  "independent_helpers": {
+    "endpoint-feasibility-review.py": "c9bbe2966d9d6ac67a94890fbe93eb411e56788f3ac7ba06d83eabe1418fae99",
+    "two-mark-residual-review.py": "f99a24d06a3e8f8b22eb5d86b4a853ed625e1401215f85030111cc194ba4a848",
+    "two-mark-exterior-review.py": "3a62180ae9b7a2d058d1c7dc893e599e6ef61d6141119c48ab9966340da6a204",
+    "template.py": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db"
+  },
+  "producer_process_cpu_before_export": 0.120465,
+  "producer_calibration_reexecuted": false,
+  "numerical_campaign_executed": false,
+  "producer_scalar_api_called": true,
+  "cpu_hard_limit_seconds": 1,
+  "scope": "All five fixed records, full multiset receivers, every recorded classification/numeric bound, independent all-cut KKT certificates, saved scalar pieces and sixteen extra finite API domains. API quadratics are independently reconstructed by polynomial interpolation. No producer calibration, fixture construction, or campaign rerun.",
+  "process_cpu_before_export": 0.061823,
+  "wall_before_export": 0.04686425003455952,
+  "peak_rss_bytes": 29982720,
+  "review_source_sha256": "9377efe0870f595acc044eac411884666c6198ecd80333a13e5818fc1099b1e2",
+  "timing_scope": "Process CPU including startup through finally measurement; export and teardown follow."
+}

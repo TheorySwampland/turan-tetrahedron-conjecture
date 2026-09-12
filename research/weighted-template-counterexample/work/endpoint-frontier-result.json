@@ -1,0 +1,2370 @@
+{
+  "passed": true,
+  "scope": "analytic scalar relaxation plus five fixed actual fixtures; no search",
+  "calibration": {
+    "scalar_fixture": 12,
+    "rational_q_r_point": 3900,
+    "near_cycle_identity": 16,
+    "equal_atom_profile": 64,
+    "equal_endpoint_polynomial_identity": 15
+  },
+  "fixture": [
+    {
+      "name": "near_cycle_unanimous",
+      "weights": [
+        101,
+        1,
+        100,
+        98
+      ],
+      "rows": [
+        6,
+        4,
+        8,
+        3
+      ],
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "p": 100,
+      "r": 100,
+      "q_tail": 19604,
+      "R_tail": 1941192,
+      "tail_type": [
+        0,
+        7
+      ],
+      "actual_gap": "2373",
+      "actual_cubic_endpoint_gap": "-91/33",
+      "coefficient_2_incoming_gap": "480771/4975",
+      "coefficient_2_pair_endpoint_gap": "-6893/2475",
+      "conditioned_mass_gap": "-3",
+      "arc_transfer_gap": "13/9",
+      "coefficient_2_actual_variance_gap": "118579/75",
+      "actual_shift_gap": "8870/9",
+      "bounds": {
+        "joint_endpoint": "-786065009/26400",
+        "joint_all_cuts": "-22632273/800",
+        "cubic_endpoint": "-91/33",
+        "cubic_all_cuts": "2373",
+        "fixed_weights_all_cuts": "2373"
+      },
+      "cheap_detail": {
+        "part_second_moment": 30008,
+        "part_cube_moment": 3002400,
+        "heavy_part_count": 1,
+        "outside_heavy_count": 0,
+        "incoming_variance_numerator": 104863824,
+        "exact_part_cubic_incoming_margin": "728221/4975",
+        "compressed_tail_count": 2,
+        "switch_unanimous_bracket": 0,
+        "switch_c_sink_bracket": -9700
+      },
+      "classification": {
+        "source": false,
+        "elementary_c_completion": false,
+        "elementary_b_completion": false,
+        "unanimous_type_family": true,
+        "all_vertex_marked": false,
+        "marked_reversal": false,
+        "small_pair_moment": false,
+        "two_heavy_singleton_parts": false,
+        "full_incoming_variance": true,
+        "exact_part_cubic_incoming": true,
+        "partial_type_compression": true,
+        "c_switch_to_unanimous": true,
+        "c_switch_to_sink": false,
+        "global_stability": false,
+        "full_heavy_vertex": false,
+        "dominating_arc": true,
+        "small_cyclic_shift": true,
+        "complete_alternating_001_110": false,
+        "complete_unanimous_000_111": true,
+        "001_111_uniform_I_to_P": false,
+        "001_111_uniform_P_to_I": false,
+        "001_111_conditioned_variance": false,
+        "coefficient_2_incoming": true,
+        "coefficient_2_pair_endpoint": false,
+        "coefficient_2_actual_variance": true,
+        "actual_shift_from_matching": true,
+        "conditioned_mass": false,
+        "arc_transfer_envelope": true,
+        "old_bound_global_internal": false,
+        "old_bound_joint_endpoint": false,
+        "old_bound_cubic_endpoint": false,
+        "old_bound_fixed_weights_endpoint": false,
+        "old_bound_joint_actual_group": false,
+        "old_bound_cubic_actual_group": true,
+        "old_bound_fixed_weights_actual_group": true,
+        "old_bound_pooled_tail": false,
+        "old_bound_expanded_group": true,
+        "all_cut_joint_endpoint": false,
+        "all_cut_joint_all_cuts": false,
+        "all_cut_cubic_endpoint": false,
+        "all_cut_cubic_all_cuts": true,
+        "all_cut_fixed_weights_all_cuts": true
+      },
+      "exterior_rejection": [
+        "cycle_ball"
+      ],
+      "scalar_fixed_q": {
+        "lower_gap": "-549/199",
+        "component": {
+          "split_moment": {
+            "minimum": "-549/199",
+            "winner": {
+              "q_interval": [
+                "19604",
+                "19604"
+              ],
+              "coeff": [
+                "137/9950",
+                "-3182948/4975",
+                "36072796971/4975"
+              ],
+              "q": "19604",
+              "r": "19896/199",
+              "value": "-549/199"
+            },
+            "pieces": [
+              {
+                "q_interval": [
+                  "19604",
+                  "19604"
+                ],
+                "coeff": [
+                  "137/9950",
+                  "-3182948/4975",
+                  "36072796971/4975"
+                ],
+                "q": "19604",
+                "r": "19896/199",
+                "value": "-549/199"
+              }
+            ]
+          },
+          "one_heavy_moment": {
+            "minimum": "-5909655/199",
+            "winner": {
+              "q_interval": [
+                "19604",
+                "19604"
+              ],
+              "coeff": [
+                "3/796",
+                "-29394/199",
+                "282092709/199"
+              ],
+              "q": "19604",
+              "r": "19896/199",
+              "value": "-5909655/199"
+            },
+            "pieces": [
+              {
+                "q_interval": [
+                  "19604",
+                  "19604"
+                ],
+                "coeff": [
+                  "3/796",
+                  "-29394/199",
+                  "282092709/199"
+                ],
+                "q": "19604",
+                "r": "19896/199",
+                "value": "-5909655/199"
+              }
+            ]
+          }
+        },
+        "q_interval": [
+          "19604",
+          "19604"
+        ],
+        "r_interval": [
+          "1/2",
+          "198"
+        ]
+      },
+      "template": {
+        "weights": [
+          100,
+          1,
+          1,
+          100,
+          98
+        ],
+        "arcs": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            4,
+            4
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            1,
+            4,
+            4
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            2,
+            4,
+            4
+          ],
+          [
+            3,
+            3,
+            4
+          ]
+        ],
+        "N": 300,
+        "K": 14997627,
+        "density": "1666403/3000000",
+        "margin": "-21357",
+        "valid": true,
+        "four_multiset_count": 70
+      },
+      "full_multisets": 70,
+      "survives_current_conjunction": false
+    },
+    {
+      "name": "near_cycle_alternating",
+      "weights": [
+        101,
+        1,
+        100,
+        98
+      ],
+      "rows": [
+        6,
+        8,
+        10,
+        1
+      ],
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "p": 100,
+      "r": 98,
+      "q_tail": 19604,
+      "R_tail": 1941192,
+      "tail_type": [
+        1,
+        6
+      ],
+      "actual_gap": "603",
+      "actual_cubic_endpoint_gap": "299/33",
+      "coefficient_2_incoming_gap": "480771/4975",
+      "coefficient_2_pair_endpoint_gap": "12607/2475",
+      "conditioned_mass_gap": "1999/399",
+      "arc_transfer_gap": "-15917/9",
+      "coefficient_2_actual_variance_gap": "30079/75",
+      "actual_shift_gap": "3578/9",
+      "bounds": {
+        "joint_endpoint": "-785870009/26400",
+        "joint_all_cuts": "-23517273/800",
+        "cubic_endpoint": "299/33",
+        "cubic_all_cuts": "603",
+        "fixed_weights_all_cuts": "603"
+      },
+      "cheap_detail": {
+        "part_second_moment": 30008,
+        "part_cube_moment": 3002400,
+        "heavy_part_count": 1,
+        "outside_heavy_count": 0,
+        "incoming_variance_numerator": 104863824,
+        "exact_part_cubic_incoming_margin": "728221/4975",
+        "compressed_tail_count": 2,
+        "switch_unanimous_bracket": -590,
+        "switch_c_sink_bracket": -10290
+      },
+      "classification": {
+        "source": false,
+        "elementary_c_completion": false,
+        "elementary_b_completion": false,
+        "unanimous_type_family": false,
+        "all_vertex_marked": false,
+        "marked_reversal": false,
+        "small_pair_moment": false,
+        "two_heavy_singleton_parts": false,
+        "full_incoming_variance": true,
+        "exact_part_cubic_incoming": true,
+        "partial_type_compression": true,
+        "c_switch_to_unanimous": false,
+        "c_switch_to_sink": false,
+        "global_stability": false,
+        "alternating_strip": false,
+        "alternating_uniform_P_to_I": false,
+        "alternating_uniform_I_to_P": false,
+        "full_heavy_vertex": false,
+        "dominating_arc": false,
+        "small_cyclic_shift": true,
+        "complete_alternating_001_110": true,
+        "complete_unanimous_000_111": false,
+        "001_111_uniform_I_to_P": false,
+        "001_111_uniform_P_to_I": false,
+        "001_111_conditioned_variance": false,
+        "coefficient_2_incoming": true,
+        "coefficient_2_pair_endpoint": true,
+        "coefficient_2_actual_variance": true,
+        "actual_shift_from_matching": true,
+        "conditioned_mass": true,
+        "arc_transfer_envelope": false,
+        "old_bound_global_internal": false,
+        "old_bound_joint_endpoint": false,
+        "old_bound_cubic_endpoint": true,
+        "old_bound_fixed_weights_endpoint": true,
+        "old_bound_joint_actual_group": false,
+        "old_bound_cubic_actual_group": true,
+        "old_bound_fixed_weights_actual_group": true,
+        "old_bound_pooled_tail": false,
+        "old_bound_expanded_group": true,
+        "all_cut_joint_endpoint": false,
+        "all_cut_joint_all_cuts": false,
+        "all_cut_cubic_endpoint": true,
+        "all_cut_cubic_all_cuts": true,
+        "all_cut_fixed_weights_all_cuts": true
+      },
+      "exterior_rejection": [
+        "cycle_ball"
+      ],
+      "scalar_fixed_q": {
+        "lower_gap": "-549/199",
+        "component": {
+          "split_moment": {
+            "minimum": "-549/199",
+            "winner": {
+              "q_interval": [
+                "19604",
+                "19604"
+              ],
+              "coeff": [
+                "137/9950",
+                "-3182948/4975",
+                "36072796971/4975"
+              ],
+              "q": "19604",
+              "r": "19896/199",
+              "value": "-549/199"
+            },
+            "pieces": [
+              {
+                "q_interval": [
+                  "19604",
+                  "19604"
+                ],
+                "coeff": [
+                  "137/9950",
+                  "-3182948/4975",
+                  "36072796971/4975"
+                ],
+                "q": "19604",
+                "r": "19896/199",
+                "value": "-549/199"
+              }
+            ]
+          },
+          "one_heavy_moment": {
+            "minimum": "-5909655/199",
+            "winner": {
+              "q_interval": [
+                "19604",
+                "19604"
+              ],
+              "coeff": [
+                "3/796",
+                "-29394/199",
+                "282092709/199"
+              ],
+              "q": "19604",
+              "r": "19896/199",
+              "value": "-5909655/199"
+            },
+            "pieces": [
+              {
+                "q_interval": [
+                  "19604",
+                  "19604"
+                ],
+                "coeff": [
+                  "3/796",
+                  "-29394/199",
+                  "282092709/199"
+                ],
+                "q": "19604",
+                "r": "19896/199",
+                "value": "-5909655/199"
+              }
+            ]
+          }
+        },
+        "q_interval": [
+          "19604",
+          "19604"
+        ],
+        "r_interval": [
+          "1/2",
+          "198"
+        ]
+      },
+      "template": {
+        "weights": [
+          100,
+          1,
+          1,
+          100,
+          98
+        ],
+        "arcs": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            4,
+            4
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            1,
+            4,
+            4
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            2,
+            3,
+            3
+          ],
+          [
+            3,
+            3,
+            4
+          ]
+        ],
+        "N": 300,
+        "K": 14999397,
+        "density": "4999799/9000000",
+        "margin": "-5427",
+        "valid": true,
+        "four_multiset_count": 70
+      },
+      "full_multisets": 70,
+      "survives_current_conjunction": false
+    },
+    {
+      "name": "near_cycle_three_type",
+      "weights": [
+        10100,
+        100,
+        10000,
+        9799,
+        1
+      ],
+      "rows": [
+        6,
+        20,
+        24,
+        19,
+        1
+      ],
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "p": 10000,
+      "r": 10001,
+      "q_tail": 196020402,
+      "R_tail": 1940903909400,
+      "tail_type": [
+        0,
+        1,
+        7
+      ],
+      "actual_gap": "2684547897",
+      "actual_cubic_endpoint_gap": "1960126170601/6600",
+      "coefficient_2_incoming_gap": "192171507979799/1990000",
+      "coefficient_2_pair_endpoint_gap": "-2847887626667/990000",
+      "conditioned_mass_gap": "-1196920100/399",
+      "arc_transfer_gap": "12192700/9",
+      "coefficient_2_actual_variance_gap": "15888294013467/10000",
+      "actual_shift_gap": "8922374600/9",
+      "bounds": {
+        "joint_endpoint": "-78604779365390051/2640000",
+        "joint_all_cuts": "-110866742758230303/3920000",
+        "cubic_endpoint": "1960126170601/6600",
+        "cubic_all_cuts": "26308269511803/9800",
+        "fixed_weights_all_cuts": "26308269511803/9800"
+      },
+      "cheap_detail": {
+        "part_second_moment": 300060402,
+        "part_cube_moment": 3002111909400,
+        "heavy_part_count": 1,
+        "outside_heavy_count": 0,
+        "incoming_variance_numerator": 1048145428727276400,
+        "exact_part_cubic_incoming_margin": "887851813979799/1990000",
+        "compressed_tail_count": 3,
+        "switch_unanimous_bracket": -299,
+        "switch_c_sink_bracket": -97000299
+      },
+      "classification": {
+        "source": false,
+        "elementary_c_completion": false,
+        "elementary_b_completion": false,
+        "unanimous_type_family": false,
+        "all_vertex_marked": false,
+        "marked_reversal": false,
+        "small_pair_moment": false,
+        "two_heavy_singleton_parts": false,
+        "full_incoming_variance": true,
+        "exact_part_cubic_incoming": true,
+        "partial_type_compression": true,
+        "c_switch_to_unanimous": false,
+        "c_switch_to_sink": false,
+        "global_stability": false,
+        "full_heavy_vertex": false,
+        "dominating_arc": false,
+        "small_cyclic_shift": true,
+        "complete_alternating_001_110": false,
+        "complete_unanimous_000_111": false,
+        "001_111_uniform_I_to_P": false,
+        "001_111_uniform_P_to_I": false,
+        "001_111_conditioned_variance": false,
+        "coefficient_2_incoming": true,
+        "coefficient_2_pair_endpoint": false,
+        "coefficient_2_actual_variance": true,
+        "actual_shift_from_matching": true,
+        "conditioned_mass": false,
+        "arc_transfer_envelope": true,
+        "old_bound_global_internal": false,
+        "old_bound_joint_endpoint": false,
+        "old_bound_cubic_endpoint": true,
+        "old_bound_fixed_weights_endpoint": true,
+        "old_bound_joint_actual_group": false,
+        "old_bound_cubic_actual_group": true,
+        "old_bound_fixed_weights_actual_group": true,
+        "old_bound_pooled_tail": false,
+        "old_bound_expanded_group": true,
+        "all_cut_joint_endpoint": false,
+        "all_cut_joint_all_cuts": false,
+        "all_cut_cubic_endpoint": true,
+        "all_cut_cubic_all_cuts": true,
+        "all_cut_fixed_weights_all_cuts": true
+      },
+      "exterior_rejection": [
+        "cycle_ball"
+      ],
+      "scalar_fixed_q": {
+        "lower_gap": "48047532794937/248750",
+        "component": {
+          "split_moment": {
+            "minimum": "48047532794937/248750",
+            "winner": {
+              "q_interval": [
+                "196020402",
+                "196020402"
+              ],
+              "coeff": [
+                "137/995000",
+                "-12731792/199",
+                "1442911878840000/199"
+              ],
+              "q": "196020402",
+              "r": "198969799/19900",
+              "value": "48047532794937/248750"
+            },
+            "pieces": [
+              {
+                "q_interval": [
+                  "196020402",
+                  "196020402"
+                ],
+                "coeff": [
+                  "137/995000",
+                  "-12731792/199",
+                  "1442911878840000/199"
+                ],
+                "q": "196020402",
+                "r": "198969799/19900",
+                "value": "48047532794937/248750"
+              }
+            ]
+          },
+          "one_heavy_moment": {
+            "minimum": "-590967563698797/19900",
+            "winner": {
+              "q_interval": [
+                "196020402",
+                "196020402"
+              ],
+              "coeff": [
+                "3/79600",
+                "-2939400/199",
+                "282092709000000/199"
+              ],
+              "q": "196020402",
+              "r": "198969799/19900",
+              "value": "-590967563698797/19900"
+            },
+            "pieces": [
+              {
+                "q_interval": [
+                  "196020402",
+                  "196020402"
+                ],
+                "coeff": [
+                  "3/79600",
+                  "-2939400/199",
+                  "282092709000000/199"
+                ],
+                "q": "196020402",
+                "r": "198969799/19900",
+                "value": "-590967563698797/19900"
+              }
+            ]
+          }
+        },
+        "q_interval": [
+          "196020402",
+          "196020402"
+        ],
+        "r_interval": [
+          "50",
+          "19800"
+        ]
+      },
+      "template": {
+        "weights": [
+          10000,
+          100,
+          100,
+          10000,
+          9799,
+          1
+        ],
+        "arcs": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            5
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            3,
+            5
+          ],
+          [
+            0,
+            4,
+            4
+          ],
+          [
+            0,
+            5,
+            5
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            1,
+            3,
+            5
+          ],
+          [
+            1,
+            4,
+            4
+          ],
+          [
+            1,
+            5,
+            5
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            5
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            2,
+            4,
+            4
+          ],
+          [
+            3,
+            3,
+            4
+          ],
+          [
+            3,
+            3,
+            5
+          ],
+          [
+            4,
+            4,
+            5
+          ]
+        ],
+        "N": 30000,
+        "K": 14997315452103,
+        "density": "1666368383567/3000000000000",
+        "margin": "-24160931073",
+        "valid": true,
+        "four_multiset_count": 126
+      },
+      "full_multisets": 126,
+      "survives_current_conjunction": false
+    },
+    {
+      "name": "equal_endpoint_five_tail_atoms",
+      "weights": [
+        30,
+        30,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "rows": [
+        14,
+        88,
+        26,
+        48,
+        97,
+        71,
+        13
+      ],
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "p": 18,
+      "r": 27,
+      "q_tail": 405,
+      "R_tail": 3645,
+      "tail_type": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "actual_gap": "146595",
+      "actual_cubic_endpoint_gap": "97995",
+      "coefficient_2_incoming_gap": "-1075905/133",
+      "coefficient_2_pair_endpoint_gap": "165825/7",
+      "conditioned_mass_gap": "703008/35",
+      "arc_transfer_gap": "-86010",
+      "coefficient_2_actual_variance_gap": "392625/7",
+      "actual_shift_gap": "48192",
+      "bounds": {
+        "joint_endpoint": "15975/4",
+        "joint_all_cuts": "35415/4",
+        "cubic_endpoint": "97995",
+        "cubic_all_cuts": "105771",
+        "fixed_weights_all_cuts": "105771"
+      },
+      "cheap_detail": {
+        "part_second_moment": 4005,
+        "part_cube_moment": 219645,
+        "heavy_part_count": 1,
+        "outside_heavy_count": 0,
+        "incoming_variance_numerator": -434022300,
+        "exact_part_cubic_incoming_margin": "6693465/133",
+        "compressed_tail_count": 4,
+        "switch_unanimous_bracket": -1269,
+        "switch_c_sink_bracket": -2133
+      },
+      "classification": {
+        "source": false,
+        "elementary_c_completion": false,
+        "elementary_b_completion": false,
+        "unanimous_type_family": false,
+        "all_vertex_marked": false,
+        "marked_reversal": false,
+        "small_pair_moment": false,
+        "two_heavy_singleton_parts": false,
+        "full_incoming_variance": false,
+        "exact_part_cubic_incoming": true,
+        "partial_type_compression": true,
+        "c_switch_to_unanimous": false,
+        "c_switch_to_sink": false,
+        "global_stability": false,
+        "full_heavy_vertex": false,
+        "dominating_arc": false,
+        "small_cyclic_shift": true,
+        "complete_alternating_001_110": false,
+        "complete_unanimous_000_111": false,
+        "001_111_uniform_I_to_P": false,
+        "001_111_uniform_P_to_I": false,
+        "001_111_conditioned_variance": false,
+        "coefficient_2_incoming": false,
+        "coefficient_2_pair_endpoint": true,
+        "coefficient_2_actual_variance": true,
+        "actual_shift_from_matching": true,
+        "conditioned_mass": true,
+        "arc_transfer_envelope": false,
+        "old_bound_global_internal": true,
+        "old_bound_joint_endpoint": true,
+        "old_bound_cubic_endpoint": true,
+        "old_bound_fixed_weights_endpoint": true,
+        "old_bound_joint_actual_group": true,
+        "old_bound_cubic_actual_group": true,
+        "old_bound_fixed_weights_actual_group": true,
+        "old_bound_pooled_tail": true,
+        "old_bound_expanded_group": true,
+        "all_cut_joint_endpoint": true,
+        "all_cut_joint_all_cuts": true,
+        "all_cut_cubic_endpoint": true,
+        "all_cut_cubic_all_cuts": true,
+        "all_cut_fixed_weights_all_cuts": true
+      },
+      "exterior_rejection": [
+        "energy"
+      ],
+      "scalar_fixed_q": {
+        "lower_gap": "74181",
+        "component": {
+          "split_moment": {
+            "minimum": "74181",
+            "winner": {
+              "q_interval": [
+                "405",
+                "405"
+              ],
+              "coeff": [
+                "29/900",
+                "-1269/10",
+                "481161/4"
+              ],
+              "q": "405",
+              "r": "198/5",
+              "value": "74181"
+            },
+            "pieces": [
+              {
+                "q_interval": [
+                  "405",
+                  "405"
+                ],
+                "coeff": [
+                  "29/900",
+                  "-1269/10",
+                  "481161/4"
+                ],
+                "q": "405",
+                "r": "198/5",
+                "value": "74181"
+              }
+            ]
+          },
+          "one_heavy_moment": {
+            "minimum": "-9189",
+            "winner": {
+              "q_interval": [
+                "405",
+                "405"
+              ],
+              "coeff": [
+                "1/100",
+                "-219/10",
+                "-7839/4"
+              ],
+              "q": "405",
+              "r": "198/5",
+              "value": "-9189"
+            },
+            "pieces": [
+              {
+                "q_interval": [
+                  "405",
+                  "405"
+                ],
+                "coeff": [
+                  "1/100",
+                  "-219/10",
+                  "-7839/4"
+                ],
+                "q": "405",
+                "r": "198/5",
+                "value": "-9189"
+              }
+            ]
+          }
+        },
+        "q_interval": [
+          "405",
+          "405"
+        ],
+        "r_interval": [
+          "15",
+          "45"
+        ]
+      },
+      "template": {
+        "weights": [
+          18,
+          12,
+          30,
+          9,
+          9,
+          9,
+          9,
+          9
+        ],
+        "arcs": [
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            7,
+            4
+          ]
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            4
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            2,
+            5
+          ],
+          [
+            0,
+            2,
+            7
+          ],
+          [
+            0,
+            3,
+            5
+          ],
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            0,
+            4,
+            6
+          ],
+          [
+            0,
+            5,
+            5
+          ],
+          [
+            0,
+            6,
+            6
+          ],
+          [
+            0,
+            7,
+            7
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            1,
+            2,
+            7
+          ],
+          [
+            1,
+            3,
+            5
+          ],
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            1,
+            4,
+            6
+          ],
+          [
+            1,
+            5,
+            5
+          ],
+          [
+            1,
+            6,
+            6
+          ],
+          [
+            1,
+            7,
+            7
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            2,
+            2,
+            5
+          ],
+          [
+            2,
+            2,
+            7
+          ],
+          [
+            2,
+            3,
+            3
+          ],
+          [
+            2,
+            3,
+            7
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            5,
+            6
+          ],
+          [
+            2,
+            6,
+            6
+          ],
+          [
+            3,
+            3,
+            4
+          ],
+          [
+            3,
+            3,
+            5
+          ],
+          [
+            3,
+            4,
+            6
+          ],
+          [
+            3,
+            5,
+            6
+          ],
+          [
+            3,
+            5,
+            7
+          ],
+          [
+            3,
+            6,
+            6
+          ],
+          [
+            3,
+            7,
+            7
+          ],
+          [
+            4,
+            4,
+            5
+          ],
+          [
+            4,
+            4,
+            6
+          ],
+          [
+            4,
+            5,
+            7
+          ],
+          [
+            4,
+            6,
+            7
+          ],
+          [
+            4,
+            7,
+            7
+          ],
+          [
+            5,
+            5,
+            6
+          ],
+          [
+            5,
+            5,
+            7
+          ],
+          [
+            6,
+            6,
+            7
+          ]
+        ],
+        "N": 105,
+        "K": 496530,
+        "density": "3678/8575",
+        "margin": "-1319355",
+        "valid": true,
+        "four_multiset_count": 330
+      },
+      "full_multisets": 330,
+      "survives_current_conjunction": false
+    },
+    {
+      "name": "attainable_continuous_center",
+      "weights": [
+        9,
+        57,
+        6,
+        12,
+        12,
+        12,
+        12
+      ],
+      "rows": [
+        6,
+        60,
+        24,
+        49,
+        97,
+        69,
+        15
+      ],
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "p": 6,
+      "r": 42,
+      "q_tail": 612,
+      "R_tail": 7128,
+      "tail_type": [
+        0,
+        1,
+        7
+      ],
+      "actual_gap": "196737",
+      "actual_cubic_endpoint_gap": "113469",
+      "coefficient_2_incoming_gap": "-116487/95",
+      "coefficient_2_pair_endpoint_gap": "101079/5",
+      "conditioned_mass_gap": "978813/49",
+      "arc_transfer_gap": "-318615",
+      "coefficient_2_actual_variance_gap": "378639/5",
+      "actual_shift_gap": "16998",
+      "bounds": {
+        "joint_endpoint": "1705203/320",
+        "joint_all_cuts": "49261221/2240",
+        "cubic_endpoint": "113469",
+        "cubic_all_cuts": "980907/7",
+        "fixed_weights_all_cuts": "980907/7"
+      },
+      "cheap_detail": {
+        "part_second_moment": 4968,
+        "part_cube_moment": 294624,
+        "heavy_part_count": 1,
+        "outside_heavy_count": 0,
+        "incoming_variance_numerator": -95046048,
+        "exact_part_cubic_incoming_margin": "7724073/95",
+        "compressed_tail_count": 5,
+        "switch_unanimous_bracket": -2556,
+        "switch_c_sink_bracket": -3150
+      },
+      "classification": {
+        "source": false,
+        "elementary_c_completion": false,
+        "elementary_b_completion": false,
+        "unanimous_type_family": false,
+        "all_vertex_marked": false,
+        "marked_reversal": false,
+        "small_pair_moment": false,
+        "two_heavy_singleton_parts": false,
+        "full_incoming_variance": false,
+        "exact_part_cubic_incoming": true,
+        "partial_type_compression": false,
+        "c_switch_to_unanimous": false,
+        "c_switch_to_sink": false,
+        "global_stability": true,
+        "full_heavy_vertex": false,
+        "dominating_arc": false,
+        "small_cyclic_shift": false,
+        "complete_alternating_001_110": false,
+        "complete_unanimous_000_111": false,
+        "001_111_uniform_I_to_P": false,
+        "001_111_uniform_P_to_I": false,
+        "001_111_conditioned_variance": false,
+        "coefficient_2_incoming": false,
+        "coefficient_2_pair_endpoint": true,
+        "coefficient_2_actual_variance": true,
+        "actual_shift_from_matching": true,
+        "conditioned_mass": true,
+        "arc_transfer_envelope": false,
+        "old_bound_global_internal": true,
+        "old_bound_joint_endpoint": true,
+        "old_bound_cubic_endpoint": true,
+        "old_bound_fixed_weights_endpoint": true,
+        "old_bound_joint_actual_group": true,
+        "old_bound_cubic_actual_group": true,
+        "old_bound_fixed_weights_actual_group": true,
+        "old_bound_pooled_tail": true,
+        "old_bound_expanded_group": true,
+        "all_cut_joint_endpoint": true,
+        "all_cut_joint_all_cuts": true,
+        "all_cut_cubic_endpoint": true,
+        "all_cut_cubic_all_cuts": true,
+        "all_cut_fixed_weights_all_cuts": true
+      },
+      "exterior_rejection": [
+        "energy"
+      ],
+      "scalar_fixed_q": {
+        "lower_gap": "113469",
+        "component": {
+          "split_moment": {
+            "minimum": "113469",
+            "winner": {
+              "q_interval": [
+                "612",
+                "612"
+              ],
+              "coeff": [
+                "49/1776",
+                "-10047/74",
+                "6890388/37"
+              ],
+              "q": "612",
+              "r": "42",
+              "value": "113469"
+            },
+            "pieces": [
+              {
+                "q_interval": [
+                  "612",
+                  "612"
+                ],
+                "coeff": [
+                  "49/1776",
+                  "-10047/74",
+                  "6890388/37"
+                ],
+                "q": "612",
+                "r": "42",
+                "value": "113469"
+              }
+            ]
+          },
+          "one_heavy_moment": {
+            "minimum": "9459",
+            "winner": {
+              "q_interval": [
+                "612",
+                "612"
+              ],
+              "coeff": [
+                "1/148",
+                "-528/37",
+                "579483/37"
+              ],
+              "q": "612",
+              "r": "42",
+              "value": "9459"
+            },
+            "pieces": [
+              {
+                "q_interval": [
+                  "612",
+                  "612"
+                ],
+                "coeff": [
+                  "1/148",
+                  "-528/37",
+                  "579483/37"
+                ],
+                "q": "612",
+                "r": "42",
+                "value": "9459"
+              }
+            ]
+          }
+        },
+        "q_interval": [
+          "612",
+          "612"
+        ],
+        "r_interval": [
+          "57/2",
+          "54"
+        ]
+      },
+      "template": {
+        "weights": [
+          6,
+          3,
+          57,
+          6,
+          12,
+          12,
+          12,
+          12
+        ],
+        "arcs": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            7,
+            4
+          ]
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            2,
+            5
+          ],
+          [
+            0,
+            2,
+            6
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            3,
+            5
+          ],
+          [
+            0,
+            4,
+            4
+          ],
+          [
+            0,
+            5,
+            5
+          ],
+          [
+            0,
+            6,
+            6
+          ],
+          [
+            0,
+            7,
+            7
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            1,
+            2,
+            6
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            1,
+            3,
+            5
+          ],
+          [
+            1,
+            4,
+            4
+          ],
+          [
+            1,
+            5,
+            5
+          ],
+          [
+            1,
+            6,
+            6
+          ],
+          [
+            1,
+            7,
+            7
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            2,
+            2,
+            5
+          ],
+          [
+            2,
+            2,
+            6
+          ],
+          [
+            2,
+            5,
+            7
+          ],
+          [
+            2,
+            6,
+            7
+          ],
+          [
+            2,
+            7,
+            7
+          ],
+          [
+            3,
+            3,
+            4
+          ],
+          [
+            3,
+            3,
+            5
+          ],
+          [
+            3,
+            4,
+            6
+          ],
+          [
+            3,
+            5,
+            6
+          ],
+          [
+            3,
+            5,
+            7
+          ],
+          [
+            3,
+            6,
+            6
+          ],
+          [
+            3,
+            7,
+            7
+          ],
+          [
+            4,
+            4,
+            5
+          ],
+          [
+            4,
+            4,
+            6
+          ],
+          [
+            4,
+            5,
+            7
+          ],
+          [
+            4,
+            6,
+            7
+          ],
+          [
+            4,
+            7,
+            7
+          ],
+          [
+            5,
+            5,
+            6
+          ],
+          [
+            5,
+            5,
+            7
+          ],
+          [
+            6,
+            6,
+            7
+          ]
+        ],
+        "N": 120,
+        "K": 763263,
+        "density": "28269/64000",
+        "margin": "-1770633",
+        "valid": true,
+        "four_multiset_count": 330
+      },
+      "full_multisets": 330,
+      "survives_current_conjunction": false
+    }
+  ],
+  "negative_endpoint_fixture_count": 1,
+  "survivor_count": 0,
+  "multisets_checked": 926,
+  "sha256": {
+    "endpoint-frontier.py": "3171a1b6a52f3ffe12ca9286c509127f96051210699dfe02506a4d7419ac5c0a",
+    "two-mark-residual.py": "a3f9a67f39776ca446c45f8015b5c40ba36631d24632b42b61664586425395fe",
+    "two-endpoint-bound.py": "10d87b98081e126c423ba488819a684d235bc9dc030132e43e0cdfc0d2295eb1",
+    "arc-transfer-envelope-check.py": "6ceb3ffc70da9925688a7709ed8a60c2f9fa553dc27eb02cafc354b7760e0e89",
+    "pair-conditioned-check.py": "1e4b82f89628c2b391e0e6448b47e728ef2b78faefc7ea753f926d68fdbdc6f1",
+    "tournament-moment-frontier.py": "6b354102faa4709e413abd2b0e7e15489ba7411afb01a5f1b32856e41dd5c005",
+    "pair-variance-coefficient.md": "e6f97de3e308a75b03e0d309dee56fe795c9f22502237c0e1c1145206b277fae",
+    "pair-heavy-bound.md": "1a4a1d6522c6eba98c34e7c2efe78e532682683c8e38b9ab02c79f90b4b76023",
+    "alternating-closure.md": "4882e45eac8cbb8dbd1eb565cad81e791ed4e66104d83405b218d05761091129",
+    "private-closure.md": "8e563e9332d5fdf4cc2a93889356a1474ded9ad38e560e377482954598757b51",
+    "pair-conditioned.md": "55fcfbb47183b40e55fd6acc3f348a94031fadc1f7c30da7f6a5b8ae04be48e3",
+    "dominating-arc.md": "9ac0026501d60fb2e2cc581d66503800a5bfec5de911e2637fe27a9412e97e9a",
+    "arc-transfer-envelope.md": "3c81d64c96a3845182c9ef2e379879e6004f3948fbe320f40d5b0e1b1c1ad131",
+    "two-mark-exterior.py": "ef53bdf5260e0b1d34ca4f19aa0194aea26940757e7dd046d00f114c5ddd12fa",
+    "two-mark-search.py": "395b94aa8268b244c63c4071e2e2b00e1df6945231374de30fb26d7c11d6b5c2"
+  },
+  "process_cpu_before_export": 0.120465,
+  "wall_before_export": 0.10550904198316857,
+  "peak_rss_bytes": 25559040,
+  "timing_scope": "process CPU through measurement, excluding final JSON export and teardown"
+}

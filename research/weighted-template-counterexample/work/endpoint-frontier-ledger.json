@@ -1,0 +1,86 @@
+{
+  "scope": "Five named exact diagnostics and scalar calibration; no profile or orientation search.",
+  "allocation_process_cpu_seconds": 10,
+  "allocation_rss_bytes": 200000000,
+  "single_worker": true,
+  "attempt": [
+    {
+      "id": 1,
+      "status": "IMPORT_FAILURE_BEFORE_CALIBRATION",
+      "source": "endpoint-frontier-initial.py",
+      "source_sha256": "8cea5a3caaf0f6ad470f65d4b2e6a2f158f629dfabc15e4936d4586bea94f101",
+      "original_invoked_path": "endpoint-frontier.py",
+      "command": "UV_CACHE_DIR=/private/tmp/weighted-template-uv-cache PYTHONPYCACHEPREFIX=/private/tmp/turan-pycache uv run --no-project python -c 'import resource,runpy; resource.setrlimit(resource.RLIMIT_CPU,(2,2)); runpy.run_path(\"research/weighted-template-counterexample/work/endpoint-frontier.py\",run_name=\"__main__\")'",
+      "cpu_limit_installation": "resource.setrlimit runs before runpy.run_path and before the failing imported helper.",
+      "python_soft_and_hard_cpu_limit_seconds": 2,
+      "budget_charge_seconds": 2,
+      "process_cpu_measurement": null,
+      "peak_rss_measurement": null,
+      "error": "ImportError: cannot import name 'inspect' from 'template' (unknown location)",
+      "trace": [
+        "endpoint-frontier.py main: load('frontier_transfer', 'arc-transfer-envelope-check.py')",
+        "endpoint-frontier.py load: spec.loader.exec_module(module)",
+        "arc-transfer-envelope-check.py line 14: from template import inspect"
+      ],
+      "mathematical_work": "No calibration, scalar minimization, or fixture construction reached.",
+      "repair": "Add import sys and sys.path.insert(0, str(HERE)) before loading frozen local helpers.",
+      "timing_limitation": "No timer or RSS export was reached. The full two-second configured CPU allowance is charged conservatively; this is not a measured runtime."
+    },
+    {
+      "id": 2,
+      "status": "PASS",
+      "source": "endpoint-frontier.py",
+      "source_sha256": "3171a1b6a52f3ffe12ca9286c509127f96051210699dfe02506a4d7419ac5c0a",
+      "result": "endpoint-frontier-result.json",
+      "result_sha256": "fa570d36f626886a5187f17ec31ea71566b022946eb5c0f25f3e77be71cc92bd",
+      "command": "UV_CACHE_DIR=/private/tmp/weighted-template-uv-cache PYTHONPYCACHEPREFIX=/private/tmp/turan-pycache /usr/bin/time -l uv run --no-project python -c 'import resource,runpy; resource.setrlimit(resource.RLIMIT_CPU,(2,2)); runpy.run_path(\"research/weighted-template-counterexample/work/endpoint-frontier.py\",run_name=\"__main__\")'",
+      "python_soft_and_hard_cpu_limit_seconds": 2,
+      "budget_charge_seconds": 2,
+      "process_cpu_before_export_seconds": 0.120465,
+      "body_wall_before_export_seconds": 0.10550904198316857,
+      "python_peak_rss_before_export_bytes": 25559040,
+      "complete_wrapper_report": {
+        "user_seconds_reported_to_0_01": 0.12,
+        "system_seconds_reported_to_0_01": 0.01,
+        "real_seconds_reported_to_0_01": 0.13,
+        "maximum_rss_bytes": 25755648,
+        "scope": "uv wrapper and Python execution as reported by /usr/bin/time -l"
+      },
+      "timing_limitation": "The precise process counter precedes JSON export and teardown. The external report covers the command but reports CPU and wall time to hundredths of a second.",
+      "mathematical_work": "12 scalar domains; 3900 rational q/r checks; 64 equal-atom profiles; 16 near-cycle identity evaluations; 15 evaluations of three quartic identities; five actual templates and 926 four-multisets."
+    }
+  ],
+  "prelaunch_source_review_repairs": [
+    "Use not exterior_status, since the frozen function returns a list rather than None.",
+    "Scale the two final complete integer profiles by three to meet the frozen balanced-C3 helper's total-divisible-by-three requirement."
+  ],
+  "producer_budget_charge_seconds": 4,
+  "independent_review_planned_aggregate_seconds": 1,
+  "independent_review_attempt": [
+    {
+      "status": "REVIEW_SERIALIZATION_FAILURE",
+      "source": "endpoint-frontier-review-initial.py",
+      "result": "endpoint-frontier-review-failure.json",
+      "process_cpu_before_export_seconds": 0.045348,
+      "peak_rss_bytes": 29999104,
+      "cpu_hard_limit_seconds": 1,
+      "error": "The reused receiver compared the stored exact margin string with a numeric Fraction.",
+      "repair": "Normalize the reviewer input margin through Fraction; no producer source or data change."
+    },
+    {
+      "status": "PASS",
+      "source": "endpoint-frontier-review.py",
+      "result": "endpoint-frontier-review.json",
+      "process_cpu_before_export_seconds": 0.061823,
+      "peak_rss_bytes": 29982720,
+      "cpu_hard_limit_seconds": 1
+    }
+  ],
+  "independent_review_recorded_process_cpu_sum_seconds": 0.107171,
+  "independent_review_budget_charge_seconds": 2,
+  "independent_review_result": "endpoint-frontier-review.json",
+  "conservative_total_configured_cpu_allowance_seconds": 6,
+  "sum_of_available_pre_export_process_measurements_seconds": 0.227636,
+  "precision_note": "Budget charges sum the four configured CPU allowances, not measured totals. The initial producer failure has no measured CPU/RSS record. The three measured intervals precede export and teardown and do not supply an aggregate measurement including that initial failure. Analytic review phases used no mathematical execution.",
+  "earlier_sources_modified": false
+}
