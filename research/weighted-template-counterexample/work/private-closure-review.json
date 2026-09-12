@@ -1,0 +1,361 @@
+{
+  "aggregate_measurement_qualification": "The two checker values are total Python process CPU before export; the helper is its reported interval with unspecified boundaries. Bookkeeping reads are not included.",
+  "analytic_checks": [
+    "All repair optima and ties covered",
+    "Zero core and zero total conventions correct",
+    "v=0 and z=2v boundaries covered",
+    "Completion is exact one-pair saturation with fixed core scores",
+    "Variance payment and quadratic normalization correct",
+    "Both discriminant branches strictly positive on their closed domains",
+    "Actual-template domination and arbitrary real-weight scope established",
+    "Sixteenth-pair ledger and twelve remaining pairs consistent with preceding report"
+  ],
+  "counts": {
+    "ac_completion": 110,
+    "four_label_multisets": 164979,
+    "large_z_completion": 152,
+    "negative_linear_discriminant": 95,
+    "nonnegative_linear_discriminant": 68,
+    "old_transfer": 97,
+    "original": 818,
+    "receiver_templates": 1399,
+    "scalar_boundary_checks": 4,
+    "shared_completion": 63,
+    "strict_completion": 325,
+    "strict_variance_closure": 159,
+    "transformed_001_101": 97,
+    "variance_reference": 159,
+    "zero_core": 237
+  },
+  "dependencies": {
+    "adjacent-two-type-check.py": "e677581e09756f47c3c57e1ae2e41c8edadc4896130eabb1d2a1004c3387d478",
+    "matching-theorem.md": "5b8eff8b0d7f1e25ceeda1e4236b217944e99481382ff4f5e5a89e0fc0835e74",
+    "missing-pair.md": "7bdfeeb7b4281321e36d7622504d4c9f874826be6334b8df6bfda5bbe2f23726",
+    "pair-variance-extension-review.md": "25485cb544d56826d1d3d9ca92bdccd5a0db1bcd13bef3160092256900ab0a04",
+    "pair-variance-extension.md": "4d1ed4c7bc85998a4e9f2b421c913e61900c7560c6b88a1d0294133018f65ced",
+    "private-extension.md": "2c2fae128546ef9aa088fe6d408b7415fc64eb4ddf8376053ebe25c6c516c819",
+    "private-tail-bound.md": "0d3de33a33eb83a8a04cd8deb1fee7f87f21037de3abe4bbb71e6c6d70672dca",
+    "template.py": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db"
+  },
+  "failed_numerical_process_runs": [],
+  "identities": [
+    "completion_payment_quadratic",
+    "positive_discriminant_factorization",
+    "negative_linear_factor_comparison",
+    "unit_interval_quadratic_bound",
+    "discriminant_square_completion"
+  ],
+  "independent_analytic_reviewer": "/root/missing_pair/cover_review/one_arc_audit",
+  "independent_analytic_status": "PASS",
+  "independent_replay": {
+    "command": "UV_CACHE_DIR=/private/tmp/weighted-template-uv-cache PYTHONPYCACHEPREFIX=/private/tmp/turan-pycache uv run --no-project research/weighted-template-counterexample/work/private-closure-check.py /private/tmp/private-closure-independent.json",
+    "output_path": "/private/tmp/private-closure-independent.json",
+    "output_sha256": "f52c3120de5d75191dfe73c951944441626c4b7b3ba6251f08789cb0012ac120",
+    "resources": {
+      "checking_cpu_seconds": 0.140465,
+      "peak_rss_bytes": 23117824,
+      "process_cpu_seconds": 0.163989
+    }
+  },
+  "native_solver_runs": 0,
+  "older_files_edited": false,
+  "payload_comparison": {
+    "all_dependency_hashes_current": true,
+    "excluded_fields": [
+      "process_cpu_seconds",
+      "checking_cpu_seconds",
+      "peak_rss_bytes"
+    ],
+    "status": "PASS"
+  },
+  "primary_resources": {
+    "checking_cpu_seconds": 0.139439,
+    "peak_rss_bytes": 23134208,
+    "process_cpu_seconds": 0.162893
+  },
+  "prior_helper": {
+    "peak_rss_bytes": 21610496,
+    "reported_cpu_seconds": 0.000979,
+    "timing_scope": "Timer boundaries are not preserved in the durable helper record; startup-inclusive process CPU is not asserted."
+  },
+  "recorded_math_cpu_seconds_including_helper": 0.327861,
+  "retained": {
+    "negative_linear": {
+      "certificate": {
+        "edges": [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            2,
+            2,
+            3
+          ]
+        ],
+        "weights": [
+          1,
+          1,
+          2,
+          1
+        ]
+      },
+      "completed_certificate": {
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            2,
+            2,
+            3
+          ]
+        ],
+        "weights": [
+          1,
+          1,
+          2,
+          1
+        ]
+      },
+      "numerator": 60,
+      "reference_numerator": 63,
+      "score_variance": "6/5",
+      "strict_deficit_lower": "39/8",
+      "total": 5
+    },
+    "nonnegative_linear": {
+      "certificate": {
+        "edges": [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            4
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            1,
+            4,
+            4
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            3,
+            4,
+            4
+          ]
+        ],
+        "weights": [
+          1,
+          1,
+          4,
+          1,
+          2
+        ]
+      },
+      "completed_certificate": {
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            4
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            1,
+            4,
+            4
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            3,
+            4,
+            4
+          ]
+        ],
+        "weights": [
+          1,
+          1,
+          4,
+          1,
+          2
+        ]
+      },
+      "numerator": 360,
+      "reference_numerator": 363,
+      "score_variance": "68/9",
+      "strict_deficit_lower": "11/2",
+      "total": 9
+    }
+  },
+  "reviewed_artifacts": {
+    "private-closure-check.py": "fb4c5b408422e3149d232505def8d73773bfa3e684b3f1c2e77c19ca7e982b96",
+    "private-closure-result.json": "6f2139c1230b31b5c5b725039b35974fd88fdef3678b9cfaba45d8971ed3d5eb",
+    "private-closure-review.md": "22cef4d97eb9c4561b37984225132f66a396db004ffe1e90a173d9bf74e97435",
+    "private-closure.md": "8e563e9332d5fdf4cc2a93889356a1474ded9ad38e560e377482954598757b51"
+  },
+  "reviewer": "/root/missing_pair/cover_review",
+  "scope": "Complete arbitrary-support 100/101 exclusion for nonnegative real weights; strict when all three core weights are positive. Sixteenth closed pair of 28; twelve remain unexcluded.",
+  "search_runs": 0,
+  "status": "PASS",
+  "two_checker_process_cpu_seconds": 0.326882
+}

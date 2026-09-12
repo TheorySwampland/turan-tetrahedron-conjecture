@@ -1,0 +1,318 @@
+{
+  "status": "PASS",
+  "scope": "Entire100/101 family, arbitrary nonnegative real weights; strict for positive core",
+  "identities": [
+    "completion_payment_quadratic",
+    "positive_discriminant_factorization",
+    "negative_linear_factor_comparison",
+    "unit_interval_quadratic_bound",
+    "discriminant_square_completion"
+  ],
+  "counts": {
+    "receiver_templates": 1399,
+    "four_label_multisets": 164979,
+    "original": 818,
+    "zero_core": 237,
+    "strict_completion": 325,
+    "ac_completion": 110,
+    "shared_completion": 63,
+    "variance_reference": 159,
+    "negative_linear_discriminant": 95,
+    "strict_variance_closure": 159,
+    "large_z_completion": 152,
+    "transformed_001_101": 97,
+    "old_transfer": 97,
+    "nonnegative_linear_discriminant": 68,
+    "scalar_boundary_checks": 4
+  },
+  "retained": {
+    "negative_linear": {
+      "certificate": {
+        "weights": [
+          1,
+          1,
+          2,
+          1
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            2,
+            2,
+            3
+          ]
+        ]
+      },
+      "completed_certificate": {
+        "weights": [
+          1,
+          1,
+          2,
+          1
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            2,
+            2,
+            3
+          ]
+        ]
+      },
+      "numerator": 60,
+      "total": 5,
+      "reference_numerator": 63,
+      "score_variance": "6/5",
+      "strict_deficit_lower": "39/8"
+    },
+    "nonnegative_linear": {
+      "certificate": {
+        "weights": [
+          1,
+          1,
+          4,
+          1,
+          2
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            4
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            1,
+            4,
+            4
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            3,
+            4,
+            4
+          ]
+        ]
+      },
+      "completed_certificate": {
+        "weights": [
+          1,
+          1,
+          4,
+          1,
+          2
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            4
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            1,
+            4,
+            4
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            3,
+            4,
+            4
+          ]
+        ]
+      },
+      "numerator": 360,
+      "total": 9,
+      "reference_numerator": 363,
+      "score_variance": "68/9",
+      "strict_deficit_lower": "11/2"
+    }
+  },
+  "process_cpu_seconds": 0.162893,
+  "checking_cpu_seconds": 0.139439,
+  "peak_rss_bytes": 23134208,
+  "source_sha256": "fb4c5b408422e3149d232505def8d73773bfa3e684b3f1c2e77c19ca7e982b96",
+  "dependencies": {
+    "adjacent-two-type-check.py": "e677581e09756f47c3c57e1ae2e41c8edadc4896130eabb1d2a1004c3387d478",
+    "template.py": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db",
+    "private-extension.md": "2c2fae128546ef9aa088fe6d408b7415fc64eb4ddf8376053ebe25c6c516c819",
+    "private-tail-bound.md": "0d3de33a33eb83a8a04cd8deb1fee7f87f21037de3abe4bbb71e6c6d70672dca",
+    "pair-variance-extension.md": "4d1ed4c7bc85998a4e9f2b421c913e61900c7560c6b88a1d0294133018f65ced",
+    "pair-variance-extension-review.md": "25485cb544d56826d1d3d9ca92bdccd5a0db1bcd13bef3160092256900ab0a04",
+    "matching-theorem.md": "5b8eff8b0d7f1e25ceeda1e4236b217944e99481382ff4f5e5a89e0fc0835e74"
+  },
+  "prior_helpers": [
+    {
+      "process_cpu_seconds": 0.000979,
+      "peak_rss_bytes": 21610496,
+      "purpose": "Three independent exact identities for the scalar discriminant proof"
+    }
+  ],
+  "failed_process_runs": [],
+  "search_runs": 0
+}
