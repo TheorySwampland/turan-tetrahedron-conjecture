@@ -1,0 +1,33 @@
+{
+  "issue": "Unjustified forced outgoing membership for a sole heavy tail atom",
+  "discovered_by": "independent source review before publication",
+  "classification": "campaign scope defect; execution completed normally",
+  "affected_source": "endpoint-feasibility.py",
+  "affected_source_sha256": "70b11665f8153b4017485df3f352dd994247b203a5bd619bdb968b78b2f99e01",
+  "affected_result": "endpoint-feasibility-profile-result.json",
+  "affected_result_sha256": "2be4cebde5c743da0470c2b39439da346a1bfee168ee3f5596cf4cb6dc9b49dd",
+  "as_run_restriction": "Every individual heavy tail atom was required to be in the marked endpoint's outgoing subset, even when it was the only individual heavy atom.",
+  "valid_theorem_requirement": "Force the other heavy atom into the marked out-row only when there are two individual heavy atoms and the marked endpoint is one of them.",
+  "impact": "The intended one-heavy cyclic intermediary family was omitted. The zero-negative-envelope result concerns only the narrower as-run heuristic restriction and does not assess the intended complete assignment objective.",
+  "preserved_run": {
+    "coarse_profiles": 1696,
+    "unique_profile_evaluations": 4432,
+    "coordinate_sweeps_completed": 8,
+    "coordinate_proposals": 7413,
+    "negative_envelope_profiles": 0,
+    "total_process_cpu_seconds": 1.025665,
+    "peak_rss_bytes": 34684928,
+    "execution_failure": false
+  },
+  "resolution": {
+    "parent_authorization": "One corrected run of the same planned profile campaign; no additional weight refinement.",
+    "new_source": "endpoint-feasibility-corrected.py",
+    "new_result": "endpoint-feasibility-corrected.json",
+    "fix": "constraints and len(heavy) == 2 and 0 in heavy",
+    "added_calibration": [
+      "single heavy cyclic incoming intermediary",
+      "two heavy atoms with the other forced into the marked out-row"
+    ],
+    "old_source_and_result_immutable": true
+  }
+}

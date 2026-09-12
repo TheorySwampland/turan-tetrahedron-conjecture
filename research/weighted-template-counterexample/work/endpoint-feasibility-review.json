@@ -1,0 +1,266 @@
+{
+  "status": "PASS_WITH_SCOPE_DEFECT",
+  "failures": [],
+  "counts": {
+    "all_attainable_mass_pairs": 1496,
+    "retained_templates": 6,
+    "four_multisets": 5726,
+    "completed_scalar_bounds": 54,
+    "completed_cheap_predicates": 84,
+    "orientation_switch_identities": 12,
+    "saved_envelope_bounds": 42,
+    "calibration_distinct_mass_pairs": 160,
+    "calibration_nearest_minima": 34,
+    "calibration_endpoint_mask_pairs_represented": 1256,
+    "negative_excluded_calibration": 1,
+    "forced_membership_scope_fixtures": 2
+  },
+  "records": [
+    {
+      "labels": 7,
+      "weights": [
+        237,
+        233,
+        240,
+        4,
+        4,
+        1,
+        1
+      ],
+      "p": 10,
+      "r": 244,
+      "exact_minimum_under_as_run_restriction": "414257313/250",
+      "minimizing_mass_pairs": [
+        [
+          10,
+          244
+        ]
+      ],
+      "forced_heavy_tail_mask": 0,
+      "full_template_H": 23982642,
+      "global_rejection": [
+        "cycle_ball"
+      ],
+      "cheap_rejection": [
+        "partial_type_compression"
+      ]
+    },
+    {
+      "labels": 8,
+      "weights": [
+        238,
+        235,
+        240,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "p": 7,
+      "r": 242,
+      "exact_minimum_under_as_run_restriction": "291185547/247",
+      "minimizing_mass_pairs": [
+        [
+          7,
+          242
+        ]
+      ],
+      "forced_heavy_tail_mask": 0,
+      "full_template_H": 16640991,
+      "global_rejection": [
+        "cycle_ball"
+      ],
+      "cheap_rejection": [
+        "partial_type_compression"
+      ]
+    },
+    {
+      "labels": 9,
+      "weights": [
+        242,
+        236,
+        236,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "p": 6,
+      "r": 242,
+      "exact_minimum_under_as_run_restriction": "245695695/242",
+      "minimizing_mass_pairs": [
+        [
+          6,
+          242
+        ]
+      ],
+      "forced_heavy_tail_mask": 0,
+      "full_template_H": 13822839,
+      "global_rejection": [
+        "cycle_ball"
+      ],
+      "cheap_rejection": []
+    },
+    {
+      "labels": 10,
+      "weights": [
+        235,
+        229,
+        240,
+        4,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "p": 16,
+      "r": 245,
+      "exact_minimum_under_as_run_restriction": "667824891/256",
+      "minimizing_mass_pairs": [
+        [
+          16,
+          245
+        ]
+      ],
+      "forced_heavy_tail_mask": 0,
+      "full_template_H": 35352477,
+      "global_rejection": [],
+      "cheap_rejection": [
+        "partial_type_compression"
+      ]
+    },
+    {
+      "labels": 11,
+      "weights": [
+        233,
+        225,
+        240,
+        4,
+        4,
+        4,
+        4,
+        3,
+        1,
+        1,
+        1
+      ],
+      "p": 22,
+      "r": 247,
+      "exact_minimum_under_as_run_restriction": "923645991/262",
+      "minimizing_mass_pairs": [
+        [
+          22,
+          247
+        ]
+      ],
+      "forced_heavy_tail_mask": 0,
+      "full_template_H": 41799105,
+      "global_rejection": [],
+      "cheap_rejection": [
+        "partial_type_compression"
+      ]
+    },
+    {
+      "labels": 12,
+      "weights": [
+        233,
+        225,
+        240,
+        4,
+        4,
+        4,
+        3,
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "p": 22,
+      "r": 247,
+      "exact_minimum_under_as_run_restriction": "462401304/131",
+      "minimizing_mass_pairs": [
+        [
+          22,
+          247
+        ]
+      ],
+      "forced_heavy_tail_mask": 0,
+      "full_template_H": 47898162,
+      "global_rejection": [],
+      "cheap_rejection": [
+        "partial_type_compression"
+      ]
+    }
+  ],
+  "passed_retained_checks": true,
+  "producer_source_sha256": "70b11665f8153b4017485df3f352dd994247b203a5bd619bdb968b78b2f99e01",
+  "producer_result_sha256": "2be4cebde5c743da0470c2b39439da346a1bfee168ee3f5596cf4cb6dc9b49dd",
+  "dependencies": {
+    "two-mark-residual.py": "a3f9a67f39776ca446c45f8015b5c40ba36631d24632b42b61664586425395fe",
+    "two-mark-exterior.py": "ef53bdf5260e0b1d34ca4f19aa0194aea26940757e7dd046d00f114c5ddd12fa",
+    "two-mark-search.py": "395b94aa8268b244c63c4071e2e2b00e1df6945231374de30fb26d7c11d6b5c2",
+    "tournament-moment-frontier.py": "6b354102faa4709e413abd2b0e7e15489ba7411afb01a5f1b32856e41dd5c005",
+    "pair-variance-extension.md": "4d1ed4c7bc85998a4e9f2b421c913e61900c7560c6b88a1d0294133018f65ced",
+    "pair-heavy-bound.md": "1a4a1d6522c6eba98c34e7c2efe78e532682683c8e38b9ab02c79f90b4b76023",
+    "pair-variance-coefficient.md": "e6f97de3e308a75b03e0d309dee56fe795c9f22502237c0e1c1145206b277fae"
+  },
+  "independent_helper_sha256": {
+    "two-mark-residual-review.py": "f99a24d06a3e8f8b22eb5d86b4a853ed625e1401215f85030111cc194ba4a848",
+    "two-mark-exterior-review.py": "3a62180ae9b7a2d058d1c7dc893e599e6ef61d6141119c48ab9966340da6a204",
+    "template.py": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db"
+  },
+  "producer_count": {
+    "coarse_profiles_started": 1696,
+    "profile_requests": 9109,
+    "unique_profile_evaluations": 4432,
+    "profile_rejected_small_pair_moment": 599,
+    "coarse_profiles_completed": 1696,
+    "profile_rejected_no_eligible_endpoint_rows": 795,
+    "profile_rejected_two_heavy_mark_excluded": 96,
+    "profile_with_endpoint_assignment": 2942,
+    "endpoint_pairs_evaluated": 107209,
+    "p_sums_examined": 60808,
+    "incumbent_updates": 211,
+    "coordinate_proposals_completed": 7413,
+    "cache_hit": 4677
+  },
+  "scope_defect": {
+    "omitted_single_heavy_profile": [
+      230,
+      230,
+      250,
+      3,
+      3,
+      2,
+      2
+    ],
+    "p": 10,
+    "r": 250,
+    "P_mask": 30,
+    "C_mask": 1,
+    "omitted_profile_envelope": "444182907/260",
+    "two_heavy_forced_fixture": [
+      7,
+      1,
+      6,
+      1,
+      1
+    ],
+    "forced_p": 6,
+    "forced_P_mask": 1
+  },
+  "producer_total_process_cpu_seconds": 1.025665,
+  "numerical_profile_campaign_rerun": false,
+  "producer_routines_imported": false,
+  "scope": "All six saved profiles: every attainable mass pair satisfying actual extra forced-heavy restriction; all saved envelope and completed-template bounds, exact full receivers and predicates. Aggregate stream counts checked for consistency only. Single-heavy forcing is an unjustified search restriction, not a theorem consequence.",
+  "total_process_cpu_seconds": 0.131261,
+  "wall_seconds_since_first_import": 0.12130137498024851,
+  "peak_rss_bytes": 29261824,
+  "review_source_sha256": "c9bbe2966d9d6ac67a94890fbe93eb411e56788f3ac7ba06d83eabe1418fae99"
+}
