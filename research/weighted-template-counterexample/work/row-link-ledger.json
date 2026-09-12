@@ -1,0 +1,157 @@
+{
+  "status": "FROZEN_UNSAT_VERIFIED_FIXED_SEED",
+  "scope": "Exact maximum W=80 for the fixed RBRB twelve-label unit-weight seed; retain all old edges and omit every xxi edge. No general weighted-template bound follows.",
+  "mathematical_preflight_invocations": 1,
+  "native_solver_invocations": 1,
+  "native_proof_checker_invocations": 2,
+  "censored_proof_checker_invocations": 1,
+  "mathematical_replays": 0,
+  "independent_review_mathematical_invocations": 0,
+  "prelaunch_correction": "Child cleanup and resource/hash setup were corrected before execution; recovery watchdog offset was corrected before its one checker invocation. No mathematical source change or failed mathematical preflight.",
+  "budget": {
+    "aggregate_cpu_seconds": 12,
+    "memory_bytes": 200000000,
+    "workers": 1
+  },
+  "external_timing": [
+    {
+      "file": "row-link-preflight.time",
+      "real": "0.10",
+      "user": "0.07",
+      "sys": "0.01"
+    },
+    {
+      "file": "row-link-pilot.time",
+      "real": "5.45",
+      "user": "5.22",
+      "sys": "0.35"
+    },
+    {
+      "file": "row-link-proof-recovery.time",
+      "real": "3.27",
+      "user": "3.25",
+      "sys": "0.17"
+    }
+  ],
+  "complete_command_cpu_seconds_at_displayed_precision": "9.07",
+  "internal_aggregate_cpu_seconds_before_export": "8.934443",
+  "internal_timer_scope": "Sum of invocation-body timers; excludes initial interpreter/import work and final export/teardown. Metadata assembly is not included in these three timed invocations.",
+  "combined_peak_rss_upper_bytes": 106938368,
+  "formula_variables": 899,
+  "formula_clauses": 8076,
+  "pair_link_variables": 78,
+  "legality_clauses": 184,
+  "strict_link_threshold": 81,
+  "exact_link_maximum": 80,
+  "seed_Q": 12,
+  "seed_K": 960,
+  "candidate_template": null,
+  "preflight_receiver_objects": 8,
+  "preflight_four_multisets": 10765,
+  "source_dependency": {
+    "template.py": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db",
+    "constructive-cayley.py": "732e6bf0bd50854cced715d27d53d469a646d0d54335084f98f725affd62a03b"
+  },
+  "artifact": {
+    "row-link-model.py": {
+      "bytes": 8236,
+      "sha256": "2dd57647be2d0d5909e3b57ceb612ecda25eea78606e3fd2042702eef1762a17"
+    },
+    "row-link-pilot-check.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "row-link-pilot-command.log": {
+      "bytes": 122,
+      "sha256": "a8e4ffdb6db361668cf4b1ec353b22cacc67ed226f392b1c8642e96749ca19fd"
+    },
+    "row-link-pilot-model.py": {
+      "bytes": 8236,
+      "sha256": "2dd57647be2d0d5909e3b57ceb612ecda25eea78606e3fd2042702eef1762a17"
+    },
+    "row-link-pilot-run.json": {
+      "bytes": 12839,
+      "sha256": "1277efa6c7edbd4e3ea206a6a693a17fc1439fce03315fd0eaeec3cb015b76e1"
+    },
+    "row-link-pilot-runner.py": {
+      "bytes": 9911,
+      "sha256": "f478da284d2ee060045f8903b81479af51a0dd2cb8442e34587009dc52752ebe"
+    },
+    "row-link-pilot.cnf": {
+      "bytes": 123089,
+      "sha256": "1887006378e874906ee168d199497b45903b947abb191ec34cef5d7a943a9355"
+    },
+    "row-link-pilot.drat": {
+      "bytes": 7965360,
+      "sha256": "2a6f049a56a003f3b3f76dbe88a34d65d956e3a110a9db4c0a82696c06d50035"
+    },
+    "row-link-pilot.log": {
+      "bytes": 20982,
+      "sha256": "a8d4f99b2af57865ebbfed233b97dc238732cf4b5cc5ab5c31da902cb92fcd70"
+    },
+    "row-link-pilot.time": {
+      "bytes": 753,
+      "sha256": "96534d855ef26b5984c14a835778861559f28437b6c198b0ebcfa786c8012b75"
+    },
+    "row-link-preflight-command.log": {
+      "bytes": 123,
+      "sha256": "ba54bb759dd4a2c63b7c38867db0dbbb3f5bbb46297edaefa761931018d733d1"
+    },
+    "row-link-preflight-model.py": {
+      "bytes": 8236,
+      "sha256": "2dd57647be2d0d5909e3b57ceb612ecda25eea78606e3fd2042702eef1762a17"
+    },
+    "row-link-preflight-result.json": {
+      "bytes": 113586,
+      "sha256": "82829e5a1f1392866b90b249010e54814051b00425d94b1b81de2ac76c69ed91"
+    },
+    "row-link-preflight-run.json": {
+      "bytes": 1659,
+      "sha256": "db44e1a279e07818640e68268155f6bbbaf52dfb11b28d303a9b213c2c318d81"
+    },
+    "row-link-preflight-runner.py": {
+      "bytes": 9911,
+      "sha256": "f478da284d2ee060045f8903b81479af51a0dd2cb8442e34587009dc52752ebe"
+    },
+    "row-link-preflight.time": {
+      "bytes": 753,
+      "sha256": "6859fe29b2e3903a9cf2684f0aa08b8b3a1e25cdc34296ce92abc2b639605577"
+    },
+    "row-link-proof-recovery-command.log": {
+      "bytes": 132,
+      "sha256": "d0057b9acd18b630f61d2ab8527583fbdbfce85b1e44d55ce41eff4bd477c86d"
+    },
+    "row-link-proof-recovery-result.json": {
+      "bytes": 2385,
+      "sha256": "48036dfd9d9dcb1d976d04ae67f23128bcd25c23d79745a1043442ad9e63c4d3"
+    },
+    "row-link-proof-recovery-snapshot.py": {
+      "bytes": 5322,
+      "sha256": "be18bf02a3d14e24e5a6555de70476744d69917e2609d81eec77a822012540fc"
+    },
+    "row-link-proof-recovery.log": {
+      "bytes": 458,
+      "sha256": "1e47df0686470c24c7fa5a7592b52f70d0f5d76276d8e75aa72de530ce3e006f"
+    },
+    "row-link-proof-recovery.py": {
+      "bytes": 5322,
+      "sha256": "be18bf02a3d14e24e5a6555de70476744d69917e2609d81eec77a822012540fc"
+    },
+    "row-link-proof-recovery.time": {
+      "bytes": 753,
+      "sha256": "049aa264a1e6db5be1ca78a2c94851e40bd9e78879d4db829c160742cf40b2df"
+    },
+    "row-link-review.md": {
+      "bytes": 14248,
+      "sha256": "949d446049e3a171454f36b2e79c4f32abb0d2b593aeed6382c6e53129c255d7"
+    },
+    "row-link-run.py": {
+      "bytes": 9911,
+      "sha256": "f478da284d2ee060045f8903b81479af51a0dd2cb8442e34587009dc52752ebe"
+    },
+    "row-link.md": {
+      "bytes": 9782,
+      "sha256": "04a0d3ba51fa22234ae3eaf37a4fef97dc4a9cb2d910389440765a143dcece55"
+    }
+  }
+}

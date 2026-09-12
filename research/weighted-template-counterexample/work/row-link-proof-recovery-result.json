@@ -1,0 +1,49 @@
+{
+  "status": "UNSAT_VERIFIED",
+  "native_solver_invocations": 0,
+  "native_proof_checker_invocations": 1,
+  "worker_count": 1,
+  "prior_external_cpu_seconds_at_displayed_precision": "5.65",
+  "route_cpu_allocation_seconds": 12,
+  "native_cpu_limit_seconds": 5,
+  "recovery_cpu_watchdog_seconds": 6.0,
+  "external_command_reserve_seconds": 0.35,
+  "memory_allowance_bytes": 200000000,
+  "source_sha256": "be18bf02a3d14e24e5a6555de70476744d69917e2609d81eec77a822012540fc",
+  "input_sha256": {
+    "row-link-pilot-runner.py": "f478da284d2ee060045f8903b81479af51a0dd2cb8442e34587009dc52752ebe",
+    "constructive-cayley.py": "732e6bf0bd50854cced715d27d53d469a646d0d54335084f98f725affd62a03b",
+    "row-link-pilot.cnf": "1887006378e874906ee168d199497b45903b947abb191ec34cef5d7a943a9355",
+    "row-link-pilot.drat": "2a6f049a56a003f3b3f76dbe88a34d65d956e3a110a9db4c0a82696c06d50035",
+    "row-link-pilot-run.json": "1277efa6c7edbd4e3ea206a6a693a17fc1439fce03315fd0eaeec3cb015b76e1"
+  },
+  "checker_binary_sha256": "f58f63b0f76945d4c4c9ff6e87afaf870f579e67c0f7cca589492df8fc7ebd47",
+  "proof_check": {
+    "command": [
+      "/Users/Reiko/.local/bin/drat-trim",
+      "/Users/Reiko/Project/Research/turan-tetrahedron-conjecture/research/weighted-template-counterexample/work/row-link-pilot.cnf",
+      "/Users/Reiko/Project/Research/turan-tetrahedron-conjecture/research/weighted-template-counterexample/work/row-link-pilot.drat",
+      "-t",
+      "5"
+    ],
+    "returncode": 0,
+    "censor_reason": null,
+    "maximum_polled_rss_bytes": 68747264,
+    "native_cpu_limit_seconds": 5,
+    "outer_wall_limit_seconds": 6,
+    "wall_seconds": 3.1958206659764983,
+    "child_cpu_seconds_including_monitor": 3.2906940000000002,
+    "maximum_child_rss_bytes": 68812800
+  },
+  "native_proof_checker_launch_attempts": 1,
+  "proof_verified": true,
+  "log_sha256": "1e47df0686470c24c7fa5a7592b52f70d0f5d76276d8e75aa72de530ce3e006f",
+  "producer_cpu_seconds_before_export": 0.079771,
+  "reaped_child_cpu_seconds": 3.2906940000000002,
+  "aggregate_cpu_seconds_before_export": 3.3704650000000003,
+  "wall_seconds_before_export": 3.215187333000358,
+  "producer_peak_rss_bytes": 34439168,
+  "child_peak_rss_bytes": 68812800,
+  "combined_peak_rss_upper_bytes": 103251968,
+  "measurement_scope": "Invocation body before final export; full command is externally timed. No model generation or solver rerun."
+}
