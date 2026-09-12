@@ -1,0 +1,246 @@
+{
+  "schema": "row-large-cross-ledger-v1",
+  "status": "ANALYTIC_PROGRESS_AND_VERIFIED_EXACT_TARGET_EXCLUSION",
+  "prior_report_commit": "2a61ee7",
+  "analytic_commits": {
+    "high_centered_equality_and_large_cross": "6d5aef9",
+    "final_diagonal_thirteen_stratum": "4df0fce"
+  },
+  "source_commit": "789b118",
+  "execution_commit": "cbd3b52",
+  "counterexample_found": false,
+  "best_actual_verified_limiting_density": "5/9",
+  "complete_four_row_route_exclusion": false,
+  "ordinary_turan_conjecture_resolved": false,
+  "theorem_scope": "Actual old-pair links on the fixed ordered twelve-label RBRB equality seed, homogeneous weights within each of four rows, one new label, and omitted outgoing repeated-new-label xxi.",
+  "proper_support_orders_closed": [
+    1,
+    2,
+    3
+  ],
+  "complete_remaining_criterion": "det(C)<0 and adj(C)*1>0 componentwise, C=5J-A; requires actual legal link.",
+  "improving_candidate_conditions": {
+    "all_four_row_masses_positive": true,
+    "maximum_internal_count_each": 4,
+    "maximum_internal_count_sum": 12,
+    "maximum_cross_count": 7,
+    "count_seven_edge_requires_saturated_triangle": true,
+    "saturated_triangle_cross_sum": 18,
+    "other_cross_counts": [
+      [
+        5,
+        6
+      ],
+      [
+        4,
+        7
+      ]
+    ],
+    "principal_pair_determinants": "strictly positive",
+    "principal_triple_determinants": "nonnegative, equality retained",
+    "universal_legal_link_constraints": false
+  },
+  "new_literal_theorem": "a_A=a_B=3, a_H=4, b_AH=b_BH=6 implies b_AB<=4, for every physical support/order in fixed RBRB.",
+  "new_diagonal_stratum_closed": [
+    3,
+    3,
+    3,
+    4
+  ],
+  "canonical_integer_construction": {
+    "old_cell_multiplier": 2,
+    "cofactor_row_sum_maximum": 3000,
+    "total_mass_maximum": 72001,
+    "exact_margin_minimum": 67,
+    "requires_actual_legal_sign_satisfying_link": true
+  },
+  "exact_target": {
+    "matrix": [
+      [
+        3,
+        7,
+        5,
+        6
+      ],
+      [
+        7,
+        0,
+        6,
+        5
+      ],
+      [
+        5,
+        6,
+        3,
+        7
+      ],
+      [
+        6,
+        5,
+        7,
+        1
+      ]
+    ],
+    "unit_score": 79,
+    "internal_sum": 7,
+    "determinant": -1,
+    "cofactor_vector": [
+      57,
+      35,
+      62,
+      45
+    ],
+    "principal_pair_determinants_lexicographic": [
+      6,
+      4,
+      7,
+      9,
+      20,
+      4
+    ],
+    "principal_triple_determinants_lexicographic": [
+      10,
+      19,
+      6,
+      16
+    ],
+    "formal_total_mass": 1195,
+    "formal_numerator": 948050328,
+    "formal_margin": 3577,
+    "distinct_placements": 24,
+    "status": "ALL_EXACT_PLACEMENTS_EXCLUDED_BY_VERIFIED_UNSAT",
+    "actual_legal_candidate": false,
+    "all_links_with_diagonal_3031_excluded": false,
+    "all_count_seven_links_excluded": false
+  },
+  "source_readiness": "STATIC_PASS",
+  "source_manifest_pins": 116,
+  "preflight_status": "PASS",
+  "pilot_status": "UNSAT_VERIFIED",
+  "native_solver_exit": 20,
+  "native_proof_checker_exit": 0,
+  "proof_checker_verification_line": "s VERIFIED",
+  "trace_complete": true,
+  "independent_execution_review": "PASS",
+  "encoding": {
+    "base_variables": 1188,
+    "base_clauses": 4121,
+    "new_selectors": 24,
+    "new_suffix_clauses": 457,
+    "variables": 1212,
+    "clauses": 4578,
+    "new_hand_theorems_encoded_in_base": false
+  },
+  "preflight_controls": {
+    "positive_suffix": 24,
+    "all_false_selector": 24,
+    "wrong_selector": 552,
+    "one_count_shift": 456,
+    "formal_arithmetic": 24,
+    "cached_profile_metadata_only": 1
+  },
+  "route_cpu_allocation_seconds": 16,
+  "memory_allocation_bytes": 200000000,
+  "file_allocation_bytes": 20000000,
+  "allocation_disposition": "Terminal after its one passing preflight, one solver and one complete proof check; unused balance does not authorize an expanded or repeated campaign.",
+  "mathematical_invocations": {
+    "preflight_controller": 1,
+    "pilot_controller": 1,
+    "formula_generation": 2,
+    "native_solver": 1,
+    "native_proof_checker": 1,
+    "candidate_decoder": 0,
+    "literal_receiver": 0,
+    "historical_mathematical_replay": 0,
+    "reviewer_mathematical_replay": 0
+  },
+  "dependency_setup": false,
+  "failed_mathematical_invocations": 0,
+  "native_retries": 0,
+  "runtime_artifact_count": 19,
+  "runtime_program_archives": 6,
+  "runtime_manifest_archives": 2,
+  "mathematical_complete_command_cpu_seconds": {
+    "preflight": 0.18,
+    "pilot_including_check": 0.17,
+    "total_at_displayed_precision": 0.35
+  },
+  "mathematical_complete_command_wall_seconds": {
+    "preflight": 0.29,
+    "pilot": 0.19
+  },
+  "overlapping_body_cpu_seconds": {
+    "preflight": 0.13850099999999999,
+    "pilot": 0.13156,
+    "combined": 0.270061
+  },
+  "maximum_recorded_mathematical_process_rss_upper_bytes": 133758976,
+  "rss_bound_components_bytes": {
+    "controller_peak": 30998528,
+    "maximum_reaped_child_peak": 51380224,
+    "child_peak_multiplier": 2
+  },
+  "final_resource_guards": {
+    "preflight": true,
+    "pilot": true
+  },
+  "measurement_scope": "Complete-command external timers overlap narrower body snapshots and are not added. RSS is a conservative sum of peaks for controller, one native child and one synchronous monitor, excluding outer launchers; final export follows the last guard. Hand proof, metadata, editing and review costs are outside mathematical command intervals and not asserted zero.",
+  "independent_hand_and_source_reviews": "PASS",
+  "final_assembly_review": "Separately retained work/row-large-cross-report-review.md pins this ledger and is not included in its own input ledger.",
+  "next_structural_question": "Literal coexistence of saturated triangles around count-seven blocks with the positive full-support cofactor witness; smaller-cross matrices with internal sum at most twelve also remain open.",
+  "file_sha256": {
+    "ENTRY.md": "12827446f6d9bb6c137a4ce3d6745de11111122b5f2830bd7a99eb9c100aebd1",
+    "MATH-TOOL.md": "3e360a5cfe9e39027ffbbebdc595d33af1886288a58b378e2c66c4a4141c92b1",
+    "README.md": "4ddb618e2ee5ecfce9fdbe798b48884a85841436030a47ed1aee4a6d22aba406",
+    "output/row-large-cross-report.md": "4b09f8a466f97dbc5a5525a4a35c616e55467d8e3d115358ccdfc129c0b08b94",
+    "output/row-mass-report.md": "85e5c0245ac665548868f4607729a02af30b538f8944382dba8edf1f1eff89bd",
+    "output/row-support-report.md": "23288e3e2ef58e1ab67738e5ffbaf792d6778b59e94a19a9269a6b8404988db3",
+    "work/row-four-support-review.md": "b2fb8935a10f25bec30d471ff53abed3688163cdf46d7ce51ea268506f8a6a72",
+    "work/row-four-support.md": "b84a480ce7ccb25998e4d43e2d64f7baf1e6169bc15f40f4dfe93c4edc60022b",
+    "work/row-high-centered-equality-review.md": "c0e798dfab0bcbbd13993bbd08ac8160c7ce961648b57a34d491b775ba42e504",
+    "work/row-high-centered-equality.md": "537ce33727be00bf3f5269ea21ff7865843e02a6eb4872ce57b639adc10e407b",
+    "work/row-large-anchor-execution-review.md": "228a88ff355eeb9b8431679eeb9591c5bb216759d8ab9ff945b44db035a34f62",
+    "work/row-large-anchor-experiment.md": "088bda7367ba57647cef9512efbaeb9821317f7a9704565880e4a6eadf4e8e60",
+    "work/row-large-anchor-model.py": "cdbe46e7287a0254d0789fd289aededf3929206f59c55e429632314a5786d065",
+    "work/row-large-anchor-pilot-check.log": "6f0f017343c31e88bc2b9674ce5c77db332bff7ce8d6f03e88ec60956f27d9b8",
+    "work/row-large-anchor-pilot-command.log": "187ed6176099716e8dfe13ce19d1f3b515a55fecad97713e8c3d06afdf523b8c",
+    "work/row-large-anchor-pilot-model.py": "cdbe46e7287a0254d0789fd289aededf3929206f59c55e429632314a5786d065",
+    "work/row-large-anchor-pilot-preflight.py": "579aa598273ae0a20f94570812fc7f7386125350375980e62fbe0d447ce04846",
+    "work/row-large-anchor-pilot-run.json": "1e6f6154ba1b3a3b0ec7471ae742ce200f4fd9e70337b82aa5134f47d4725cdb",
+    "work/row-large-anchor-pilot-run.py": "bce6efe788840477b9f418f4be2ee3b74424ac7dd8b4050e2d166de2ff124516",
+    "work/row-large-anchor-pilot-source.json": "208a1f00081762dd515aa0bef82400fca0a4c9c47ff4639f9cf5c77330c65ae5",
+    "work/row-large-anchor-pilot.cnf": "cb9251a759c87f5b2499011f4f496e9474e288120f9c923297f29c28f4692edc",
+    "work/row-large-anchor-pilot.drat": "972413a124bfcb2f4c545e7b3cc8f3001cd5f2d8039494429cb318b8bc2356c9",
+    "work/row-large-anchor-pilot.log": "704f058e741d423d5dbcfc078509abc2d00aad55a01d8ed4349d8fe18d40f93e",
+    "work/row-large-anchor-pilot.time": "69ab48e59f67ecb0b6bd42f3cdccdd2b2e080040da9ae659b43e571b9a78c62c",
+    "work/row-large-anchor-preflight-command.log": "5db8eeb07035cad42a0203baeeec351d5be991b30fd2e966f293257de1910ec0",
+    "work/row-large-anchor-preflight-model.py": "cdbe46e7287a0254d0789fd289aededf3929206f59c55e429632314a5786d065",
+    "work/row-large-anchor-preflight-preflight.py": "579aa598273ae0a20f94570812fc7f7386125350375980e62fbe0d447ce04846",
+    "work/row-large-anchor-preflight-result.json": "b1d55704ff51550cff7171e88366d6915e6455497529cc0d012f3a9965e650e9",
+    "work/row-large-anchor-preflight-run.json": "0172e04f888a67e0a2c37cf8283b0b985dc528473e3c7d1d3e61b376fb43bc96",
+    "work/row-large-anchor-preflight-run.py": "bce6efe788840477b9f418f4be2ee3b74424ac7dd8b4050e2d166de2ff124516",
+    "work/row-large-anchor-preflight-source.json": "208a1f00081762dd515aa0bef82400fca0a4c9c47ff4639f9cf5c77330c65ae5",
+    "work/row-large-anchor-preflight.py": "579aa598273ae0a20f94570812fc7f7386125350375980e62fbe0d447ce04846",
+    "work/row-large-anchor-preflight.time": "83fea39bd4dbab844793ec3d9b8f06c17829fe669531deb4b55766e2ca9b1a79",
+    "work/row-large-anchor-run.py": "bce6efe788840477b9f418f4be2ee3b74424ac7dd8b4050e2d166de2ff124516",
+    "work/row-large-anchor-source-review.md": "4f41c4df2e1520c0249ed9273fdf15ae7c38abac325f27a4d63e00a47fe68deb",
+    "work/row-large-anchor-source.json": "208a1f00081762dd515aa0bef82400fca0a4c9c47ff4639f9cf5c77330c65ae5",
+    "work/row-large-cross-four-review.md": "9284fa3e95e52c8baeedabfe902ddb7ef96e75b1afa782ae3c80a96bf41b050b",
+    "work/row-large-cross-four.md": "8855b4ce96ba55878943b4738efaa03061d0c64c9ab4de10d72e3843e986c726",
+    "work/row-link-ledger.json": "e0a51333745e91c1d9dd9ce8607533544fdefd265f71284b16006eea9436dcc7",
+    "work/row-link.md": "04a0d3ba51fa22234ae3eaf37a4fef97dc4a9cb2d910389440765a143dcece55",
+    "work/row-low-centered-equality-review.md": "369f6057f3202f7e185d81d6ee2886d0967da55b2e0f8847dd6aa25db62df19f",
+    "work/row-low-centered-equality.md": "9bf94bb41be322cf8005c96c668bba84bdac274935d4938ec74b71a8665addae",
+    "work/row-mass-ledger.json": "18f189c3351934be9ae0ff6c0c98207a646b8f9c37142d7c8b85d527e3aeb2cb",
+    "work/row-support-ledger.json": "204d6d026df8161fdc43da9c9593ae5212aa99bbc646bc37d566ac698986cab7",
+    "work/row-support-report-review.md": "10d424021b34dcff23accec40107a92c7e95975dfa423472b89a19942d8996ee",
+    "work/row-third-loss-four-review.md": "7af947c4661919e51a21b836d521a03c8a5911644b5a378e86ed91c1c6bc98df",
+    "work/row-third-loss-four.md": "b863df44afb5ab8b7591737d8fe00418395a611b0f31b5b1a7cc58ce117f5c2f",
+    "work/row-three-three-three-four-review.md": "114ffea572c4b62acf0f9cce0012b973e454ef3e66ce84eb8ebc6fd41b4206ae",
+    "work/row-three-three-three-four.md": "590723ed91b121389acd47c1056e7a48d965884ced605b8511571d13704fd743",
+    "work/row-triple-closure-review.md": "2ab87a90231a51a7199f856166d0cb11de7e9c4ae2d384ae48e0a34836648813",
+    "work/row-triple-closure.md": "a679369b2a48d31491eba0410831a56bfcf1f85696d015835973b33a244c982d",
+    "work/strategy-reassessment.md": "a48997ef4ae0a8798eca09ea95e0e556f607e4de7ae42a6a1e2361309310f6a2"
+  },
+  "file_pin_count": 52
+}
