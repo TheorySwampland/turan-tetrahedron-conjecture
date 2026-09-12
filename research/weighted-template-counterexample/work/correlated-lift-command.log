@@ -1,0 +1,20 @@
+{"status": "complete", "direction_count": 486, "positive_linear_count": 0, "flat_linear_count": 90, "max_margin_linear": 0, "max_flat_margin_quadratic": -36, "derivative_histogram": {"-216": 18, "-135": 36, "-108": 90, "-81": 36, "-54": 72, "-27": 144, "0": 90}, "process_cpu_seconds_before_export": 0.018885, "peak_rss_bytes": 23445504}
+[{"K": 369, "Q": 9, "margin": -324, "support": 9, "gcd": 1, "four_multisets": 495}, {"K": 837, "Q": 12, "margin": -1107, "support": 9, "gcd": 1, "four_multisets": 495}, {"K": 1188, "Q": 13, "margin": -293, "support": 7, "gcd": 1, "four_multisets": 495}, {"K": 369, "Q": 9, "margin": -324, "support": 9, "gcd": 1, "four_multisets": 495}, {"K": 837, "Q": 12, "margin": -1107, "support": 9, "gcd": 1, "four_multisets": 495}, {"K": 1188, "Q": 13, "margin": -293, "support": 7, "gcd": 1, "four_multisets": 495}]
+        0.20 real         0.04 user         0.02 sys
+            24395776  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                2093  page reclaims
+                1123  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   1  messages sent
+                   1  messages received
+                   1  signals received
+                  51  voluntary context switches
+                 504  involuntary context switches
+           111772588  instructions retired
+            53148814  cycles elapsed
+             8389088  peak memory footprint

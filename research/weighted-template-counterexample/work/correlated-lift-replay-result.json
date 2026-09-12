@@ -1,0 +1,264 @@
+{
+  "status": "verified",
+  "scope": "Six literal fixture edge lists and weights; no direction replay or model import",
+  "source_sha256": "b5a6aa77ef06308e186ec6f4a476eeb20a0fd4cace7a017033c2db74f673a77f",
+  "input_sha256": "0b5e498ec4a0790fe11f85fadf5ce95162e6376a974c3251e0f102179f00bd59",
+  "archive": "correlated-lift-replay-archive/20260912T065104.518867Z",
+  "fixture_count": 6,
+  "four_multiset_count": 2970,
+  "tetrahedron_count": 0,
+  "claim_mismatch_count": 0,
+  "fixture": [
+    {
+      "index": 0,
+      "phase": 1,
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "literal_fixture_sha256": "9794ddb8010dc1281f6fe7fbc884451286389171416da9a3156b9b0d3f439d44",
+      "edge_count": 75,
+      "edge_shape_count": {
+        "distinct": 48,
+        "repeated": 27
+      },
+      "four_multiset_shape_count": {
+        "1111": 126,
+        "211": 252,
+        "22": 36,
+        "31": 72,
+        "4": 9
+      },
+      "tetrahedron_count": 0,
+      "tetrahedron": [],
+      "computed": {
+        "K": 369,
+        "Q": 9,
+        "margin": -324,
+        "support": 9,
+        "gcd": 1,
+        "four_multisets": 495
+      },
+      "density": "41/81",
+      "claim_mismatch": {},
+      "verified": true
+    },
+    {
+      "index": 1,
+      "phase": 1,
+      "weights": [
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "literal_fixture_sha256": "bdc30ae23ccaefc409a411f8c041a737169ed5fc92c1ba692ccad20d1d2b134d",
+      "edge_count": 75,
+      "edge_shape_count": {
+        "distinct": 48,
+        "repeated": 27
+      },
+      "four_multiset_shape_count": {
+        "1111": 126,
+        "211": 252,
+        "22": 36,
+        "31": 72,
+        "4": 9
+      },
+      "tetrahedron_count": 0,
+      "tetrahedron": [],
+      "computed": {
+        "K": 837,
+        "Q": 12,
+        "margin": -1107,
+        "support": 9,
+        "gcd": 1,
+        "four_multisets": 495
+      },
+      "density": "31/64",
+      "claim_mismatch": {},
+      "verified": true
+    },
+    {
+      "index": 2,
+      "phase": 1,
+      "weights": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        0,
+        0
+      ],
+      "literal_fixture_sha256": "826806b6ea56b326c17452a6e826b7ecd83bcaefe68ab8b37c1f7439c5d8c088",
+      "edge_count": 75,
+      "edge_shape_count": {
+        "distinct": 48,
+        "repeated": 27
+      },
+      "four_multiset_shape_count": {
+        "1111": 126,
+        "211": 252,
+        "22": 36,
+        "31": 72,
+        "4": 9
+      },
+      "tetrahedron_count": 0,
+      "tetrahedron": [],
+      "computed": {
+        "K": 1188,
+        "Q": 13,
+        "margin": -293,
+        "support": 7,
+        "gcd": 1,
+        "four_multisets": 495
+      },
+      "density": "1188/2197",
+      "claim_mismatch": {},
+      "verified": true
+    },
+    {
+      "index": 3,
+      "phase": 2,
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "literal_fixture_sha256": "465f45a208cfdbfaad5323be6d5730bc30781c1e1bfb3efc45e8b50b7b72ffa0",
+      "edge_count": 75,
+      "edge_shape_count": {
+        "distinct": 48,
+        "repeated": 27
+      },
+      "four_multiset_shape_count": {
+        "1111": 126,
+        "211": 252,
+        "22": 36,
+        "31": 72,
+        "4": 9
+      },
+      "tetrahedron_count": 0,
+      "tetrahedron": [],
+      "computed": {
+        "K": 369,
+        "Q": 9,
+        "margin": -324,
+        "support": 9,
+        "gcd": 1,
+        "four_multisets": 495
+      },
+      "density": "41/81",
+      "claim_mismatch": {},
+      "verified": true
+    },
+    {
+      "index": 4,
+      "phase": 2,
+      "weights": [
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "literal_fixture_sha256": "78463306c43f17de7adb04f02ef234ba14516ba9b52cc9a7ab10a5c8f787bcff",
+      "edge_count": 75,
+      "edge_shape_count": {
+        "distinct": 48,
+        "repeated": 27
+      },
+      "four_multiset_shape_count": {
+        "1111": 126,
+        "211": 252,
+        "22": 36,
+        "31": 72,
+        "4": 9
+      },
+      "tetrahedron_count": 0,
+      "tetrahedron": [],
+      "computed": {
+        "K": 837,
+        "Q": 12,
+        "margin": -1107,
+        "support": 9,
+        "gcd": 1,
+        "four_multisets": 495
+      },
+      "density": "31/64",
+      "claim_mismatch": {},
+      "verified": true
+    },
+    {
+      "index": 5,
+      "phase": 2,
+      "weights": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        0,
+        0
+      ],
+      "literal_fixture_sha256": "d1b7465c7cd7f0817f2a747e8bf4450bd85097484437f54bfe1a4c1cece811bd",
+      "edge_count": 75,
+      "edge_shape_count": {
+        "distinct": 48,
+        "repeated": 27
+      },
+      "four_multiset_shape_count": {
+        "1111": 126,
+        "211": 252,
+        "22": 36,
+        "31": 72,
+        "4": 9
+      },
+      "tetrahedron_count": 0,
+      "tetrahedron": [],
+      "computed": {
+        "K": 1188,
+        "Q": 13,
+        "margin": -293,
+        "support": 7,
+        "gcd": 1,
+        "four_multisets": 495
+      },
+      "density": "1188/2197",
+      "claim_mismatch": {},
+      "verified": true
+    }
+  ],
+  "process_cpu_seconds_before_export": 0.008153,
+  "wall_seconds_before_export": 0.008404708001762629,
+  "mathematical_invocations": 1,
+  "workers": 1,
+  "cpu_limit_seconds": 1
+}
