@@ -56,4 +56,26 @@ set -C
 
 ## Outcome
 
-Execution has not started. The final outcome, measured intervals, invocation counts, hashes, and independent audit will be added from retained evidence. No actual counterexample or native exclusion is claimed at allocation.
+Source commit `a8bf093` froze the three programs, 142-pin manifest, pre-execution allocation, and complete independent static PASS before any mathematical execution. The root executed the prescribed preflight once, inspected its complete passing run record and focused control report, then executed the prescribed pilot once. Both commands exited zero. The preflight passed every prescribed control and reported no candidate.
+
+The final status is **UNSAT_VERIFIED**. CaDiCaL exited 20 without censor or exception, and the one conditional DRAT-trim invocation exited zero with `s VERIFIED`. The unchanged 1236-variable, 5070-clause CNF and complete 453049-byte proof exclude all 48 exact placements of A0, A1, and B. This is a finite exact-matrix exclusion; arbitrary links with these diagonal types or partial-saturation patterns remain outside its scope.
+
+The retained input hashes are:
+
+* Manifest: `af42f1aa5deba8dd94a511fc8a5c3c5b838864465a6a4c5ca497e8dd4f3ba4ee`.
+* Preflight result: `0a7cb545d4783e36516c87f98a92f7f83f37e1e06ef08b720f06d27bce7c4304`.
+* Preflight run: `4efae5e4463c1caa98b6716073a931eb8cc226c9eb3ef2ec6878abe27bab9907`.
+* Pilot CNF: `1ee7033e680ff5d161ce96e83e75d203da299aa4d4808f0e6a3708bf35bac8f9`.
+* Complete DRAT proof: `104a5fd715b3c233f1edfd1598d6d0ab201c8d22c48cf790c2ed7bf661ad87d0`.
+
+| Command | External user CPU | External system CPU | Complete CPU total | External wall |
+| --- | ---: | ---: | ---: | ---: |
+| Prescribed preflight | 0.72 | 0.04 | 0.76 | 0.92 |
+| Pilot including solver and proof check | 0.23 | 0.04 | 0.27 | 0.28 |
+| Combined at displayed precision | 0.95 | 0.08 | **1.03** | 1.20 |
+
+The narrower body samples are 0.71172 CPU second for preflight and 0.227953 for the pilot, totaling 0.939673. They overlap the external measurements and are not added to them. Maximum recorded mathematical-process RSS upper bound is `31227904+2·52510720=136249344` bytes, below 200000000. This is the controller/native/monitor sum-of-peaks bound defined above. Both final resource guards passed; all retained outputs are below the per-file cap. The routine uv notice that `--no-sync` has no effect alongside `--no-project` is preserved in both timers and did not cause a failure or setup operation.
+
+Exactly two formulas were generated, one in each prescribed stage. There was one solver and one proof checker, with no setup, failed mathematical invocation, retry, historical replay, candidate decoder, or literal receiver. Nineteen runtime artifacts retain both sets of three program copies, both manifest copies, the result and run records, CNF, proof, native logs, command logs, and external timers. The separate [execution review](row-partial-anchor-execution-review.md) audits these retained records without rerunning mathematics.
+
+This allocation is terminal after its prescribed verified exclusion. Its unused balance does not extend the target union or authorize a repeat. The separate hand classification of seven all-six diagonal types and eighty-eight placements was not included in this program or executed. No actual density above `5/9` has been established. Hand proof, editing, hashing, Git operations, and independent reviews lie outside the mathematical command intervals and are not asserted to cost zero.
