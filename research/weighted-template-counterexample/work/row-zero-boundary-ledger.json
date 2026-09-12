@@ -1,0 +1,429 @@
+{
+  "schema": "row-zero-boundary-ledger-v1",
+  "status": "ANALYTIC_IMPROVING_BOUNDARY_CLOSURE_AND_VERIFIED_EXACT_UNION_EXCLUSION",
+  "report": "output/row-zero-boundary-report.md",
+  "best_actual_verified_limiting_density": "5/9",
+  "counterexample_found": false,
+  "ordinary_turan_conjecture_resolved": false,
+  "complete_four_row_route_exclusion": false,
+  "theorem_scope": "Actual old-pair links on the fixed ordered twelve-label RBRB equality seed, retaining old edges, equal cell weights within each row, one new label, and omission of every repeated-new-label xxi.",
+  "accepted_hand_results": {
+    "all_six_crossings_actual_link_impossible": true,
+    "all_six_theorem_requires_internal_or_weight_premise": false,
+    "all_four_triangles_saturated_improvement_excluded": true,
+    "all_legal_all_saturated_links_excluded": false,
+    "all_six_cover_regime_counts": [
+      125,
+      6
+    ],
+    "cover_regime_count_method": "Hand representation count, not program enumeration.",
+    "former_all_six_negative_types": 7,
+    "former_all_six_formal_placements": 88,
+    "all_six_formal_placements_now_excluded_by_hand": true,
+    "fixed_crossing_internal_factorization": "For full cross-admissible exact crossing bits, four feasible six-bit internal-row sets form a Cartesian product; their maxima give one legal completion dominating all others.",
+    "fixed_crossing_exact_indicators": 54,
+    "local_mask_examinations_at_most": 256,
+    "all_six_reciprocal_corollary": "Vacuous after actual crossing impossibility; general factorization remains valid.",
+    "five_row_RBRBR_all_cross_six_internal_two": "Excluded by restriction; Q31/K16560/margin85 remain formal controls.",
+    "larger_seed_corollary": "Any ordered homogeneous seed containing an RBRB subsequence cannot have all six crossings among those selected rows equal to six.",
+    "positive_endpoint_seven_literal_theorem": "A count-seven block with both endpoint internal counts positive makes every containing crossing triangle sum at most seventeen.",
+    "improving_seven_endpoint_types": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "improving_crossing_sum_maximum": 35,
+    "crossing_sum_bound_is_universal_legality_bound": false,
+    "improving_B35_internal_sum_maximum": 9,
+    "B35_internal_bound_retained_premises": [
+      "Checked unit maximum 80",
+      "Separate weighted score-80 copositivity"
+    ],
+    "B35_vectors_are_actual_legal_links": false,
+    "boundary_043_all_six_face_actual_link_impossible": true,
+    "boundary_043_formal_target_placements_excluded_by_hand": 24,
+    "boundary_043_formal_Q": 169,
+    "boundary_043_formal_K": 2681616,
+    "boundary_043_formal_margin": 499,
+    "null_face_criterion": "For symmetric order n>=2 with every proper principal copositive and positive null vector on a codimension-one face, full copositivity is equivalent to nonnegative coupling to the remaining coordinate.",
+    "all_singular_proper_faces_excluded": false,
+    "zero_anchor_displayed_placement_restriction": "Highest count-two row must use two loops; its cross-six count-four red neighbor must have two ordinary pairs. No transfer to arbitrary physical placements.",
+    "two_two_four_face": "For actual a_H=4,a_X=a_Y=2 and b_HX=b_HY=6, b_XY<=5 in every physical support and count-four position.",
+    "C2_hand_face_exclusion_accepted_after_native_execution": true,
+    "three_saturated_B35_necessary_reduction": "Every improving actual link with B=35 and exactly three saturated triangles must realize one of the 48 C1/C2 simultaneous placements.",
+    "three_saturated_B35_improving_branch_closed": true,
+    "all_legal_three_saturated_B35_links_excluded": false,
+    "three_saturated_B35_closure_premises": [
+      "Complete independently reviewed hand reduction",
+      "Independently reviewed verified exact-union UNSAT"
+    ],
+    "three_saturated_reduction_uses_two_two_four_theorem": false,
+    "B35_pre_reduction_necessary_crossing_vectors": [
+      [
+        7,
+        6,
+        6,
+        5,
+        5,
+        6
+      ],
+      [
+        7,
+        5,
+        6,
+        6,
+        5,
+        6
+      ],
+      [
+        6,
+        5,
+        7,
+        7,
+        5,
+        5
+      ],
+      [
+        6,
+        6,
+        6,
+        6,
+        6,
+        5
+      ],
+      [
+        5,
+        6,
+        7,
+        7,
+        6,
+        4
+      ]
+    ],
+    "B35_remaining_necessary_crossing_vectors": [
+      [
+        7,
+        5,
+        6,
+        6,
+        5,
+        6
+      ],
+      [
+        6,
+        5,
+        7,
+        7,
+        5,
+        5
+      ],
+      [
+        6,
+        6,
+        6,
+        6,
+        6,
+        5
+      ],
+      [
+        5,
+        6,
+        7,
+        7,
+        6,
+        4
+      ]
+    ],
+    "B35_remaining_patterns_saturated_triangles_each": 2,
+    "lower_crossing_sum_branch_closed": false
+  },
+  "pending_hand_deductions": [],
+  "withdrawn_wedge_argument": {
+    "correction": "Intermediate lower-cover coordinates were transposed; proposed surviving fixtures and third-count refinement were withdrawn before acceptance.",
+    "accepted_basis": "Corrected six physical old-edge witness table.",
+    "mathematical_execution_of_withdrawn_argument": false
+  },
+  "retired_all_six_classifier": {
+    "source_written": false,
+    "mathematical_allocation_written": false,
+    "preflight_invocations": 0,
+    "native_solver_invocations": 0,
+    "mathematical_enumeration_invocations": 0,
+    "retirement_reason": "Universal hand crossing obstruction."
+  },
+  "analytic_commits": {
+    "all_six_geometry": "412cc69",
+    "internal_factorization": "661fc6e",
+    "five_wedge_and_crossing_sum": "483ba06",
+    "boundary_043_and_zero_anchor_control": "84c4451",
+    "three_saturated_and_two_two_four": "c0ab8d8"
+  },
+  "new_exact_target_union": [
+    {
+      "tag": "C1",
+      "matrix": [
+        [
+          2,
+          7,
+          6,
+          6
+        ],
+        [
+          7,
+          0,
+          5,
+          5
+        ],
+        [
+          6,
+          5,
+          4,
+          6
+        ],
+        [
+          6,
+          5,
+          6,
+          1
+        ]
+      ],
+      "distinct_placements": 24,
+      "final_old_row_cell_weights": [
+        56,
+        22,
+        90,
+        36
+      ],
+      "new_label_weight": 1,
+      "formal_Q": 613,
+      "formal_K": 127970424,
+      "formal_margin": 1831,
+      "proper_principals": "All positive definite",
+      "actual_legal_candidate": false,
+      "status": "ALL_EXACT_PLACEMENTS_EXCLUDED_BY_VERIFIED_UNSAT"
+    },
+    {
+      "tag": "C2",
+      "matrix": [
+        [
+          2,
+          7,
+          6,
+          6
+        ],
+        [
+          7,
+          0,
+          5,
+          5
+        ],
+        [
+          6,
+          5,
+          4,
+          6
+        ],
+        [
+          6,
+          5,
+          6,
+          2
+        ]
+      ],
+      "distinct_placements": 24,
+      "final_old_row_cell_weights": [
+        11,
+        4,
+        18,
+        9
+      ],
+      "new_label_weight": 1,
+      "formal_Q": 127,
+      "formal_K": 1138032,
+      "formal_margin": 373,
+      "proper_principals": "Positive semidefinite; only 023 singular with kernel (1,2,1)",
+      "actual_legal_candidate": false,
+      "status": "ALL_EXACT_PLACEMENTS_EXCLUDED_BY_VERIFIED_UNSAT_AND_LATER_HAND_FACE_THEOREM"
+    }
+  ],
+  "new_exact_target_profile_count": 48,
+  "new_allocation": {
+    "cpu_seconds": 16,
+    "memory_bytes": 200000000,
+    "file_bytes": 20000000,
+    "maximum_preflight_commands": 1,
+    "maximum_native_solver_invocations": 1,
+    "maximum_conditional_proof_checker_invocations": 1,
+    "source": "work/row-zero-anchor-experiment.md",
+    "disposition": "Terminal; unused allocation does not authorize repetition or expansion."
+  },
+  "new_execution": {
+    "status": "UNSAT_VERIFIED",
+    "preflight_status": "PASS",
+    "pilot_status": "UNSAT_VERIFIED",
+    "independent_execution_review": "PASS",
+    "source_commit": "329141f",
+    "source_manifest_pins": 170,
+    "runtime_artifact_count": 19,
+    "runtime_program_archives": 6,
+    "runtime_manifest_archives": 2,
+    "complete_command_cpu_seconds": {
+      "preflight": 0.68,
+      "pilot_including_check": 0.29,
+      "total_at_displayed_precision": 0.97
+    },
+    "complete_command_wall_seconds": {
+      "preflight": 0.72,
+      "pilot_including_check": 0.31,
+      "total_at_displayed_precision": 1.03
+    },
+    "overlapping_body_cpu_seconds": {
+      "preflight": 0.635347,
+      "pilot_including_check": 0.255225,
+      "combined": 0.890572
+    },
+    "rss_upper_bytes": 136527872,
+    "rss_components_bytes": {
+      "controller_peak": 31309824,
+      "maximum_reaped_child_peak": 52609024,
+      "child_peak_multiplier": 2
+    },
+    "preflight_rss_upper_bytes": 34111488,
+    "source_manifest_sha256": "22e711ccf83c99b393824ae3d016e456f835ecf3299c2a7c7511a163fff071e3",
+    "cnf_sha256": "09692848a36b5aabd0023628dbc8421d7b9505ea696bb4e60dea36ea310b47a5",
+    "proof_sha256": "f1e51f6e1dd7c4fe5a6efb5abe305cfee272436fa540e346c4b22d03c8bcb85e",
+    "proof_bytes": 545980,
+    "trace_complete": true,
+    "solver_exit": 20,
+    "proof_checker_exit": 0,
+    "proof_checker_verification_line": "s VERIFIED",
+    "final_resource_guards": {
+      "preflight": true,
+      "pilot": true
+    },
+    "invocations": {
+      "preflight_controller": 1,
+      "pilot_controller": 1,
+      "formula_generation": 2,
+      "native_solver": 1,
+      "native_proof_checker": 1,
+      "failed_mathematical_invocation": 0,
+      "dependency_setup": 0,
+      "native_retry": 0,
+      "historical_mathematical_replay": 0,
+      "candidate_decoder": 0,
+      "literal_receiver": 0,
+      "reviewer_mathematical_replay": 0
+    },
+    "C2_retired_before_execution": false,
+    "C2_hand_face_theorem_accepted_before_execution": false,
+    "native_union_was_revised": false,
+    "measurement_scope": "Complete-command external timers overlap body samples and are not added. RSS is controller peak plus twice reaped-child peak, a sum of peaks covering controller/native/synchronous monitor and excluding outer shell/time/uv processes. Body intervals omit startup/import and final export/teardown covered by external timers. Preparation and review costs outside these intervals are not asserted zero.",
+    "evidence_commit": "4785af5"
+  },
+  "historical_previous_union": {
+    "source_report": "output/row-saturation-report.md",
+    "source_ledger": "work/row-saturation-ledger.json",
+    "tags": [
+      "A0",
+      "A1",
+      "B"
+    ],
+    "exact_profiles": 48,
+    "terminal_status": "UNSAT_VERIFIED",
+    "complete_command_cpu_seconds_at_displayed_precision": 1.03,
+    "mathematical_replay_in_current_batch": 0,
+    "included_in_new_cpu_measurements": false,
+    "allocation_balance_carried_forward": false
+  },
+  "reporting_method": "Source and frozen-record inspection, metadata parsing and hashing, and writing only; no mathematical source execution, import, replay, native solver, or proof checker for report/ledger preparation. Preparation and review costs are outside mathematical command intervals and are not asserted zero.",
+  "file_pin_count": 48,
+  "file_sha256": {
+    "work/row-all-six-geometry.md": "6e79976e797ebb6403d5de1bdd9e5e4be3c79b9bc4655d9aa73da93d58c4febe",
+    "work/row-all-six-geometry-review.md": "9aff73cc0b7ee02b0df180668883cee6dfa36c25467831a47d3a5e335f0b9734",
+    "work/row-internal-factorization.md": "1f7cb797074706cdb2cc8692d97112cdb53f9d21cc71271813b014292b4d083c",
+    "work/row-internal-factorization-review.md": "ee723b21ed7f05ffa50e7a22740f3ea8be1e0192e7b24f3bb673046215a82bba",
+    "work/row-five-low-count.md": "fd569ccac9104126d2df24486671c8fc619d77567a1dd2cebc36ce824e928b21",
+    "work/row-five-low-count-review.md": "9a9429212dd795a06fd629a37c1a6c2fb5ec2713740dc11cf976f6ea2a68c62c",
+    "work/row-seven-wedge.md": "19b2e1902208e6a91759ee53e76c84aed93a7014a3a920a8d7e6bf13c1cca414",
+    "work/row-seven-wedge-review.md": "b8bc2d19be2845576425976328d427ed1b8cec16aa8a3579a676aca9df4a7486",
+    "work/row-cross-sum-thirty-five.md": "482d5034bb2db1eadc6322bca12d70c785a50ca69b6277e2cdaa84ff66d1f759",
+    "work/row-cross-sum-thirty-five-review.md": "b2f7598a7889da0c87929cb20388834de613ef1b3d4430497b5e2f88cb22b60c",
+    "work/row-boundary-face.md": "f44f9e9d050ec85ee1c4b72350e11c4c17c3a4bcbd3151c085739cc80b14fe9c",
+    "work/row-boundary-face-review.md": "0dee71a9848e4e6f3b7ec4bd9053164d49ae3f4bc4767e0d6e93248b653ca062",
+    "work/row-zero-endpoint-anchor.md": "e1fac7aee863e395c4dddbc03a0f143f1a4e347c266ec13304819de95aa80f70",
+    "work/row-zero-endpoint-anchor-review.md": "6e126ee242b183c6fd7755cde41ce2006c427c651b06be79a20c828d8fcf7dca",
+    "output/row-saturation-report.md": "029921bd3f43d66a7effa8852ac5678ab14e3cec8bddd8f90f2f117d39151313",
+    "work/row-saturation-ledger.json": "8889750b8f3f5f540cf887e945ea964ac7aaefadf06f8eaf173b1c3d505c2573",
+    "work/row-saturation-report-review.md": "b27fb4e652caa9d8a34d626463f24e586209e67d116b0076e9d29c8bff5f3a73",
+    "work/row-zero-anchor-model.py": "3bc4556645fe1f66111a2effc5e8dbe71089a28fc612e19b681f3e031f266e3a",
+    "work/row-zero-anchor-preflight.py": "32e01400663032d8939ebae40409aeffa6d00e1b10178bd3e3d0a7851d2b327d",
+    "work/row-zero-anchor-run.py": "739647a32114ec25b68cec0a3b26b2a455b23a9b8ad47437f15c9ead362f57ed",
+    "work/row-zero-anchor-source.json": "22e711ccf83c99b393824ae3d016e456f835ecf3299c2a7c7511a163fff071e3",
+    "work/row-zero-anchor-source-review.md": "8389463cc0adbde310ff8f7582347974da5c3155ac7153a790557b045e51925b",
+    "work/row-zero-anchor-experiment.md": "296b872e1c60e77cd7ae98a299bb5ec62c01572e346518faca01ea4747d2f76f",
+    "work/row-zero-anchor-preflight-source.json": "22e711ccf83c99b393824ae3d016e456f835ecf3299c2a7c7511a163fff071e3",
+    "work/row-zero-anchor-preflight-model.py": "3bc4556645fe1f66111a2effc5e8dbe71089a28fc612e19b681f3e031f266e3a",
+    "work/row-zero-anchor-preflight-preflight.py": "32e01400663032d8939ebae40409aeffa6d00e1b10178bd3e3d0a7851d2b327d",
+    "work/row-zero-anchor-preflight-run.py": "739647a32114ec25b68cec0a3b26b2a455b23a9b8ad47437f15c9ead362f57ed",
+    "work/row-zero-anchor-preflight-result.json": "6658ed512bf8925b98cc81ceede23d7b49c58d38a02d9bc25f041d72a74cef59",
+    "work/row-zero-anchor-preflight-run.json": "78b17d53a2f01ab8a535f715b72f0e8d9122880d90262cc36fcd00ab5a25633e",
+    "work/row-zero-anchor-preflight-command.log": "679b3aa495b052b53dbcff635332d051fc92da42c80689f09a79aaa793d55726",
+    "work/row-zero-anchor-preflight.time": "d57d99d97c6e65b0376b430c76ccca3f0e87ea8dfe6e3dddb0710e3292e7695e",
+    "work/row-zero-anchor-pilot-source.json": "22e711ccf83c99b393824ae3d016e456f835ecf3299c2a7c7511a163fff071e3",
+    "work/row-zero-anchor-pilot-model.py": "3bc4556645fe1f66111a2effc5e8dbe71089a28fc612e19b681f3e031f266e3a",
+    "work/row-zero-anchor-pilot-preflight.py": "32e01400663032d8939ebae40409aeffa6d00e1b10178bd3e3d0a7851d2b327d",
+    "work/row-zero-anchor-pilot-run.py": "739647a32114ec25b68cec0a3b26b2a455b23a9b8ad47437f15c9ead362f57ed",
+    "work/row-zero-anchor-pilot.cnf": "09692848a36b5aabd0023628dbc8421d7b9505ea696bb4e60dea36ea310b47a5",
+    "work/row-zero-anchor-pilot.drat": "f1e51f6e1dd7c4fe5a6efb5abe305cfee272436fa540e346c4b22d03c8bcb85e",
+    "work/row-zero-anchor-pilot.log": "a547b30176d8a7f08e957c6ef7cc09a9b9d780c6f0069f1e554b152a144fa867",
+    "work/row-zero-anchor-pilot-check.log": "5a5560c3547b7fd20b86e231d21bef54da84ac7ba0b74d6d1da7bcb0a2ece801",
+    "work/row-zero-anchor-pilot-run.json": "e503d61e49d7fa332c656f4832da5859929f63d5bdf23532c4c55028161dcd7e",
+    "work/row-zero-anchor-pilot-command.log": "5b23a0a4779c59a200048ae11bf891f14ed4462f70662566ffa4119bd76632fb",
+    "work/row-zero-anchor-pilot.time": "51c4c398cb63ed4df43b7901ab66bbba410e48cf6448c4c0a8b0c01e04c138e5",
+    "work/row-two-two-four-face.md": "1d76487e0fdb9dcb97c09cd20a3197e3b5da8d7452ea8e2736f88f8da3823482",
+    "work/row-two-two-four-face-review.md": "a383e2965a5ecaf82da4545920dc7838954b373761ccecd26f4fc6d463b44009",
+    "output/row-zero-boundary-report.md": "8b2b722d09502203d5319fbdb011426de31ddecac00e0cdf9588ce09e2ef38ad",
+    "work/row-three-saturated-boundary.md": "f6d96a6539f7d7bb57f0763856128fd14c8a423a09432e16c49b368a39914c06",
+    "work/row-three-saturated-boundary-review.md": "ff16f9806905b6f64251f4ca8f8c8724503c9e9c4b56ce0fd54f565a2b48b49e",
+    "work/row-zero-anchor-execution-review.md": "717a455433ca84d8f3a801c2f37a169f2a1c4509fa0c985c9914b8d831ae9089"
+  },
+  "pin_policy": "Only frozen proof, review, source, runtime, and canonical report/ledger artifacts. Mutable README and strategy files are excluded. This ledger and its separate final assembly review are excluded to avoid cyclic hashes.",
+  "encoding": {
+    "base_variables": 1188,
+    "base_clauses": 4121,
+    "new_selectors": 48,
+    "new_suffix_clauses": 913,
+    "variables": 1236,
+    "clauses": 5034,
+    "new_hand_theorems_encoded": false
+  },
+  "preflight_controls": {
+    "positive_suffix": 48,
+    "all_false_selector": 48,
+    "wrong_selector": 2256,
+    "one_count_shift": 912,
+    "cross_target_one_count_adjacencies": 48,
+    "formal_arithmetic": 48,
+    "cached_profile_metadata_only": 1
+  },
+  "source_readiness": {
+    "status": "FULL_STATIC_PASS",
+    "commit": "329141f",
+    "historical_preexecution_allocation_sha256": "f8c78d73b075ac1f7c62717675704b22c4f45a001d72bf23c23066e57b1dfb3b",
+    "historical_allocation_resolver": "git show 329141f:research/weighted-template-counterexample/work/row-zero-anchor-experiment.md"
+  },
+  "all_count_seven_links_excluded": false,
+  "all_links_with_same_diagonal_multisets_excluded": false,
+  "next_question": "Four two-saturated B35 necessary crossing patterns and lower crossing sums remain unresolved within this fixed route; broader ordinary counterexample objective remains open.",
+  "final_assembly_review": "A separately authored final report review may pin this ledger; it is not a dependency of the ledger."
+}
