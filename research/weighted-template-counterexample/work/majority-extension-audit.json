@@ -1,0 +1,77 @@
+{
+  "status": "PASS",
+  "scope": "Two-atom replacement for lambda >= h/3 and two stated uniform U-to-V majority-tail regions; no full-family exclusion",
+  "reviewer": "/root/missing_pair/cover_review",
+  "independent_analytic_reviewer": "/root/missing_pair/cover_review/one_arc_audit",
+  "resolved_scope_correction": "Every block/outside pair must carry an arc, with uniform direction for each outside label; final note states this in both Result and exact dependence. Actual applications already satisfy it. No primary source, fixture, or execution changed.",
+  "artifact_sha256": {
+    "majority-extension.md": "f079121060de5b19504af8990c26f50ad1e48de54d4eadf658d343086d31e274",
+    "majority-extension-check.py": "0076ea1651a949ac6e7f93988474096a004ece5d536f091a9a379b4e3a43a8a9",
+    "majority-extension-result.json": "46cc5dbe723b5de3483d7f0d2b80b9d2b519d15b8872cfa704e9574f74cff141",
+    "majority-extension-replay.json": "577f219fc0a31b60a72756d3db5a6c636d3eccc2a3f96dc9a90c6bb1a7f99e9d",
+    "majority-extension-review.py": "c2e15e5299784acc483bc695c4215fdabe15822a5e6916d44105adb98e597b60",
+    "majority-extension-review.json": "64fcfe6507f81ee91837e24b5b73da8b6f0c6008eff89b034f11d2bb5a7c8d37",
+    "majority-extension-review.md": "511a8942bae53a28c9aea77f7c64cb8895ebe293b99905b41b928c7e414404e0"
+  },
+  "primary_dependency_sha256": {
+    "adjacent-two-type-check.py": "e677581e09756f47c3c57e1ae2e41c8edadc4896130eabb1d2a1004c3387d478",
+    "template.py": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db",
+    "tournament-moment-frontier.md": "b883f4fa9835461cd3136001d29f5d8e5f1f7d2cef930a1cabdf62ba103de023",
+    "tournament-moment-frontier-review.md": "ed0d602156bc140fce37ca40d1471ab87298c770f587fa0465f35cc97615fc78",
+    "alternating-extension.md": "0cede9d56ae276640093da1735fa89d9d12388c08217c96a16190d9b39c2d8dc",
+    "seven-label-adjacent.md": "211b792b25bdefbe9b3130594c2bf82f37c270f5dda9b3c89448a45e564731b2",
+    "majority-tail.md": "7e4a1b07fc8660f6497cf2b41d4d70717587a1b03d11383b9ada46c8dc4875cf",
+    "pair-variance-optimal.md": "84e1c81fa3e9614443f335e6ce78e9075564c0113f2905065cb55c8e0a10d192"
+  },
+  "additional_analytic_dependency_sha256": {
+    "adjacent-one-type.md": "75ef2c2dbfaa64c1654c62a2f7710dbcb9fad1600efce0c54b9c7bd97d3dcc73",
+    "matching-theorem.md": "5b8eff8b0d7f1e25ceeda1e4236b217944e99481382ff4f5e5a89e0fc0835e74",
+    "seven-label-adjacent-review.md": "904351bbf010d7295d35348031d4d0bd96806b5f50e030e8296743e78879a3a2"
+  },
+  "full_replay_payload_matches_primary": true,
+  "payload_comparison_excludes_only": [
+    "process_cpu_seconds",
+    "checking_cpu_seconds",
+    "peak_rss_bytes"
+  ],
+  "independent_producer_imports": [],
+  "shared_receiver": "template.inspect",
+  "polynomial_identities": 11,
+  "positive_cone_coefficients": 9,
+  "independent_counts": {
+    "receiver_objects": 15,
+    "four_label_multisets": 4793,
+    "rectangle_replacements": 4,
+    "dominant_cone_fixtures": 3,
+    "merge_diagnostics": 2
+  },
+  "runs": [
+    {
+      "name": "primary",
+      "process_cpu_seconds": 0.03385,
+      "checking_cpu_seconds": 0.00578,
+      "peak_rss_bytes": 24100864
+    },
+    {
+      "name": "independent_arithmetic_and_receiver",
+      "process_cpu_seconds": 0.042372,
+      "checking_cpu_seconds": 0.007292,
+      "peak_rss_bytes": 24068096
+    },
+    {
+      "name": "independent_primary_replay",
+      "process_cpu_seconds": 0.032091,
+      "checking_cpu_seconds": 0.005473,
+      "peak_rss_bytes": 23625728
+    }
+  ],
+  "total_recorded_process_cpu_seconds": 0.108313,
+  "independent_process_cpu_seconds": 0.074463,
+  "peak_rss_bytes": 24100864,
+  "resource_scope": "Sequential mathematical executions; process snapshots exclude final export and teardown. Checking intervals are separate. Bookkeeping reads and hash generation are not mathematical executions.",
+  "failed_mathematical_executions": [],
+  "search_runs": 0,
+  "native_solver_runs": 0,
+  "primary_result_preserved": true,
+  "older_artifacts_edited_by_reviewer": false
+}

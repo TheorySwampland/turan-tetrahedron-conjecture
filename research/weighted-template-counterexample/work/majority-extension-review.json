@@ -1,0 +1,172 @@
+{
+  "status": "PASS",
+  "scope": "Accepted two-atom theorem, two uniform-cross regions, and scoped merge diagnostics; no full-family exclusion",
+  "producer_modules_imported": [],
+  "shared_receiver": "template.inspect",
+  "identities": [
+    "low_moment_cap",
+    "low_moment_witness_gap",
+    "two_atom_critical_equation",
+    "internal_stability_square",
+    "dominant_cone_gap",
+    "dominant_x_discriminant",
+    "dominant_discriminant_positive_form",
+    "dominant_constant_positive_form",
+    "merged_reference_variance",
+    "merged_reference_joint",
+    "joint_core_U_transfer"
+  ],
+  "positive_cone_coefficients": [
+    {
+      "power": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "coefficient": "108/5"
+    },
+    {
+      "power": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2
+      ],
+      "coefficient": "114/5"
+    },
+    {
+      "power": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "coefficient": "6"
+    },
+    {
+      "power": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        2
+      ],
+      "coefficient": "738/5"
+    },
+    {
+      "power": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "coefficient": "636/5"
+    },
+    {
+      "power": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        2,
+        0
+      ],
+      "coefficient": "27"
+    },
+    {
+      "power": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        1
+      ],
+      "coefficient": "306"
+    },
+    {
+      "power": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        1,
+        0
+      ],
+      "coefficient": "756/5"
+    },
+    {
+      "power": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "coefficient": "977/5"
+    }
+  ],
+  "counts": {
+    "receiver_objects": 15,
+    "four_label_multisets": 4793,
+    "rectangle_replacements": 4,
+    "dominant_cone_fixtures": 3,
+    "merge_diagnostics": 2
+  },
+  "primary_source_sha256": "0076ea1651a949ac6e7f93988474096a004ece5d536f091a9a379b4e3a43a8a9",
+  "primary_result_sha256": "46cc5dbe723b5de3483d7f0d2b80b9d2b519d15b8872cfa704e9574f74cff141",
+  "dependencies": {
+    "adjacent-two-type-check.py": "e677581e09756f47c3c57e1ae2e41c8edadc4896130eabb1d2a1004c3387d478",
+    "template.py": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db",
+    "tournament-moment-frontier.md": "b883f4fa9835461cd3136001d29f5d8e5f1f7d2cef930a1cabdf62ba103de023",
+    "tournament-moment-frontier-review.md": "ed0d602156bc140fce37ca40d1471ab87298c770f587fa0465f35cc97615fc78",
+    "alternating-extension.md": "0cede9d56ae276640093da1735fa89d9d12388c08217c96a16190d9b39c2d8dc",
+    "seven-label-adjacent.md": "211b792b25bdefbe9b3130594c2bf82f37c270f5dda9b3c89448a45e564731b2",
+    "majority-tail.md": "7e4a1b07fc8660f6497cf2b41d4d70717587a1b03d11383b9ada46c8dc4875cf",
+    "pair-variance-optimal.md": "84e1c81fa3e9614443f335e6ce78e9075564c0113f2905065cb55c8e0a10d192"
+  },
+  "source_sha256": "c2e15e5299784acc483bc695c4215fdabe15822a5e6916d44105adb98e597b60",
+  "checking_cpu_seconds": 0.007292,
+  "process_cpu_seconds": 0.042372,
+  "peak_rss_bytes": 24068096,
+  "failed_process_runs": [],
+  "search_runs": 0
+}
