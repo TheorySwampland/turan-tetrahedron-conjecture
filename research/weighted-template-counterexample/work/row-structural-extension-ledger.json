@@ -1,0 +1,254 @@
+{
+  "schema": "row-structural-extension-ledger-v1",
+  "status": "HAND_STRUCTURAL_AND_RESTRICTED_CONSTRUCTION_EXCLUSION",
+  "report": "output/row-structural-extension-report.md",
+  "best_actual_verified_limiting_density": "5/9",
+  "counterexample_found": false,
+  "ordinary_turan_conjecture_resolved": false,
+  "complete_four_row_route_exclusion": false,
+  "theorem_scope": "Improving old-pair links on the fixed ordered twelve-label RBRB seed, retaining all old edges, equal old cell masses within each row, one new label, and omission of every xxi.",
+  "retained_improving_necessary_condition": {
+    "crossing_sum_maximum": 33,
+    "saturated_triangle_maximum": 2,
+    "all_four_row_masses_positive": true,
+    "internal_count_maximum": 4,
+    "internal_sum_maximum": 11,
+    "crossing_count_maximum": 7,
+    "seven_endpoint_types_up_to_exchange": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "exact_full_support_test": "det(5J-A)<0 and adj(5J-A)1>0, for an actual legal link under retained proper-support closure.",
+    "conditions_are_universal_legality_bounds": false,
+    "lower_crossing_sum_branch_closed": false,
+    "unit_score_maximum": 77
+  },
+  "new_improving_necessary_condition": {
+    "negative_graph_definition": "Edges are exactly row pairs with b_ij>=6, equivalently C_ij<0 for C=5J-A.",
+    "negative_graph_connected": true,
+    "negative_graph_contains_cycle": true,
+    "crossings_at_least_six_minimum": 4,
+    "negative_triangle_has_three_crossings_six": true,
+    "cyclic_alternative": "The graph contains an all-six triangle, or is a chordless four-cycle with crossings six or seven. Actual cyclic families remain open.",
+    "ordinary_internal_pair_mass": "sum_i m_i z_i^2 > S^2/64, with m_i the selected ordinary-pair count in row i and S=sum_i z_i.",
+    "ordinary_internal_pair_mass_when_maximum_crossing_seven": "sum_i m_i z_i^2 > S^2/22",
+    "conditions_are_universal_legality_bounds": false,
+    "cyclic_region_closed": false
+  },
+  "forest_assembly": {
+    "algebraic_disconnected_closure": true,
+    "algebraic_path_closure": true,
+    "algebraic_seven_containing_forest_closure": true,
+    "algebraic_star_closure_for_B_at_most_32": true,
+    "complete_formal_remainder": [
+      {
+        "deficits_hub_first": [
+          1,
+          2,
+          3,
+          3
+        ],
+        "internal_counts": [
+          4,
+          3,
+          2,
+          2
+        ],
+        "positive_direction": [
+          6,
+          3,
+          2,
+          2
+        ],
+        "unit_score": 77
+      },
+      {
+        "deficits_hub_first": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "internal_counts": [
+          4,
+          3,
+          2,
+          1
+        ],
+        "positive_direction": [
+          12,
+          6,
+          4,
+          3
+        ],
+        "unit_score": 76
+      },
+      {
+        "deficits_hub_first": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "internal_counts": [
+          4,
+          3,
+          2,
+          0
+        ],
+        "positive_direction": [
+          30,
+          15,
+          10,
+          6
+        ],
+        "unit_score": 75
+      }
+    ],
+    "formal_remainder_crossing_pattern": "All three hub crossings six; all three leaf crossings five; B=33.",
+    "formal_direction_product": "Cw=-e_H in each case, not evidence of an actual legal candidate.",
+    "literal_star_theorem": "a_H=4, a_Q=3, a_O=2 and b_HQ=b_HO=b_HX=6 force min(b_QO,b_QX,b_OX)<=4; X interior unrestricted, all physical placements covered.",
+    "every_formal_remainder_placement_excluded_by_hand": true,
+    "all_improving_forests_closed": true,
+    "general_weighted_star_criterion": "Under the stated proper-support premises, H PSD and entrywise nonnegative, gamma>0: noncopositivity iff H PD, H^-1 gamma>0 and gamma^T H^-1 gamma>p. Singular and boundary cases are retained."
+  },
+  "internal_pair_result": {
+    "unconditional_loop_bound": "b_ij <= 9-l_i-l_j for selected loop counts l_i, including links with ordinary pairs.",
+    "loop_only_uniform_deficit": "z^T C z >= S^2/32 at every nonnegative homogeneous row-mass vector.",
+    "loop_only_deficit_maximum_crossing_seven": "S^2/11",
+    "loop_only_deficit_crossing_eight_or_nine": "S^2/5",
+    "proper_three_row_loop_only_deficit": "sum_i z_i^2",
+    "arbitrary_link_tradeoff": "W_L-5S^2 <= 2 sum_i m_i z_i^2-S^2/32; stronger gaps apply with unchanged crossings after deletion.",
+    "constants_claimed_optimal": false,
+    "exact_internal_maximum": "l+min(2,p)+min(2,q)",
+    "availability_definition": "For each exact cross-admissible skeleton and physical row: l available loops, p available ordinary pairs, q available ordinary pairs with unavailable conflicting loop.",
+    "canonical_mask": "Choose min(2,p) ordinary bits by decreasing gain 2-L_i and increasing signed bit-mask change within equal gains; retain every remaining available loop.",
+    "independent_row_maxima_simultaneously_legal": true,
+    "crossing_skeleton_classifier_executed": false
+  },
+  "cooperation_result": {
+    "three_deleted_same_clone": {
+      "images": "All three old-pair links are arbitrary sublinks of the same specified top-red clone (0,0).",
+      "outgoing_repeated_new_old_edges": "All omitted.",
+      "mixed_and_new_only_edges": "Arbitrary subject to full literal legality.",
+      "all_positive_old_homogeneous_and_new_masses": true,
+      "strict_nonimprovement": true,
+      "key_bound": "Delta>3(U-S)^2/8 and H^2<54Delta<108Delta G_N when H>0.",
+      "mixed_relaxation_premise": "xyz present implies U=0; new-only legality alone does not imply this."
+    },
+    "up_to_six_row_intersection_links": {
+      "maximum_new_labels": 6,
+      "premise": "Every old-pair link selects two ordinary pairs per old row and has nonnegative deficit at the chosen old masses; every outgoing repeated-new-old edge omitted.",
+      "full_clone_images_may_differ": true,
+      "arbitrary_deletions_covered": false,
+      "strict_for_new_labels_at_most": 5,
+      "nonimproving_for_six": true,
+      "equality_at_six_classified": false,
+      "historical_computational_theorem": "Accepted arbitrary-weight support-at-most-six theorem applied only to the induced new-only template.",
+      "historical_replay": false
+    },
+    "two_distinct_top_clones": {
+      "images": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "old_pair_links": "Arbitrary sublinks of the two specified containing clone links.",
+      "outgoing_mixed_new_only_edges": "Arbitrary legal choices.",
+      "all_positive_old_homogeneous_and_new_masses": true,
+      "strict_nonimprovement": true,
+      "intersection": "Loop-free complete bipartite graph between columns zero and two; column one isolated.",
+      "necessary_cost": "delta_x>=(D_x-S)_+^2, delta_y>=(D_y-S)_+^2, delta_x+delta_y>=2S(T-2S)_+.",
+      "actual_control_free_mixed_mass": "2S, with zero individual deficits; the complete pullback remains strictly nonimproving.",
+      "all_distinct_image_pairs_closed": false
+    }
+  },
+  "external_construction_result": {
+    "checked_date": "2026-09-13",
+    "recursive_mixing": "Finite minimal-pattern mixing has the maximum individual recursive Lagrangian within the paper definition; first-level scores or descendant-dependent cross rules do not satisfy that premise automatically.",
+    "fon_der_flaass": "The complete-multipartite representation has ordinary limiting density at most 5/9 under the induced-directed-C4-free premise. This is not a finite edge-proportion bound or a classification of every representation.",
+    "exceptional_seed_completion": "Two all-red rows completed by the full cyclic Turan multiset template; new x linked to every cross-row pair, all xaa omitted, outgoing xxa confined to one row. This exact completion is strictly below 5/9 at all positive new mass and arbitrary old label weights.",
+    "completion_discriminant": "-351(u-5/13)^2-300/13<0",
+    "exceptional_seed_all_completions_closed": false,
+    "binary_palette": "The specified rule c_ij != c_ik for i<j<k has ordinary limiting density<=1/2 even with correlated pair colors; other rules remain outside the deduction.",
+    "primary_source": [
+      "https://arxiv.org/html/2212.08636v3",
+      "https://arxiv.org/html/1008.4707v1",
+      "https://arxiv.org/html/0806.4208v1",
+      "https://arxiv.org/html/2609.08336v2"
+    ]
+  },
+  "new_execution": {
+    "mathematical_allocation_opened": false,
+    "mathematical_program_invocations": 0,
+    "enumeration_or_classifier_runs": 0,
+    "source_import_or_compilation": 0,
+    "formula_generations": 0,
+    "solver_calls": 0,
+    "proof_checker_calls": 0,
+    "candidate_receiver_calls": 0,
+    "historical_replays": 0,
+    "runtime_artifacts_created": 0,
+    "cpu_or_rss_measurement": null,
+    "preparation_cost_claimed_zero": false,
+    "unused_allowance_carried_forward": false,
+    "method": "Hand derivation, bounded primary-source browsing, source reads, metadata checks and scoped Git commits only."
+  },
+  "proof_commit": {
+    "three_deleted_clone_and_six_intersection": "69970e5",
+    "bounded_external_construction": "c38442f",
+    "internal_completion_and_pair_mass": "a13d2b7",
+    "complete_negative_forest_with_literal_star": "1f6d04a",
+    "two_distinct_top_clones": "619d52e"
+  },
+  "independent_new_proof_review": "PASS for all six primary notes; final report assembly review is recorded separately.",
+  "next_question": "Actual cyclic negative graphs with sufficient available ordinary internal-pair mass, under B<=33 and retained proper-support conditions; broader clone-image interactions or changed exceptional-seed repeated-edge/cooperative structure. No actual improving remainder witness is known.",
+  "pin_policy": "Direct frozen new proofs, reviews, report and retained premises. Mutable README and strategy excluded; ledger itself and final assembly review excluded to avoid cycles. Historical runtime evidence remains pinned through its own immutable ledger and is not replayed.",
+  "file_sha256": {
+    "ENTRY.md": "12827446f6d9bb6c137a4ce3d6745de11111122b5f2830bd7a99eb9c100aebd1",
+    "output/row-crossing-34-report.md": "0dd6d2db3edc8e2987fbb74fe17a56faf999b7a73babbdf55f6df2a84535b5d9",
+    "output/row-structural-extension-report.md": "44615eb5033b5602a07816a0c86248b0d6b88197fd993fa5f2060127ac88b2f7",
+    "work/construction-literature-continuation-review.md": "a9fd62ae87e17e9b91f2d8a363e7f3c35a4c1fab2ba85d7b529a1d634687ad65",
+    "work/construction-literature-continuation.md": "366ad6769b969b6d67f1cae43082f842d8376322fb3e74cdcd6c2796c709434d",
+    "work/row-crossing-34-ledger.json": "4bba585400be8bf5f88d7534b37c53284672aa0d55b2bbee2c35b3f0738a8a74",
+    "work/row-crossing-34-report-review.md": "f35e87fb693cc313999c7d03264387acb85d7f43dc0ab8bcb44c0666f7967bb2",
+    "work/row-distinct-clone-outgoing-review.md": "dd4fe12879a6c7bcdd85671c8db858813cf3c718b5b55c2dbb02bfa44c32c0c1",
+    "work/row-distinct-clone-outgoing.md": "b30b87d9016f4ebcbef4a580991a2a6c71dd12d2faa85ad5fc5c6571fa028e0f",
+    "work/row-internal-factorization-review.md": "ee723b21ed7f05ffa50e7a22740f3ea8be1e0192e7b24f3bb673046215a82bba",
+    "work/row-internal-factorization.md": "1f7cb797074706cdb2cc8692d97112cdb53f9d21cc71271813b014292b4d083c",
+    "work/row-link-model.py": "2dd57647be2d0d5909e3b57ceb612ecda25eea78606e3fd2042702eef1762a17",
+    "work/row-lower-crossing-mechanism-review.md": "937f4f4837ac2c46d701546cf438168813ffb6688c96dd6015c5a9b06071920c",
+    "work/row-lower-crossing-mechanism.md": "55230cb73059967f764c67dddf60c197a0bdc3f818187b2ca6ee30ac8b307d1c",
+    "work/row-mass-mechanism.md": "c986ddf74433d838cd01adde98f73197ab5ab0e48254f085ab535fcd189c1afa",
+    "work/row-negative-forest-review.md": "c08707eba266a022d03d32ce544871ead8e0755de46b729468b4666eb5b534b0",
+    "work/row-negative-forest.md": "bd672ca3a7cdd8dc3ec01b2e5c2d1a147865d67849e99592d160d3ce73c02fcf",
+    "work/row-star-six-boundary-review.md": "34f0027e4f9c4c36b138c45e095b3d0274399c2f25893359f208890e8f759fb1",
+    "work/row-star-six-boundary.md": "61b718e27a6c889d7bca91150d20f72e8af03feed9b415f8fc7ef1fcac553597",
+    "work/row-three-label-cooperation-review.md": "00241cad91842f738e2d57b04ef96f4ee0450a51da10f98cf8d027fa140d9a9f",
+    "work/row-three-label-cooperation.md": "f6a23f46882658c72b50d5c59263caaceb46bd67da9f1c99e56af10555c61e12",
+    "work/row-three-label-deleted-clone-review.md": "0aa6a0e2ebe807dca9146bedbacb70f902034dcfffdca43a9bdf28de99f9ce41",
+    "work/row-three-label-deleted-clone.md": "46306bff79129a43f69cb551b73e09bec7e8912e58546d1ea2f24c5860d71203",
+    "work/row-two-label-low-score-review.md": "de9e36a2d114d2afc156d0c1af3c76a03a8fcc58e87ab506b922f637ad7fa6e9",
+    "work/row-two-label-low-score.md": "f5c533c61bc31e94b639826e47775afd04b978c6d85ecff437f34cafafcf5dbf",
+    "work/row-two-label-outgoing-review.md": "98c2e840c36f811e93b54c7b99d416db572a3240ea698bb1e7ec9b9ecc23a202",
+    "work/row-two-label-outgoing.md": "d9fb594270a9c04027b42550002f659e640d6e0845114be75ae35e15c687a198",
+    "work/six-label-complete-review.md": "6de89fe2455c266c4c8ce157bba54ba61e565f4843946d8fa97c0cef87430046",
+    "work/six-label-complete.md": "54fde4b881bf5bc7dd02e80d2110ef11a4dcba489c9514f524bd5f681294d939"
+  },
+  "file_pin_count": 29
+}
