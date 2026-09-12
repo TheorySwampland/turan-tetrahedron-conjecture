@@ -1,0 +1,239 @@
+{
+  "status": "PASS",
+  "scope": "Exact identities and finite actual-template fixtures; no full remaining-pair theorem or search",
+  "symbolic_identities": [
+    "100_101_swapped_to_001_101",
+    "100_101_unswapped_to_001_101",
+    "100_101_core_reversal",
+    "101_111_actual_b_tail_extension",
+    "101_111_missing_flow_correction",
+    "101_111_weight_swap",
+    "101_111_fixed_core_mass_quadratic",
+    "101_111_source_gap_quadratic",
+    "101_111_positive_discriminant_remainder",
+    "101_111_positive_middle_factor"
+  ],
+  "counts": {
+    "receiver_templates": 2627,
+    "four_label_multisets": 304955,
+    "100_101_original": 525,
+    "001_101_swapped": 525,
+    "001_101_unswapped": 525,
+    "actual_100_101_identity_pairs": 525,
+    "101_111_original": 525,
+    "private_bc_quantitative_bounds": 300,
+    "101_111_swapped": 525,
+    "actual_101_111_identity_pairs": 525,
+    "moment_diagnostic": 1,
+    "discarded_source_diagnostic": 1
+  },
+  "moment_diagnostic": {
+    "certificate": {
+      "weights": [
+        1,
+        3,
+        11,
+        1,
+        10
+      ],
+      "edges": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          4,
+          4
+        ],
+        [
+          2,
+          2,
+          4
+        ],
+        [
+          2,
+          3,
+          3
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          4
+        ]
+      ]
+    },
+    "numerator": 8784,
+    "total": 26,
+    "actual_tournament_energy": 6025,
+    "tail_second_moment": 101,
+    "negative_transfer_bracket": -3,
+    "moment_lower": "326143/66",
+    "moment_numerator_upper": "651251/66",
+    "conditional_lower": "62465/11",
+    "conditional_numerator_upper": "100434/11"
+  },
+  "discarded_source_diagnostic": {
+    "certificate": {
+      "weights": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "edges": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          4,
+          4
+        ],
+        [
+          2,
+          2,
+          3
+        ],
+        [
+          2,
+          2,
+          4
+        ],
+        [
+          3,
+          3,
+          4
+        ]
+      ]
+    },
+    "numerator": 108,
+    "total": 6,
+    "incorrect_numerator_bound": "931/9",
+    "omitted_flow_term": 6
+  },
+  "process_cpu_seconds": 0.258867,
+  "peak_rss_bytes": 23216128,
+  "source_sha256": "87540eb7c906d88cf14fd476a9ae09e492daa30590c1573379db7015e3ed4d3f",
+  "dependencies": {
+    "adjacent-two-type-check.py": "e677581e09756f47c3c57e1ae2e41c8edadc4896130eabb1d2a1004c3387d478",
+    "template.py": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db",
+    "private-tail-bound.md": "0d3de33a33eb83a8a04cd8deb1fee7f87f21037de3abe4bbb71e6c6d70672dca",
+    "tournament-moment-frontier.md": "b883f4fa9835461cd3136001d29f5d8e5f1f7d2cef930a1cabdf62ba103de023",
+    "adjacent-two-type.md": "eed24ea99f1e925d4c130d884e767c5b40c64ab9597662a141e04729fc2747ba",
+    "private-repair-frontier.md": "b2fd66c90e8aee94f6e4c88af4fb98814a8aa4f2edbe3ec65ee639af76b7a8b6"
+  },
+  "prior_helpers": [
+    {
+      "process_cpu_seconds": 0.000276,
+      "peak_rss_bytes": 21823488,
+      "purpose": "Independent actual 100/101 diagnostic"
+    },
+    {
+      "process_cpu_seconds": 0.000495,
+      "peak_rss_bytes": 21594112,
+      "purpose": "Independent omitted-flow countercheck"
+    },
+    {
+      "process_cpu_seconds": 0.000754,
+      "peak_rss_bytes": 21659648,
+      "purpose": "Independent corrected extension and positive-discriminant identities"
+    }
+  ],
+  "failed_process_runs": [],
+  "search_runs": 0
+}

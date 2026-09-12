@@ -1,0 +1,101 @@
+{
+  "analytic_checks": [
+    "Both100/101 transformations and all completion, reversal, and negative-bracket conditions",
+    "Correct induced b-plus-tail tournament identity retaining cross-flow",
+    "Quantitative private-bc bound13(x+z)^3/45 including the stated zero-weight boundaries",
+    "Shared-cover affine identity and complete repair-tie classification",
+    "Both residual101/111 branch conditions and fixed-cover concave quadratic",
+    "Actual moment-stability diagnostic, conditional-score bound, and omitted-flow counterexample"
+  ],
+  "analytic_child_audit": {
+    "agent": "/root/missing_pair/cover_review/one_arc_audit",
+    "replay_performed": false,
+    "status": "PASS after the three documented scope corrections"
+  },
+  "counts": {
+    "001_101_swapped": 525,
+    "001_101_unswapped": 525,
+    "100_101_original": 525,
+    "101_111_original": 525,
+    "101_111_swapped": 525,
+    "actual_100_101_identity_pairs": 525,
+    "actual_101_111_identity_pairs": 525,
+    "discarded_source_diagnostic": 1,
+    "four_label_multisets": 304955,
+    "moment_diagnostic": 1,
+    "private_bc_quantitative_bounds": 300,
+    "receiver_templates": 2627
+  },
+  "dependencies_installed": false,
+  "failed_process_runs": [],
+  "independent_replay": {
+    "count": 1,
+    "output_path": "/private/tmp/private-extension-independent.json",
+    "output_sha256": "cd82f82ae3b15af3c4e072344c0cb44197dcaa11ea1be01ff6595072b13989e3",
+    "peak_rss_bytes": 23232512,
+    "process_cpu_seconds": 0.257904
+  },
+  "measured_primary_replay_and_prior_helper_cpu_seconds": 0.518296,
+  "native_solver_used": false,
+  "primary_payload_matches_except_cpu_and_rss": true,
+  "primary_resource": {
+    "peak_rss_bytes": 23216128,
+    "process_cpu_seconds": 0.258867
+  },
+  "primary_source_and_result_unchanged": true,
+  "prior_helpers": [
+    {
+      "peak_rss_bytes": 21823488,
+      "process_cpu_seconds": 0.000276,
+      "purpose": "Independent actual 100/101 diagnostic"
+    },
+    {
+      "peak_rss_bytes": 21594112,
+      "process_cpu_seconds": 0.000495,
+      "purpose": "Independent omitted-flow countercheck"
+    },
+    {
+      "peak_rss_bytes": 21659648,
+      "process_cpu_seconds": 0.000754,
+      "purpose": "Independent corrected extension and positive-discriminant identities"
+    }
+  ],
+  "resolved_note_corrections": [
+    "101/111 v=0 uses the sole-type theorem instead of claiming zero shared-cover penalty.",
+    "Private-ab/private-ac tie is explicitly excluded by swap or completion.",
+    "100/101 private-bc ordering is qualified by v>0; its optimal private-ac cover handles v=0."
+  ],
+  "resource_scope": "Exactly one primary run, one independent final replay, and the three recorded earlier helpers; excludes JSON export and metadata work.",
+  "scope": "Independent analytic and implementation audit of the100/101 transfer and101/111 private-bc quantitative theorem; neither entire remaining pair is excluded.",
+  "search_runs": 0,
+  "sha256": {
+    "adjacent-one-type.md": "75ef2c2dbfaa64c1654c62a2f7710dbcb9fad1600efce0c54b9c7bd97d3dcc73",
+    "adjacent-two-type-check.py": "e677581e09756f47c3c57e1ae2e41c8edadc4896130eabb1d2a1004c3387d478",
+    "adjacent-two-type.md": "eed24ea99f1e925d4c130d884e767c5b40c64ab9597662a141e04729fc2747ba",
+    "matching-theorem.md": "5b8eff8b0d7f1e25ceeda1e4236b217944e99481382ff4f5e5a89e0fc0835e74",
+    "missing-pair.md": "7bdfeeb7b4281321e36d7622504d4c9f874826be6334b8df6bfda5bbe2f23726",
+    "private-extension-check.py": "87540eb7c906d88cf14fd476a9ae09e492daa30590c1573379db7015e3ed4d3f",
+    "private-extension-result.json": "757b0bc4dbe996740afb78921cc701d8f1e1379bc64d8adfe69d63c8b8a08c93",
+    "private-extension-review.md": "b693fde700c69c167f8bb043ddd593db71dad918b87e517786cc64a416bc730a",
+    "private-extension.md": "2c2fae128546ef9aa088fe6d408b7415fc64eb4ddf8376053ebe25c6c516c819",
+    "private-repair-frontier.md": "b2fd66c90e8aee94f6e4c88af4fb98814a8aa4f2edbe3ec65ee639af76b7a8b6",
+    "private-tail-bound.md": "0d3de33a33eb83a8a04cd8deb1fee7f87f21037de3abe4bbb71e6c6d70672dca",
+    "structure.md": "b9a28f346cbcc82e2f46470c27b5b8e00031d1df9652b7c0f484229689417a89",
+    "template.py": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db",
+    "tournament-moment-frontier.md": "b883f4fa9835461cd3136001d29f5d8e5f1f7d2cef930a1cabdf62ba103de023"
+  },
+  "status": "PASS",
+  "symbolic_identities": [
+    "100_101_swapped_to_001_101",
+    "100_101_unswapped_to_001_101",
+    "100_101_core_reversal",
+    "101_111_actual_b_tail_extension",
+    "101_111_missing_flow_correction",
+    "101_111_weight_swap",
+    "101_111_fixed_core_mass_quadratic",
+    "101_111_source_gap_quadratic",
+    "101_111_positive_discriminant_remainder",
+    "101_111_positive_middle_factor"
+  ],
+  "theorem_note_local_links_resolve": true
+}
