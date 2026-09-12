@@ -47,4 +47,23 @@ set -C
 
 ## Outcome
 
-Execution has not started. Final resource measurements, hashes, invocation counts, and independently audited outcome will be added from retained evidence. No actual counterexample or native exclusion is claimed at allocation.
+The six-file source preparation was committed in `789b118` after full independent static PASS. The root then ran the prescribed preflight once, inspected its complete passing run record and retained result, and ran the pilot once. No source or manifest changed between these stages. The pre-execution version of this allocation remains in that source commit with SHA-256 `8b82b3741c24e2323b2fdaa400c35e26def284d01e287e483cf9d1e58521afcb`.
+
+The [preflight result](row-large-anchor-preflight-result.json) is **PASS**. It records 24 positive suffix controls, 24 all-false controls, 552 wrong-selector controls, 456 one-count shifts, and 24 formal arithmetic controls. The complete 4121-clause base prefix was unchanged. There was one formula generation, with no native call, candidate decoder, literal receiver, old preflight replay, or historical certificate replay.
+
+The [pilot record](row-large-anchor-pilot-run.json) is **UNSAT_VERIFIED**. The sole CaDiCaL call returned clean exit 20 and a complete 161489-byte trace. The sole conditional DRAT-trim call returned clean exit zero and the exact line `s VERIFIED`; its 1212-variable, 4578-clause CNF and trace hashes remained unchanged. Neither native call was censored. This excludes all twenty-four exact target placements in the fixed seed. It does not exclude every count-seven link, the remaining full four-row route, or the ordinary counterexample objective. No actual candidate, candidate decoder, or literal receiver was invoked.
+
+| Evidence | SHA-256 |
+| --- | --- |
+| [Source manifest](row-large-anchor-source.json) | 208a1f00081762dd515aa0bef82400fca0a4c9c47ff4639f9cf5c77330c65ae5 |
+| [Preflight result](row-large-anchor-preflight-result.json) | b1d55704ff51550cff7171e88366d6915e6455497529cc0d012f3a9965e650e9 |
+| [Preflight run](row-large-anchor-preflight-run.json) | 0172e04f888a67e0a2c37cf8283b0b985dc528473e3c7d1d3e61b376fb43bc96 |
+| [Pilot CNF](row-large-anchor-pilot.cnf) | cb9251a759c87f5b2499011f4f496e9474e288120f9c923297f29c28f4692edc |
+| [Complete proof](row-large-anchor-pilot.drat) | 972413a124bfcb2f4c545e7b3cc8f3001cd5f2d8039494429cb318b8bc2356c9 |
+| [Checker log](row-large-anchor-pilot-check.log) | 6f0f017343c31e88bc2b9674ce5c77db332bff7ce8d6f03e88ec60956f27d9b8 |
+
+The external complete-command timers record **0.18 CPU second** for preflight and **0.17 CPU second** for the pilot including proof checking, for **0.35 CPU second** within sixteen. Their respective wall times are 0.29 and 0.19 seconds. The narrower preflight body is 0.138501 CPU second; the pilot body including reaped children is 0.131560, for combined body 0.270061. These overlapping samples are not added to external time. The preflight's formal-control body alone is 0.113591 and also overlaps both wider records.
+
+The largest conservative mathematical-process memory bound is **133758976 bytes**, computed in the pilot record as controller peak 30998528 plus twice maximum reaped-child peak 51380224. The preflight bound is 33374208. Complete-command maximum single-process RSS figures are separately 33439744 and 51380224; they are not combined-process peaks. Both final resource guards passed, every output stayed below the per-file limit, and all source/runtime archives are retained.
+
+There were two mathematical controller commands, two formula generations in total, one solver, and one proof checker. There was no environment setup, failed mathematical invocation, retry, source revision, or additional mathematical replay. Hand proofs, static review, and the [independent execution audit](row-large-anchor-execution-review.md) use no mathematical execution. Ordinary preparation and metadata costs are outside the recorded mathematical command intervals and are not described as zero. The exact-target allocation is terminal; its unused balance does not authorize a repeated or expanded campaign.
