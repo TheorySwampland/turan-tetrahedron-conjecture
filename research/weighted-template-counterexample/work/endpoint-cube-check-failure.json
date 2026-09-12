@@ -1,0 +1,15 @@
+{
+  "status": "initial symbolic-checker transcription error; corrected before fixed fixtures",
+  "source_snapshot": "endpoint-cube-check-initial.py",
+  "source_snapshot_sha256": "ea3bb1bb24396702f52d91584d38f5f60c4b1d5d3274db1567176c801a7403fe",
+  "command": "UV_CACHE_DIR=/private/tmp/weighted-template-uv-cache PYTHONPYCACHEPREFIX=/private/tmp/turan-pycache uv run --no-project python -c 'import resource,runpy; resource.setrlimit(resource.RLIMIT_CPU,(4,4)); runpy.run_path(\"research/weighted-template-counterexample/work/endpoint-cube-check.py\",run_name=\"__main__\")'",
+  "exit_code": 1,
+  "process_cpu_seconds": null,
+  "peak_rss_bytes": null,
+  "hard_cpu_limit_seconds": 4,
+  "conservative_cpu_charge_seconds": 4,
+  "completed_fixtures": 0,
+  "cause": "With ai=u*a and bp=p*b, weighted score conservation is ai+bp+z*k=K. The initial assertion incorrectly used p*ai+u*bp+up*z*k=up*K.",
+  "scope": "Only the new calibration source was incorrect; the frozen hexagon proof and scalar certificates use the correct score conservation.",
+  "traceback": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import resource,runpy; resource.setrlimit(resource.RLIMIT_CPU,(4,4)); runpy.run_path(\"research/weighted-template-counterexample/work/endpoint-cube-check.py\",run_name=\"__main__\")\n  File \"<frozen runpy>\", line 294, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"research/weighted-template-counterexample/work/endpoint-cube-check.py\", line 31, in <module>\n    assert all(not value.c for value in identity.values())\nAssertionError\n"
+}
