@@ -1,0 +1,29 @@
+{
+  "status": "PASS exact lower-flow-face identities",
+  "identity": [
+    "s_derivative",
+    "s_taylor",
+    "global_derivative_square",
+    "small_u_endpoint_half",
+    "seam_value",
+    "boundary_cubic",
+    "boundary_positive_polynomial",
+    "boundary_derivative",
+    "large_g_endpoint_derivative",
+    "small_g_endpoint_s_one",
+    "u_derivative",
+    "seam_u_derivative"
+  ],
+  "source_sha256": "1073e2cedbf15fc38338b40f80376bfe147334cfd941de1f5356dff52193cbc6",
+  "dependency_sha256": "19be901e7f383737a1be3559fa05c93d5c1e3e5bbc40a3e6e524f3bad8b5b797",
+  "previous_process_cpu_seconds_before_export": [
+    0.023488,
+    0.023289,
+    0.026493,
+    0.02825,
+    0.022356,
+    0.026343
+  ],
+  "process_cpu_seconds_before_export": 0.026855999999999998,
+  "peak_rss_bytes": 22069248
+}

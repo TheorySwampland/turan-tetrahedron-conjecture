@@ -1,0 +1,1396 @@
+{
+  "status": "exact polynomial coefficient diagnostic for feasible interior stationary points",
+  "variable_order": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f"
+  ],
+  "cone": {
+    "alpha_ge_beta": {
+      "substitution": {
+        "p": "a+b+c",
+        "r": "d",
+        "alpha": "a+b",
+        "beta": "a"
+      },
+      "negative_count": 6,
+      "coefficient": [
+        {
+          "exponent": [
+            0,
+            0,
+            3,
+            3,
+            0,
+            0
+          ],
+          "coefficient": "13"
+        },
+        {
+          "exponent": [
+            0,
+            0,
+            4,
+            2,
+            0,
+            0
+          ],
+          "coefficient": "18"
+        },
+        {
+          "exponent": [
+            0,
+            1,
+            2,
+            3,
+            0,
+            0
+          ],
+          "coefficient": "18"
+        },
+        {
+          "exponent": [
+            0,
+            1,
+            3,
+            2,
+            0,
+            0
+          ],
+          "coefficient": "75"
+        },
+        {
+          "exponent": [
+            0,
+            1,
+            4,
+            1,
+            0,
+            0
+          ],
+          "coefficient": "36"
+        },
+        {
+          "exponent": [
+            0,
+            2,
+            2,
+            2,
+            0,
+            0
+          ],
+          "coefficient": "99"
+        },
+        {
+          "exponent": [
+            0,
+            2,
+            3,
+            1,
+            0,
+            0
+          ],
+          "coefficient": "165"
+        },
+        {
+          "exponent": [
+            0,
+            2,
+            4,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "18"
+        },
+        {
+          "exponent": [
+            0,
+            3,
+            1,
+            2,
+            0,
+            0
+          ],
+          "coefficient": "54"
+        },
+        {
+          "exponent": [
+            0,
+            3,
+            2,
+            1,
+            0,
+            0
+          ],
+          "coefficient": "279"
+        },
+        {
+          "exponent": [
+            0,
+            3,
+            3,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "76"
+        },
+        {
+          "exponent": [
+            0,
+            4,
+            0,
+            2,
+            0,
+            0
+          ],
+          "coefficient": "27"
+        },
+        {
+          "exponent": [
+            0,
+            4,
+            1,
+            1,
+            0,
+            0
+          ],
+          "coefficient": "216"
+        },
+        {
+          "exponent": [
+            0,
+            4,
+            2,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "117"
+        },
+        {
+          "exponent": [
+            0,
+            5,
+            0,
+            1,
+            0,
+            0
+          ],
+          "coefficient": "81"
+        },
+        {
+          "exponent": [
+            0,
+            5,
+            1,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "81"
+        },
+        {
+          "exponent": [
+            0,
+            6,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "27"
+        },
+        {
+          "exponent": [
+            1,
+            0,
+            2,
+            3,
+            0,
+            0
+          ],
+          "coefficient": "-21"
+        },
+        {
+          "exponent": [
+            1,
+            0,
+            3,
+            2,
+            0,
+            0
+          ],
+          "coefficient": "-6"
+        },
+        {
+          "exponent": [
+            1,
+            0,
+            4,
+            1,
+            0,
+            0
+          ],
+          "coefficient": "36"
+        },
+        {
+          "exponent": [
+            1,
+            1,
+            1,
+            3,
+            0,
+            0
+          ],
+          "coefficient": "-36"
+        },
+        {
+          "exponent": [
+            1,
+            1,
+            2,
+            2,
+            0,
+            0
+          ],
+          "coefficient": "-36"
+        },
+        {
+          "exponent": [
+            1,
+            1,
+            3,
+            1,
+            0,
+            0
+          ],
+          "coefficient": "222"
+        },
+        {
+          "exponent": [
+            1,
+            1,
+            4,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "36"
+        },
+        {
+          "exponent": [
+            1,
+            2,
+            1,
+            2,
+            0,
+            0
+          ],
+          "coefficient": "-9"
+        },
+        {
+          "exponent": [
+            1,
+            2,
+            2,
+            1,
+            0,
+            0
+          ],
+          "coefficient": "486"
+        },
+        {
+          "exponent": [
+            1,
+            2,
+            3,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "174"
+        },
+        {
+          "exponent": [
+            1,
+            3,
+            0,
+            2,
+            0,
+            0
+          ],
+          "coefficient": "81"
+        },
+        {
+          "exponent": [
+            1,
+            3,
+            1,
+            1,
+            0,
+            0
+          ],
+          "coefficient": "522"
+        },
+        {
+          "exponent": [
+            1,
+            3,
+            2,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "312"
+        },
+        {
+          "exponent": [
+            1,
+            4,
+            0,
+            1,
+            0,
+            0
+          ],
+          "coefficient": "297"
+        },
+        {
+          "exponent": [
+            1,
+            4,
+            1,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "279"
+        },
+        {
+          "exponent": [
+            1,
+            5,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "135"
+        },
+        {
+          "exponent": [
+            2,
+            0,
+            1,
+            3,
+            0,
+            0
+          ],
+          "coefficient": "3"
+        },
+        {
+          "exponent": [
+            2,
+            0,
+            2,
+            2,
+            0,
+            0
+          ],
+          "coefficient": "-21"
+        },
+        {
+          "exponent": [
+            2,
+            0,
+            3,
+            1,
+            0,
+            0
+          ],
+          "coefficient": "75"
+        },
+        {
+          "exponent": [
+            2,
+            0,
+            4,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "18"
+        },
+        {
+          "exponent": [
+            2,
+            1,
+            0,
+            3,
+            0,
+            0
+          ],
+          "coefficient": "18"
+        },
+        {
+          "exponent": [
+            2,
+            1,
+            1,
+            2,
+            0,
+            0
+          ],
+          "coefficient": "27"
+        },
+        {
+          "exponent": [
+            2,
+            1,
+            2,
+            1,
+            0,
+            0
+          ],
+          "coefficient": "318"
+        },
+        {
+          "exponent": [
+            2,
+            1,
+            3,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "138"
+        },
+        {
+          "exponent": [
+            2,
+            2,
+            0,
+            2,
+            0,
+            0
+          ],
+          "coefficient": "153"
+        },
+        {
+          "exponent": [
+            2,
+            2,
+            1,
+            1,
+            0,
+            0
+          ],
+          "coefficient": "585"
+        },
+        {
+          "exponent": [
+            2,
+            2,
+            2,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "357"
+        },
+        {
+          "exponent": [
+            2,
+            3,
+            0,
+            1,
+            0,
+            0
+          ],
+          "coefficient": "522"
+        },
+        {
+          "exponent": [
+            2,
+            3,
+            1,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "480"
+        },
+        {
+          "exponent": [
+            2,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "333"
+        },
+        {
+          "exponent": [
+            3,
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          "coefficient": "5"
+        },
+        {
+          "exponent": [
+            3,
+            0,
+            1,
+            2,
+            0,
+            0
+          ],
+          "coefficient": "33"
+        },
+        {
+          "exponent": [
+            3,
+            0,
+            2,
+            1,
+            0,
+            0
+          ],
+          "coefficient": "75"
+        },
+        {
+          "exponent": [
+            3,
+            0,
+            3,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "40"
+        },
+        {
+          "exponent": [
+            3,
+            1,
+            0,
+            2,
+            0,
+            0
+          ],
+          "coefficient": "123"
+        },
+        {
+          "exponent": [
+            3,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "coefficient": "354"
+        },
+        {
+          "exponent": [
+            3,
+            1,
+            2,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "210"
+        },
+        {
+          "exponent": [
+            3,
+            2,
+            0,
+            1,
+            0,
+            0
+          ],
+          "coefficient": "519"
+        },
+        {
+          "exponent": [
+            3,
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "492"
+        },
+        {
+          "exponent": [
+            3,
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "482"
+        },
+        {
+          "exponent": [
+            4,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          "coefficient": "30"
+        },
+        {
+          "exponent": [
+            4,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "coefficient": "96"
+        },
+        {
+          "exponent": [
+            4,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "66"
+        },
+        {
+          "exponent": [
+            4,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "coefficient": "276"
+        },
+        {
+          "exponent": [
+            4,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "312"
+        },
+        {
+          "exponent": [
+            4,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "426"
+        },
+        {
+          "exponent": [
+            5,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "coefficient": "60"
+        },
+        {
+          "exponent": [
+            5,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "84"
+        },
+        {
+          "exponent": [
+            5,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "204"
+        },
+        {
+          "exponent": [
+            6,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "40"
+        }
+      ]
+    },
+    "alpha_le_beta": {
+      "substitution": {
+        "p": "a+b+c",
+        "r": "d",
+        "alpha": "a",
+        "beta": "a+b"
+      },
+      "negative_count": 6,
+      "coefficient": [
+        {
+          "exponent": [
+            0,
+            0,
+            3,
+            3,
+            0,
+            0
+          ],
+          "coefficient": "13"
+        },
+        {
+          "exponent": [
+            0,
+            0,
+            4,
+            2,
+            0,
+            0
+          ],
+          "coefficient": "18"
+        },
+        {
+          "exponent": [
+            0,
+            1,
+            3,
+            2,
+            0,
+            0
+          ],
+          "coefficient": "-9"
+        },
+        {
+          "exponent": [
+            0,
+            2,
+            2,
+            2,
+            0,
+            0
+          ],
+          "coefficient": "-21"
+        },
+        {
+          "exponent": [
+            0,
+            2,
+            3,
+            1,
+            0,
+            0
+          ],
+          "coefficient": "18"
+        },
+        {
+          "exponent": [
+            0,
+            3,
+            2,
+            1,
+            0,
+            0
+          ],
+          "coefficient": "18"
+        },
+        {
+          "exponent": [
+            0,
+            4,
+            1,
+            1,
+            0,
+            0
+          ],
+          "coefficient": "3"
+        },
+        {
+          "exponent": [
+            0,
+            4,
+            2,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "18"
+        },
+        {
+          "exponent": [
+            0,
+            5,
+            1,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "18"
+        },
+        {
+          "exponent": [
+            0,
+            6,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "5"
+        },
+        {
+          "exponent": [
+            1,
+            0,
+            2,
+            3,
+            0,
+            0
+          ],
+          "coefficient": "-21"
+        },
+        {
+          "exponent": [
+            1,
+            0,
+            3,
+            2,
+            0,
+            0
+          ],
+          "coefficient": "-6"
+        },
+        {
+          "exponent": [
+            1,
+            0,
+            4,
+            1,
+            0,
+            0
+          ],
+          "coefficient": "36"
+        },
+        {
+          "exponent": [
+            1,
+            1,
+            2,
+            2,
+            0,
+            0
+          ],
+          "coefficient": "-24"
+        },
+        {
+          "exponent": [
+            1,
+            1,
+            3,
+            1,
+            0,
+            0
+          ],
+          "coefficient": "72"
+        },
+        {
+          "exponent": [
+            1,
+            2,
+            1,
+            2,
+            0,
+            0
+          ],
+          "coefficient": "6"
+        },
+        {
+          "exponent": [
+            1,
+            2,
+            2,
+            1,
+            0,
+            0
+          ],
+          "coefficient": "75"
+        },
+        {
+          "exponent": [
+            1,
+            2,
+            3,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "18"
+        },
+        {
+          "exponent": [
+            1,
+            3,
+            1,
+            1,
+            0,
+            0
+          ],
+          "coefficient": "48"
+        },
+        {
+          "exponent": [
+            1,
+            3,
+            2,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "90"
+        },
+        {
+          "exponent": [
+            1,
+            4,
+            0,
+            1,
+            0,
+            0
+          ],
+          "coefficient": "15"
+        },
+        {
+          "exponent": [
+            1,
+            4,
+            1,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "93"
+        },
+        {
+          "exponent": [
+            1,
+            5,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "30"
+        },
+        {
+          "exponent": [
+            2,
+            0,
+            1,
+            3,
+            0,
+            0
+          ],
+          "coefficient": "3"
+        },
+        {
+          "exponent": [
+            2,
+            0,
+            2,
+            2,
+            0,
+            0
+          ],
+          "coefficient": "-21"
+        },
+        {
+          "exponent": [
+            2,
+            0,
+            3,
+            1,
+            0,
+            0
+          ],
+          "coefficient": "75"
+        },
+        {
+          "exponent": [
+            2,
+            0,
+            4,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "18"
+        },
+        {
+          "exponent": [
+            2,
+            1,
+            1,
+            2,
+            0,
+            0
+          ],
+          "coefficient": "30"
+        },
+        {
+          "exponent": [
+            2,
+            1,
+            2,
+            1,
+            0,
+            0
+          ],
+          "coefficient": "132"
+        },
+        {
+          "exponent": [
+            2,
+            1,
+            3,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "54"
+        },
+        {
+          "exponent": [
+            2,
+            2,
+            0,
+            2,
+            0,
+            0
+          ],
+          "coefficient": "15"
+        },
+        {
+          "exponent": [
+            2,
+            2,
+            1,
+            1,
+            0,
+            0
+          ],
+          "coefficient": "138"
+        },
+        {
+          "exponent": [
+            2,
+            2,
+            2,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "177"
+        },
+        {
+          "exponent": [
+            2,
+            3,
+            0,
+            1,
+            0,
+            0
+          ],
+          "coefficient": "60"
+        },
+        {
+          "exponent": [
+            2,
+            3,
+            1,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "228"
+        },
+        {
+          "exponent": [
+            2,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "90"
+        },
+        {
+          "exponent": [
+            3,
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          "coefficient": "5"
+        },
+        {
+          "exponent": [
+            3,
+            0,
+            1,
+            2,
+            0,
+            0
+          ],
+          "coefficient": "33"
+        },
+        {
+          "exponent": [
+            3,
+            0,
+            2,
+            1,
+            0,
+            0
+          ],
+          "coefficient": "75"
+        },
+        {
+          "exponent": [
+            3,
+            0,
+            3,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "40"
+        },
+        {
+          "exponent": [
+            3,
+            1,
+            0,
+            2,
+            0,
+            0
+          ],
+          "coefficient": "30"
+        },
+        {
+          "exponent": [
+            3,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "coefficient": "180"
+        },
+        {
+          "exponent": [
+            3,
+            1,
+            2,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "174"
+        },
+        {
+          "exponent": [
+            3,
+            2,
+            0,
+            1,
+            0,
+            0
+          ],
+          "coefficient": "120"
+        },
+        {
+          "exponent": [
+            3,
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "312"
+        },
+        {
+          "exponent": [
+            3,
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "160"
+        },
+        {
+          "exponent": [
+            4,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          "coefficient": "30"
+        },
+        {
+          "exponent": [
+            4,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "coefficient": "96"
+        },
+        {
+          "exponent": [
+            4,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "66"
+        },
+        {
+          "exponent": [
+            4,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "coefficient": "120"
+        },
+        {
+          "exponent": [
+            4,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "240"
+        },
+        {
+          "exponent": [
+            4,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "180"
+        },
+        {
+          "exponent": [
+            5,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "coefficient": "60"
+        },
+        {
+          "exponent": [
+            5,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "84"
+        },
+        {
+          "exponent": [
+            5,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "120"
+        },
+        {
+          "exponent": [
+            6,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "coefficient": "40"
+        }
+      ]
+    }
+  },
+  "source_sha256": "95787f7e44d1ee7da2f6c8e0948d02138464f5953e5ea42bfe259c2f2adbc2bb",
+  "dependency_sha256": "19be901e7f383737a1be3559fa05c93d5c1e3e5bbc40a3e6e524f3bad8b5b797",
+  "previous_process_cpu_seconds_before_export": [
+    0.023488,
+    0.023289
+  ],
+  "process_cpu_seconds_before_export": 0.026493,
+  "peak_rss_bytes": 22069248
+}

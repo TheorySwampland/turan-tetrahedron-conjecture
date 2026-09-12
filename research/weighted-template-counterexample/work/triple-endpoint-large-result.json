@@ -1,0 +1,427 @@
+{
+  "status": "exact cone coefficient test and fixed infeasible-summary illustration; no search",
+  "variable_order": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f"
+  ],
+  "upper_flow_cone": {
+    "substitution": {
+      "s": "a+b",
+      "p": "a",
+      "u": "2a+2b+c",
+      "z": "u+d"
+    },
+    "coefficient": [
+      {
+        "exponent": [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        "coefficient": "25"
+      },
+      {
+        "exponent": [
+          0,
+          0,
+          1,
+          3,
+          0,
+          0
+        ],
+        "coefficient": "40"
+      },
+      {
+        "exponent": [
+          0,
+          0,
+          2,
+          2,
+          0,
+          0
+        ],
+        "coefficient": "45"
+      },
+      {
+        "exponent": [
+          0,
+          0,
+          3,
+          1,
+          0,
+          0
+        ],
+        "coefficient": "70"
+      },
+      {
+        "exponent": [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        "coefficient": "40"
+      },
+      {
+        "exponent": [
+          0,
+          1,
+          0,
+          3,
+          0,
+          0
+        ],
+        "coefficient": "155"
+      },
+      {
+        "exponent": [
+          0,
+          1,
+          1,
+          2,
+          0,
+          0
+        ],
+        "coefficient": "285"
+      },
+      {
+        "exponent": [
+          0,
+          1,
+          2,
+          1,
+          0,
+          0
+        ],
+        "coefficient": "435"
+      },
+      {
+        "exponent": [
+          0,
+          1,
+          3,
+          0,
+          0,
+          0
+        ],
+        "coefficient": "305"
+      },
+      {
+        "exponent": [
+          0,
+          2,
+          0,
+          2,
+          0,
+          0
+        ],
+        "coefficient": "330"
+      },
+      {
+        "exponent": [
+          0,
+          2,
+          1,
+          1,
+          0,
+          0
+        ],
+        "coefficient": "774"
+      },
+      {
+        "exponent": [
+          0,
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        "coefficient": "804"
+      },
+      {
+        "exponent": [
+          0,
+          3,
+          0,
+          1,
+          0,
+          0
+        ],
+        "coefficient": "393"
+      },
+      {
+        "exponent": [
+          0,
+          3,
+          1,
+          0,
+          0,
+          0
+        ],
+        "coefficient": "861"
+      },
+      {
+        "exponent": [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        "coefficient": "306"
+      },
+      {
+        "exponent": [
+          1,
+          0,
+          0,
+          3,
+          0,
+          0
+        ],
+        "coefficient": "120"
+      },
+      {
+        "exponent": [
+          1,
+          0,
+          1,
+          2,
+          0,
+          0
+        ],
+        "coefficient": "270"
+      },
+      {
+        "exponent": [
+          1,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        "coefficient": "390"
+      },
+      {
+        "exponent": [
+          1,
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        "coefficient": "240"
+      },
+      {
+        "exponent": [
+          1,
+          1,
+          0,
+          2,
+          0,
+          0
+        ],
+        "coefficient": "855"
+      },
+      {
+        "exponent": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "coefficient": "1848"
+      },
+      {
+        "exponent": [
+          1,
+          1,
+          2,
+          0,
+          0,
+          0
+        ],
+        "coefficient": "1503"
+      },
+      {
+        "exponent": [
+          1,
+          2,
+          0,
+          1,
+          0,
+          0
+        ],
+        "coefficient": "1839"
+      },
+      {
+        "exponent": [
+          1,
+          2,
+          1,
+          0,
+          0,
+          0
+        ],
+        "coefficient": "2817"
+      },
+      {
+        "exponent": [
+          1,
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        "coefficient": "1617"
+      },
+      {
+        "exponent": [
+          2,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        "coefficient": "405"
+      },
+      {
+        "exponent": [
+          2,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "coefficient": "789"
+      },
+      {
+        "exponent": [
+          2,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        "coefficient": "474"
+      },
+      {
+        "exponent": [
+          2,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "coefficient": "2154"
+      },
+      {
+        "exponent": [
+          2,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "coefficient": "2526"
+      },
+      {
+        "exponent": [
+          2,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "coefficient": "2805"
+      },
+      {
+        "exponent": [
+          3,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "coefficient": "538"
+      },
+      {
+        "exponent": [
+          3,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "coefficient": "475"
+      },
+      {
+        "exponent": [
+          3,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "coefficient": "1868"
+      },
+      {
+        "exponent": [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "coefficient": "399"
+      }
+    ],
+    "negative_count": 0
+  },
+  "unconstrained_obstruction": {
+    "s": "2/5",
+    "z": "1/20",
+    "u": "23/100",
+    "p": "8/25",
+    "lambda": "1931/6000",
+    "X": "-10787/600000",
+    "v": "1369/6000",
+    "target_gap": "-4751/180000000",
+    "X_zero_face_v": "256/925",
+    "X_zero_face_target_gap": "2267807/333000000",
+    "status": "negative X; not an actual template or feasible rectangle point"
+  },
+  "source_sha256": "4364e129eddf6221e30ad08b005533733b0cd855e5d2ef8ad72e2c7343a58cd0",
+  "dependency_sha256": "19be901e7f383737a1be3559fa05c93d5c1e3e5bbc40a3e6e524f3bad8b5b797",
+  "previous_process_cpu_seconds_before_export": [
+    0.023488
+  ],
+  "process_cpu_seconds_before_export": 0.023289,
+  "peak_rss_bytes": 21823488
+}
