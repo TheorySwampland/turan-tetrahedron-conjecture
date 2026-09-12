@@ -1,0 +1,282 @@
+{
+  "schema": "row-crossing-34-ledger-v1",
+  "status": "ANALYTIC_IMPROVING_BOUNDARY_CLOSURE_AND_VERIFIED_EXACT_UNION_EXCLUSION",
+  "report": "output/row-crossing-34-report.md",
+  "best_actual_verified_limiting_density": "5/9",
+  "counterexample_found": false,
+  "ordinary_turan_conjecture_resolved": false,
+  "complete_four_row_route_exclusion": false,
+  "theorem_scope": "Improving old-pair links on the fixed ordered twelve-label RBRB seed, retaining all old edges, equal old cell masses within each row, one new label, and omission of every xxi.",
+  "improving_necessary_condition": {
+    "crossing_sum_maximum": 33,
+    "saturated_triangle_maximum": 2,
+    "all_four_row_masses_positive": true,
+    "internal_count_maximum": 4,
+    "internal_sum_maximum": 11,
+    "crossing_count_maximum": 7,
+    "seven_endpoint_types_up_to_exchange": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "exact_full_support_test": "det(5J-A)<0 and adj(5J-A)1>0, for an actual legal link under retained proper-support closure.",
+    "conditions_are_universal_legality_bounds": false,
+    "lower_crossing_sum_branch_closed": false,
+    "unit_score_maximum": 77
+  },
+  "complete_boundary_reduction": {
+    "crossing_sum": 34,
+    "patterns_containing_seven": 12,
+    "multiple_seven_patterns_closed_by_hand": 7,
+    "single_seven_patterns_closed_by_hand": 5,
+    "all_crossings_at_most_six": {
+      "one_four": {
+        "normalized_types": 7,
+        "placements": 108
+      },
+      "adjacent_fives": {
+        "normalized_types": 13,
+        "placements": 264
+      },
+      "disjoint_fives": {
+        "normalized_types": 6,
+        "placements": 120
+      },
+      "total_normalized_types": 26,
+      "total_placements": 492,
+      "historical_A0_A1_placements": 24,
+      "new_union_normalized_types": 24,
+      "new_union_placements": 468,
+      "all_formal_negative_placements_excluded": true
+    },
+    "deduction": "Retained B<=34, complete closure of every B=34 seven-containing pattern, complete low-crossing classification and historical 24 plus new 468 verified exclusions imply B<=33; internal sum<=11 implies unit score<=77.",
+    "all_legal_B34_crossing_skeletons_excluded": false,
+    "all_legal_B34_links_excluded": false
+  },
+  "other_hand_result": {
+    "all_six_333_face": {
+      "actual_legal_face_exists": false,
+      "all_physical_three_row_supports": true,
+      "independent_of_improvement_weights_and_fourth_row": true,
+      "overlapping_singular_types": 6,
+      "overlapping_placements_retained_in_native_union": 72,
+      "analytic_remainder_after_A0_A1_and_face_theorem": {
+        "normalized_types": 18,
+        "placements": 396
+      }
+    },
+    "crossing_geometry": "Every all-six cover assignment requires at least three extra missing pairs; the one-count-four component pattern (8,6,6) is impossible. Split (7,7,6) regimes and other nonmatching crossing skeletons remain open in this crossing-only argument.",
+    "two_label_arbitrary_outgoing": "All two arbitrary sublinks of the same specified top-red clone are nonimproving at all positive homogeneous old row masses and new masses, allowing every legal outgoing, mixed, and new-only edge. Other clone images and links outside the common clone remain outside this theorem.",
+    "three_label": "With outgoing repeated-new-label/old-label edges omitted and nonnegative individual deficits, full-clone links of any images and links with two ordinary pairs per old row are nonimproving. A remaining improvement must omit xyz, have common mixed mass>S, and at least two mixed masses>2S. No actual improving compatible pattern is supplied.",
+    "three_or_more_new_labels_closed": false
+  },
+  "new_execution": {
+    "status": "UNSAT_VERIFIED",
+    "preflight_status": "PASS",
+    "independent_execution_review": "PASS",
+    "source_commit": "2d3ac8e",
+    "source_manifest_work_pins": 63,
+    "source_manifest_document_pins": 4,
+    "historical_preexecution_allocation_sha256": "bf9ecf093ea8fbb4d2db28afb0a37d5a83315c8bb953d158d48769cbe1573643",
+    "historical_allocation_resolver": "git show 2d3ac8e:research/weighted-template-counterexample/work/row-b34-boundary-experiment.md",
+    "allocation": {
+      "aggregate_cpu_seconds": 20,
+      "memory_bytes": 200000000,
+      "per_file_bytes": 20000000,
+      "terminal": true,
+      "unused_balance_carried_forward": false
+    },
+    "encoding": {
+      "base_variables": 1188,
+      "base_clauses": 4121,
+      "selectors": 468,
+      "binary_exact_bounds": 9192,
+      "suffix_clauses": 9193,
+      "variables": 1656,
+      "clauses": 13314,
+      "omitted_zero_lower_bounds": 168,
+      "new_hand_theorems_encoded": false
+    },
+    "target_tag_count": {
+      "F01": 12,
+      "F02": 24,
+      "F03": 12,
+      "F04": 24,
+      "F05": 12,
+      "F06": 12,
+      "F07": 12,
+      "A01": 12,
+      "A02": 12,
+      "A03": 12,
+      "A04": 24,
+      "A05": 24,
+      "A06": 24,
+      "A07": 24,
+      "A08": 24,
+      "A09": 24,
+      "A10": 24,
+      "A11": 24,
+      "A12": 12,
+      "A13": 24,
+      "D01": 24,
+      "D02": 24,
+      "D03": 24,
+      "D04": 24
+    },
+    "target_family_count": {
+      "one_four": 108,
+      "adjacent_fives": 264,
+      "disjoint_fives": 96
+    },
+    "profile_sha256": "dadafcbb2dccde7ce83000568e1fe51c31d54cbad0ac23507708bd1c13b7c85d",
+    "preflight_control": {
+      "synthetic_positive_controls": 468,
+      "all_false_selector_controls": 468,
+      "wrong_selector_controls": 218556,
+      "one_count_shift_controls": 9192,
+      "formal_arithmetic_controls": 468,
+      "singular_profile_controls": 72,
+      "synthetic_scope": "Complete suffix topology once; active bounds only for all positives/shifts; one false prescribed consequent for every ordered wrong selector. Inactive negative guards are tautologies. No legal SAT fixture asserted."
+    },
+    "complete_command_cpu_seconds": {
+      "preflight": 0.32,
+      "pilot": 0.83,
+      "total_at_displayed_precision": 1.15
+    },
+    "complete_command_wall_seconds": {
+      "preflight": 0.34,
+      "pilot": 0.83,
+      "total_at_displayed_precision": 1.17,
+      "root_interstage_review_included": false
+    },
+    "overlapping_body_cpu_seconds": {
+      "preflight": 0.282015,
+      "pilot": 0.792508,
+      "combined": 1.074523
+    },
+    "rss_upper_bytes": 150355968,
+    "rss_components_bytes": {
+      "controller_peak": 34455552,
+      "maximum_reaped_child_peak": 57950208,
+      "child_peak_multiplier": 2
+    },
+    "runtime_artifact_count": 19,
+    "runtime_program_archives": 6,
+    "runtime_manifest_archives": 2,
+    "source_manifest_sha256": "db158b963eb02d199e3f52102844f0d954543f1e1dca38ef549b51528c4a6df9",
+    "cnf_sha256": "4106bd38d24cb016427f3dba75dda9aad4ff0262bff527ffe284a413ffdd76cb",
+    "cnf_bytes": 184269,
+    "proof_sha256": "c17f83a2541d258f8832f291c032cad36f99296468ed319687785118c3965de7",
+    "proof_bytes": 2996724,
+    "trace_complete": true,
+    "solver_exit": 20,
+    "checker_exit": 0,
+    "verification_line": "s VERIFIED",
+    "final_resource_guards": {
+      "preflight": true,
+      "pilot": true
+    },
+    "invocations": {
+      "preflight_command": 1,
+      "pilot_command": 1,
+      "formula_generation": 2,
+      "solver": 1,
+      "checker": 1,
+      "failed_mathematical_invocation": 0,
+      "dependency_setup": 0,
+      "retry": 0,
+      "source_revision_after_execution_began": 0,
+      "historical_replay": 0,
+      "candidate_decoder": 0,
+      "literal_receiver": 0,
+      "reviewer_mathematical_replay": 0
+    },
+    "measurement_scope": "Stage body through final artifact hashes and samples, excluding initial interpreter/import work and final JSON export/teardown. Root's external command timers include those intervals and overlap these samples. RSS bound covers controller, one native child and one ps monitor; outer launchers are excluded. The frozen live watchdog is sampled, not a hard aggregate CPU limit. External complete command measurements overlap body intervals and are not added. Preparation and review costs are outside mathematical command intervals and are not asserted zero.",
+    "evidence_commit": "18f30c1"
+  },
+  "historical_finite_premise": {
+    "report": "output/row-saturation-report.md",
+    "ledger": "work/row-saturation-ledger.json",
+    "execution_review": "work/row-partial-anchor-execution-review.md",
+    "used_tags": [
+      "A0",
+      "A1"
+    ],
+    "used_placements": 24,
+    "status": "UNSAT_VERIFIED",
+    "replayed_in_new_batch": false,
+    "included_in_new_cpu_measurement": false
+  },
+  "analytic_commits": {
+    "restricted_outgoing_and_three_label": "4ac5df1",
+    "complete_seven_boundary": "b7fd3a5",
+    "complete_low_crossing_classification": "d39c73f",
+    "crossing_geometry": "f7d62c8",
+    "complete_same_clone_outgoing": "3c69757",
+    "literal_333_face": "6e07f3d"
+  },
+  "next_question": "Actual legal links with B<=33 and at most two saturated triangles, including maximal internal completions; different two-label clone families or old-pair links; actual three-label compatibility and deletion cost; changed old seed data. No improving remainder witness is known.",
+  "reporting_method": "Hand reasoning, frozen source and record inspection, metadata parsing and hashing only; no new mathematical run or replay for report and ledger preparation.",
+  "pin_policy": "Direct frozen proof, source, runtime, review and report records only. Mutable README and strategy excluded. Ledger and final report review excluded to avoid cycles; historical transitive evidence remains available through its own immutable ledgers.",
+  "file_sha256": {
+    "output/row-crossing-34-report.md": "0dd6d2db3edc8e2987fbb74fe17a56faf999b7a73babbdf55f6df2a84535b5d9",
+    "output/row-crossing-35-report.md": "ed4520cba309d780ea524e9adb00e670e43ab8f4b4a22013fae539d2367f783c",
+    "output/row-saturation-report.md": "029921bd3f43d66a7effa8852ac5678ab14e3cec8bddd8f90f2f117d39151313",
+    "work/row-333-face-extension-review.md": "a949967fbe1b8006d39b22cd18019784be669c14c1430a2b7e9e4cd76886636b",
+    "work/row-333-face-extension.md": "51a6e34656a74ee79508d986e223efb33d1146a013f5de1adacc0361fb411151",
+    "work/row-b34-boundary-execution-review.md": "970c34b50af88c1694701a52b64abb42c16460a0fd1d4c73f985443752a73216",
+    "work/row-b34-boundary-experiment.md": "aa40c059bca20d6625e04b42b9c32f67516e280c8085fb49bc78879715291f0b",
+    "work/row-b34-boundary-model.py": "317c1765d62e4fc7347cdcedeb66cf312c61fd615a1ef5a672fe4e1a57e431b6",
+    "work/row-b34-boundary-pilot-check.log": "482511301f46ae40a19a6c9bdb4bd00504e00c579a30ad45b9796795b4233f30",
+    "work/row-b34-boundary-pilot-command.log": "b94363233e90667f4c78f1ed706c3fb047ad06db2facaf03d6728621c7fddd2f",
+    "work/row-b34-boundary-pilot-model.py": "317c1765d62e4fc7347cdcedeb66cf312c61fd615a1ef5a672fe4e1a57e431b6",
+    "work/row-b34-boundary-pilot-preflight.py": "78f41143dea939f63e596dc5f18ae760e0ae7ef0f9630f67d968697f7dcf4be9",
+    "work/row-b34-boundary-pilot-run.json": "b94a1bb5da149d2712e1bdd99b2e0d9cb5c0d050e7d3ab74e7419907fe06f34c",
+    "work/row-b34-boundary-pilot-run.py": "aba3ffb5559691c2d3c8748ba0f7dc1b6e926457ab5b4c5dcc4260994e3b5260",
+    "work/row-b34-boundary-pilot-source.json": "db158b963eb02d199e3f52102844f0d954543f1e1dca38ef549b51528c4a6df9",
+    "work/row-b34-boundary-pilot.cnf": "4106bd38d24cb016427f3dba75dda9aad4ff0262bff527ffe284a413ffdd76cb",
+    "work/row-b34-boundary-pilot.drat": "c17f83a2541d258f8832f291c032cad36f99296468ed319687785118c3965de7",
+    "work/row-b34-boundary-pilot.log": "9080bdaf9a0de057f985371211dbc1502d2a3930351b64142ed9e668bd0e6dea",
+    "work/row-b34-boundary-pilot.time": "3003c012e968ff49a8a9a44c78a0e832aefbe3b946d5a4be323c07b4b64e38ba",
+    "work/row-b34-boundary-preflight-command.log": "a474d411fd9da0f3b1e3f720e7f3fc171916539695a0393f48c98e4687990cfd",
+    "work/row-b34-boundary-preflight-model.py": "317c1765d62e4fc7347cdcedeb66cf312c61fd615a1ef5a672fe4e1a57e431b6",
+    "work/row-b34-boundary-preflight-preflight.py": "78f41143dea939f63e596dc5f18ae760e0ae7ef0f9630f67d968697f7dcf4be9",
+    "work/row-b34-boundary-preflight-result.json": "cc448021819666e8ba4fac97cbaca16c6be14f15e159d2ff839dee3d14604c82",
+    "work/row-b34-boundary-preflight-run.json": "7b1291152391387ea330057b55bd42060630e17dc9beaece8a952921e67803dc",
+    "work/row-b34-boundary-preflight-run.py": "aba3ffb5559691c2d3c8748ba0f7dc1b6e926457ab5b4c5dcc4260994e3b5260",
+    "work/row-b34-boundary-preflight-source.json": "db158b963eb02d199e3f52102844f0d954543f1e1dca38ef549b51528c4a6df9",
+    "work/row-b34-boundary-preflight.py": "78f41143dea939f63e596dc5f18ae760e0ae7ef0f9630f67d968697f7dcf4be9",
+    "work/row-b34-boundary-preflight.time": "8dedd910e9f46c43b80ba6d90c89b1d8d35ac82a6368a8840a275fa77f4cbc74",
+    "work/row-b34-boundary-run.py": "aba3ffb5559691c2d3c8748ba0f7dc1b6e926457ab5b4c5dcc4260994e3b5260",
+    "work/row-b34-boundary-source-review.md": "d2ee576547683a49fd1630575f707ffb53dab027f76f1347cbe6a381af7cf44e",
+    "work/row-b34-boundary-source.json": "db158b963eb02d199e3f52102844f0d954543f1e1dca38ef549b51528c4a6df9",
+    "work/row-crossing-34-geometry-review.md": "04cc34aca49dc1e8df924f41bbd085b645833e4d5eb8ecd01211b65c01059ca0",
+    "work/row-crossing-34-geometry.md": "41de5e555c5453a96450c00b45e47a5b93cbcdf7e66a3efc29ae5fc0ee68417f",
+    "work/row-crossing-34-low-review.md": "b35fd2feace8e74223fef4cbbc44c010d214e116bf51d67d245158920a79cfb5",
+    "work/row-crossing-34-low.md": "10f1f554a7b15543bc0beb67428bec9e79e583c0c166678209c482f7751c77e0",
+    "work/row-crossing-34-seven-review.md": "8076f47c9777aea177dd7311ede385eda39b690c9c18ad09afff901025f9c6b0",
+    "work/row-crossing-34-seven.md": "572a2ae854d1d349e3b0a62c844b283f87cae27320d0620164c9d0357d18c5ea",
+    "work/row-crossing-34-single-seven-review.md": "039bfa5a10f8de77e1598ecaec99aef27e0e29223c763c4862b2a990c4d1e6fc",
+    "work/row-crossing-34-single-seven.md": "850b99aab5b4bef2da0fe7c3796da54eb6bb5fdfebdb8afd31db0e2edd49d620",
+    "work/row-crossing-35-ledger.json": "bd4ac23a7f07a1aec878b883cf2960088b27ffebfbe804ddedbd56df237d8377",
+    "work/row-crossing-35-report-review.md": "268b09094ede105c7a6833655fa2204e577eb4139985897142e9e14c30093129",
+    "work/row-partial-anchor-execution-review.md": "f7b2ea27ebec8808e8f487126fdab819fc296b76873ae46a45def392e72bc5f7",
+    "work/row-saturation-ledger.json": "8889750b8f3f5f540cf887e945ea964ac7aaefadf06f8eaf173b1c3d505c2573",
+    "work/row-three-label-cooperation-review.md": "00241cad91842f738e2d57b04ef96f4ee0450a51da10f98cf8d027fa140d9a9f",
+    "work/row-three-label-cooperation.md": "f6a23f46882658c72b50d5c59263caaceb46bd67da9f1c99e56af10555c61e12",
+    "work/row-two-label-outgoing-relaxation-review.md": "d67d6b86c29562d5928abe67053c206d28120bd2432b48c2afcb5304ee70c8a9",
+    "work/row-two-label-outgoing-relaxation.md": "1e77b12ff797c3d09accde07d687d089f746e56bf170ce60005db736e47b3555",
+    "work/row-two-label-outgoing-review.md": "98c2e840c36f811e93b54c7b99d416db572a3240ea698bb1e7ec9b9ecc23a202",
+    "work/row-two-label-outgoing.md": "d9fb594270a9c04027b42550002f659e640d6e0845114be75ae35e15c687a198"
+  },
+  "file_pin_count": 49
+}
