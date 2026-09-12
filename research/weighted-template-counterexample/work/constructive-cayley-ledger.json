@@ -128,8 +128,21 @@
     "constructive-cayley.py": {
       "bytes": 20079,
       "sha256": "732e6bf0bd50854cced715d27d53d469a646d0d54335084f98f725affd62a03b"
+    },
+    "constructive-cayley-audit-historical.py": {
+      "bytes": 9689,
+      "sha256": "37795dc6440b6564b575be51f5723140553375f47cb7191f42faa78bab6a4877"
     }
   },
   "native_wrapper_wall_seconds": 6.028979916998651,
-  "whole_corrected_invocation_wall_seconds": null
+  "whole_corrected_invocation_wall_seconds": null,
+  "historical_auditor_source_recovery": {
+    "file": "constructive-cayley-audit-historical.py",
+    "sha256": "37795dc6440b6564b575be51f5723140553375f47cb7191f42faa78bab6a4877",
+    "bytes": 9689,
+    "attempts": 1,
+    "method": "Recovered by the original auditor from exact recorded source-edit history; written only after its actual SHA-256 matched the historical audit record.",
+    "mathematical_or_native_rerun": false,
+    "prior_pinned_artifacts_modified": false
+  }
 }
