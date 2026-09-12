@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "degrees": [
+    5,
+    3,
+    3
+  ],
+  "nodes": 3,
+  "accepted": [
+    {
+      "path": "0",
+      "min_coefficient": "5/8"
+    },
+    {
+      "path": "1",
+      "min_coefficient": "59/40"
+    }
+  ],
+  "unresolved": [],
+  "split_rule": "midpoint,axis=depth modulo3 (h,q,r)",
+  "scope": "P=(1+2h)^3G on x=(1-q)r,d=q/(1+2h),0<=h,q,r<=1",
+  "process_cpu_seconds": 0.030602,
+  "checking_cpu_seconds": 0.009146,
+  "peak_rss_bytes": 22331392,
+  "source_sha256": "fe99bf257786855d8b9ef712f17fd0e72f53ee1d3438e91a1e57f02e8ced49b5",
+  "dependencies": {
+    "symmetric-private-algebra.py": "de76ee2d8fe9f19b54d1f2eab973ae95281689d9fe3f98c38f7511618a47b61c",
+    "symmetric-private-algebra.json": "b875a3406c3b235592d0f903ad334a8429379459e11e01ed2c40a5850abf7633",
+    "adjacent-two-type-check.py": "e677581e09756f47c3c57e1ae2e41c8edadc4896130eabb1d2a1004c3387d478"
+  },
+  "search_runs": 0,
+  "failed_process_runs": []
+}

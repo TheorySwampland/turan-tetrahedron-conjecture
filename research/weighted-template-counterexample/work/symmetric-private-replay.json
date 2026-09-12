@@ -1,0 +1,127 @@
+{
+  "status": "PASS",
+  "scope": "Exact identities and implementation fixtures for full101/111 proof; no finite-sample universal inference",
+  "identities": [
+    "ab_normalized_deficit",
+    "ab_completed_square",
+    "ab_positive_linear_sum",
+    "ab_positive_A",
+    "ac_normalized_deficit",
+    "ac_large_linear",
+    "ac_large_constant",
+    "ac_first_square",
+    "ac_second_square",
+    "ac_stationary_quadratic",
+    "shared_affine",
+    "stationary_marked_expansion"
+  ],
+  "counts": {
+    "actual_marked_tournament": 872,
+    "receiver_templates": 3707,
+    "four_label_multisets": 421777,
+    "fixed_cover": 3488,
+    "optimal_no_repair": 129,
+    "zero_core": 247,
+    "bc_margin": 284,
+    "one_pair_reference": 219,
+    "ab_small_u": 58,
+    "ac_completion": 161,
+    "ab_large_u": 241,
+    "ac_large_u": 115,
+    "ac_interior_stationary_bound": 101,
+    "optimal_shared_abc": 380,
+    "optimal_local_ab": 123,
+    "optimal_local_ac": 240,
+    "ac_boundary_maximum": 16,
+    "prescribed_stationary_actual": 54
+  },
+  "retained": {
+    "stationary_actual": {
+      "certificate": {
+        "weights": [
+          1,
+          3,
+          1,
+          1
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            2,
+            2,
+            3
+          ]
+        ]
+      },
+      "numerator": 102,
+      "stationary_x": "3/4",
+      "stationary_z": "5/4",
+      "stationary_marked_ninefold_deficit": "919/216"
+    }
+  },
+  "process_cpu_seconds": 0.344704,
+  "checking_cpu_seconds": 0.320852,
+  "peak_rss_bytes": 23609344,
+  "source_sha256": "bcb1cbf2426b751a19ef66f91e2fd6fdbce63a8ae6f80643d8c4dd76f779f911",
+  "dependencies": {
+    "adjacent-two-type-check.py": "e677581e09756f47c3c57e1ae2e41c8edadc4896130eabb1d2a1004c3387d478",
+    "template.py": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db",
+    "private-extension.md": "2c2fae128546ef9aa088fe6d408b7415fc64eb4ddf8376053ebe25c6c516c819",
+    "pair-variance-coefficient.md": "e6f97de3e308a75b03e0d309dee56fe795c9f22502237c0e1c1145206b277fae",
+    "pair-variance-coefficient-review.md": "0c4733448265a6362b15cd36b2230f591de7cd2bed0dcbddd8ff19a565a79aac",
+    "marked-tournament.md": "b00062f3ec7a9c25af96a96a434b250fe369049896b23bc32e13112322e030ae",
+    "matching-theorem.md": "5b8eff8b0d7f1e25ceeda1e4236b217944e99481382ff4f5e5a89e0fc0835e74",
+    "structure.md": "b9a28f346cbcc82e2f46470c27b5b8e00031d1df9652b7c0f484229689417a89",
+    "symmetric-private-algebra.py": "de76ee2d8fe9f19b54d1f2eab973ae95281689d9fe3f98c38f7511618a47b61c",
+    "symmetric-private-algebra.json": "b875a3406c3b235592d0f903ad334a8429379459e11e01ed2c40a5850abf7633",
+    "symmetric-private-certificate.py": "fe99bf257786855d8b9ef712f17fd0e72f53ee1d3438e91a1e57f02e8ced49b5",
+    "symmetric-private-certificate.json": "dbd09c6fa955203642f66d8c80a1be7d272d53060db3bfcf198d73f525891724",
+    "symmetric-private-review.py": "fe0c1589dd3a3480db03d83d363c6960422cdbd50c9226190c672f1f6522fb5e",
+    "symmetric-private-review.json": "c268d27b764a4bc2cda0c83447e6f225b5974f56d2783c8aba12a77c39901fd8"
+  },
+  "prior_runs": [
+    {
+      "artifact": "symmetric-private-algebra.json",
+      "cpu": 0.022455
+    },
+    {
+      "artifact": "symmetric-private-certificate.json",
+      "cpu": 0.030602
+    },
+    {
+      "artifact": "symmetric-private-review.json",
+      "cpu": 0.042513
+    }
+  ],
+  "search_runs": 0,
+  "failed_process_runs": []
+}

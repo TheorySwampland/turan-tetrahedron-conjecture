@@ -1,0 +1,146 @@
+{
+  "status": "EXACT_EXPANSION_ONLY",
+  "formula": "ninefold marked lower deficit on y=1,u=1/2-hd,v=1-h,z=x+d",
+  "domain": "0<=h<=1, d>=0, x>=0, x+(1+2h)d<=1",
+  "polynomial_by_x_power": {
+    "0": [
+      {
+        "d": 0,
+        "h": 0,
+        "coefficient": "5/8"
+      },
+      {
+        "d": 1,
+        "h": 0,
+        "coefficient": "51/4"
+      },
+      {
+        "d": 1,
+        "h": 1,
+        "coefficient": "-69/4"
+      },
+      {
+        "d": 1,
+        "h": 2,
+        "coefficient": "15"
+      },
+      {
+        "d": 2,
+        "h": 0,
+        "coefficient": "-3"
+      },
+      {
+        "d": 2,
+        "h": 1,
+        "coefficient": "-63"
+      },
+      {
+        "d": 2,
+        "h": 2,
+        "coefficient": "75/2"
+      },
+      {
+        "d": 3,
+        "h": 0,
+        "coefficient": "5"
+      },
+      {
+        "d": 3,
+        "h": 1,
+        "coefficient": "12"
+      },
+      {
+        "d": 3,
+        "h": 2,
+        "coefficient": "15"
+      },
+      {
+        "d": 3,
+        "h": 3,
+        "coefficient": "5"
+      }
+    ],
+    "1": [
+      {
+        "d": 0,
+        "h": 0,
+        "coefficient": "51/2"
+      },
+      {
+        "d": 0,
+        "h": 1,
+        "coefficient": "-42"
+      },
+      {
+        "d": 0,
+        "h": 2,
+        "coefficient": "30"
+      },
+      {
+        "d": 1,
+        "h": 0,
+        "coefficient": "-12"
+      },
+      {
+        "d": 1,
+        "h": 1,
+        "coefficient": "-102"
+      },
+      {
+        "d": 1,
+        "h": 2,
+        "coefficient": "60"
+      },
+      {
+        "d": 2,
+        "h": 0,
+        "coefficient": "30"
+      },
+      {
+        "d": 2,
+        "h": 1,
+        "coefficient": "48"
+      },
+      {
+        "d": 2,
+        "h": 2,
+        "coefficient": "30"
+      }
+    ],
+    "2": [
+      {
+        "d": 0,
+        "h": 0,
+        "coefficient": "-12"
+      },
+      {
+        "d": 0,
+        "h": 1,
+        "coefficient": "-6"
+      },
+      {
+        "d": 1,
+        "h": 0,
+        "coefficient": "60"
+      },
+      {
+        "d": 1,
+        "h": 1,
+        "coefficient": "48"
+      }
+    ],
+    "3": [
+      {
+        "d": 0,
+        "h": 0,
+        "coefficient": "40"
+      }
+    ]
+  },
+  "process_cpu_seconds": 0.022455,
+  "peak_rss_bytes": 21987328,
+  "source_sha256": "de76ee2d8fe9f19b54d1f2eab973ae95281689d9fe3f98c38f7511618a47b61c",
+  "dependency_sha256": "e677581e09756f47c3c57e1ae2e41c8edadc4896130eabb1d2a1004c3387d478",
+  "search_runs": 0,
+  "failed_process_runs": []
+}
