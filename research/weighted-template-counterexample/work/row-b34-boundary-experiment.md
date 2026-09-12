@@ -71,4 +71,12 @@ set -C
 
 ## Outcome
 
-Not executed. The prescribed attempt may start only after the frozen sources, manifest, allocation, and complete independent static PASS are committed. This allocation supplies no mathematical outcome; the best actual verified limiting density remains `5/9`.
+The sources, manifest, allocation, and complete independent static PASS were frozen in commit `2d3ac8e`. The allocation at that commit has SHA-256 `bf9ecf093ea8fbb4d2db28afb0a37d5a83315c8bb953d158d48769cbe1573643`; only this Outcome section changed afterward.
+
+The root executed exactly one preflight, read its complete resource-passing PASS report and controls, and then executed exactly one pilot. The result is **UNSAT_VERIFIED** for all 468 exact matrices, including the 72 singular-face placements. CaDiCaL exited cleanly with code 20; DRAT-trim exited cleanly with code 0 and the exact terminal `s VERIFIED`. There was no censor or exception. The complete 2996724-byte proof has SHA-256 `c17f83a2541d258f8832f291c032cad36f99296468ed319687785118c3965de7`; the 184269-byte CNF has SHA-256 `4106bd38d24cb016427f3dba75dda9aad4ff0262bff527ffe284a413ffdd76cb`.
+
+The preserved external command timers report preflight CPU/wall of `0.32/0.34` seconds and pilot CPU/wall of `0.83/0.83` seconds, totaling **1.15 CPU seconds and 1.17 wall seconds** at displayed precision. The overlapping body samples total `1.074523` CPU seconds and are not added. The scoped conservative RSS upper bound is `150355968` bytes, from controller peak `34455552` plus twice the largest reaped-child peak `57950208`. This covers the controller, one native child, and one synchronous monitor; outer launchers remain outside that scope. Both final resource guards pass, and every file is below the per-file cap.
+
+Nineteen runtime artifacts are retained, including six program archives and two manifest archives. There were two controller commands, two formula generations, one solver, and one checker. No dependency setup, failed mathematical invocation, retry, source revision, historical replay, candidate decoder, or literal receiver occurred. Candidate reception was statically reviewed but not exercised. The [independent execution review](row-b34-boundary-execution-review.md) records acceptance of this evidence.
+
+This allocation is terminal and carries no unused balance forward. The finite exclusion contributes to the complete boundary deduction only with the separate accepted mathematical and historical premises. No counterexample was found; the best actual verified limiting density remains `5/9`.

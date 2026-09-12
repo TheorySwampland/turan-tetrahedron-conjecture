@@ -1,0 +1,21 @@
+warning: `--no-sync` has no effect when used alongside `--no-project`
+real 0.83
+user 0.78
+sys 0.05
+            57950208  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               16995  page reclaims
+                  17  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   1  messages sent
+                   1  messages received
+                   1  signals received
+                  17  voluntary context switches
+                 264  involuntary context switches
+            71232258  instructions retired
+            28274010  cycles elapsed
+             8372728  peak memory footprint
