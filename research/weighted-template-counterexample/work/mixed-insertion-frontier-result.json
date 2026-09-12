@@ -1,0 +1,4804 @@
+{
+  "status": "complete",
+  "attempt": 1,
+  "python": "3.14.6 (main, Jun 23 2026, 15:46:31) [Clang 22.1.3 ]",
+  "source_sha256": "59651cb57637b48a0af1668e33bec0dbdb33d469e68bd87103f1e9c12ad6454d",
+  "dependency_sha256": {
+    "multi-center-check.py": "63c235d7da29d262fca26397b44f8053d8102def05868c7396549f1d39362c7a",
+    "template.py": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db"
+  },
+  "pre_run_load": [
+    2.8798828125,
+    2.64892578125,
+    2.6748046875
+  ],
+  "scope": "five predetermined fixtures; no search",
+  "resource_limit": {
+    "route_cpu_seconds": 5,
+    "this_run_cpu_seconds": 1,
+    "rss_bytes": 200000000,
+    "workers": 1
+  },
+  "fixtures": [
+    {
+      "name": "sharp_internal_spoke",
+      "macro": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "weights": [
+        3,
+        1,
+        4,
+        4
+      ],
+      "inserted_arcs": [
+        [
+          0,
+          1
+        ]
+      ],
+      "common_centers": [],
+      "spoke_centers": [
+        0
+      ],
+      "rows": {
+        "0": {
+          "x": 3,
+          "y": 1,
+          "z": 0,
+          "t": 1,
+          "u": 0,
+          "m": 2,
+          "common": false,
+          "R": 0,
+          "redistributed_delta_over_3": -15,
+          "incoming_common_mass": 0
+        }
+      },
+      "common_redistributed_part_over_3": 0,
+      "spoke_redistributed_part_over_3": -15,
+      "common_only_certificate": {
+        "weights": [
+          3,
+          1,
+          4,
+          4
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            2,
+            2,
+            3
+          ]
+        ]
+      },
+      "common_only_repair": {
+        "inserted_arcs": [],
+        "forced_arcs": [],
+        "forced_triples": [],
+        "stars": [],
+        "deleted_edges": [],
+        "optimal_loss": 0,
+        "actual_loss": 0,
+        "gain": 0,
+        "delta_K": 0,
+        "inspection": {
+          "valid": true,
+          "checked_four_label_multisets": 35,
+          "violation_count": 0,
+          "first_violation": null,
+          "Q": 12,
+          "K": 960,
+          "density": "5/9",
+          "margin_9K_minus_5Q3": 0,
+          "double_edge_correction_L": 48,
+          "counterexample": false
+        }
+      },
+      "overlap_criterion": {
+        "hypothesis_holds": true,
+        "delta_K_upper_bound": -45,
+        "incoming_common_credit_over_3": 0
+      },
+      "one_third_cap": {
+        "hypothesis_holds": true,
+        "delta_K_upper_bound": -45,
+        "class_bound": [
+          {
+            "L": 0,
+            "M": 0,
+            "actual": 0,
+            "bound": "0",
+            "branch": "empty"
+          },
+          {
+            "L": 0,
+            "M": 0,
+            "actual": 0,
+            "bound": "0",
+            "branch": "empty"
+          },
+          {
+            "L": 0,
+            "M": 0,
+            "actual": 0,
+            "bound": "0",
+            "branch": "empty"
+          }
+        ]
+      },
+      "three_common_chain": null,
+      "certificate": {
+        "weights": [
+          3,
+          1,
+          4,
+          4
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            2,
+            2,
+            3
+          ]
+        ]
+      },
+      "repair": {
+        "inserted_arcs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "forced_arcs": [],
+        "forced_triples": [],
+        "stars": [
+          {
+            "arc": [
+              0,
+              2
+            ],
+            "spokes": [
+              [
+                0,
+                1,
+                2
+              ]
+            ],
+            "arc_cost": 108,
+            "spoke_cost": 72,
+            "common_chosen": false,
+            "dual_allocation": [
+              [
+                [
+                  0,
+                  1,
+                  2
+                ],
+                72
+              ]
+            ]
+          }
+        ],
+        "deleted_edges": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "optimal_loss": 72,
+        "actual_loss": 72,
+        "gain": 27,
+        "delta_K": -45,
+        "inspection": {
+          "valid": true,
+          "checked_four_label_multisets": 35,
+          "violation_count": 0,
+          "first_violation": null,
+          "Q": 12,
+          "K": 915,
+          "density": "305/576",
+          "margin_9K_minus_5Q3": -405,
+          "double_edge_correction_L": 51,
+          "counterexample": false
+        }
+      }
+    },
+    {
+      "name": "q12_mixed_attainer",
+      "macro": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2
+      ],
+      "weights": [
+        3,
+        1,
+        3,
+        1,
+        3,
+        1
+      ],
+      "inserted_arcs": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "common_centers": [
+        1,
+        3,
+        5
+      ],
+      "spoke_centers": [
+        4
+      ],
+      "rows": {
+        "1": {
+          "x": 1,
+          "y": 3,
+          "z": 1,
+          "t": 4,
+          "u": 1,
+          "m": 1,
+          "common": true,
+          "R": 1,
+          "redistributed_delta_over_3": 0
+        },
+        "3": {
+          "x": 1,
+          "y": 3,
+          "z": 1,
+          "t": 4,
+          "u": 4,
+          "m": 1,
+          "common": true,
+          "R": 1,
+          "redistributed_delta_over_3": 0
+        },
+        "4": {
+          "x": 3,
+          "y": 0,
+          "z": 1,
+          "t": 1,
+          "u": 0,
+          "m": 2,
+          "common": false,
+          "R": 1,
+          "redistributed_delta_over_3": -15,
+          "incoming_common_mass": 0
+        },
+        "5": {
+          "x": 1,
+          "y": 3,
+          "z": 1,
+          "t": 4,
+          "u": 1,
+          "m": 1,
+          "common": true,
+          "R": 1,
+          "redistributed_delta_over_3": 0
+        }
+      },
+      "common_redistributed_part_over_3": 0,
+      "spoke_redistributed_part_over_3": -15,
+      "common_only_certificate": {
+        "weights": [
+          3,
+          1,
+          3,
+          1,
+          3,
+          1
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            2,
+            5
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            3,
+            5
+          ],
+          [
+            0,
+            4,
+            4
+          ],
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            1,
+            1,
+            5
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            1,
+            3,
+            5
+          ],
+          [
+            1,
+            4,
+            4
+          ],
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            2,
+            2,
+            5
+          ],
+          [
+            2,
+            3,
+            3
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            3,
+            5,
+            5
+          ],
+          [
+            4,
+            5,
+            5
+          ]
+        ]
+      },
+      "common_only_repair": {
+        "inserted_arcs": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            5,
+            4
+          ]
+        ],
+        "forced_arcs": [
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        "forced_triples": [],
+        "stars": [
+          {
+            "arc": [
+              1,
+              2
+            ],
+            "spokes": [
+              [
+                0,
+                1,
+                2
+              ],
+              [
+                1,
+                2,
+                5
+              ]
+            ],
+            "arc_cost": 9,
+            "spoke_cost": 72,
+            "common_chosen": true,
+            "dual_allocation": [
+              [
+                [
+                  0,
+                  1,
+                  2
+                ],
+                9
+              ],
+              [
+                [
+                  1,
+                  2,
+                  5
+                ],
+                0
+              ]
+            ]
+          },
+          {
+            "arc": [
+              3,
+              4
+            ],
+            "spokes": [
+              [
+                1,
+                3,
+                4
+              ],
+              [
+                2,
+                3,
+                4
+              ]
+            ],
+            "arc_cost": 9,
+            "spoke_cost": 72,
+            "common_chosen": true,
+            "dual_allocation": [
+              [
+                [
+                  1,
+                  3,
+                  4
+                ],
+                9
+              ],
+              [
+                [
+                  2,
+                  3,
+                  4
+                ],
+                0
+              ]
+            ]
+          },
+          {
+            "arc": [
+              5,
+              0
+            ],
+            "spokes": [
+              [
+                0,
+                3,
+                5
+              ],
+              [
+                0,
+                4,
+                5
+              ]
+            ],
+            "arc_cost": 9,
+            "spoke_cost": 72,
+            "common_chosen": true,
+            "dual_allocation": [
+              [
+                [
+                  0,
+                  3,
+                  5
+                ],
+                9
+              ],
+              [
+                [
+                  0,
+                  4,
+                  5
+                ],
+                0
+              ]
+            ]
+          }
+        ],
+        "deleted_edges": [
+          [
+            0,
+            5,
+            5
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            5,
+            5
+          ],
+          [
+            3,
+            3,
+            4
+          ],
+          [
+            3,
+            3,
+            5
+          ]
+        ],
+        "optimal_loss": 36,
+        "actual_loss": 36,
+        "gain": 36,
+        "delta_K": 0,
+        "inspection": {
+          "valid": true,
+          "checked_four_label_multisets": 126,
+          "violation_count": 0,
+          "first_violation": null,
+          "Q": 12,
+          "K": 960,
+          "density": "5/9",
+          "margin_9K_minus_5Q3": 0,
+          "double_edge_correction_L": 48,
+          "counterexample": false
+        }
+      },
+      "overlap_criterion": {
+        "hypothesis_holds": true,
+        "delta_K_upper_bound": -45,
+        "incoming_common_credit_over_3": 0
+      },
+      "one_third_cap": {
+        "hypothesis_holds": true,
+        "delta_K_upper_bound": -45,
+        "class_bound": [
+          {
+            "L": 1,
+            "M": 1,
+            "actual": 0,
+            "bound": "0",
+            "branch": "regular"
+          },
+          {
+            "L": 1,
+            "M": 1,
+            "actual": 0,
+            "bound": "0",
+            "branch": "regular"
+          },
+          {
+            "L": 1,
+            "M": 1,
+            "actual": 0,
+            "bound": "0",
+            "branch": "regular"
+          }
+        ]
+      },
+      "three_common_chain": null,
+      "certificate": {
+        "weights": [
+          3,
+          1,
+          3,
+          1,
+          3,
+          1
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            2,
+            5
+          ],
+          [
+            0,
+            3,
+            5
+          ],
+          [
+            0,
+            4,
+            4
+          ],
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            1,
+            1,
+            5
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            1,
+            3,
+            5
+          ],
+          [
+            1,
+            4,
+            4
+          ],
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            2,
+            2,
+            5
+          ],
+          [
+            2,
+            3,
+            3
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            3,
+            4,
+            4
+          ],
+          [
+            3,
+            5,
+            5
+          ],
+          [
+            4,
+            5,
+            5
+          ]
+        ]
+      },
+      "repair": {
+        "inserted_arcs": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            5,
+            4
+          ]
+        ],
+        "forced_arcs": [
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        "forced_triples": [],
+        "stars": [
+          {
+            "arc": [
+              1,
+              2
+            ],
+            "spokes": [
+              [
+                0,
+                1,
+                2
+              ],
+              [
+                1,
+                2,
+                5
+              ]
+            ],
+            "arc_cost": 9,
+            "spoke_cost": 72,
+            "common_chosen": true,
+            "dual_allocation": [
+              [
+                [
+                  0,
+                  1,
+                  2
+                ],
+                9
+              ],
+              [
+                [
+                  1,
+                  2,
+                  5
+                ],
+                0
+              ]
+            ]
+          },
+          {
+            "arc": [
+              4,
+              0
+            ],
+            "spokes": [
+              [
+                0,
+                3,
+                4
+              ]
+            ],
+            "arc_cost": 81,
+            "spoke_cost": 54,
+            "common_chosen": false,
+            "dual_allocation": [
+              [
+                [
+                  0,
+                  3,
+                  4
+                ],
+                54
+              ]
+            ]
+          },
+          {
+            "arc": [
+              4,
+              1
+            ],
+            "spokes": [
+              [
+                1,
+                3,
+                4
+              ]
+            ],
+            "arc_cost": 27,
+            "spoke_cost": 18,
+            "common_chosen": false,
+            "dual_allocation": [
+              [
+                [
+                  1,
+                  3,
+                  4
+                ],
+                18
+              ]
+            ]
+          },
+          {
+            "arc": [
+              5,
+              0
+            ],
+            "spokes": [
+              [
+                0,
+                3,
+                5
+              ],
+              [
+                0,
+                4,
+                5
+              ]
+            ],
+            "arc_cost": 9,
+            "spoke_cost": 72,
+            "common_chosen": true,
+            "dual_allocation": [
+              [
+                [
+                  0,
+                  3,
+                  5
+                ],
+                9
+              ],
+              [
+                [
+                  0,
+                  4,
+                  5
+                ],
+                0
+              ]
+            ]
+          }
+        ],
+        "deleted_edges": [
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            5,
+            5
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            1,
+            5,
+            5
+          ],
+          [
+            3,
+            3,
+            4
+          ],
+          [
+            3,
+            3,
+            5
+          ]
+        ],
+        "optimal_loss": 108,
+        "actual_loss": 108,
+        "gain": 63,
+        "delta_K": -45,
+        "inspection": {
+          "valid": true,
+          "checked_four_label_multisets": 126,
+          "violation_count": 0,
+          "first_violation": null,
+          "Q": 12,
+          "K": 915,
+          "density": "305/576",
+          "margin_9K_minus_5Q3": -405,
+          "double_edge_correction_L": 51,
+          "counterexample": false
+        }
+      }
+    },
+    {
+      "name": "heterogeneous_cap_chain",
+      "macro": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        2
+      ],
+      "weights": [
+        2,
+        20,
+        8,
+        15,
+        15,
+        6,
+        24
+      ],
+      "inserted_arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "common_centers": [
+        0,
+        3,
+        5
+      ],
+      "spoke_centers": [
+        1
+      ],
+      "rows": {
+        "0": {
+          "x": 2,
+          "y": 28,
+          "z": 6,
+          "t": 34,
+          "u": 0,
+          "m": 2,
+          "common": true,
+          "R": 36,
+          "redistributed_delta_over_3": 16
+        },
+        "1": {
+          "x": 20,
+          "y": 0,
+          "z": 6,
+          "t": 6,
+          "u": 15,
+          "m": 12,
+          "common": false,
+          "R": 36,
+          "redistributed_delta_over_3": -4800,
+          "incoming_common_mass": 15
+        },
+        "3": {
+          "x": 15,
+          "y": 15,
+          "z": 20,
+          "t": 35,
+          "u": 6,
+          "m": 15,
+          "common": true,
+          "R": 240,
+          "redistributed_delta_over_3": -1275
+        },
+        "5": {
+          "x": 6,
+          "y": 24,
+          "z": 15,
+          "t": 39,
+          "u": 22,
+          "m": 6,
+          "common": true,
+          "R": 225,
+          "redistributed_delta_over_3": 324
+        }
+      },
+      "common_redistributed_part_over_3": -935,
+      "spoke_redistributed_part_over_3": -4800,
+      "common_only_certificate": {
+        "weights": [
+          2,
+          20,
+          8,
+          15,
+          15,
+          6,
+          24
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            5
+          ],
+          [
+            0,
+            3,
+            6
+          ],
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            0,
+            4,
+            6
+          ],
+          [
+            0,
+            5,
+            6
+          ],
+          [
+            0,
+            6,
+            6
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            1,
+            3,
+            5
+          ],
+          [
+            1,
+            3,
+            6
+          ],
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            1,
+            4,
+            6
+          ],
+          [
+            1,
+            5,
+            6
+          ],
+          [
+            1,
+            6,
+            6
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            3,
+            6
+          ],
+          [
+            2,
+            4,
+            5
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            5,
+            6
+          ],
+          [
+            2,
+            6,
+            6
+          ],
+          [
+            3,
+            3,
+            4
+          ],
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            3,
+            4,
+            6
+          ],
+          [
+            3,
+            5,
+            5
+          ],
+          [
+            4,
+            4,
+            5
+          ],
+          [
+            4,
+            4,
+            6
+          ],
+          [
+            5,
+            5,
+            6
+          ]
+        ]
+      },
+      "common_only_repair": {
+        "inserted_arcs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "forced_arcs": [
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            5,
+            0
+          ]
+        ],
+        "forced_triples": [],
+        "stars": [
+          {
+            "arc": [
+              0,
+              3
+            ],
+            "spokes": [
+              [
+                0,
+                1,
+                3
+              ],
+              [
+                0,
+                2,
+                3
+              ],
+              [
+                0,
+                3,
+                5
+              ]
+            ],
+            "arc_cost": 180,
+            "spoke_cost": 6120,
+            "common_chosen": true,
+            "dual_allocation": [
+              [
+                [
+                  0,
+                  1,
+                  3
+                ],
+                180
+              ],
+              [
+                [
+                  0,
+                  2,
+                  3
+                ],
+                0
+              ],
+              [
+                [
+                  0,
+                  3,
+                  5
+                ],
+                0
+              ]
+            ]
+          },
+          {
+            "arc": [
+              0,
+              4
+            ],
+            "spokes": [
+              [
+                0,
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                5
+              ]
+            ],
+            "arc_cost": 180,
+            "spoke_cost": 6120,
+            "common_chosen": true,
+            "dual_allocation": [
+              [
+                [
+                  0,
+                  1,
+                  4
+                ],
+                180
+              ],
+              [
+                [
+                  0,
+                  2,
+                  4
+                ],
+                0
+              ],
+              [
+                [
+                  0,
+                  4,
+                  5
+                ],
+                0
+              ]
+            ]
+          },
+          {
+            "arc": [
+              3,
+              6
+            ],
+            "spokes": [
+              [
+                1,
+                3,
+                6
+              ],
+              [
+                3,
+                4,
+                6
+              ]
+            ],
+            "arc_cost": 16200,
+            "spoke_cost": 75600,
+            "common_chosen": true,
+            "dual_allocation": [
+              [
+                [
+                  1,
+                  3,
+                  6
+                ],
+                16200
+              ],
+              [
+                [
+                  3,
+                  4,
+                  6
+                ],
+                0
+              ]
+            ]
+          },
+          {
+            "arc": [
+              5,
+              1
+            ],
+            "spokes": [
+              [
+                1,
+                3,
+                5
+              ],
+              [
+                1,
+                5,
+                6
+              ]
+            ],
+            "arc_cost": 2160,
+            "spoke_cost": 28080,
+            "common_chosen": true,
+            "dual_allocation": [
+              [
+                [
+                  1,
+                  3,
+                  5
+                ],
+                2160
+              ],
+              [
+                [
+                  1,
+                  5,
+                  6
+                ],
+                0
+              ]
+            ]
+          },
+          {
+            "arc": [
+              5,
+              2
+            ],
+            "spokes": [
+              [
+                2,
+                3,
+                5
+              ],
+              [
+                2,
+                5,
+                6
+              ]
+            ],
+            "arc_cost": 864,
+            "spoke_cost": 11232,
+            "common_chosen": true,
+            "dual_allocation": [
+              [
+                [
+                  2,
+                  3,
+                  5
+                ],
+                864
+              ],
+              [
+                [
+                  2,
+                  5,
+                  6
+                ],
+                0
+              ]
+            ]
+          }
+        ],
+        "deleted_edges": [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            4
+          ],
+          [
+            0,
+            5,
+            5
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            5,
+            5
+          ],
+          [
+            2,
+            5,
+            5
+          ],
+          [
+            3,
+            3,
+            5
+          ],
+          [
+            3,
+            3,
+            6
+          ]
+        ],
+        "optimal_loss": 41850,
+        "actual_loss": 41850,
+        "gain": 28245,
+        "delta_K": -13605,
+        "inspection": {
+          "valid": true,
+          "checked_four_label_multisets": 210,
+          "violation_count": 0,
+          "first_violation": null,
+          "Q": 90,
+          "K": 391395,
+          "density": "26093/48600",
+          "margin_9K_minus_5Q3": -122445,
+          "double_edge_correction_L": 2537,
+          "counterexample": false
+        }
+      },
+      "overlap_criterion": {
+        "hypothesis_holds": true,
+        "delta_K_upper_bound": -3600,
+        "incoming_common_credit_over_3": 3600
+      },
+      "one_third_cap": {
+        "hypothesis_holds": true,
+        "delta_K_upper_bound": -14400,
+        "class_bound": [
+          {
+            "L": 2,
+            "M": 6,
+            "actual": 16,
+            "bound": "80/3",
+            "branch": "regular"
+          },
+          {
+            "L": 15,
+            "M": 2,
+            "actual": -1275,
+            "bound": "-50625/64",
+            "branch": "heavy"
+          },
+          {
+            "L": 6,
+            "M": 15,
+            "actual": 324,
+            "bound": "891/2",
+            "branch": "regular"
+          }
+        ]
+      },
+      "three_common_chain": {
+        "labels_a_b_c_p": [
+          3,
+          5,
+          0,
+          1
+        ],
+        "a": 15,
+        "b": 6,
+        "c": 2,
+        "p": 20,
+        "t": 6,
+        "s": 30,
+        "first_bound_over_3": -5735,
+        "reduced_bound_over_3": "-2849175/529",
+        "final_bound_over_3": "-2214375/529",
+        "branch": "nonpositive_target_coefficient"
+      },
+      "certificate": {
+        "weights": [
+          2,
+          20,
+          8,
+          15,
+          15,
+          6,
+          24
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            5
+          ],
+          [
+            0,
+            3,
+            6
+          ],
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            0,
+            4,
+            6
+          ],
+          [
+            0,
+            5,
+            6
+          ],
+          [
+            0,
+            6,
+            6
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            1,
+            1,
+            5
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            1,
+            3,
+            5
+          ],
+          [
+            1,
+            3,
+            6
+          ],
+          [
+            1,
+            4,
+            6
+          ],
+          [
+            1,
+            5,
+            6
+          ],
+          [
+            1,
+            6,
+            6
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            3,
+            6
+          ],
+          [
+            2,
+            4,
+            5
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            5,
+            6
+          ],
+          [
+            2,
+            6,
+            6
+          ],
+          [
+            3,
+            3,
+            4
+          ],
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            3,
+            4,
+            6
+          ],
+          [
+            3,
+            5,
+            5
+          ],
+          [
+            4,
+            4,
+            5
+          ],
+          [
+            4,
+            4,
+            6
+          ],
+          [
+            5,
+            5,
+            6
+          ]
+        ]
+      },
+      "repair": {
+        "inserted_arcs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "forced_arcs": [
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        "forced_triples": [],
+        "stars": [
+          {
+            "arc": [
+              0,
+              3
+            ],
+            "spokes": [
+              [
+                0,
+                1,
+                3
+              ],
+              [
+                0,
+                2,
+                3
+              ],
+              [
+                0,
+                3,
+                5
+              ]
+            ],
+            "arc_cost": 180,
+            "spoke_cost": 6120,
+            "common_chosen": true,
+            "dual_allocation": [
+              [
+                [
+                  0,
+                  1,
+                  3
+                ],
+                180
+              ],
+              [
+                [
+                  0,
+                  2,
+                  3
+                ],
+                0
+              ],
+              [
+                [
+                  0,
+                  3,
+                  5
+                ],
+                0
+              ]
+            ]
+          },
+          {
+            "arc": [
+              0,
+              4
+            ],
+            "spokes": [
+              [
+                0,
+                1,
+                4
+              ],
+              [
+                0,
+                2,
+                4
+              ],
+              [
+                0,
+                4,
+                5
+              ]
+            ],
+            "arc_cost": 180,
+            "spoke_cost": 6120,
+            "common_chosen": true,
+            "dual_allocation": [
+              [
+                [
+                  0,
+                  1,
+                  4
+                ],
+                180
+              ],
+              [
+                [
+                  0,
+                  2,
+                  4
+                ],
+                0
+              ],
+              [
+                [
+                  0,
+                  4,
+                  5
+                ],
+                0
+              ]
+            ]
+          },
+          {
+            "arc": [
+              1,
+              4
+            ],
+            "spokes": [
+              [
+                1,
+                4,
+                5
+              ]
+            ],
+            "arc_cost": 18000,
+            "spoke_cost": 10800,
+            "common_chosen": false,
+            "dual_allocation": [
+              [
+                [
+                  1,
+                  4,
+                  5
+                ],
+                10800
+              ]
+            ]
+          },
+          {
+            "arc": [
+              3,
+              6
+            ],
+            "spokes": [
+              [
+                1,
+                3,
+                6
+              ],
+              [
+                3,
+                4,
+                6
+              ]
+            ],
+            "arc_cost": 16200,
+            "spoke_cost": 75600,
+            "common_chosen": true,
+            "dual_allocation": [
+              [
+                [
+                  1,
+                  3,
+                  6
+                ],
+                16200
+              ],
+              [
+                [
+                  3,
+                  4,
+                  6
+                ],
+                0
+              ]
+            ]
+          },
+          {
+            "arc": [
+              5,
+              2
+            ],
+            "spokes": [
+              [
+                2,
+                3,
+                5
+              ],
+              [
+                2,
+                5,
+                6
+              ]
+            ],
+            "arc_cost": 864,
+            "spoke_cost": 11232,
+            "common_chosen": true,
+            "dual_allocation": [
+              [
+                [
+                  2,
+                  3,
+                  5
+                ],
+                864
+              ],
+              [
+                [
+                  2,
+                  5,
+                  6
+                ],
+                0
+              ]
+            ]
+          }
+        ],
+        "deleted_edges": [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            4
+          ],
+          [
+            0,
+            5,
+            5
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            1,
+            5,
+            5
+          ],
+          [
+            2,
+            5,
+            5
+          ],
+          [
+            3,
+            3,
+            5
+          ],
+          [
+            3,
+            3,
+            6
+          ]
+        ],
+        "optimal_loss": 52650,
+        "actual_loss": 52650,
+        "gain": 35445,
+        "delta_K": -17205,
+        "inspection": {
+          "valid": true,
+          "checked_four_label_multisets": 210,
+          "violation_count": 0,
+          "first_violation": null,
+          "Q": 90,
+          "K": 387795,
+          "density": "25853/48600",
+          "margin_9K_minus_5Q3": -154845,
+          "double_edge_correction_L": 2657,
+          "counterexample": false
+        }
+      }
+    },
+    {
+      "name": "positive_common_part_at_three_eighths",
+      "macro": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "weights": [
+        4,
+        6,
+        4,
+        3,
+        3,
+        2,
+        8
+      ],
+      "inserted_arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "common_centers": [
+        0,
+        2,
+        5
+      ],
+      "spoke_centers": [
+        6
+      ],
+      "rows": {
+        "0": {
+          "x": 4,
+          "y": 6,
+          "z": 8,
+          "t": 14,
+          "u": 4,
+          "m": 4,
+          "common": true,
+          "R": 48,
+          "redistributed_delta_over_3": 0
+        },
+        "2": {
+          "x": 4,
+          "y": 6,
+          "z": 4,
+          "t": 10,
+          "u": 2,
+          "m": 4,
+          "common": true,
+          "R": 16,
+          "redistributed_delta_over_3": 0
+        },
+        "5": {
+          "x": 2,
+          "y": 8,
+          "z": 4,
+          "t": 12,
+          "u": 0,
+          "m": 2,
+          "common": true,
+          "R": 16,
+          "redistributed_delta_over_3": 8
+        },
+        "6": {
+          "x": 8,
+          "y": 0,
+          "z": 3,
+          "t": 3,
+          "u": 4,
+          "m": 6,
+          "common": false,
+          "R": 0,
+          "redistributed_delta_over_3": -360,
+          "incoming_common_mass": 4
+        }
+      },
+      "common_redistributed_part_over_3": 8,
+      "spoke_redistributed_part_over_3": -360,
+      "common_only_certificate": {
+        "weights": [
+          4,
+          6,
+          4,
+          3,
+          3,
+          2,
+          8
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            6
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            2
+          ],
+          [
+            0,
+            2,
+            5
+          ],
+          [
+            0,
+            2,
+            6
+          ],
+          [
+            0,
+            3,
+            5
+          ],
+          [
+            0,
+            3,
+            6
+          ],
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            0,
+            4,
+            6
+          ],
+          [
+            0,
+            5,
+            6
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            1,
+            2,
+            6
+          ],
+          [
+            1,
+            3,
+            5
+          ],
+          [
+            1,
+            3,
+            6
+          ],
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            1,
+            4,
+            6
+          ],
+          [
+            1,
+            5,
+            6
+          ],
+          [
+            1,
+            6,
+            6
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            3,
+            6
+          ],
+          [
+            2,
+            4,
+            5
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            5,
+            5
+          ],
+          [
+            3,
+            3,
+            5
+          ],
+          [
+            3,
+            3,
+            6
+          ],
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            3,
+            4,
+            6
+          ],
+          [
+            4,
+            4,
+            5
+          ],
+          [
+            4,
+            4,
+            6
+          ],
+          [
+            5,
+            5,
+            6
+          ]
+        ]
+      },
+      "common_only_repair": {
+        "inserted_arcs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "forced_arcs": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            6,
+            0
+          ]
+        ],
+        "forced_triples": [],
+        "stars": [
+          {
+            "arc": [
+              0,
+              3
+            ],
+            "spokes": [
+              [
+                0,
+                1,
+                3
+              ],
+              [
+                0,
+                3,
+                6
+              ]
+            ],
+            "arc_cost": 144,
+            "spoke_cost": 1008,
+            "common_chosen": true,
+            "dual_allocation": [
+              [
+                [
+                  0,
+                  1,
+                  3
+                ],
+                144
+              ],
+              [
+                [
+                  0,
+                  3,
+                  6
+                ],
+                0
+              ]
+            ]
+          },
+          {
+            "arc": [
+              0,
+              4
+            ],
+            "spokes": [
+              [
+                0,
+                1,
+                4
+              ],
+              [
+                0,
+                4,
+                6
+              ]
+            ],
+            "arc_cost": 144,
+            "spoke_cost": 1008,
+            "common_chosen": true,
+            "dual_allocation": [
+              [
+                [
+                  0,
+                  1,
+                  4
+                ],
+                144
+              ],
+              [
+                [
+                  0,
+                  4,
+                  6
+                ],
+                0
+              ]
+            ]
+          },
+          {
+            "arc": [
+              2,
+              6
+            ],
+            "spokes": [
+              [
+                0,
+                2,
+                6
+              ],
+              [
+                2,
+                3,
+                6
+              ],
+              [
+                2,
+                4,
+                6
+              ]
+            ],
+            "arc_cost": 384,
+            "spoke_cost": 1920,
+            "common_chosen": true,
+            "dual_allocation": [
+              [
+                [
+                  0,
+                  2,
+                  6
+                ],
+                384
+              ],
+              [
+                [
+                  2,
+                  3,
+                  6
+                ],
+                0
+              ],
+              [
+                [
+                  2,
+                  4,
+                  6
+                ],
+                0
+              ]
+            ]
+          },
+          {
+            "arc": [
+              5,
+              0
+            ],
+            "spokes": [
+              [
+                0,
+                2,
+                5
+              ],
+              [
+                0,
+                5,
+                6
+              ]
+            ],
+            "arc_cost": 48,
+            "spoke_cost": 576,
+            "common_chosen": true,
+            "dual_allocation": [
+              [
+                [
+                  0,
+                  2,
+                  5
+                ],
+                48
+              ],
+              [
+                [
+                  0,
+                  5,
+                  6
+                ],
+                0
+              ]
+            ]
+          },
+          {
+            "arc": [
+              5,
+              1
+            ],
+            "spokes": [
+              [
+                1,
+                2,
+                5
+              ],
+              [
+                1,
+                5,
+                6
+              ]
+            ],
+            "arc_cost": 72,
+            "spoke_cost": 864,
+            "common_chosen": true,
+            "dual_allocation": [
+              [
+                [
+                  1,
+                  2,
+                  5
+                ],
+                72
+              ],
+              [
+                [
+                  1,
+                  5,
+                  6
+                ],
+                0
+              ]
+            ]
+          }
+        ],
+        "deleted_edges": [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            4
+          ],
+          [
+            0,
+            5,
+            5
+          ],
+          [
+            0,
+            6,
+            6
+          ],
+          [
+            1,
+            5,
+            5
+          ],
+          [
+            2,
+            2,
+            5
+          ],
+          [
+            2,
+            2,
+            6
+          ]
+        ],
+        "optimal_loss": 1848,
+        "actual_loss": 1848,
+        "gain": 1296,
+        "delta_K": -552,
+        "inspection": {
+          "valid": true,
+          "checked_four_label_multisets": 210,
+          "violation_count": 0,
+          "first_violation": null,
+          "Q": 30,
+          "K": 14448,
+          "density": "602/1125",
+          "margin_9K_minus_5Q3": -4968,
+          "double_edge_correction_L": 288,
+          "counterexample": false
+        }
+      },
+      "overlap_criterion": {
+        "hypothesis_holds": true,
+        "delta_K_upper_bound": -288,
+        "incoming_common_credit_over_3": 192
+      },
+      "one_third_cap": {
+        "hypothesis_holds": false
+      },
+      "three_common_chain": {
+        "labels_a_b_c_p": [
+          0,
+          2,
+          5,
+          6
+        ],
+        "a": 4,
+        "b": 4,
+        "c": 2,
+        "p": 8,
+        "t": 3,
+        "s": 10,
+        "first_bound_over_3": -280,
+        "reduced_bound_over_3": "-145440/529",
+        "final_bound_over_3": "-94656/529",
+        "branch": "nonpositive_target_coefficient"
+      },
+      "certificate": {
+        "weights": [
+          4,
+          6,
+          4,
+          3,
+          3,
+          2,
+          8
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            6
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            2
+          ],
+          [
+            0,
+            2,
+            5
+          ],
+          [
+            0,
+            2,
+            6
+          ],
+          [
+            0,
+            3,
+            5
+          ],
+          [
+            0,
+            3,
+            6
+          ],
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            0,
+            4,
+            6
+          ],
+          [
+            0,
+            5,
+            6
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            1,
+            2,
+            6
+          ],
+          [
+            1,
+            3,
+            5
+          ],
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            1,
+            4,
+            6
+          ],
+          [
+            1,
+            5,
+            6
+          ],
+          [
+            1,
+            6,
+            6
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            3,
+            6
+          ],
+          [
+            2,
+            4,
+            5
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            5,
+            5
+          ],
+          [
+            3,
+            3,
+            5
+          ],
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            3,
+            4,
+            6
+          ],
+          [
+            3,
+            6,
+            6
+          ],
+          [
+            4,
+            4,
+            5
+          ],
+          [
+            4,
+            4,
+            6
+          ],
+          [
+            5,
+            5,
+            6
+          ]
+        ]
+      },
+      "repair": {
+        "inserted_arcs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            3
+          ]
+        ],
+        "forced_arcs": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            6,
+            0
+          ]
+        ],
+        "forced_triples": [],
+        "stars": [
+          {
+            "arc": [
+              0,
+              3
+            ],
+            "spokes": [
+              [
+                0,
+                1,
+                3
+              ],
+              [
+                0,
+                3,
+                6
+              ]
+            ],
+            "arc_cost": 144,
+            "spoke_cost": 1008,
+            "common_chosen": true,
+            "dual_allocation": [
+              [
+                [
+                  0,
+                  1,
+                  3
+                ],
+                144
+              ],
+              [
+                [
+                  0,
+                  3,
+                  6
+                ],
+                0
+              ]
+            ]
+          },
+          {
+            "arc": [
+              0,
+              4
+            ],
+            "spokes": [
+              [
+                0,
+                1,
+                4
+              ],
+              [
+                0,
+                4,
+                6
+              ]
+            ],
+            "arc_cost": 144,
+            "spoke_cost": 1008,
+            "common_chosen": true,
+            "dual_allocation": [
+              [
+                [
+                  0,
+                  1,
+                  4
+                ],
+                144
+              ],
+              [
+                [
+                  0,
+                  4,
+                  6
+                ],
+                0
+              ]
+            ]
+          },
+          {
+            "arc": [
+              2,
+              6
+            ],
+            "spokes": [
+              [
+                0,
+                2,
+                6
+              ],
+              [
+                2,
+                3,
+                6
+              ],
+              [
+                2,
+                4,
+                6
+              ]
+            ],
+            "arc_cost": 384,
+            "spoke_cost": 1920,
+            "common_chosen": true,
+            "dual_allocation": [
+              [
+                [
+                  0,
+                  2,
+                  6
+                ],
+                384
+              ],
+              [
+                [
+                  2,
+                  3,
+                  6
+                ],
+                0
+              ],
+              [
+                [
+                  2,
+                  4,
+                  6
+                ],
+                0
+              ]
+            ]
+          },
+          {
+            "arc": [
+              5,
+              0
+            ],
+            "spokes": [
+              [
+                0,
+                2,
+                5
+              ],
+              [
+                0,
+                5,
+                6
+              ]
+            ],
+            "arc_cost": 48,
+            "spoke_cost": 576,
+            "common_chosen": true,
+            "dual_allocation": [
+              [
+                [
+                  0,
+                  2,
+                  5
+                ],
+                48
+              ],
+              [
+                [
+                  0,
+                  5,
+                  6
+                ],
+                0
+              ]
+            ]
+          },
+          {
+            "arc": [
+              5,
+              1
+            ],
+            "spokes": [
+              [
+                1,
+                2,
+                5
+              ],
+              [
+                1,
+                5,
+                6
+              ]
+            ],
+            "arc_cost": 72,
+            "spoke_cost": 864,
+            "common_chosen": true,
+            "dual_allocation": [
+              [
+                [
+                  1,
+                  2,
+                  5
+                ],
+                72
+              ],
+              [
+                [
+                  1,
+                  5,
+                  6
+                ],
+                0
+              ]
+            ]
+          },
+          {
+            "arc": [
+              6,
+              1
+            ],
+            "spokes": [
+              [
+                1,
+                3,
+                6
+              ]
+            ],
+            "arc_cost": 1152,
+            "spoke_cost": 864,
+            "common_chosen": false,
+            "dual_allocation": [
+              [
+                [
+                  1,
+                  3,
+                  6
+                ],
+                864
+              ]
+            ]
+          }
+        ],
+        "deleted_edges": [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            4
+          ],
+          [
+            0,
+            5,
+            5
+          ],
+          [
+            0,
+            6,
+            6
+          ],
+          [
+            1,
+            3,
+            6
+          ],
+          [
+            1,
+            5,
+            5
+          ],
+          [
+            2,
+            2,
+            5
+          ],
+          [
+            2,
+            2,
+            6
+          ],
+          [
+            3,
+            3,
+            6
+          ]
+        ],
+        "optimal_loss": 2928,
+        "actual_loss": 2928,
+        "gain": 1872,
+        "delta_K": -1056,
+        "inspection": {
+          "valid": true,
+          "checked_four_label_multisets": 210,
+          "violation_count": 0,
+          "first_violation": null,
+          "Q": 30,
+          "K": 13944,
+          "density": "581/1125",
+          "margin_9K_minus_5Q3": -9504,
+          "double_edge_correction_L": 288,
+          "counterexample": false
+        }
+      }
+    },
+    {
+      "name": "both_residual_screens_pass",
+      "macro": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "weights": [
+        35,
+        15,
+        25,
+        18,
+        7,
+        10,
+        40
+      ],
+      "inserted_arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "common_centers": [
+        0,
+        2,
+        5
+      ],
+      "spoke_centers": [
+        6
+      ],
+      "rows": {
+        "0": {
+          "x": 35,
+          "y": 15,
+          "z": 40,
+          "t": 55,
+          "u": 25,
+          "m": 35,
+          "common": true,
+          "R": 1440,
+          "redistributed_delta_over_3": 525
+        },
+        "2": {
+          "x": 25,
+          "y": 25,
+          "z": 35,
+          "t": 60,
+          "u": 10,
+          "m": 25,
+          "common": true,
+          "R": 1225,
+          "redistributed_delta_over_3": 6250
+        },
+        "5": {
+          "x": 10,
+          "y": 40,
+          "z": 25,
+          "t": 65,
+          "u": 0,
+          "m": 10,
+          "common": true,
+          "R": 625,
+          "redistributed_delta_over_3": 1500
+        },
+        "6": {
+          "x": 40,
+          "y": 0,
+          "z": 18,
+          "t": 18,
+          "u": 35,
+          "m": 36,
+          "common": false,
+          "R": 0,
+          "redistributed_delta_over_3": -56160,
+          "incoming_common_mass": 35
+        }
+      },
+      "common_redistributed_part_over_3": 8275,
+      "spoke_redistributed_part_over_3": -56160,
+      "common_only_certificate": {
+        "weights": [
+          35,
+          15,
+          25,
+          18,
+          7,
+          10,
+          40
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            6
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            2
+          ],
+          [
+            0,
+            2,
+            5
+          ],
+          [
+            0,
+            2,
+            6
+          ],
+          [
+            0,
+            3,
+            5
+          ],
+          [
+            0,
+            3,
+            6
+          ],
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            0,
+            4,
+            6
+          ],
+          [
+            0,
+            5,
+            6
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            1,
+            2,
+            6
+          ],
+          [
+            1,
+            3,
+            5
+          ],
+          [
+            1,
+            3,
+            6
+          ],
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            1,
+            4,
+            6
+          ],
+          [
+            1,
+            5,
+            6
+          ],
+          [
+            1,
+            6,
+            6
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            3,
+            6
+          ],
+          [
+            2,
+            4,
+            5
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            5,
+            5
+          ],
+          [
+            3,
+            3,
+            5
+          ],
+          [
+            3,
+            3,
+            6
+          ],
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            3,
+            4,
+            6
+          ],
+          [
+            4,
+            4,
+            5
+          ],
+          [
+            4,
+            4,
+            6
+          ],
+          [
+            5,
+            5,
+            6
+          ]
+        ]
+      },
+      "common_only_repair": {
+        "inserted_arcs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "forced_arcs": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            6,
+            0
+          ]
+        ],
+        "forced_triples": [],
+        "stars": [
+          {
+            "arc": [
+              0,
+              3
+            ],
+            "spokes": [
+              [
+                0,
+                1,
+                3
+              ],
+              [
+                0,
+                3,
+                6
+              ]
+            ],
+            "arc_cost": 66150,
+            "spoke_cost": 207900,
+            "common_chosen": true,
+            "dual_allocation": [
+              [
+                [
+                  0,
+                  1,
+                  3
+                ],
+                56700
+              ],
+              [
+                [
+                  0,
+                  3,
+                  6
+                ],
+                9450
+              ]
+            ]
+          },
+          {
+            "arc": [
+              0,
+              4
+            ],
+            "spokes": [
+              [
+                0,
+                1,
+                4
+              ],
+              [
+                0,
+                4,
+                6
+              ]
+            ],
+            "arc_cost": 25725,
+            "spoke_cost": 80850,
+            "common_chosen": true,
+            "dual_allocation": [
+              [
+                [
+                  0,
+                  1,
+                  4
+                ],
+                22050
+              ],
+              [
+                [
+                  0,
+                  4,
+                  6
+                ],
+                3675
+              ]
+            ]
+          },
+          {
+            "arc": [
+              2,
+              6
+            ],
+            "spokes": [
+              [
+                0,
+                2,
+                6
+              ],
+              [
+                2,
+                3,
+                6
+              ],
+              [
+                2,
+                4,
+                6
+              ]
+            ],
+            "arc_cost": 75000,
+            "spoke_cost": 360000,
+            "common_chosen": true,
+            "dual_allocation": [
+              [
+                [
+                  0,
+                  2,
+                  6
+                ],
+                75000
+              ],
+              [
+                [
+                  2,
+                  3,
+                  6
+                ],
+                0
+              ],
+              [
+                [
+                  2,
+                  4,
+                  6
+                ],
+                0
+              ]
+            ]
+          },
+          {
+            "arc": [
+              5,
+              0
+            ],
+            "spokes": [
+              [
+                0,
+                2,
+                5
+              ],
+              [
+                0,
+                5,
+                6
+              ]
+            ],
+            "arc_cost": 10500,
+            "spoke_cost": 136500,
+            "common_chosen": true,
+            "dual_allocation": [
+              [
+                [
+                  0,
+                  2,
+                  5
+                ],
+                10500
+              ],
+              [
+                [
+                  0,
+                  5,
+                  6
+                ],
+                0
+              ]
+            ]
+          },
+          {
+            "arc": [
+              5,
+              1
+            ],
+            "spokes": [
+              [
+                1,
+                2,
+                5
+              ],
+              [
+                1,
+                5,
+                6
+              ]
+            ],
+            "arc_cost": 4500,
+            "spoke_cost": 58500,
+            "common_chosen": true,
+            "dual_allocation": [
+              [
+                [
+                  1,
+                  2,
+                  5
+                ],
+                4500
+              ],
+              [
+                [
+                  1,
+                  5,
+                  6
+                ],
+                0
+              ]
+            ]
+          }
+        ],
+        "deleted_edges": [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            4
+          ],
+          [
+            0,
+            5,
+            5
+          ],
+          [
+            0,
+            6,
+            6
+          ],
+          [
+            1,
+            5,
+            5
+          ],
+          [
+            2,
+            2,
+            5
+          ],
+          [
+            2,
+            2,
+            6
+          ]
+        ],
+        "optimal_loss": 460500,
+        "actual_loss": 460500,
+        "gain": 334125,
+        "delta_K": -126375,
+        "inspection": {
+          "valid": true,
+          "checked_four_label_multisets": 210,
+          "violation_count": 0,
+          "first_violation": null,
+          "Q": 150,
+          "K": 1748625,
+          "density": "4663/9000",
+          "margin_9K_minus_5Q3": -1137375,
+          "double_edge_correction_L": 6675,
+          "counterexample": false
+        }
+      },
+      "overlap_criterion": {
+        "hypothesis_holds": false,
+        "delta_K_upper_bound": 21600,
+        "incoming_common_credit_over_3": 50400
+      },
+      "one_third_cap": {
+        "hypothesis_holds": false
+      },
+      "three_common_chain": {
+        "labels_a_b_c_p": [
+          0,
+          2,
+          5,
+          6
+        ],
+        "a": 35,
+        "b": 25,
+        "c": 10,
+        "p": 40,
+        "t": 18,
+        "s": 50,
+        "first_bound_over_3": -34925,
+        "reduced_bound_over_3": "-17944575/529",
+        "final_bound_over_3": "-81496928000/4785507",
+        "branch": "positive_target_coefficient"
+      },
+      "certificate": {
+        "weights": [
+          35,
+          15,
+          25,
+          18,
+          7,
+          10,
+          40
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            6
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            2
+          ],
+          [
+            0,
+            2,
+            5
+          ],
+          [
+            0,
+            2,
+            6
+          ],
+          [
+            0,
+            3,
+            5
+          ],
+          [
+            0,
+            3,
+            6
+          ],
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            0,
+            4,
+            6
+          ],
+          [
+            0,
+            5,
+            6
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            1,
+            2,
+            6
+          ],
+          [
+            1,
+            3,
+            5
+          ],
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            1,
+            4,
+            6
+          ],
+          [
+            1,
+            5,
+            6
+          ],
+          [
+            1,
+            6,
+            6
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            3,
+            6
+          ],
+          [
+            2,
+            4,
+            5
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            5,
+            5
+          ],
+          [
+            3,
+            3,
+            5
+          ],
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            3,
+            4,
+            6
+          ],
+          [
+            3,
+            6,
+            6
+          ],
+          [
+            4,
+            4,
+            5
+          ],
+          [
+            4,
+            4,
+            6
+          ],
+          [
+            5,
+            5,
+            6
+          ]
+        ]
+      },
+      "repair": {
+        "inserted_arcs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            3
+          ]
+        ],
+        "forced_arcs": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            6,
+            0
+          ]
+        ],
+        "forced_triples": [],
+        "stars": [
+          {
+            "arc": [
+              0,
+              3
+            ],
+            "spokes": [
+              [
+                0,
+                1,
+                3
+              ],
+              [
+                0,
+                3,
+                6
+              ]
+            ],
+            "arc_cost": 66150,
+            "spoke_cost": 207900,
+            "common_chosen": true,
+            "dual_allocation": [
+              [
+                [
+                  0,
+                  1,
+                  3
+                ],
+                56700
+              ],
+              [
+                [
+                  0,
+                  3,
+                  6
+                ],
+                9450
+              ]
+            ]
+          },
+          {
+            "arc": [
+              0,
+              4
+            ],
+            "spokes": [
+              [
+                0,
+                1,
+                4
+              ],
+              [
+                0,
+                4,
+                6
+              ]
+            ],
+            "arc_cost": 25725,
+            "spoke_cost": 80850,
+            "common_chosen": true,
+            "dual_allocation": [
+              [
+                [
+                  0,
+                  1,
+                  4
+                ],
+                22050
+              ],
+              [
+                [
+                  0,
+                  4,
+                  6
+                ],
+                3675
+              ]
+            ]
+          },
+          {
+            "arc": [
+              2,
+              6
+            ],
+            "spokes": [
+              [
+                0,
+                2,
+                6
+              ],
+              [
+                2,
+                3,
+                6
+              ],
+              [
+                2,
+                4,
+                6
+              ]
+            ],
+            "arc_cost": 75000,
+            "spoke_cost": 360000,
+            "common_chosen": true,
+            "dual_allocation": [
+              [
+                [
+                  0,
+                  2,
+                  6
+                ],
+                75000
+              ],
+              [
+                [
+                  2,
+                  3,
+                  6
+                ],
+                0
+              ],
+              [
+                [
+                  2,
+                  4,
+                  6
+                ],
+                0
+              ]
+            ]
+          },
+          {
+            "arc": [
+              5,
+              0
+            ],
+            "spokes": [
+              [
+                0,
+                2,
+                5
+              ],
+              [
+                0,
+                5,
+                6
+              ]
+            ],
+            "arc_cost": 10500,
+            "spoke_cost": 136500,
+            "common_chosen": true,
+            "dual_allocation": [
+              [
+                [
+                  0,
+                  2,
+                  5
+                ],
+                10500
+              ],
+              [
+                [
+                  0,
+                  5,
+                  6
+                ],
+                0
+              ]
+            ]
+          },
+          {
+            "arc": [
+              5,
+              1
+            ],
+            "spokes": [
+              [
+                1,
+                2,
+                5
+              ],
+              [
+                1,
+                5,
+                6
+              ]
+            ],
+            "arc_cost": 4500,
+            "spoke_cost": 58500,
+            "common_chosen": true,
+            "dual_allocation": [
+              [
+                [
+                  1,
+                  2,
+                  5
+                ],
+                4500
+              ],
+              [
+                [
+                  1,
+                  5,
+                  6
+                ],
+                0
+              ]
+            ]
+          },
+          {
+            "arc": [
+              6,
+              1
+            ],
+            "spokes": [
+              [
+                1,
+                3,
+                6
+              ]
+            ],
+            "arc_cost": 72000,
+            "spoke_cost": 64800,
+            "common_chosen": false,
+            "dual_allocation": [
+              [
+                [
+                  1,
+                  3,
+                  6
+                ],
+                64800
+              ]
+            ]
+          }
+        ],
+        "deleted_edges": [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            4
+          ],
+          [
+            0,
+            5,
+            5
+          ],
+          [
+            0,
+            6,
+            6
+          ],
+          [
+            1,
+            3,
+            6
+          ],
+          [
+            1,
+            5,
+            5
+          ],
+          [
+            2,
+            2,
+            5
+          ],
+          [
+            2,
+            2,
+            6
+          ],
+          [
+            3,
+            3,
+            6
+          ]
+        ],
+        "optimal_loss": 564180,
+        "actual_loss": 564180,
+        "gain": 420525,
+        "delta_K": -143655,
+        "inspection": {
+          "valid": true,
+          "checked_four_label_multisets": 210,
+          "violation_count": 0,
+          "first_violation": null,
+          "Q": 150,
+          "K": 1731345,
+          "density": "115423/225000",
+          "margin_9K_minus_5Q3": -1292895,
+          "double_edge_correction_L": 6675,
+          "counterexample": false
+        }
+      }
+    }
+  ],
+  "total_process_cpu_seconds": 0.161286,
+  "wall_seconds_after_import": 0.0020688329823315144,
+  "peak_rss_bytes": 37109760
+}
