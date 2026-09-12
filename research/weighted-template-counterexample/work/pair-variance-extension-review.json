@@ -1,0 +1,81 @@
+{
+  "status": "PASS",
+  "scope": "independent exact cell, coverage, and quartic replay; analytic bridge reviewed separately",
+  "source_sha256": "3f990ccc1bbea0e21c32b5402d36932d27a7746049644803f917f096e574a3f4",
+  "input_sha256": {
+    "pair-variance-extension-check.py": "a8d72ab3781e992babb1c15936cbb88aa4d30e4cfa0f475885c5b6a766e52cfe",
+    "pair-variance-extension-check.json": "e50d3553506c1a182c548bd14d33ab3d7ddd5f5191724944002473398b62dd7d",
+    "pair-variance-extension-resume.py": "967f550eded52c835811fd73f276459805f38c7b5c19670ba14acb733b9a2df9",
+    "pair-variance-extension-resume.json": "167b8c0ce837594e7f9a958cab10d401e9acb8e896c39e41846d3ea06a1c19eb"
+  },
+  "cell": [
+    {
+      "s_at_most_h": true,
+      "s_at_most_b_minus_h": true,
+      "root_tetrahedron_count": 16,
+      "initial_certified_count": 42,
+      "initial_unfinished_count": 16,
+      "supplemental_count": 33,
+      "final_certified_count": 75,
+      "cell_volume": "5/972",
+      "initial_subdivision_exactly_reconciled": true,
+      "supplemental_subdivision_exactly_reconciled": true,
+      "all_35_coefficients_per_leaf_nonnegative": true
+    },
+    {
+      "s_at_most_h": true,
+      "s_at_most_b_minus_h": false,
+      "root_tetrahedron_count": 12,
+      "initial_certified_count": 38,
+      "initial_unfinished_count": 16,
+      "supplemental_count": 32,
+      "final_certified_count": 70,
+      "cell_volume": "1/972",
+      "initial_subdivision_exactly_reconciled": true,
+      "supplemental_subdivision_exactly_reconciled": true,
+      "all_35_coefficients_per_leaf_nonnegative": true
+    },
+    {
+      "s_at_most_h": false,
+      "s_at_most_b_minus_h": true,
+      "root_tetrahedron_count": 24,
+      "initial_certified_count": 50,
+      "initial_unfinished_count": 16,
+      "supplemental_count": 33,
+      "final_certified_count": 83,
+      "cell_volume": "23/1944",
+      "initial_subdivision_exactly_reconciled": true,
+      "supplemental_subdivision_exactly_reconciled": true,
+      "all_35_coefficients_per_leaf_nonnegative": true
+    },
+    {
+      "s_at_most_h": false,
+      "s_at_most_b_minus_h": false,
+      "root_tetrahedron_count": 22,
+      "initial_certified_count": 48,
+      "initial_unfinished_count": 16,
+      "supplemental_count": 34,
+      "final_certified_count": 82,
+      "cell_volume": "13/1944",
+      "initial_subdivision_exactly_reconciled": true,
+      "supplemental_subdivision_exactly_reconciled": true,
+      "all_35_coefficients_per_leaf_nonnegative": true
+    }
+  ],
+  "counter": {
+    "initial_terminal": 242,
+    "initial_internal_node": 56,
+    "resume_terminal": 132,
+    "resume_internal_node": 68,
+    "zero_coefficient": 214,
+    "positive_coefficient": 10636,
+    "quartic_leaf": 310
+  },
+  "domain_volume": "2/81",
+  "coverage_proof": "convex facet fans and verified subdivision trees give disjoint interiors; all terminal leaves consumed exactly once",
+  "producer_modules_imported": false,
+  "program_run_count": 1,
+  "failed_or_discarded_runs": 0,
+  "process_cpu_seconds": 0.154908,
+  "peak_rss_bytes": 27164672
+}
