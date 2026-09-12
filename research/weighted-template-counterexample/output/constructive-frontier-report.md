@@ -1,6 +1,6 @@
 # Constructive frontier report
 
-The counterexample goal remains unresolved. The best actual verified limiting density remains exactly \(5/9\). This continuation completed the compressed global-action model, derived a different coupled construction, and tested arbitrary new-vertex links of a different equality seed. It produced two checked restricted exclusions and an exact new construction formula, but no strict counterexample.
+The counterexample goal remains unresolved. The best actual verified limiting density remains exactly \(5/9\). This continuation completed the compressed global-action model, derived a different coupled construction, and tested arbitrary new-vertex links of a different equality seed. It produced two checked restricted exclusions, an exact new construction formula, and an analytic exclusion of the entire fixed-seed single-label extension, but no strict counterexample.
 
 The research lead read [ENTRY.md](../ENTRY.md) in full and continued from commit `06f804c`. The [preceding report](constructive-reset-report.md) remains the historical record for the earlier designated-arc proof and constructive pilots. Its global-action timeout is superseded only within the precise scope below. The present work follows the [strategy reassessment](../work/strategy-reassessment.md): a larger timeout alone did not justify continuing an unchanged search.
 
@@ -40,7 +40,7 @@ W=\sum_iL_{ii}+2\sum_{i<j}L_{ij}.
 
 The [exact reduction](../work/row-link.md) shows that \(W\ge81\) would give a strict rational counterexample: at \(W=81\), scaling all old weights to seven and giving \(x\) weight one would yield \(Q'=85,K'=341187\) and margin \(9K'-5(Q')^3=58\). This is a conditional conversion; no such link was found.
 
-The fixed preflight passed eight literal templates, 45 clone-link scores, and 10,765 four-label multiset checks. One solver returned UNSAT for the 899-variable, 8,076-clause formula targeting \(W\ge81\). Its complete proof was verified after a checker-only recovery. Clone links attain 80, so the exact maximum is \(W=80\). Consequently this fixed seed cannot improve by adding one label while omitting every \(xxi\). The conclusion leaves old-weight changes, old-edge changes, outgoing edges \(xxi\), and joint insertions open. The [independent review](../work/row-link-review.md) and [artifact ledger](../work/row-link-ledger.json) retain the complete scope and proof provenance.
+The fixed preflight passed eight literal templates, 45 clone-link scores, and 10,765 four-label multiset checks. One solver returned UNSAT for the 899-variable, 8,076-clause formula targeting \(W\ge81\). Its complete proof was verified after a checker-only recovery. Clone links attain 80, so the exact maximum is \(W=80\). Consequently this fixed seed cannot improve by adding one label while omitting every \(xxi\). The link computation alone leaves old-weight changes, old-edge changes, outgoing edges \(xxi\), and joint insertions open. The final analytic argument below additionally closes outgoing edges while retaining the old seed and weights. The [independent review](../work/row-link-review.md) and [artifact ledger](../work/row-link-ledger.json) retain the complete scope and proof provenance.
 
 ## Execution record
 
@@ -54,18 +54,28 @@ The row-link pilot's first checker reached its two-second CPU cap. Its original 
 
 Native work was sequential. The recorded combined peak-RSS upper bounds were 83,492,864 bytes for the compressed action and 106,938,368 bytes for the row-link route, within their 200 MB allowances. The coupled producer's external peak was 24,395,776 bytes; its independent replay did not record memory, so a measured whole-route peak is unavailable. These timing intervals have different boundaries and are not added into a purported exact campaign total. No solver or mathematical calculation was repeated by the final metadata reviewer.
 
-## Next mechanism
+## Boundary proposal and complete extension obstruction
 
 The fixed uniform action and the fixed-seed link problem are now decided and need no larger rerun. The coupled construction has an exact arbitrary-weight formula, but its uniform gap and nonpositive prescribed boundary derivatives do not justify a broader weight scan by themselves. General missing graphs, other group actions, and the six previously open two-type families remain outside the exclusions; listing them does not establish their priority.
 
-A concrete continuation retains the row-link boundary \(W=80\) and permits outgoing edges \(xxi\). Write \(R_i=1\) when \(xxi\) is present and \(D=\sum_iR_i\). The additional constraints are \(R_iL_{ii}=0\) and \(R_iR_jL_{ij}=0\) for distinct \(i,j\). With the old weights one and the new weight \(\varepsilon\), the exact margin at \(W=80\) becomes
+A proposed continuation retained the row-link boundary \(W=80\) and permitted outgoing edges \(xxi\). Write \(R_i=1\) when \(xxi\) is present and \(D=\sum_iR_i\). The additional constraints are \(R_iL_{ii}=0\) and \(R_iR_jL_{ij}=0\) for distinct \(i,j\). With the old weights one and the new weight \(\varepsilon\), the exact margin at \(W=80\) becomes
 
 \[
 9K-5Q^3=(27D-180)\varepsilon^2-5\varepsilon^3.
 \]
 
-Thus a compatible \(D\ge7\) would be constructive evidence: \(D=7,\varepsilon=1\) gives \(Q=13,K=1221\), and strict margin four. This target changes the mechanism by seeking a positive quadratic term after the first derivative has been proved nonpositive. Its [analytic preflight](../work/row-second-order-review.md) is a proposed continuation, not a computed SAT result or a certificate that such a configuration exists. No additional native pilot for it was run in this batch.
+Thus a compatible \(D\ge7\) would be constructive evidence: \(D=7,\varepsilon=1\) gives \(Q=13,K=1221\), and strict margin four. This target changes the mechanism by seeking a positive quadratic term after the first derivative has been proved nonpositive. Its [analytic preflight](../work/row-second-order-review.md) correctly establishes this conditional conversion. A later counting argument excludes the target before any additional native pilot.
 
-The preflight further narrows the target to exactly \(D=7\). The outgoing set forces missing link weight \(D^2\), so \(W=80\) gives \(D\le8\). Equality at \(D=8\) would force every complementary loop and pair present, violating an old repeated-edge clause. Feasibility at \(D=7\) remains the open step.
+The preflight further narrows the target to exactly \(D=7\). The outgoing set forces missing link weight \(D^2\), so \(W=80\) gives \(D\le8\). Equality at \(D=8\) would force every complementary loop and pair present, violating an old repeated-edge clause. This narrowing alone does not decide feasibility at \(D=7\).
+
+The subsequent [complete extension obstruction](../work/row-outgoing.md) uses the accepted ordinary bound \(b_{13}\le174\), explicitly retained as an external premise in [finite-bound-transfer.md](../work/finite-bound-transfer.md). Let \(\ell\) count present link loops. Every seed label has repeated outdegree four. Loops at those labels force distinct missing link pairs with at least one endpoint outside the outgoing set, giving
+
+\[
+144-W\ge D^2+12-D+7\ell.
+\]
+
+The ordinary one-copy extension has \(136+(W-\ell)/2\) edges, so the finite bound gives \(\ell\ge W-76\). At \(W=80\), these inequalities force \(D\le5\), excluding the seven-edge proposal. More generally they give \(W\le132-D^2+D\) and \(8W\le664-D^2+D\). Together with the checked \(W\le80\), a short negative-discriminant argument proves strict density loss for every positive new weight and every possible \(D\). The [independent review](../work/row-outgoing-review.md) verifies the full proof and its external-premise dependence. No new mathematical program or native invocation was used.
+
+Thus the whole fixed-seed single-label route is now closed, even allowing every outgoing repeated edge. The old edge relation and relative old weights remain fixed in this result. Further constructive work must change those data or permit joint insertions, whose mixed terms are outside the single-label proof. No larger rerun of the retired boundary target is warranted. The earlier preflight and first report version remain preserved in commit `9cbffa4`.
 
 The [final assembly review](../work/constructive-frontier-review.md) checks the claims, source identities, archives, and invocation accounting without rerunning mathematical work. Commits use explicitly frozen paths within this unit; concurrent unfinished files are left outside each batch. The strict counterexample objective remains active.

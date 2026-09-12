@@ -54,3 +54,27 @@ Across the frozen computational files and four assembly inputs, all 21 Python fi
 | [Quadratic extension preflight](row-second-order-review.md) | `0f8655ffa4eb773c7b123385cad7089b38e687947a2f11c3c0cafafd402f50d2` |
 
 No unresolved assembly or provenance issue remains within this scope. This PASS does not assert that the proposed quadratic target is feasible or that the unrestricted counterexample objective is solved.
+
+## Single-label closure addendum
+
+**Addendum verdict: PASS.** This section supersedes the prospective status of the \(W=80,D=7\) target in the review above. The earlier review text and its assembly pins remain the historical record at commit `9cbffa4`; their hashes were checked against that commit. The earlier [quadratic preflight](row-second-order-review.md) remains byte-for-byte unchanged and correctly records its conditional conversion before the subsequent exclusion.
+
+The additional scope is exactly the two new notes, [row-outgoing.md](row-outgoing.md) and [its independent review](row-outgoing-review.md), together with the README, report, and strategy changes from `9cbffa4`. Both notes were read in full, and all three document changes were compared with their stated conclusions. No earlier computational artifact or resource ledger was re-audited or changed. This deduction and its reviews add no mathematical program, solver, proof-checker invocation, or pilot.
+
+The accepted ordinary premise \(b_{13}\le174\) is explicit in the new proof, independent review, and final synthesis. It is a retained literature input, not a new local thirteen-vertex verification. The theorem keeps the old seed, its old edges, and equal old relative weights fixed. Subject to that premise, it covers every legal choice of \(ijx\) and \(xxi\), and every positive real relative weight of the single new label. Changing old data or adding several new labels remains outside the conclusion.
+
+The missing-link count preserves the required disjointness. The outgoing set forces missing ordered weight \(D^2\); absent loops outside it add \(12-D-\ell\); and the four outgoing old arcs from each present-loop label force \(4\ell\) distinct off-diagonal pairs of weight \(8\ell\). Anti-reciprocity prevents duplicate pairs, and each such pair has at least one endpoint outside the outgoing set. Thus the bound is \(144-W\ge D^2+12-D+7\ell\). The ordinary one-copy count gives \(\ell\ge W-76\), hence \(W\le132-D^2+D\) and \(8W\le664-D^2+D\). At \(W=80\), these force \(D\le5\), so the proposed seven-edge target is excluded.
+
+The complete positive-weight argument covers every integer \(0\le D\le12\). The checked \(W\le80\) handles \(D\le6\); integrality gives \(W\le77\) at seven and \(W\le76\) at eight, with the stated negative discriminants. For nine through twelve, the remaining quadratic discriminant is \(189D^2-9180D+60480\), negative at nine and decreasing throughout that interval. The exact margin is therefore strictly negative for every positive new weight. The final report and README state this complete fixed-seed result rather than only closure of the former boundary target. The strategy explicitly retires that target before execution; earlier numerical outcomes and resource counts are unchanged.
+
+All five current Markdown inputs have valid local links, surrounding display-math spacing, and no unexpected control character. The independent review's primary-note hash matches the actual source. The final synthesis includes the precise missing-pair wording, with at least one endpoint outside the outgoing set. No unresolved scope, provenance, or assembly issue was found in this addendum.
+
+| Current artifact | SHA-256 |
+| --- | --- |
+| [Single-label obstruction](row-outgoing.md) | `c5332d98efd86a46729b505a2be6e878fe400f8c4fba87d9c3d3643ef0b41fcd` |
+| [Independent obstruction review](row-outgoing-review.md) | `16f5317c573a2e06cdf8ccd6b596a4db9c83fb2bf84b6b2601bf2dac7089eebd` |
+| [README](../README.md) | `4d4a9c8f34e2fe1f92640a89174683ca3ec276be2618e1cb341b4524ba8ce4b8` |
+| [Constructive frontier report](../output/constructive-frontier-report.md) | `e2330e6b132458539a8856c3a90541ccfb205a4ce046825b43262f0dda93165b` |
+| [Strategy reassessment](strategy-reassessment.md) | `75956a4f92b1ce20dfe63c3aa02d38a073dbdb6b78b76afc747bed79ba4ec3af` |
+
+The unrestricted counterexample objective remains unresolved. The fixed-seed single-label route, including the former quadratic proposal, is closed under the stated finite premise.
