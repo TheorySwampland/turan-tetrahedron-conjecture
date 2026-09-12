@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "scope": "Independent exact identities, root enclosure, and all retained literal receivers; arbitrary-support proof reviewed analytically",
+  "source_sha256": "94ead40c4b4d8ac9537efe71d27cc8bd4ae63f777a34bebb800ffe03d8d196ce",
+  "input_sha256": {
+    "pair-variance-optimal.py": "0c7b3213cfb98e0885a83ca3fd9a6e2d69332ba93350ab08936d85f21a87b1cb",
+    "pair-variance-optimal.json": "5b8d820b5d51b4db0b19b28ed19a9d85fbb8883de2854622dbc2eb2940a6bff1",
+    "quantitative-pair-check.py": "19be901e7f383737a1be3559fa05c93d5c1e3e5bbc40a3e6e524f3bad8b5b797",
+    "template.py": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db"
+  },
+  "producer_or_helper_modules_imported": false,
+  "symbolic_identities": [
+    "light_moment_identity",
+    "path_centered_variance",
+    "ratio_derivative",
+    "critical_derivative",
+    "uniform_strict_comparison",
+    "strict_coefficient_improvement",
+    "improvement_quadratic",
+    "compatible_centering",
+    "cubic_moment_scaling",
+    "nonnegative_square_extraction",
+    "path_zero_endpoint"
+  ],
+  "root_bisections": 64,
+  "beta_interval": [
+    "877168884240702211017669319212376821269699512705035213837942222681195054185434238209437/423219450938868743482069026988246334716443648400308563751415041683522720229323763456479",
+    "214152559629077688236848637514628337422937043494172795772463159198601258843575882157/103325061264372251826705771634085341612281668286904645873571922083705252625363480719"
+  ],
+  "counts": {
+    "templates": 96,
+    "four_multisets": 3600,
+    "uniform_heavy": 44,
+    "mixed_heavy": 48,
+    "at_most_one_heavy": 4
+  },
+  "fixture_coverage_exact": true,
+  "all_fixtures_verify_beta_upper": true,
+  "rational_coefficient_upper_bound": "19311/9317",
+  "program_run_count": 1,
+  "failed_or_discarded_runs": 0,
+  "process_cpu_seconds": 0.044103,
+  "peak_rss_bytes": 27033600
+}
