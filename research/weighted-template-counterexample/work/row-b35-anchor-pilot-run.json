@@ -1,0 +1,3518 @@
+{
+  "status": "UNSAT_VERIFIED",
+  "stage": "pilot",
+  "source_archive": [
+    {
+      "source": "row-b35-anchor-model.py",
+      "file": "row-b35-anchor-pilot-model.py",
+      "sha256": "59fb5265924deea496996b46adf74ef025fecb094ee12fa682feb7592e5cc4d0"
+    },
+    {
+      "source": "row-b35-anchor-preflight.py",
+      "file": "row-b35-anchor-pilot-preflight.py",
+      "sha256": "0258e8e633ed8e6537fdd2b5cc20123304be0bae6d655666826305495e8d9906"
+    },
+    {
+      "source": "row-b35-anchor-run.py",
+      "file": "row-b35-anchor-pilot-run.py",
+      "sha256": "0e6d051101bf84c0954fff2b3bdd15cf1c25202a8bc45808039d11d6234090ef"
+    }
+  ],
+  "native_solver_invocations": 1,
+  "native_proof_checker_invocations": 1,
+  "native_solver_launch_attempts": 1,
+  "native_proof_checker_launch_attempts": 1,
+  "formula_generation_attempts": 1,
+  "formula_generation_count": 1,
+  "candidate_decoder_invocations": 0,
+  "literal_receiver_invocations": 0,
+  "route_cpu_allocation_seconds": 20,
+  "combined_body_cpu_watchdog_seconds": 18.5,
+  "prior_preflight_body_cpu_seconds": 1.900228,
+  "memory_allowance_bytes": 200000000,
+  "file_limit_bytes": 20000000,
+  "worker_limit": 1,
+  "solver_cpu_seconds": 5,
+  "solver_wall_seconds": 6,
+  "checker_cpu_seconds": 5,
+  "checker_wall_seconds": 6,
+  "seed": 6091501,
+  "invocation": [
+    "research/weighted-template-counterexample/work/row-b35-anchor-run.py",
+    "pilot"
+  ],
+  "python": "3.14.6 (main, Jun 23 2026, 15:46:31) [Clang 22.1.3 ]",
+  "source_manifest_sha256": "7af6ae8bb11c83046c05f0f334fefe4b817f381b6711f543bffa9c1aa4a9bcb4",
+  "runtime": {
+    "python_executable": "/Users/Reiko/.local/share/uv/python/cpython-3.14.6-macos-aarch64-none/bin/python3.14",
+    "python_sha256": "58eea46bd68c84e30980ca1133d1b0efb139c878a4934a519dba0846b74069ef",
+    "python_version": "3.14.6 (main, Jun 23 2026, 15:46:31) [Clang 22.1.3 ]"
+  },
+  "native_binary_sha256": {
+    "cadical": "601c9fa8ba5d09fd81bb00c89b3e54832f138bccc3422bd8652e8cda4d74d1fa",
+    "drat-trim": "f58f63b0f76945d4c4c9ff6e87afaf870f579e67c0f7cca589492df8fc7ebd47"
+  },
+  "boundary": [
+    {
+      "phase": "sources, runtime, binaries and archives checked",
+      "stage_body_cpu_seconds": 0.026267,
+      "combined_body_cpu_seconds": 0.026267,
+      "combined_peak_rss_upper_bytes": 29540352
+    },
+    {
+      "phase": "preflight admission checked",
+      "stage_body_cpu_seconds": 0.029011999999999996,
+      "combined_body_cpu_seconds": 1.92924,
+      "combined_peak_rss_upper_bytes": 30212096
+    },
+    {
+      "phase": "immediately before solver",
+      "stage_body_cpu_seconds": 0.045151,
+      "combined_body_cpu_seconds": 1.945379,
+      "combined_peak_rss_upper_bytes": 31965184
+    },
+    {
+      "phase": "native solver reaped",
+      "stage_body_cpu_seconds": 0.19054,
+      "combined_body_cpu_seconds": 2.090768,
+      "combined_peak_rss_upper_bytes": 47071232
+    },
+    {
+      "phase": "checker admission after input hashing",
+      "stage_body_cpu_seconds": 0.19177199999999997,
+      "combined_body_cpu_seconds": 2.092,
+      "combined_peak_rss_upper_bytes": 47611904
+    },
+    {
+      "phase": "immediately before checker",
+      "stage_body_cpu_seconds": 0.192072,
+      "combined_body_cpu_seconds": 2.0923,
+      "combined_peak_rss_upper_bytes": 47611904
+    },
+    {
+      "phase": "pilot completed",
+      "stage_body_cpu_seconds": 0.2902309999999999,
+      "combined_body_cpu_seconds": 2.1904589999999997,
+      "combined_peak_rss_upper_bytes": 137723904
+    }
+  ],
+  "preflight_run_sha256": "65d81c79efc98aff64ff0fdb265ceca07f680a654b65494d6951f7bf01b85c60",
+  "cnf_file": "row-b35-anchor-pilot.cnf",
+  "cnf_sha256": "9b4a9d96f82bc3135dd42461c1eb364b52bc5147b7578d36b25e91fb74830535",
+  "cnf_variables": 1260,
+  "cnf_clauses": 5490,
+  "base_variables": 1188,
+  "base_clauses": 4121,
+  "anchor_profile_count": 72,
+  "anchor_tag_counts": {
+    "T1": 24,
+    "T2": 24,
+    "T3": 24
+  },
+  "selectors": [
+    1189,
+    1190,
+    1191,
+    1192,
+    1193,
+    1194,
+    1195,
+    1196,
+    1197,
+    1198,
+    1199,
+    1200,
+    1201,
+    1202,
+    1203,
+    1204,
+    1205,
+    1206,
+    1207,
+    1208,
+    1209,
+    1210,
+    1211,
+    1212,
+    1213,
+    1214,
+    1215,
+    1216,
+    1217,
+    1218,
+    1219,
+    1220,
+    1221,
+    1222,
+    1223,
+    1224,
+    1225,
+    1226,
+    1227,
+    1228,
+    1229,
+    1230,
+    1231,
+    1232,
+    1233,
+    1234,
+    1235,
+    1236,
+    1237,
+    1238,
+    1239,
+    1240,
+    1241,
+    1242,
+    1243,
+    1244,
+    1245,
+    1246,
+    1247,
+    1248,
+    1249,
+    1250,
+    1251,
+    1252,
+    1253,
+    1254,
+    1255,
+    1256,
+    1257,
+    1258,
+    1259,
+    1260
+  ],
+  "profiles": [
+    {
+      "tag": "T1",
+      "permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "matrix": [
+        [
+          0,
+          7,
+          5,
+          6
+        ],
+        [
+          7,
+          2,
+          6,
+          5
+        ],
+        [
+          5,
+          6,
+          4,
+          6
+        ],
+        [
+          6,
+          5,
+          6,
+          3
+        ]
+      ],
+      "old_row_weights": [
+        6,
+        10,
+        20,
+        12
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 145,
+      "expected_K": 1693728,
+      "expected_margin": 427
+    },
+    {
+      "tag": "T1",
+      "permutation": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "matrix": [
+        [
+          0,
+          7,
+          6,
+          5
+        ],
+        [
+          7,
+          2,
+          5,
+          6
+        ],
+        [
+          6,
+          5,
+          3,
+          6
+        ],
+        [
+          5,
+          6,
+          6,
+          4
+        ]
+      ],
+      "old_row_weights": [
+        6,
+        10,
+        12,
+        20
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 145,
+      "expected_K": 1693728,
+      "expected_margin": 427
+    },
+    {
+      "tag": "T1",
+      "permutation": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "matrix": [
+        [
+          0,
+          5,
+          7,
+          6
+        ],
+        [
+          5,
+          4,
+          6,
+          6
+        ],
+        [
+          7,
+          6,
+          2,
+          5
+        ],
+        [
+          6,
+          6,
+          5,
+          3
+        ]
+      ],
+      "old_row_weights": [
+        6,
+        20,
+        10,
+        12
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 145,
+      "expected_K": 1693728,
+      "expected_margin": 427
+    },
+    {
+      "tag": "T1",
+      "permutation": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "matrix": [
+        [
+          0,
+          5,
+          6,
+          7
+        ],
+        [
+          5,
+          4,
+          6,
+          6
+        ],
+        [
+          6,
+          6,
+          3,
+          5
+        ],
+        [
+          7,
+          6,
+          5,
+          2
+        ]
+      ],
+      "old_row_weights": [
+        6,
+        20,
+        12,
+        10
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 145,
+      "expected_K": 1693728,
+      "expected_margin": 427
+    },
+    {
+      "tag": "T1",
+      "permutation": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "matrix": [
+        [
+          0,
+          6,
+          7,
+          5
+        ],
+        [
+          6,
+          3,
+          5,
+          6
+        ],
+        [
+          7,
+          5,
+          2,
+          6
+        ],
+        [
+          5,
+          6,
+          6,
+          4
+        ]
+      ],
+      "old_row_weights": [
+        6,
+        12,
+        10,
+        20
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 145,
+      "expected_K": 1693728,
+      "expected_margin": 427
+    },
+    {
+      "tag": "T1",
+      "permutation": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "matrix": [
+        [
+          0,
+          6,
+          5,
+          7
+        ],
+        [
+          6,
+          3,
+          6,
+          5
+        ],
+        [
+          5,
+          6,
+          4,
+          6
+        ],
+        [
+          7,
+          5,
+          6,
+          2
+        ]
+      ],
+      "old_row_weights": [
+        6,
+        12,
+        20,
+        10
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 145,
+      "expected_K": 1693728,
+      "expected_margin": 427
+    },
+    {
+      "tag": "T1",
+      "permutation": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "matrix": [
+        [
+          2,
+          7,
+          6,
+          5
+        ],
+        [
+          7,
+          0,
+          5,
+          6
+        ],
+        [
+          6,
+          5,
+          4,
+          6
+        ],
+        [
+          5,
+          6,
+          6,
+          3
+        ]
+      ],
+      "old_row_weights": [
+        10,
+        6,
+        20,
+        12
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 145,
+      "expected_K": 1693728,
+      "expected_margin": 427
+    },
+    {
+      "tag": "T1",
+      "permutation": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "matrix": [
+        [
+          2,
+          7,
+          5,
+          6
+        ],
+        [
+          7,
+          0,
+          6,
+          5
+        ],
+        [
+          5,
+          6,
+          3,
+          6
+        ],
+        [
+          6,
+          5,
+          6,
+          4
+        ]
+      ],
+      "old_row_weights": [
+        10,
+        6,
+        12,
+        20
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 145,
+      "expected_K": 1693728,
+      "expected_margin": 427
+    },
+    {
+      "tag": "T1",
+      "permutation": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "matrix": [
+        [
+          2,
+          6,
+          7,
+          5
+        ],
+        [
+          6,
+          4,
+          5,
+          6
+        ],
+        [
+          7,
+          5,
+          0,
+          6
+        ],
+        [
+          5,
+          6,
+          6,
+          3
+        ]
+      ],
+      "old_row_weights": [
+        10,
+        20,
+        6,
+        12
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 145,
+      "expected_K": 1693728,
+      "expected_margin": 427
+    },
+    {
+      "tag": "T1",
+      "permutation": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "matrix": [
+        [
+          2,
+          6,
+          5,
+          7
+        ],
+        [
+          6,
+          4,
+          6,
+          5
+        ],
+        [
+          5,
+          6,
+          3,
+          6
+        ],
+        [
+          7,
+          5,
+          6,
+          0
+        ]
+      ],
+      "old_row_weights": [
+        10,
+        20,
+        12,
+        6
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 145,
+      "expected_K": 1693728,
+      "expected_margin": 427
+    },
+    {
+      "tag": "T1",
+      "permutation": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "matrix": [
+        [
+          2,
+          5,
+          7,
+          6
+        ],
+        [
+          5,
+          3,
+          6,
+          6
+        ],
+        [
+          7,
+          6,
+          0,
+          5
+        ],
+        [
+          6,
+          6,
+          5,
+          4
+        ]
+      ],
+      "old_row_weights": [
+        10,
+        12,
+        6,
+        20
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 145,
+      "expected_K": 1693728,
+      "expected_margin": 427
+    },
+    {
+      "tag": "T1",
+      "permutation": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "matrix": [
+        [
+          2,
+          5,
+          6,
+          7
+        ],
+        [
+          5,
+          3,
+          6,
+          6
+        ],
+        [
+          6,
+          6,
+          4,
+          5
+        ],
+        [
+          7,
+          6,
+          5,
+          0
+        ]
+      ],
+      "old_row_weights": [
+        10,
+        12,
+        20,
+        6
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 145,
+      "expected_K": 1693728,
+      "expected_margin": 427
+    },
+    {
+      "tag": "T1",
+      "permutation": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "matrix": [
+        [
+          4,
+          5,
+          6,
+          6
+        ],
+        [
+          5,
+          0,
+          7,
+          6
+        ],
+        [
+          6,
+          7,
+          2,
+          5
+        ],
+        [
+          6,
+          6,
+          5,
+          3
+        ]
+      ],
+      "old_row_weights": [
+        20,
+        6,
+        10,
+        12
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 145,
+      "expected_K": 1693728,
+      "expected_margin": 427
+    },
+    {
+      "tag": "T1",
+      "permutation": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "matrix": [
+        [
+          4,
+          5,
+          6,
+          6
+        ],
+        [
+          5,
+          0,
+          6,
+          7
+        ],
+        [
+          6,
+          6,
+          3,
+          5
+        ],
+        [
+          6,
+          7,
+          5,
+          2
+        ]
+      ],
+      "old_row_weights": [
+        20,
+        6,
+        12,
+        10
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 145,
+      "expected_K": 1693728,
+      "expected_margin": 427
+    },
+    {
+      "tag": "T1",
+      "permutation": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "matrix": [
+        [
+          4,
+          6,
+          5,
+          6
+        ],
+        [
+          6,
+          2,
+          7,
+          5
+        ],
+        [
+          5,
+          7,
+          0,
+          6
+        ],
+        [
+          6,
+          5,
+          6,
+          3
+        ]
+      ],
+      "old_row_weights": [
+        20,
+        10,
+        6,
+        12
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 145,
+      "expected_K": 1693728,
+      "expected_margin": 427
+    },
+    {
+      "tag": "T1",
+      "permutation": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "matrix": [
+        [
+          4,
+          6,
+          6,
+          5
+        ],
+        [
+          6,
+          2,
+          5,
+          7
+        ],
+        [
+          6,
+          5,
+          3,
+          6
+        ],
+        [
+          5,
+          7,
+          6,
+          0
+        ]
+      ],
+      "old_row_weights": [
+        20,
+        10,
+        12,
+        6
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 145,
+      "expected_K": 1693728,
+      "expected_margin": 427
+    },
+    {
+      "tag": "T1",
+      "permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "matrix": [
+        [
+          4,
+          6,
+          5,
+          6
+        ],
+        [
+          6,
+          3,
+          6,
+          5
+        ],
+        [
+          5,
+          6,
+          0,
+          7
+        ],
+        [
+          6,
+          5,
+          7,
+          2
+        ]
+      ],
+      "old_row_weights": [
+        20,
+        12,
+        6,
+        10
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 145,
+      "expected_K": 1693728,
+      "expected_margin": 427
+    },
+    {
+      "tag": "T1",
+      "permutation": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "matrix": [
+        [
+          4,
+          6,
+          6,
+          5
+        ],
+        [
+          6,
+          3,
+          5,
+          6
+        ],
+        [
+          6,
+          5,
+          2,
+          7
+        ],
+        [
+          5,
+          6,
+          7,
+          0
+        ]
+      ],
+      "old_row_weights": [
+        20,
+        12,
+        10,
+        6
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 145,
+      "expected_K": 1693728,
+      "expected_margin": 427
+    },
+    {
+      "tag": "T1",
+      "permutation": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "matrix": [
+        [
+          3,
+          6,
+          5,
+          6
+        ],
+        [
+          6,
+          0,
+          7,
+          5
+        ],
+        [
+          5,
+          7,
+          2,
+          6
+        ],
+        [
+          6,
+          5,
+          6,
+          4
+        ]
+      ],
+      "old_row_weights": [
+        12,
+        6,
+        10,
+        20
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 145,
+      "expected_K": 1693728,
+      "expected_margin": 427
+    },
+    {
+      "tag": "T1",
+      "permutation": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "matrix": [
+        [
+          3,
+          6,
+          6,
+          5
+        ],
+        [
+          6,
+          0,
+          5,
+          7
+        ],
+        [
+          6,
+          5,
+          4,
+          6
+        ],
+        [
+          5,
+          7,
+          6,
+          2
+        ]
+      ],
+      "old_row_weights": [
+        12,
+        6,
+        20,
+        10
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 145,
+      "expected_K": 1693728,
+      "expected_margin": 427
+    },
+    {
+      "tag": "T1",
+      "permutation": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "matrix": [
+        [
+          3,
+          5,
+          6,
+          6
+        ],
+        [
+          5,
+          2,
+          7,
+          6
+        ],
+        [
+          6,
+          7,
+          0,
+          5
+        ],
+        [
+          6,
+          6,
+          5,
+          4
+        ]
+      ],
+      "old_row_weights": [
+        12,
+        10,
+        6,
+        20
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 145,
+      "expected_K": 1693728,
+      "expected_margin": 427
+    },
+    {
+      "tag": "T1",
+      "permutation": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "matrix": [
+        [
+          3,
+          5,
+          6,
+          6
+        ],
+        [
+          5,
+          2,
+          6,
+          7
+        ],
+        [
+          6,
+          6,
+          4,
+          5
+        ],
+        [
+          6,
+          7,
+          5,
+          0
+        ]
+      ],
+      "old_row_weights": [
+        12,
+        10,
+        20,
+        6
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 145,
+      "expected_K": 1693728,
+      "expected_margin": 427
+    },
+    {
+      "tag": "T1",
+      "permutation": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "matrix": [
+        [
+          3,
+          6,
+          6,
+          5
+        ],
+        [
+          6,
+          4,
+          5,
+          6
+        ],
+        [
+          6,
+          5,
+          0,
+          7
+        ],
+        [
+          5,
+          6,
+          7,
+          2
+        ]
+      ],
+      "old_row_weights": [
+        12,
+        20,
+        6,
+        10
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 145,
+      "expected_K": 1693728,
+      "expected_margin": 427
+    },
+    {
+      "tag": "T1",
+      "permutation": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "matrix": [
+        [
+          3,
+          6,
+          5,
+          6
+        ],
+        [
+          6,
+          4,
+          6,
+          5
+        ],
+        [
+          5,
+          6,
+          2,
+          7
+        ],
+        [
+          6,
+          5,
+          7,
+          0
+        ]
+      ],
+      "old_row_weights": [
+        12,
+        20,
+        10,
+        6
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 145,
+      "expected_K": 1693728,
+      "expected_margin": 427
+    },
+    {
+      "tag": "T2",
+      "permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "matrix": [
+        [
+          0,
+          7,
+          5,
+          6
+        ],
+        [
+          7,
+          1,
+          6,
+          5
+        ],
+        [
+          5,
+          6,
+          4,
+          6
+        ],
+        [
+          6,
+          5,
+          6,
+          3
+        ]
+      ],
+      "old_row_weights": [
+        36,
+        50,
+        130,
+        82
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 895,
+      "expected_K": 398287728,
+      "expected_margin": 2677
+    },
+    {
+      "tag": "T2",
+      "permutation": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "matrix": [
+        [
+          0,
+          7,
+          6,
+          5
+        ],
+        [
+          7,
+          1,
+          5,
+          6
+        ],
+        [
+          6,
+          5,
+          3,
+          6
+        ],
+        [
+          5,
+          6,
+          6,
+          4
+        ]
+      ],
+      "old_row_weights": [
+        36,
+        50,
+        82,
+        130
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 895,
+      "expected_K": 398287728,
+      "expected_margin": 2677
+    },
+    {
+      "tag": "T2",
+      "permutation": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "matrix": [
+        [
+          0,
+          5,
+          7,
+          6
+        ],
+        [
+          5,
+          4,
+          6,
+          6
+        ],
+        [
+          7,
+          6,
+          1,
+          5
+        ],
+        [
+          6,
+          6,
+          5,
+          3
+        ]
+      ],
+      "old_row_weights": [
+        36,
+        130,
+        50,
+        82
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 895,
+      "expected_K": 398287728,
+      "expected_margin": 2677
+    },
+    {
+      "tag": "T2",
+      "permutation": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "matrix": [
+        [
+          0,
+          5,
+          6,
+          7
+        ],
+        [
+          5,
+          4,
+          6,
+          6
+        ],
+        [
+          6,
+          6,
+          3,
+          5
+        ],
+        [
+          7,
+          6,
+          5,
+          1
+        ]
+      ],
+      "old_row_weights": [
+        36,
+        130,
+        82,
+        50
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 895,
+      "expected_K": 398287728,
+      "expected_margin": 2677
+    },
+    {
+      "tag": "T2",
+      "permutation": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "matrix": [
+        [
+          0,
+          6,
+          7,
+          5
+        ],
+        [
+          6,
+          3,
+          5,
+          6
+        ],
+        [
+          7,
+          5,
+          1,
+          6
+        ],
+        [
+          5,
+          6,
+          6,
+          4
+        ]
+      ],
+      "old_row_weights": [
+        36,
+        82,
+        50,
+        130
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 895,
+      "expected_K": 398287728,
+      "expected_margin": 2677
+    },
+    {
+      "tag": "T2",
+      "permutation": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "matrix": [
+        [
+          0,
+          6,
+          5,
+          7
+        ],
+        [
+          6,
+          3,
+          6,
+          5
+        ],
+        [
+          5,
+          6,
+          4,
+          6
+        ],
+        [
+          7,
+          5,
+          6,
+          1
+        ]
+      ],
+      "old_row_weights": [
+        36,
+        82,
+        130,
+        50
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 895,
+      "expected_K": 398287728,
+      "expected_margin": 2677
+    },
+    {
+      "tag": "T2",
+      "permutation": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "matrix": [
+        [
+          1,
+          7,
+          6,
+          5
+        ],
+        [
+          7,
+          0,
+          5,
+          6
+        ],
+        [
+          6,
+          5,
+          4,
+          6
+        ],
+        [
+          5,
+          6,
+          6,
+          3
+        ]
+      ],
+      "old_row_weights": [
+        50,
+        36,
+        130,
+        82
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 895,
+      "expected_K": 398287728,
+      "expected_margin": 2677
+    },
+    {
+      "tag": "T2",
+      "permutation": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "matrix": [
+        [
+          1,
+          7,
+          5,
+          6
+        ],
+        [
+          7,
+          0,
+          6,
+          5
+        ],
+        [
+          5,
+          6,
+          3,
+          6
+        ],
+        [
+          6,
+          5,
+          6,
+          4
+        ]
+      ],
+      "old_row_weights": [
+        50,
+        36,
+        82,
+        130
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 895,
+      "expected_K": 398287728,
+      "expected_margin": 2677
+    },
+    {
+      "tag": "T2",
+      "permutation": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "matrix": [
+        [
+          1,
+          6,
+          7,
+          5
+        ],
+        [
+          6,
+          4,
+          5,
+          6
+        ],
+        [
+          7,
+          5,
+          0,
+          6
+        ],
+        [
+          5,
+          6,
+          6,
+          3
+        ]
+      ],
+      "old_row_weights": [
+        50,
+        130,
+        36,
+        82
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 895,
+      "expected_K": 398287728,
+      "expected_margin": 2677
+    },
+    {
+      "tag": "T2",
+      "permutation": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "matrix": [
+        [
+          1,
+          6,
+          5,
+          7
+        ],
+        [
+          6,
+          4,
+          6,
+          5
+        ],
+        [
+          5,
+          6,
+          3,
+          6
+        ],
+        [
+          7,
+          5,
+          6,
+          0
+        ]
+      ],
+      "old_row_weights": [
+        50,
+        130,
+        82,
+        36
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 895,
+      "expected_K": 398287728,
+      "expected_margin": 2677
+    },
+    {
+      "tag": "T2",
+      "permutation": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "matrix": [
+        [
+          1,
+          5,
+          7,
+          6
+        ],
+        [
+          5,
+          3,
+          6,
+          6
+        ],
+        [
+          7,
+          6,
+          0,
+          5
+        ],
+        [
+          6,
+          6,
+          5,
+          4
+        ]
+      ],
+      "old_row_weights": [
+        50,
+        82,
+        36,
+        130
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 895,
+      "expected_K": 398287728,
+      "expected_margin": 2677
+    },
+    {
+      "tag": "T2",
+      "permutation": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "matrix": [
+        [
+          1,
+          5,
+          6,
+          7
+        ],
+        [
+          5,
+          3,
+          6,
+          6
+        ],
+        [
+          6,
+          6,
+          4,
+          5
+        ],
+        [
+          7,
+          6,
+          5,
+          0
+        ]
+      ],
+      "old_row_weights": [
+        50,
+        82,
+        130,
+        36
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 895,
+      "expected_K": 398287728,
+      "expected_margin": 2677
+    },
+    {
+      "tag": "T2",
+      "permutation": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "matrix": [
+        [
+          4,
+          5,
+          6,
+          6
+        ],
+        [
+          5,
+          0,
+          7,
+          6
+        ],
+        [
+          6,
+          7,
+          1,
+          5
+        ],
+        [
+          6,
+          6,
+          5,
+          3
+        ]
+      ],
+      "old_row_weights": [
+        130,
+        36,
+        50,
+        82
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 895,
+      "expected_K": 398287728,
+      "expected_margin": 2677
+    },
+    {
+      "tag": "T2",
+      "permutation": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "matrix": [
+        [
+          4,
+          5,
+          6,
+          6
+        ],
+        [
+          5,
+          0,
+          6,
+          7
+        ],
+        [
+          6,
+          6,
+          3,
+          5
+        ],
+        [
+          6,
+          7,
+          5,
+          1
+        ]
+      ],
+      "old_row_weights": [
+        130,
+        36,
+        82,
+        50
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 895,
+      "expected_K": 398287728,
+      "expected_margin": 2677
+    },
+    {
+      "tag": "T2",
+      "permutation": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "matrix": [
+        [
+          4,
+          6,
+          5,
+          6
+        ],
+        [
+          6,
+          1,
+          7,
+          5
+        ],
+        [
+          5,
+          7,
+          0,
+          6
+        ],
+        [
+          6,
+          5,
+          6,
+          3
+        ]
+      ],
+      "old_row_weights": [
+        130,
+        50,
+        36,
+        82
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 895,
+      "expected_K": 398287728,
+      "expected_margin": 2677
+    },
+    {
+      "tag": "T2",
+      "permutation": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "matrix": [
+        [
+          4,
+          6,
+          6,
+          5
+        ],
+        [
+          6,
+          1,
+          5,
+          7
+        ],
+        [
+          6,
+          5,
+          3,
+          6
+        ],
+        [
+          5,
+          7,
+          6,
+          0
+        ]
+      ],
+      "old_row_weights": [
+        130,
+        50,
+        82,
+        36
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 895,
+      "expected_K": 398287728,
+      "expected_margin": 2677
+    },
+    {
+      "tag": "T2",
+      "permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "matrix": [
+        [
+          4,
+          6,
+          5,
+          6
+        ],
+        [
+          6,
+          3,
+          6,
+          5
+        ],
+        [
+          5,
+          6,
+          0,
+          7
+        ],
+        [
+          6,
+          5,
+          7,
+          1
+        ]
+      ],
+      "old_row_weights": [
+        130,
+        82,
+        36,
+        50
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 895,
+      "expected_K": 398287728,
+      "expected_margin": 2677
+    },
+    {
+      "tag": "T2",
+      "permutation": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "matrix": [
+        [
+          4,
+          6,
+          6,
+          5
+        ],
+        [
+          6,
+          3,
+          5,
+          6
+        ],
+        [
+          6,
+          5,
+          1,
+          7
+        ],
+        [
+          5,
+          6,
+          7,
+          0
+        ]
+      ],
+      "old_row_weights": [
+        130,
+        82,
+        50,
+        36
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 895,
+      "expected_K": 398287728,
+      "expected_margin": 2677
+    },
+    {
+      "tag": "T2",
+      "permutation": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "matrix": [
+        [
+          3,
+          6,
+          5,
+          6
+        ],
+        [
+          6,
+          0,
+          7,
+          5
+        ],
+        [
+          5,
+          7,
+          1,
+          6
+        ],
+        [
+          6,
+          5,
+          6,
+          4
+        ]
+      ],
+      "old_row_weights": [
+        82,
+        36,
+        50,
+        130
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 895,
+      "expected_K": 398287728,
+      "expected_margin": 2677
+    },
+    {
+      "tag": "T2",
+      "permutation": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "matrix": [
+        [
+          3,
+          6,
+          6,
+          5
+        ],
+        [
+          6,
+          0,
+          5,
+          7
+        ],
+        [
+          6,
+          5,
+          4,
+          6
+        ],
+        [
+          5,
+          7,
+          6,
+          1
+        ]
+      ],
+      "old_row_weights": [
+        82,
+        36,
+        130,
+        50
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 895,
+      "expected_K": 398287728,
+      "expected_margin": 2677
+    },
+    {
+      "tag": "T2",
+      "permutation": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "matrix": [
+        [
+          3,
+          5,
+          6,
+          6
+        ],
+        [
+          5,
+          1,
+          7,
+          6
+        ],
+        [
+          6,
+          7,
+          0,
+          5
+        ],
+        [
+          6,
+          6,
+          5,
+          4
+        ]
+      ],
+      "old_row_weights": [
+        82,
+        50,
+        36,
+        130
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 895,
+      "expected_K": 398287728,
+      "expected_margin": 2677
+    },
+    {
+      "tag": "T2",
+      "permutation": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "matrix": [
+        [
+          3,
+          5,
+          6,
+          6
+        ],
+        [
+          5,
+          1,
+          6,
+          7
+        ],
+        [
+          6,
+          6,
+          4,
+          5
+        ],
+        [
+          6,
+          7,
+          5,
+          0
+        ]
+      ],
+      "old_row_weights": [
+        82,
+        50,
+        130,
+        36
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 895,
+      "expected_K": 398287728,
+      "expected_margin": 2677
+    },
+    {
+      "tag": "T2",
+      "permutation": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "matrix": [
+        [
+          3,
+          6,
+          6,
+          5
+        ],
+        [
+          6,
+          4,
+          5,
+          6
+        ],
+        [
+          6,
+          5,
+          0,
+          7
+        ],
+        [
+          5,
+          6,
+          7,
+          1
+        ]
+      ],
+      "old_row_weights": [
+        82,
+        130,
+        36,
+        50
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 895,
+      "expected_K": 398287728,
+      "expected_margin": 2677
+    },
+    {
+      "tag": "T2",
+      "permutation": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "matrix": [
+        [
+          3,
+          6,
+          5,
+          6
+        ],
+        [
+          6,
+          4,
+          6,
+          5
+        ],
+        [
+          5,
+          6,
+          1,
+          7
+        ],
+        [
+          6,
+          5,
+          7,
+          0
+        ]
+      ],
+      "old_row_weights": [
+        82,
+        130,
+        50,
+        36
+      ],
+      "witness_lambda": 2,
+      "expected_Q": 895,
+      "expected_K": 398287728,
+      "expected_margin": 2677
+    },
+    {
+      "tag": "T3",
+      "permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "matrix": [
+        [
+          0,
+          7,
+          5,
+          6
+        ],
+        [
+          7,
+          2,
+          6,
+          5
+        ],
+        [
+          5,
+          6,
+          3,
+          6
+        ],
+        [
+          6,
+          5,
+          6,
+          4
+        ]
+      ],
+      "old_row_weights": [
+        17,
+        21,
+        32,
+        46
+      ],
+      "witness_lambda": 3,
+      "expected_Q": 349,
+      "expected_K": 23616324,
+      "expected_margin": 4171
+    },
+    {
+      "tag": "T3",
+      "permutation": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "matrix": [
+        [
+          0,
+          7,
+          6,
+          5
+        ],
+        [
+          7,
+          2,
+          5,
+          6
+        ],
+        [
+          6,
+          5,
+          4,
+          6
+        ],
+        [
+          5,
+          6,
+          6,
+          3
+        ]
+      ],
+      "old_row_weights": [
+        17,
+        21,
+        46,
+        32
+      ],
+      "witness_lambda": 3,
+      "expected_Q": 349,
+      "expected_K": 23616324,
+      "expected_margin": 4171
+    },
+    {
+      "tag": "T3",
+      "permutation": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "matrix": [
+        [
+          0,
+          5,
+          7,
+          6
+        ],
+        [
+          5,
+          3,
+          6,
+          6
+        ],
+        [
+          7,
+          6,
+          2,
+          5
+        ],
+        [
+          6,
+          6,
+          5,
+          4
+        ]
+      ],
+      "old_row_weights": [
+        17,
+        32,
+        21,
+        46
+      ],
+      "witness_lambda": 3,
+      "expected_Q": 349,
+      "expected_K": 23616324,
+      "expected_margin": 4171
+    },
+    {
+      "tag": "T3",
+      "permutation": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "matrix": [
+        [
+          0,
+          5,
+          6,
+          7
+        ],
+        [
+          5,
+          3,
+          6,
+          6
+        ],
+        [
+          6,
+          6,
+          4,
+          5
+        ],
+        [
+          7,
+          6,
+          5,
+          2
+        ]
+      ],
+      "old_row_weights": [
+        17,
+        32,
+        46,
+        21
+      ],
+      "witness_lambda": 3,
+      "expected_Q": 349,
+      "expected_K": 23616324,
+      "expected_margin": 4171
+    },
+    {
+      "tag": "T3",
+      "permutation": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "matrix": [
+        [
+          0,
+          6,
+          7,
+          5
+        ],
+        [
+          6,
+          4,
+          5,
+          6
+        ],
+        [
+          7,
+          5,
+          2,
+          6
+        ],
+        [
+          5,
+          6,
+          6,
+          3
+        ]
+      ],
+      "old_row_weights": [
+        17,
+        46,
+        21,
+        32
+      ],
+      "witness_lambda": 3,
+      "expected_Q": 349,
+      "expected_K": 23616324,
+      "expected_margin": 4171
+    },
+    {
+      "tag": "T3",
+      "permutation": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "matrix": [
+        [
+          0,
+          6,
+          5,
+          7
+        ],
+        [
+          6,
+          4,
+          6,
+          5
+        ],
+        [
+          5,
+          6,
+          3,
+          6
+        ],
+        [
+          7,
+          5,
+          6,
+          2
+        ]
+      ],
+      "old_row_weights": [
+        17,
+        46,
+        32,
+        21
+      ],
+      "witness_lambda": 3,
+      "expected_Q": 349,
+      "expected_K": 23616324,
+      "expected_margin": 4171
+    },
+    {
+      "tag": "T3",
+      "permutation": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "matrix": [
+        [
+          2,
+          7,
+          6,
+          5
+        ],
+        [
+          7,
+          0,
+          5,
+          6
+        ],
+        [
+          6,
+          5,
+          3,
+          6
+        ],
+        [
+          5,
+          6,
+          6,
+          4
+        ]
+      ],
+      "old_row_weights": [
+        21,
+        17,
+        32,
+        46
+      ],
+      "witness_lambda": 3,
+      "expected_Q": 349,
+      "expected_K": 23616324,
+      "expected_margin": 4171
+    },
+    {
+      "tag": "T3",
+      "permutation": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "matrix": [
+        [
+          2,
+          7,
+          5,
+          6
+        ],
+        [
+          7,
+          0,
+          6,
+          5
+        ],
+        [
+          5,
+          6,
+          4,
+          6
+        ],
+        [
+          6,
+          5,
+          6,
+          3
+        ]
+      ],
+      "old_row_weights": [
+        21,
+        17,
+        46,
+        32
+      ],
+      "witness_lambda": 3,
+      "expected_Q": 349,
+      "expected_K": 23616324,
+      "expected_margin": 4171
+    },
+    {
+      "tag": "T3",
+      "permutation": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "matrix": [
+        [
+          2,
+          6,
+          7,
+          5
+        ],
+        [
+          6,
+          3,
+          5,
+          6
+        ],
+        [
+          7,
+          5,
+          0,
+          6
+        ],
+        [
+          5,
+          6,
+          6,
+          4
+        ]
+      ],
+      "old_row_weights": [
+        21,
+        32,
+        17,
+        46
+      ],
+      "witness_lambda": 3,
+      "expected_Q": 349,
+      "expected_K": 23616324,
+      "expected_margin": 4171
+    },
+    {
+      "tag": "T3",
+      "permutation": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "matrix": [
+        [
+          2,
+          6,
+          5,
+          7
+        ],
+        [
+          6,
+          3,
+          6,
+          5
+        ],
+        [
+          5,
+          6,
+          4,
+          6
+        ],
+        [
+          7,
+          5,
+          6,
+          0
+        ]
+      ],
+      "old_row_weights": [
+        21,
+        32,
+        46,
+        17
+      ],
+      "witness_lambda": 3,
+      "expected_Q": 349,
+      "expected_K": 23616324,
+      "expected_margin": 4171
+    },
+    {
+      "tag": "T3",
+      "permutation": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "matrix": [
+        [
+          2,
+          5,
+          7,
+          6
+        ],
+        [
+          5,
+          4,
+          6,
+          6
+        ],
+        [
+          7,
+          6,
+          0,
+          5
+        ],
+        [
+          6,
+          6,
+          5,
+          3
+        ]
+      ],
+      "old_row_weights": [
+        21,
+        46,
+        17,
+        32
+      ],
+      "witness_lambda": 3,
+      "expected_Q": 349,
+      "expected_K": 23616324,
+      "expected_margin": 4171
+    },
+    {
+      "tag": "T3",
+      "permutation": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "matrix": [
+        [
+          2,
+          5,
+          6,
+          7
+        ],
+        [
+          5,
+          4,
+          6,
+          6
+        ],
+        [
+          6,
+          6,
+          3,
+          5
+        ],
+        [
+          7,
+          6,
+          5,
+          0
+        ]
+      ],
+      "old_row_weights": [
+        21,
+        46,
+        32,
+        17
+      ],
+      "witness_lambda": 3,
+      "expected_Q": 349,
+      "expected_K": 23616324,
+      "expected_margin": 4171
+    },
+    {
+      "tag": "T3",
+      "permutation": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "matrix": [
+        [
+          3,
+          5,
+          6,
+          6
+        ],
+        [
+          5,
+          0,
+          7,
+          6
+        ],
+        [
+          6,
+          7,
+          2,
+          5
+        ],
+        [
+          6,
+          6,
+          5,
+          4
+        ]
+      ],
+      "old_row_weights": [
+        32,
+        17,
+        21,
+        46
+      ],
+      "witness_lambda": 3,
+      "expected_Q": 349,
+      "expected_K": 23616324,
+      "expected_margin": 4171
+    },
+    {
+      "tag": "T3",
+      "permutation": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "matrix": [
+        [
+          3,
+          5,
+          6,
+          6
+        ],
+        [
+          5,
+          0,
+          6,
+          7
+        ],
+        [
+          6,
+          6,
+          4,
+          5
+        ],
+        [
+          6,
+          7,
+          5,
+          2
+        ]
+      ],
+      "old_row_weights": [
+        32,
+        17,
+        46,
+        21
+      ],
+      "witness_lambda": 3,
+      "expected_Q": 349,
+      "expected_K": 23616324,
+      "expected_margin": 4171
+    },
+    {
+      "tag": "T3",
+      "permutation": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "matrix": [
+        [
+          3,
+          6,
+          5,
+          6
+        ],
+        [
+          6,
+          2,
+          7,
+          5
+        ],
+        [
+          5,
+          7,
+          0,
+          6
+        ],
+        [
+          6,
+          5,
+          6,
+          4
+        ]
+      ],
+      "old_row_weights": [
+        32,
+        21,
+        17,
+        46
+      ],
+      "witness_lambda": 3,
+      "expected_Q": 349,
+      "expected_K": 23616324,
+      "expected_margin": 4171
+    },
+    {
+      "tag": "T3",
+      "permutation": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "matrix": [
+        [
+          3,
+          6,
+          6,
+          5
+        ],
+        [
+          6,
+          2,
+          5,
+          7
+        ],
+        [
+          6,
+          5,
+          4,
+          6
+        ],
+        [
+          5,
+          7,
+          6,
+          0
+        ]
+      ],
+      "old_row_weights": [
+        32,
+        21,
+        46,
+        17
+      ],
+      "witness_lambda": 3,
+      "expected_Q": 349,
+      "expected_K": 23616324,
+      "expected_margin": 4171
+    },
+    {
+      "tag": "T3",
+      "permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "matrix": [
+        [
+          3,
+          6,
+          5,
+          6
+        ],
+        [
+          6,
+          4,
+          6,
+          5
+        ],
+        [
+          5,
+          6,
+          0,
+          7
+        ],
+        [
+          6,
+          5,
+          7,
+          2
+        ]
+      ],
+      "old_row_weights": [
+        32,
+        46,
+        17,
+        21
+      ],
+      "witness_lambda": 3,
+      "expected_Q": 349,
+      "expected_K": 23616324,
+      "expected_margin": 4171
+    },
+    {
+      "tag": "T3",
+      "permutation": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "matrix": [
+        [
+          3,
+          6,
+          6,
+          5
+        ],
+        [
+          6,
+          4,
+          5,
+          6
+        ],
+        [
+          6,
+          5,
+          2,
+          7
+        ],
+        [
+          5,
+          6,
+          7,
+          0
+        ]
+      ],
+      "old_row_weights": [
+        32,
+        46,
+        21,
+        17
+      ],
+      "witness_lambda": 3,
+      "expected_Q": 349,
+      "expected_K": 23616324,
+      "expected_margin": 4171
+    },
+    {
+      "tag": "T3",
+      "permutation": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "matrix": [
+        [
+          4,
+          6,
+          5,
+          6
+        ],
+        [
+          6,
+          0,
+          7,
+          5
+        ],
+        [
+          5,
+          7,
+          2,
+          6
+        ],
+        [
+          6,
+          5,
+          6,
+          3
+        ]
+      ],
+      "old_row_weights": [
+        46,
+        17,
+        21,
+        32
+      ],
+      "witness_lambda": 3,
+      "expected_Q": 349,
+      "expected_K": 23616324,
+      "expected_margin": 4171
+    },
+    {
+      "tag": "T3",
+      "permutation": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "matrix": [
+        [
+          4,
+          6,
+          6,
+          5
+        ],
+        [
+          6,
+          0,
+          5,
+          7
+        ],
+        [
+          6,
+          5,
+          3,
+          6
+        ],
+        [
+          5,
+          7,
+          6,
+          2
+        ]
+      ],
+      "old_row_weights": [
+        46,
+        17,
+        32,
+        21
+      ],
+      "witness_lambda": 3,
+      "expected_Q": 349,
+      "expected_K": 23616324,
+      "expected_margin": 4171
+    },
+    {
+      "tag": "T3",
+      "permutation": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "matrix": [
+        [
+          4,
+          5,
+          6,
+          6
+        ],
+        [
+          5,
+          2,
+          7,
+          6
+        ],
+        [
+          6,
+          7,
+          0,
+          5
+        ],
+        [
+          6,
+          6,
+          5,
+          3
+        ]
+      ],
+      "old_row_weights": [
+        46,
+        21,
+        17,
+        32
+      ],
+      "witness_lambda": 3,
+      "expected_Q": 349,
+      "expected_K": 23616324,
+      "expected_margin": 4171
+    },
+    {
+      "tag": "T3",
+      "permutation": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "matrix": [
+        [
+          4,
+          5,
+          6,
+          6
+        ],
+        [
+          5,
+          2,
+          6,
+          7
+        ],
+        [
+          6,
+          6,
+          3,
+          5
+        ],
+        [
+          6,
+          7,
+          5,
+          0
+        ]
+      ],
+      "old_row_weights": [
+        46,
+        21,
+        32,
+        17
+      ],
+      "witness_lambda": 3,
+      "expected_Q": 349,
+      "expected_K": 23616324,
+      "expected_margin": 4171
+    },
+    {
+      "tag": "T3",
+      "permutation": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "matrix": [
+        [
+          4,
+          6,
+          6,
+          5
+        ],
+        [
+          6,
+          3,
+          5,
+          6
+        ],
+        [
+          6,
+          5,
+          0,
+          7
+        ],
+        [
+          5,
+          6,
+          7,
+          2
+        ]
+      ],
+      "old_row_weights": [
+        46,
+        32,
+        17,
+        21
+      ],
+      "witness_lambda": 3,
+      "expected_Q": 349,
+      "expected_K": 23616324,
+      "expected_margin": 4171
+    },
+    {
+      "tag": "T3",
+      "permutation": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "matrix": [
+        [
+          4,
+          6,
+          5,
+          6
+        ],
+        [
+          6,
+          3,
+          6,
+          5
+        ],
+        [
+          5,
+          6,
+          2,
+          7
+        ],
+        [
+          6,
+          5,
+          7,
+          0
+        ]
+      ],
+      "old_row_weights": [
+        46,
+        32,
+        21,
+        17
+      ],
+      "witness_lambda": 3,
+      "expected_Q": 349,
+      "expected_K": 23616324,
+      "expected_margin": 4171
+    }
+  ],
+  "native_watchdog_budget_start": 7.145728999999999,
+  "solver": {
+    "command": [
+      "/opt/homebrew/bin/cadical",
+      "--seed=6091501",
+      "-t",
+      "5",
+      "/Users/Reiko/Project/Research/turan-tetrahedron-conjecture/research/weighted-template-counterexample/work/row-b35-anchor-pilot.cnf",
+      "/Users/Reiko/Project/Research/turan-tetrahedron-conjecture/research/weighted-template-counterexample/work/row-b35-anchor-pilot.drat"
+    ],
+    "returncode": 20,
+    "censor_reason": null,
+    "maximum_polled_rss_bytes": 7192576,
+    "native_cpu_limit_seconds": 5,
+    "outer_wall_limit_seconds": 6,
+    "wall_seconds": 0.15626504202373326,
+    "child_cpu_seconds_including_monitor": 0.13869499999999998,
+    "maximum_child_rss_bytes": 7536640
+  },
+  "solver_trace_sha256": "85ec4bfa454662e1a59897ce1c5c2457a9f44ccfa1c77198f6803818d6a0d069",
+  "proof_check": {
+    "command": [
+      "/Users/Reiko/.local/bin/drat-trim",
+      "/Users/Reiko/Project/Research/turan-tetrahedron-conjecture/research/weighted-template-counterexample/work/row-b35-anchor-pilot.cnf",
+      "/Users/Reiko/Project/Research/turan-tetrahedron-conjecture/research/weighted-template-counterexample/work/row-b35-anchor-pilot.drat",
+      "-t",
+      "5"
+    ],
+    "returncode": 0,
+    "censor_reason": null,
+    "maximum_polled_rss_bytes": 52314112,
+    "native_cpu_limit_seconds": 5,
+    "outer_wall_limit_seconds": 6,
+    "wall_seconds": 0.10104441700968891,
+    "child_cpu_seconds_including_monitor": 0.09243999999999998,
+    "maximum_child_rss_bytes": 52592640
+  },
+  "retained_output": [
+    {
+      "file": "row-b35-anchor-pilot-source.json",
+      "bytes": 21742,
+      "sha256": "7af6ae8bb11c83046c05f0f334fefe4b817f381b6711f543bffa9c1aa4a9bcb4"
+    },
+    {
+      "file": "row-b35-anchor-pilot-model.py",
+      "bytes": 13594,
+      "sha256": "59fb5265924deea496996b46adf74ef025fecb094ee12fa682feb7592e5cc4d0"
+    },
+    {
+      "file": "row-b35-anchor-pilot-preflight.py",
+      "bytes": 18983,
+      "sha256": "0258e8e633ed8e6537fdd2b5cc20123304be0bae6d655666826305495e8d9906"
+    },
+    {
+      "file": "row-b35-anchor-pilot-run.py",
+      "bytes": 22817,
+      "sha256": "0e6d051101bf84c0954fff2b3bdd15cf1c25202a8bc45808039d11d6234090ef"
+    },
+    {
+      "file": "row-b35-anchor-pilot.cnf",
+      "bytes": 76712,
+      "sha256": "9b4a9d96f82bc3135dd42461c1eb364b52bc5147b7578d36b25e91fb74830535"
+    },
+    {
+      "file": "row-b35-anchor-pilot.drat",
+      "bytes": 545732,
+      "sha256": "85ec4bfa454662e1a59897ce1c5c2457a9f44ccfa1c77198f6803818d6a0d069"
+    },
+    {
+      "file": "row-b35-anchor-pilot.log",
+      "bytes": 11127,
+      "sha256": "3478b377dfb7cd02386be00de32570d44a0f232707d1674c900dbab4495eca5f"
+    },
+    {
+      "file": "row-b35-anchor-pilot-check.log",
+      "bytes": 453,
+      "sha256": "4234bc1d918aa46ae856ce0096070e6142599b01e2ec594c1477b1b6f173643c"
+    }
+  ],
+  "trace_complete": true,
+  "producer_cpu_seconds_before_export": 0.05978700000000001,
+  "reaped_child_cpu_seconds": 0.23113499999999998,
+  "aggregate_cpu_seconds_before_export": 0.290922,
+  "combined_stage_body_cpu_seconds_before_export": 2.19115,
+  "wall_seconds_before_export": 0.3411943329847418,
+  "producer_peak_rss_bytes": 32538624,
+  "maximum_reaped_child_rss_bytes": 52592640,
+  "combined_peak_rss_upper_bytes": 137723904,
+  "final_resource_guard_pass": true,
+  "measurement_scope": "Stage body through final artifact hashes and samples, excluding initial interpreter/import work and final JSON export/teardown. Root's external command timers include those intervals and overlap these samples. RSS bound covers controller, one native child and one ps monitor; outer launchers are excluded. The frozen live watchdog is sampled, not a hard aggregate CPU limit."
+}

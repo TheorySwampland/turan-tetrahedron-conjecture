@@ -48,4 +48,26 @@ set -C
 
 ## Outcome
 
-Not executed. This is a frozen-at-source allocation, not a result. Hand reasoning, editing, metadata, Git, and independent review lie outside the mathematical command intervals and are not asserted to cost zero. The ordinary objective remains open; the best actual verified density is `5/9`.
+Source commit `8ef85b6` froze the three programs, 191-pin manifest, pre-execution allocation, and independent full static PASS. The root executed the sole preflight, read its complete passing run and control record as text, then executed the sole pilot. Both complete commands exited zero. All prescribed controls passed without a candidate.
+
+The final native status is **UNSAT_VERIFIED**. CaDiCaL exited 20 without censor or exception, and the single DRAT-trim call exited zero and printed `s VERIFIED`. The unchanged 1260-variable, 5490-clause CNF and complete 545732-byte proof exclude every one of the 72 exact T1/T2/T3 placements. The broader crossing-sum-thirty-five exclusion requires the separately reviewed complete hand reduction and other crossing-pattern exclusions; it is not the scope of native UNSAT alone.
+
+| Command | External user CPU | External system CPU | Complete CPU | External wall |
+| --- | ---: | ---: | ---: | ---: |
+| Preflight | 1.90 | 0.06 | 1.96 | 2.16 |
+| Pilot including solver and checker | 0.28 | 0.07 | 0.35 | 0.42 |
+| Combined at displayed precision | 2.18 | 0.13 | **2.31** | 2.58 |
+
+The overlapping body measurements are 1.900228 CPU seconds for preflight and 0.290922 for the pilot, totaling 2.19115. They are not added to the external times. The maximum mathematical-process RSS upper bound is `32538624+2·52592640=137723904` bytes. Both final guards passed and every retained file is below its cap. The routine uv notice about `--no-sync` alongside `--no-project` remains in both timers and caused no setup or failure.
+
+The immutable identities are:
+
+* Manifest: `7af6ae8bb11c83046c05f0f334fefe4b817f381b6711f543bffa9c1aa4a9bcb4`.
+* Preflight result: `8bba45cdcf901a1f37b65a3c9adcb28113995400db5329394eef97d5e5ac7071`.
+* Preflight run: `65d81c79efc98aff64ff0fdb265ceca07f680a654b65494d6951f7bf01b85c60`.
+* CNF: `9b4a9d96f82bc3135dd42461c1eb364b52bc5147b7578d36b25e91fb74830535`.
+* Complete proof: `85ec4bfa454662e1a59897ce1c5c2457a9f44ccfa1c77198f6803818d6a0d069`.
+
+Exactly two formulas, one solver, and one checker ran. There was no dependency setup, mathematical failure, retry, source revision after execution began, historical mathematical replay, candidate decoder, or literal receiver. Nineteen runtime artifacts retain both three-program archives and both manifests, the preflight controls and run records, CNF, proof, native logs, command logs, and timers. The [independent execution review](row-b35-anchor-execution-review.md) checks these records without mathematical replay.
+
+This allocation is terminal. Unused time authorizes neither repetition nor expansion. Hand reasoning, editing, metadata, Git, and independent review lie outside the measured mathematical command intervals and are not asserted to cost zero. The ordinary counterexample objective remains unresolved; the best actual verified density remains `5/9`.
