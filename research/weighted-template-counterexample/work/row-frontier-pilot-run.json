@@ -1,0 +1,2567 @@
+{
+  "status": "PROFILE_LIMIT",
+  "stage": "pilot",
+  "source_archive": [
+    {
+      "file": "row-frontier-pilot-frontier-model.py",
+      "sha256": "7619ab7fea190da73da913cb6022349cf77e21f3103d32ed2de2bccc309ac232"
+    },
+    {
+      "file": "row-frontier-pilot-frontier-history.py",
+      "sha256": "c96ea990fc6e379eda3024a22968f11efe8bd55b97cfcf82953a8337fd1a2ed3"
+    },
+    {
+      "file": "row-frontier-pilot-frontier-preflight.py",
+      "sha256": "7382a0c39f0b63ea349dd4705a860d1024dfc75b299ba938f3580baca0dd1be6"
+    },
+    {
+      "file": "row-frontier-pilot-frontier-worker.py",
+      "sha256": "b1215385aca34e59e932689c9dbe72653b8d462dcbe6c941b63a75f52e8f46de"
+    },
+    {
+      "file": "row-frontier-pilot-frontier-run.py",
+      "sha256": "14405d7dc0e76b15767f8acbc3b531c9d02934c4dc9c0b7e2dde2da68dfe1805"
+    }
+  ],
+  "native_proof_checker_invocations": 0,
+  "route_cpu_allocation_seconds": 40,
+  "pilot_cpu_watchdog_seconds": 30.5,
+  "memory_allowance_bytes": 200000000,
+  "file_limit_bytes": 20000000,
+  "worker_limit": 1,
+  "profile_limit": 384,
+  "worker_cpu_limit_seconds": 15,
+  "worker_wall_limit_seconds": 16,
+  "invocation": [
+    "research/weighted-template-counterexample/work/row-frontier-run.py",
+    "pilot"
+  ],
+  "python": "3.14.6 (main, Jun 23 2026, 15:46:31) [Clang 22.1.3 ]",
+  "source_manifest_sha256": "b5078b2fb86ddf8b9369dfbfc017415f50f4bd7a63d0330b009e425cb549060b",
+  "runtime": {
+    "python-sat": "1.9.dev15",
+    "six": "1.17.0",
+    "pysolvers_sha256": "fd8ef9f882ef51d27e6ed727574b1ddb361d798d2b4f37072f4b26a4233bf3d7",
+    "solvers_source_sha256": "253654d8efabae650a0d136ad2f2e6d30b57206b1fb70846c714197468a28f7e"
+  },
+  "boundary": [
+    {
+      "phase": "sources checked",
+      "cpu_seconds": 0.016109,
+      "combined_peak_rss_upper_bytes": 32374784
+    },
+    {
+      "phase": "worker reaped",
+      "cpu_seconds": 7.5743290000000005,
+      "combined_peak_rss_upper_bytes": 72351744
+    },
+    {
+      "phase": "all retained cone certificates audited",
+      "cpu_seconds": 11.354477,
+      "combined_peak_rss_upper_bytes": 86147072
+    },
+    {
+      "phase": "pilot completed",
+      "cpu_seconds": 11.356648,
+      "combined_peak_rss_upper_bytes": 86147072
+    }
+  ],
+  "preflight_run_sha256": "b99550202702322a67e588eefadcb116d498def6f19607cb6365173044c00e45",
+  "prior_preflight_body_cpu_seconds": 0.190686,
+  "native_solver_launch_attempts": 1,
+  "worker_process": {
+    "command": [
+      "/Users/Reiko/Project/Research/turan-tetrahedron-conjecture/research/weighted-template-counterexample/.venv-row-cone/bin/python",
+      "-u",
+      "/Users/Reiko/Project/Research/turan-tetrahedron-conjecture/research/weighted-template-counterexample/work/row-frontier-worker.py"
+    ],
+    "returncode": 0,
+    "censor_reason": null,
+    "maximum_polled_rss_bytes": 38993920,
+    "native_cpu_limit_seconds": 15,
+    "outer_wall_limit_seconds": 16,
+    "wall_seconds": 7.578777457994875,
+    "child_cpu_seconds_including_monitor": 7.425529,
+    "maximum_child_rss_bytes": 39010304
+  },
+  "worker_state": {
+    "accepted_completion_additions": 1459,
+    "base_cnf": {
+      "bytes": 57918,
+      "file": "row-frontier-pilot-base.cnf",
+      "sha256": "8021e3ebb2da4691dbca6d5f93b8d78574bce65f3458b37e12c82b259f565d8c"
+    },
+    "base_cnf_clauses": 4121,
+    "checked_profiles": 384,
+    "cnf_variables": 1188,
+    "completion_calls_completed": 384,
+    "completion_calls_started": 384,
+    "cut_additions_started": 384,
+    "cuts_added": 384,
+    "cuts_logged": 384,
+    "dependency_sha256": {
+      "constructive-cayley.py": "732e6bf0bd50854cced715d27d53d469a646d0d54335084f98f725affd62a03b",
+      "row-cofactor-circuit.py": "1b10d12a63e9c04e07444a20349887555608d08085f596f0412971512bb7c91a",
+      "row-cofactor-model.py": "c30bc3327fb9ed40c36bae8c44e0301703415d900e0d3350b7a1e822b5074656",
+      "row-link-model.py": "2dd57647be2d0d5909e3b57ceb612ecda25eea78606e3fd2042702eef1762a17",
+      "template.py": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db"
+    },
+    "executable": "/Users/Reiko/Project/Research/turan-tetrahedron-conjecture/research/weighted-template-counterexample/.venv-row-cone/bin/python",
+    "history_summary": {
+      "base_prefix_matches": true,
+      "history_source_sha256": "8e00c42a9bc6a1286a43ee98406526b2f1f83cb4122913e1ebaa5ca2877ef0eb",
+      "inherited_history": {
+        "base_prefix_matches": true,
+        "literal_mapping_checks": 128,
+        "old_model_generations": 0,
+        "old_support_arithmetic_replays": 0,
+        "prior_evidence_commit": "fc319d5",
+        "prior_replay_text_matches": true,
+        "prior_source_commit": "d8e0639",
+        "scope": "Reuse of previously verified cone theorems by immutable identity; no new arithmetic certification.",
+        "seed_cone_count": 128,
+        "source_sha256": {
+          "row-completion-execution-review.md": "dcecb201699c3a3413386409b9768b92ecfc9f3438906c371e3d9a3702c13bea",
+          "row-completion-ledger.json": "a8fbe3051851497d15f5d34704eec8381610bc9682fc15d300172de0e92d9f72",
+          "row-completion-pilot-base.cnf": "b4c921a12bd2ecc7bf57c4710d8ee6ba120fe9b8f510dfeecb4f4186395eeb7d",
+          "row-completion-pilot-profiles.jsonl": "e2480669b3d76d0f9b8fb3d845d2a08f3ff974e9798278e38d5b24819e5feecf",
+          "row-completion-pilot-replay.cnf": "a4129e9763a10deb3be2773111b51120eaf6eb1fae4ea71e10cf5816eb9d683c",
+          "row-completion-pilot-run.json": "3f7aae7e087faedd9eaf3c65668c7b7a5a874eaa3274eff0fa3e9394cb15f159",
+          "row-completion-pilot-state.json": "873e43dcf6f5a47ad1ebe6f7b29c50f6b2631bf818b1c8e5de6cdc200fba5c48",
+          "row-completion-source-review.md": "2a728e7aa79a377cac0fb076d2344fb267d1eef8c269b101591ead0f7573e0c9",
+          "row-completion-source.json": "8c3f8967e9bafd00bc5e219ed27a6b3d8b2d3e984193165681f2c2c9e82b65df"
+        },
+        "status": "CACHED_CERTIFIED_PREMISES"
+      },
+      "literal_mapping_checks": 256,
+      "old_model_generations": 0,
+      "old_support_arithmetic_replays": 0,
+      "prior_evidence_commit": "47c34c9",
+      "prior_replay_text_matches": true,
+      "prior_source_commit": "9fa80af",
+      "scope": "Reuse of 256 independently verified cone theorems by immutable identity; no new arithmetic certification.",
+      "seed_cone_count": 256,
+      "source_sha256": {
+        "row-geometry-execution-review.md": "cad8c0dff5ddb794fa810793f7b488e7897579e1387c6dc1aba205cf3d6a651d",
+        "row-geometry-ledger.json": "1a60d417ae66152ab65215833f2bff12f93fb8f2a10c5cb3659d6756a358f8a0",
+        "row-geometry-pilot-base.cnf": "995ec36109c63916ef5227c8e401f80b19490f390af589a0e6b8777ce9bead46",
+        "row-geometry-pilot-initial.cnf": "9d506e4ea3fc53a04a8c10cb40cb1253221a3a74f3101d11eee2d61068b1d35c",
+        "row-geometry-pilot-profiles.jsonl": "543319a870c611e91e26918dc8887110adcd925037009651f8a42054060ea9b2",
+        "row-geometry-pilot-replay.cnf": "0af434936f8ac78f6d224ba579278a4f0083798f67c0cb264e73a8e30e8e3dec",
+        "row-geometry-pilot-run.json": "3a651012451a12a95cdd52814b92775ead71e3eaeab852d7ce82ace7f17c265d",
+        "row-geometry-pilot-state.json": "a8ef5ff89d34d7008f7ce967fc8c65f4b5b7f9f3169e1d4635ad94400519b455",
+        "row-geometry-source-review.md": "5c8f16ba7e0c02dd5bb6ef555b02bf6cdc527457f2b5ded8772f28ec148b95b8",
+        "row-geometry-source.json": "99dcee6e1f026d169ec1a53aa41a1a2adc4354c26277be56206f2fb36bcf326f"
+      },
+      "status": "CACHED_CERTIFIED_PREMISES"
+    },
+    "initial_cnf": {
+      "bytes": 72513,
+      "file": "row-frontier-pilot-initial.cnf",
+      "sha256": "6a214a92d7204bf4a47f5a77976cb7cf0c7b207b3319482e8ec3a2f0229829e8"
+    },
+    "initial_cnf_clauses": 4377,
+    "invocation": [
+      "/Users/Reiko/Project/Research/turan-tetrahedron-conjecture/research/weighted-template-counterexample/work/row-frontier-worker.py"
+    ],
+    "last_phase": "worker complete",
+    "last_solve_result": true,
+    "native_pysolvers_file": "/Users/Reiko/Project/Research/turan-tetrahedron-conjecture/research/weighted-template-counterexample/.venv-row-cone/lib/python3.14/site-packages/pysolvers.cpython-314-darwin.so",
+    "native_pysolvers_sha256": "fd8ef9f882ef51d27e6ed727574b1ddb361d798d2b4f37072f4b26a4233bf3d7",
+    "native_solve_calls_completed": 384,
+    "native_solve_calls_started": 384,
+    "native_solver_closed": true,
+    "native_solver_instances_completed": 1,
+    "native_solver_instances_started": 1,
+    "new_cut_counter_scope": "New cones only; cached seeds excluded",
+    "peak_rss_bytes": 38993920,
+    "phase_preference": "positive primary literals; heuristic only",
+    "primary_pair_map": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        3,
+        11
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        4,
+        10
+      ],
+      [
+        4,
+        11
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        10
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        7,
+        10
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        8,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        8,
+        11
+      ],
+      [
+        9,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        9,
+        11
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        11,
+        11
+      ]
+    ],
+    "process_cpu_seconds": 7.211497,
+    "profile_limit": 384,
+    "profiles": {
+      "bytes": 5312690,
+      "file": "row-frontier-pilot-profiles.jsonl",
+      "sha256": "e838b6b357ff3fbdcffc8a031fb11f5e18623678d907652538f3fee6592cd668"
+    },
+    "proof_status": "none",
+    "python": "3.14.6 (main, Jun 23 2026, 15:46:31) [Clang 22.1.3 ]",
+    "python_sat_version": "1.9.dev15",
+    "returned_profiles": 384,
+    "returned_profiles_definition": "True solve results, including any model not yet extracted or checked",
+    "seed_cone_count": 256,
+    "solvers_source_sha256": "253654d8efabae650a0d136ad2f2e6d30b57206b1fb70846c714197468a28f7e",
+    "source_sha256": {
+      "row-completion.py": "fdabfff206255abdc083bbae369390f2a708c3526261bf7221adcc210014996c",
+      "row-cone-certificate.py": "211fcd1813d8b1cee14f38c739e2076bb8642500916eef3d76060d25020a1702",
+      "row-cone-model.py": "88cf97410882c9b0b1ffb5b5a217b63884c4a8074d429ad27f38c46b142653d9",
+      "row-frontier-history.py": "c96ea990fc6e379eda3024a22968f11efe8bd55b97cfcf82953a8337fd1a2ed3",
+      "row-frontier-model.py": "7619ab7fea190da73da913cb6022349cf77e21f3103d32ed2de2bccc309ac232",
+      "row-frontier-worker.py": "b1215385aca34e59e932689c9dbe72653b8d462dcbe6c941b63a75f52e8f46de"
+    },
+    "status": "PROFILE_LIMIT",
+    "verified_cone_profiles": 384,
+    "wall_seconds": 7.531547624967061,
+    "worker_cpu_boundary_seconds": 13,
+    "worker_rss_boundary_bytes": 150000000,
+    "workers": 1
+  },
+  "worker_state_sha256": "c71af7cadc24bac1a916930ab27c79740bf8c67012f828f6a886f4f9820520e0",
+  "history_summary": {
+    "status": "CACHED_CERTIFIED_PREMISES",
+    "seed_cone_count": 256,
+    "inherited_history": {
+      "status": "CACHED_CERTIFIED_PREMISES",
+      "seed_cone_count": 128,
+      "source_sha256": {
+        "row-completion-pilot-run.json": "3f7aae7e087faedd9eaf3c65668c7b7a5a874eaa3274eff0fa3e9394cb15f159",
+        "row-completion-pilot-state.json": "873e43dcf6f5a47ad1ebe6f7b29c50f6b2631bf818b1c8e5de6cdc200fba5c48",
+        "row-completion-pilot-profiles.jsonl": "e2480669b3d76d0f9b8fb3d845d2a08f3ff974e9798278e38d5b24819e5feecf",
+        "row-completion-pilot-base.cnf": "b4c921a12bd2ecc7bf57c4710d8ee6ba120fe9b8f510dfeecb4f4186395eeb7d",
+        "row-completion-pilot-replay.cnf": "a4129e9763a10deb3be2773111b51120eaf6eb1fae4ea71e10cf5816eb9d683c",
+        "row-completion-ledger.json": "a8fbe3051851497d15f5d34704eec8381610bc9682fc15d300172de0e92d9f72",
+        "row-completion-execution-review.md": "dcecb201699c3a3413386409b9768b92ecfc9f3438906c371e3d9a3702c13bea",
+        "row-completion-source.json": "8c3f8967e9bafd00bc5e219ed27a6b3d8b2d3e984193165681f2c2c9e82b65df",
+        "row-completion-source-review.md": "2a728e7aa79a377cac0fb076d2344fb267d1eef8c269b101591ead0f7573e0c9"
+      },
+      "prior_source_commit": "d8e0639",
+      "prior_evidence_commit": "fc319d5",
+      "old_support_arithmetic_replays": 0,
+      "old_model_generations": 0,
+      "literal_mapping_checks": 128,
+      "prior_replay_text_matches": true,
+      "base_prefix_matches": true,
+      "scope": "Reuse of previously verified cone theorems by immutable identity; no new arithmetic certification."
+    },
+    "source_sha256": {
+      "row-geometry-pilot-run.json": "3a651012451a12a95cdd52814b92775ead71e3eaeab852d7ce82ace7f17c265d",
+      "row-geometry-pilot-state.json": "a8ef5ff89d34d7008f7ce967fc8c65f4b5b7f9f3169e1d4635ad94400519b455",
+      "row-geometry-pilot-profiles.jsonl": "543319a870c611e91e26918dc8887110adcd925037009651f8a42054060ea9b2",
+      "row-geometry-pilot-base.cnf": "995ec36109c63916ef5227c8e401f80b19490f390af589a0e6b8777ce9bead46",
+      "row-geometry-pilot-initial.cnf": "9d506e4ea3fc53a04a8c10cb40cb1253221a3a74f3101d11eee2d61068b1d35c",
+      "row-geometry-pilot-replay.cnf": "0af434936f8ac78f6d224ba579278a4f0083798f67c0cb264e73a8e30e8e3dec",
+      "row-geometry-ledger.json": "1a60d417ae66152ab65215833f2bff12f93fb8f2a10c5cb3659d6756a358f8a0",
+      "row-geometry-execution-review.md": "cad8c0dff5ddb794fa810793f7b488e7897579e1387c6dc1aba205cf3d6a651d",
+      "row-geometry-source.json": "99dcee6e1f026d169ec1a53aa41a1a2adc4354c26277be56206f2fb36bcf326f",
+      "row-geometry-source-review.md": "5c8f16ba7e0c02dd5bb6ef555b02bf6cdc527457f2b5ded8772f28ec148b95b8"
+    },
+    "history_source_sha256": "8e00c42a9bc6a1286a43ee98406526b2f1f83cb4122913e1ebaa5ca2877ef0eb",
+    "prior_source_commit": "9fa80af",
+    "prior_evidence_commit": "47c34c9",
+    "old_support_arithmetic_replays": 0,
+    "old_model_generations": 0,
+    "literal_mapping_checks": 256,
+    "prior_replay_text_matches": true,
+    "base_prefix_matches": true,
+    "scope": "Reuse of 256 independently verified cone theorems by immutable identity; no new arithmetic certification."
+  },
+  "cached_seed_cones": 256,
+  "initial_cnf_clauses": 4377,
+  "initial_cnf_sha256": "6a214a92d7204bf4a47f5a77976cb7cf0c7b207b3319482e8ec3a2f0229829e8",
+  "profile_stream_sha256": "e838b6b357ff3fbdcffc8a031fb11f5e18623678d907652538f3fee6592cd668",
+  "incomplete_profile_tail": false,
+  "audited_completion_profiles": 384,
+  "completion_metrics": [
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 71,
+      "added_pairs": 6
+    },
+    {
+      "initial_unit_score": 53,
+      "final_unit_score": 66,
+      "added_pairs": 7
+    },
+    {
+      "initial_unit_score": 50,
+      "final_unit_score": 63,
+      "added_pairs": 7
+    },
+    {
+      "initial_unit_score": 52,
+      "final_unit_score": 63,
+      "added_pairs": 6
+    },
+    {
+      "initial_unit_score": 54,
+      "final_unit_score": 63,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 54,
+      "final_unit_score": 63,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 56,
+      "final_unit_score": 63,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 56,
+      "final_unit_score": 63,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 66,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 55,
+      "final_unit_score": 63,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 66,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 52,
+      "final_unit_score": 61,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 53,
+      "final_unit_score": 64,
+      "added_pairs": 6
+    },
+    {
+      "initial_unit_score": 55,
+      "final_unit_score": 66,
+      "added_pairs": 6
+    },
+    {
+      "initial_unit_score": 53,
+      "final_unit_score": 67,
+      "added_pairs": 7
+    },
+    {
+      "initial_unit_score": 54,
+      "final_unit_score": 66,
+      "added_pairs": 6
+    },
+    {
+      "initial_unit_score": 64,
+      "final_unit_score": 66,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 65,
+      "final_unit_score": 67,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 62,
+      "final_unit_score": 67,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 67,
+      "added_pairs": 6
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 67,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 52,
+      "final_unit_score": 61,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 50,
+      "final_unit_score": 63,
+      "added_pairs": 7
+    },
+    {
+      "initial_unit_score": 50,
+      "final_unit_score": 65,
+      "added_pairs": 8
+    },
+    {
+      "initial_unit_score": 56,
+      "final_unit_score": 68,
+      "added_pairs": 7
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 67,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 62,
+      "final_unit_score": 66,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 66,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 60,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 62,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 56,
+      "final_unit_score": 66,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 69,
+      "added_pairs": 6
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 71,
+      "added_pairs": 7
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 71,
+      "added_pairs": 6
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 70,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 62,
+      "final_unit_score": 68,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 66,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 67,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 68,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 55,
+      "final_unit_score": 63,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 56,
+      "final_unit_score": 62,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 56,
+      "final_unit_score": 60,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 64,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 54,
+      "final_unit_score": 61,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 53,
+      "final_unit_score": 60,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 46,
+      "final_unit_score": 60,
+      "added_pairs": 7
+    },
+    {
+      "initial_unit_score": 45,
+      "final_unit_score": 61,
+      "added_pairs": 8
+    },
+    {
+      "initial_unit_score": 45,
+      "final_unit_score": 59,
+      "added_pairs": 7
+    },
+    {
+      "initial_unit_score": 44,
+      "final_unit_score": 62,
+      "added_pairs": 9
+    },
+    {
+      "initial_unit_score": 52,
+      "final_unit_score": 66,
+      "added_pairs": 7
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 66,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 56,
+      "final_unit_score": 67,
+      "added_pairs": 6
+    },
+    {
+      "initial_unit_score": 55,
+      "final_unit_score": 64,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 56,
+      "final_unit_score": 62,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 54,
+      "final_unit_score": 61,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 55,
+      "final_unit_score": 60,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 52,
+      "final_unit_score": 61,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 51,
+      "final_unit_score": 62,
+      "added_pairs": 6
+    },
+    {
+      "initial_unit_score": 54,
+      "final_unit_score": 63,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 64,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 56,
+      "final_unit_score": 62,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 54,
+      "final_unit_score": 59,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 56,
+      "final_unit_score": 59,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 63,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 62,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 48,
+      "final_unit_score": 64,
+      "added_pairs": 8
+    },
+    {
+      "initial_unit_score": 52,
+      "final_unit_score": 64,
+      "added_pairs": 6
+    },
+    {
+      "initial_unit_score": 49,
+      "final_unit_score": 65,
+      "added_pairs": 8
+    },
+    {
+      "initial_unit_score": 48,
+      "final_unit_score": 62,
+      "added_pairs": 7
+    },
+    {
+      "initial_unit_score": 47,
+      "final_unit_score": 61,
+      "added_pairs": 7
+    },
+    {
+      "initial_unit_score": 49,
+      "final_unit_score": 62,
+      "added_pairs": 7
+    },
+    {
+      "initial_unit_score": 50,
+      "final_unit_score": 63,
+      "added_pairs": 7
+    },
+    {
+      "initial_unit_score": 41,
+      "final_unit_score": 64,
+      "added_pairs": 12
+    },
+    {
+      "initial_unit_score": 40,
+      "final_unit_score": 65,
+      "added_pairs": 13
+    },
+    {
+      "initial_unit_score": 44,
+      "final_unit_score": 66,
+      "added_pairs": 11
+    },
+    {
+      "initial_unit_score": 43,
+      "final_unit_score": 65,
+      "added_pairs": 11
+    },
+    {
+      "initial_unit_score": 44,
+      "final_unit_score": 68,
+      "added_pairs": 12
+    },
+    {
+      "initial_unit_score": 45,
+      "final_unit_score": 61,
+      "added_pairs": 8
+    },
+    {
+      "initial_unit_score": 46,
+      "final_unit_score": 62,
+      "added_pairs": 8
+    },
+    {
+      "initial_unit_score": 47,
+      "final_unit_score": 59,
+      "added_pairs": 6
+    },
+    {
+      "initial_unit_score": 50,
+      "final_unit_score": 62,
+      "added_pairs": 7
+    },
+    {
+      "initial_unit_score": 47,
+      "final_unit_score": 65,
+      "added_pairs": 9
+    },
+    {
+      "initial_unit_score": 46,
+      "final_unit_score": 64,
+      "added_pairs": 9
+    },
+    {
+      "initial_unit_score": 54,
+      "final_unit_score": 64,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 63,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 63,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 61,
+      "final_unit_score": 65,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 62,
+      "final_unit_score": 66,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 61,
+      "final_unit_score": 67,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 63,
+      "final_unit_score": 65,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 63,
+      "final_unit_score": 65,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 67,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 65,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 68,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 69,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 62,
+      "final_unit_score": 67,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 62,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 61,
+      "final_unit_score": 66,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 61,
+      "final_unit_score": 62,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 63,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 61,
+      "final_unit_score": 62,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 61,
+      "final_unit_score": 63,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 63,
+      "final_unit_score": 64,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 62,
+      "final_unit_score": 62,
+      "added_pairs": 0
+    },
+    {
+      "initial_unit_score": 55,
+      "final_unit_score": 65,
+      "added_pairs": 6
+    },
+    {
+      "initial_unit_score": 56,
+      "final_unit_score": 61,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 61,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 64,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 65,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 61,
+      "final_unit_score": 70,
+      "added_pairs": 6
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 66,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 64,
+      "final_unit_score": 68,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 71,
+      "added_pairs": 7
+    },
+    {
+      "initial_unit_score": 63,
+      "final_unit_score": 69,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 65,
+      "final_unit_score": 70,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 63,
+      "final_unit_score": 68,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 65,
+      "final_unit_score": 71,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 67,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 68,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 62,
+      "final_unit_score": 68,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 63,
+      "final_unit_score": 69,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 65,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 54,
+      "final_unit_score": 66,
+      "added_pairs": 6
+    },
+    {
+      "initial_unit_score": 54,
+      "final_unit_score": 66,
+      "added_pairs": 6
+    },
+    {
+      "initial_unit_score": 53,
+      "final_unit_score": 71,
+      "added_pairs": 9
+    },
+    {
+      "initial_unit_score": 55,
+      "final_unit_score": 70,
+      "added_pairs": 8
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 68,
+      "added_pairs": 7
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 68,
+      "added_pairs": 6
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 67,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 61,
+      "final_unit_score": 67,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 61,
+      "final_unit_score": 68,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 62,
+      "final_unit_score": 65,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 66,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 66,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 49,
+      "final_unit_score": 65,
+      "added_pairs": 9
+    },
+    {
+      "initial_unit_score": 51,
+      "final_unit_score": 65,
+      "added_pairs": 8
+    },
+    {
+      "initial_unit_score": 52,
+      "final_unit_score": 64,
+      "added_pairs": 7
+    },
+    {
+      "initial_unit_score": 56,
+      "final_unit_score": 63,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 65,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 62,
+      "final_unit_score": 67,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 64,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 65,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 63,
+      "final_unit_score": 67,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 64,
+      "final_unit_score": 69,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 64,
+      "final_unit_score": 68,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 63,
+      "final_unit_score": 67,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 66,
+      "final_unit_score": 68,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 67,
+      "final_unit_score": 67,
+      "added_pairs": 0
+    },
+    {
+      "initial_unit_score": 67,
+      "final_unit_score": 67,
+      "added_pairs": 0
+    },
+    {
+      "initial_unit_score": 61,
+      "final_unit_score": 65,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 64,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 64,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 61,
+      "final_unit_score": 63,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 64,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 62,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 64,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 62,
+      "final_unit_score": 63,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 55,
+      "final_unit_score": 65,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 65,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 67,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 56,
+      "final_unit_score": 62,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 67,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 67,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 65,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 62,
+      "final_unit_score": 64,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 64,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 66,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 64,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 62,
+      "final_unit_score": 64,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 61,
+      "final_unit_score": 65,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 68,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 66,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 62,
+      "final_unit_score": 66,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 63,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 62,
+      "final_unit_score": 67,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 64,
+      "final_unit_score": 70,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 62,
+      "final_unit_score": 69,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 68,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 66,
+      "final_unit_score": 70,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 69,
+      "final_unit_score": 71,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 71,
+      "final_unit_score": 71,
+      "added_pairs": 0
+    },
+    {
+      "initial_unit_score": 56,
+      "final_unit_score": 65,
+      "added_pairs": 6
+    },
+    {
+      "initial_unit_score": 56,
+      "final_unit_score": 65,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 65,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 66,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 66,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 66,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 62,
+      "final_unit_score": 68,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 68,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 63,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 62,
+      "final_unit_score": 64,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 63,
+      "final_unit_score": 69,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 61,
+      "final_unit_score": 67,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 63,
+      "final_unit_score": 67,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 65,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 61,
+      "final_unit_score": 65,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 64,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 67,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 66,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 69,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 72,
+      "added_pairs": 7
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 70,
+      "added_pairs": 7
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 68,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 71,
+      "added_pairs": 7
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 67,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 67,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 68,
+      "added_pairs": 6
+    },
+    {
+      "initial_unit_score": 63,
+      "final_unit_score": 67,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 63,
+      "final_unit_score": 65,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 65,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 61,
+      "final_unit_score": 65,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 63,
+      "final_unit_score": 67,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 63,
+      "final_unit_score": 69,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 63,
+      "final_unit_score": 71,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 63,
+      "final_unit_score": 69,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 63,
+      "final_unit_score": 69,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 67,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 55,
+      "final_unit_score": 63,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 61,
+      "final_unit_score": 63,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 65,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 69,
+      "added_pairs": 6
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 69,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 65,
+      "final_unit_score": 69,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 65,
+      "final_unit_score": 71,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 64,
+      "final_unit_score": 71,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 65,
+      "final_unit_score": 69,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 62,
+      "final_unit_score": 69,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 61,
+      "final_unit_score": 67,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 63,
+      "final_unit_score": 69,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 61,
+      "final_unit_score": 65,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 65,
+      "final_unit_score": 71,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 67,
+      "final_unit_score": 71,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 66,
+      "final_unit_score": 73,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 67,
+      "final_unit_score": 71,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 69,
+      "final_unit_score": 73,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 69,
+      "final_unit_score": 71,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 71,
+      "final_unit_score": 71,
+      "added_pairs": 0
+    },
+    {
+      "initial_unit_score": 64,
+      "final_unit_score": 69,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 64,
+      "final_unit_score": 71,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 66,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 71,
+      "added_pairs": 6
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 66,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 55,
+      "final_unit_score": 64,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 61,
+      "final_unit_score": 66,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 56,
+      "final_unit_score": 63,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 62,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 62,
+      "final_unit_score": 62,
+      "added_pairs": 0
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 61,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 61,
+      "final_unit_score": 61,
+      "added_pairs": 0
+    },
+    {
+      "initial_unit_score": 63,
+      "final_unit_score": 63,
+      "added_pairs": 0
+    },
+    {
+      "initial_unit_score": 62,
+      "final_unit_score": 62,
+      "added_pairs": 0
+    },
+    {
+      "initial_unit_score": 62,
+      "final_unit_score": 62,
+      "added_pairs": 0
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 63,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 62,
+      "final_unit_score": 68,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 64,
+      "final_unit_score": 68,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 61,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 61,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 63,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 65,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 67,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 73,
+      "added_pairs": 7
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 66,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 56,
+      "final_unit_score": 66,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 66,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 64,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 60,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 66,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 64,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 47,
+      "final_unit_score": 61,
+      "added_pairs": 7
+    },
+    {
+      "initial_unit_score": 47,
+      "final_unit_score": 61,
+      "added_pairs": 7
+    },
+    {
+      "initial_unit_score": 46,
+      "final_unit_score": 62,
+      "added_pairs": 8
+    },
+    {
+      "initial_unit_score": 48,
+      "final_unit_score": 60,
+      "added_pairs": 6
+    },
+    {
+      "initial_unit_score": 46,
+      "final_unit_score": 60,
+      "added_pairs": 7
+    },
+    {
+      "initial_unit_score": 54,
+      "final_unit_score": 60,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 60,
+      "added_pairs": 0
+    },
+    {
+      "initial_unit_score": 55,
+      "final_unit_score": 58,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 55,
+      "final_unit_score": 58,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 60,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 51,
+      "final_unit_score": 64,
+      "added_pairs": 7
+    },
+    {
+      "initial_unit_score": 55,
+      "final_unit_score": 60,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 60,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 59,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 56,
+      "final_unit_score": 59,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 54,
+      "final_unit_score": 62,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 55,
+      "final_unit_score": 61,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 61,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 61,
+      "final_unit_score": 61,
+      "added_pairs": 0
+    },
+    {
+      "initial_unit_score": 62,
+      "final_unit_score": 62,
+      "added_pairs": 0
+    },
+    {
+      "initial_unit_score": 64,
+      "final_unit_score": 70,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 67,
+      "final_unit_score": 69,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 61,
+      "final_unit_score": 67,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 63,
+      "final_unit_score": 65,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 61,
+      "final_unit_score": 63,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 63,
+      "final_unit_score": 65,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 67,
+      "final_unit_score": 67,
+      "added_pairs": 0
+    },
+    {
+      "initial_unit_score": 66,
+      "final_unit_score": 70,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 72,
+      "added_pairs": 7
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 69,
+      "added_pairs": 6
+    },
+    {
+      "initial_unit_score": 64,
+      "final_unit_score": 70,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 63,
+      "final_unit_score": 67,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 63,
+      "final_unit_score": 67,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 67,
+      "final_unit_score": 67,
+      "added_pairs": 0
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 68,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 66,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 66,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 67,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 65,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 65,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 61,
+      "final_unit_score": 65,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 67,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 53,
+      "final_unit_score": 66,
+      "added_pairs": 7
+    },
+    {
+      "initial_unit_score": 54,
+      "final_unit_score": 67,
+      "added_pairs": 7
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 65,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 66,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 63,
+      "final_unit_score": 66,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 72,
+      "added_pairs": 7
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 71,
+      "added_pairs": 6
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 75,
+      "added_pairs": 9
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 75,
+      "added_pairs": 9
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 73,
+      "added_pairs": 8
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 73,
+      "added_pairs": 8
+    },
+    {
+      "initial_unit_score": 55,
+      "final_unit_score": 71,
+      "added_pairs": 8
+    },
+    {
+      "initial_unit_score": 65,
+      "final_unit_score": 75,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 65,
+      "final_unit_score": 77,
+      "added_pairs": 6
+    },
+    {
+      "initial_unit_score": 62,
+      "final_unit_score": 75,
+      "added_pairs": 7
+    },
+    {
+      "initial_unit_score": 65,
+      "final_unit_score": 77,
+      "added_pairs": 6
+    },
+    {
+      "initial_unit_score": 73,
+      "final_unit_score": 75,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 65,
+      "final_unit_score": 69,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 67,
+      "final_unit_score": 73,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 66,
+      "final_unit_score": 72,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 67,
+      "final_unit_score": 73,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 69,
+      "final_unit_score": 71,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 69,
+      "final_unit_score": 71,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 64,
+      "final_unit_score": 69,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 64,
+      "final_unit_score": 66,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 65,
+      "final_unit_score": 69,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 66,
+      "final_unit_score": 68,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 62,
+      "final_unit_score": 67,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 67,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 61,
+      "final_unit_score": 68,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 62,
+      "final_unit_score": 67,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 61,
+      "final_unit_score": 64,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 56,
+      "final_unit_score": 60,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 60,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 64,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 55,
+      "final_unit_score": 66,
+      "added_pairs": 6
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 64,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 56,
+      "final_unit_score": 63,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 50,
+      "final_unit_score": 61,
+      "added_pairs": 6
+    },
+    {
+      "initial_unit_score": 56,
+      "final_unit_score": 60,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 62,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 62,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 64,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 65,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 61,
+      "final_unit_score": 66,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 66,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 53,
+      "final_unit_score": 62,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 49,
+      "final_unit_score": 62,
+      "added_pairs": 7
+    },
+    {
+      "initial_unit_score": 51,
+      "final_unit_score": 63,
+      "added_pairs": 6
+    },
+    {
+      "initial_unit_score": 52,
+      "final_unit_score": 64,
+      "added_pairs": 6
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 62,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 63,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 63,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 65,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 64,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 63,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 62,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 62,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 62,
+      "final_unit_score": 67,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 62,
+      "final_unit_score": 67,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 64,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 64,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 62,
+      "final_unit_score": 64,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 65,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 61,
+      "final_unit_score": 65,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 62,
+      "final_unit_score": 64,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 63,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 63,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 61,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 61,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 64,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 61,
+      "final_unit_score": 65,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 62,
+      "final_unit_score": 64,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 64,
+      "final_unit_score": 64,
+      "added_pairs": 0
+    }
+  ],
+  "accepted_completion_additions": 1459,
+  "strictly_increased_scores": 368,
+  "audited_cone_profiles": 384,
+  "total_retained_cones": 640,
+  "cnf_variables": 1188,
+  "base_cnf_clauses": 4121,
+  "threshold_keys": 74,
+  "unit_score_histogram": {
+    "58": 2,
+    "59": 6,
+    "60": 16,
+    "61": 22,
+    "62": 31,
+    "63": 35,
+    "64": 40,
+    "65": 44,
+    "66": 43,
+    "67": 46,
+    "68": 25,
+    "69": 23,
+    "70": 10,
+    "71": 23,
+    "72": 4,
+    "73": 7,
+    "75": 5,
+    "77": 2
+  },
+  "replay_cnf_sha256": "3aa1529a2e31478badff6bcf3dd1f6149b3e821cf38b7be681e9f3564c933097",
+  "retained_output": [
+    {
+      "file": "row-frontier-pilot-worker.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "row-frontier-pilot-state.json",
+      "bytes": 6972,
+      "sha256": "c71af7cadc24bac1a916930ab27c79740bf8c67012f828f6a886f4f9820520e0"
+    },
+    {
+      "file": "row-frontier-pilot-profiles.jsonl",
+      "bytes": 5312690,
+      "sha256": "e838b6b357ff3fbdcffc8a031fb11f5e18623678d907652538f3fee6592cd668"
+    },
+    {
+      "file": "row-frontier-pilot-base.cnf",
+      "bytes": 57918,
+      "sha256": "8021e3ebb2da4691dbca6d5f93b8d78574bce65f3458b37e12c82b259f565d8c"
+    },
+    {
+      "file": "row-frontier-pilot-initial.cnf",
+      "bytes": 72513,
+      "sha256": "6a214a92d7204bf4a47f5a77976cb7cf0c7b207b3319482e8ec3a2f0229829e8"
+    },
+    {
+      "file": "row-frontier-pilot-replay.cnf",
+      "bytes": 94738,
+      "sha256": "3aa1529a2e31478badff6bcf3dd1f6149b3e821cf38b7be681e9f3564c933097"
+    }
+  ],
+  "native_process_launches": 1,
+  "producer_cpu_seconds_before_export": 3.934932,
+  "reaped_child_cpu_seconds": 7.425529,
+  "aggregate_cpu_seconds_before_export": 11.360461,
+  "wall_seconds_before_export": 11.385057541017886,
+  "combined_peak_rss_upper_bytes": 86327296,
+  "final_resource_guard_pass": true,
+  "measurement_scope": "Invocation body before final export; external command timers overlap this interval and are not additional CPU."
+}

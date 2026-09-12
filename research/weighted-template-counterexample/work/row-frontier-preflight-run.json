@@ -1,0 +1,71 @@
+{
+  "status": "PASS",
+  "stage": "preflight",
+  "source_archive": [
+    {
+      "file": "row-frontier-preflight-frontier-model.py",
+      "sha256": "7619ab7fea190da73da913cb6022349cf77e21f3103d32ed2de2bccc309ac232"
+    },
+    {
+      "file": "row-frontier-preflight-frontier-history.py",
+      "sha256": "c96ea990fc6e379eda3024a22968f11efe8bd55b97cfcf82953a8337fd1a2ed3"
+    },
+    {
+      "file": "row-frontier-preflight-frontier-preflight.py",
+      "sha256": "7382a0c39f0b63ea349dd4705a860d1024dfc75b299ba938f3580baca0dd1be6"
+    },
+    {
+      "file": "row-frontier-preflight-frontier-worker.py",
+      "sha256": "b1215385aca34e59e932689c9dbe72653b8d462dcbe6c941b63a75f52e8f46de"
+    },
+    {
+      "file": "row-frontier-preflight-frontier-run.py",
+      "sha256": "14405d7dc0e76b15767f8acbc3b531c9d02934c4dc9c0b7e2dde2da68dfe1805"
+    }
+  ],
+  "native_proof_checker_invocations": 0,
+  "route_cpu_allocation_seconds": 40,
+  "pilot_cpu_watchdog_seconds": 30.5,
+  "memory_allowance_bytes": 200000000,
+  "file_limit_bytes": 20000000,
+  "worker_limit": 1,
+  "profile_limit": 384,
+  "worker_cpu_limit_seconds": 15,
+  "worker_wall_limit_seconds": 16,
+  "invocation": [
+    "research/weighted-template-counterexample/work/row-frontier-run.py",
+    "preflight"
+  ],
+  "python": "3.14.6 (main, Jun 23 2026, 15:46:31) [Clang 22.1.3 ]",
+  "source_manifest_sha256": "b5078b2fb86ddf8b9369dfbfc017415f50f4bd7a63d0330b009e425cb549060b",
+  "runtime": {
+    "python-sat": "1.9.dev15",
+    "six": "1.17.0",
+    "pysolvers_sha256": "fd8ef9f882ef51d27e6ed727574b1ddb361d798d2b4f37072f4b26a4233bf3d7",
+    "solvers_source_sha256": "253654d8efabae650a0d136ad2f2e6d30b57206b1fb70846c714197468a28f7e"
+  },
+  "boundary": [
+    {
+      "phase": "sources checked",
+      "cpu_seconds": 0.01654,
+      "combined_peak_rss_upper_bytes": 32473088
+    },
+    {
+      "phase": "preflight completed",
+      "cpu_seconds": 0.190492,
+      "combined_peak_rss_upper_bytes": 62816256
+    }
+  ],
+  "strict_control_candidates": [],
+  "result_file": "row-frontier-preflight-result.json",
+  "result_sha256": "6de72bb0f559a7d8b57cbeada2a1a2d344853a1ff93bd28f7a4d1b044e1820b0",
+  "retained_output": [],
+  "native_process_launches": 0,
+  "producer_cpu_seconds_before_export": 0.190686,
+  "reaped_child_cpu_seconds": 0.0,
+  "aggregate_cpu_seconds_before_export": 0.190686,
+  "wall_seconds_before_export": 0.19195366697385907,
+  "combined_peak_rss_upper_bytes": 62816256,
+  "final_resource_guard_pass": true,
+  "measurement_scope": "Invocation body before final export; external command timers overlap this interval and are not additional CPU."
+}
