@@ -1,0 +1,135 @@
+{
+  "status": "FROZEN_UNKNOWN",
+  "scope": "One native SAT pilot on uniform twelve-label templates under a diagonal C3 action. No candidate, no finite exclusion, no change to the best density 5/9.",
+  "native_search_invocations": 1,
+  "native_proof_checker_invocations": 0,
+  "before_exec_setup_failures": 1,
+  "producer_preflight_invocations": 6,
+  "producer_preflight_cpu_total_seconds": null,
+  "last_producer_preflight_cpu_seconds": 0.06445599999999999,
+  "independent_full_mathematical_audit_invocations": 3,
+  "independent_full_mathematical_audit_recorded_cpu_seconds": [
+    0.061476,
+    0.061075,
+    0.056898
+  ],
+  "independent_resource_only_audit_invocations": 2,
+  "independent_resource_only_audit_recorded_cpu_seconds": [
+    0.010252,
+    0.010597
+  ],
+  "independent_delegated_diagnostic_invocations": 2,
+  "independent_delegated_diagnostic_cpu_seconds": null,
+  "independent_delegated_diagnostic_scope": [
+    "Aggregate arc-count matrix enumeration",
+    "Tiny totalizer: 164 primary and 19,666 auxiliary assignments"
+  ],
+  "dedicated_resource_diagnostic_subprocesses": 2,
+  "dedicated_resource_diagnostic_cpu_seconds": null,
+  "dedicated_resource_diagnostic_scope": [
+    "Python tested RLIMIT_CPU,RLIMIT_FSIZE,RLIMIT_RSS in one process",
+    "ps resource-output format probe"
+  ],
+  "metadata_and_bookkeeping_scope": "Read-only tool discovery, executable help/version reads, source edits, hashes, archival and ledger writing are separate from mathematical/source-preflight/native-search counts; their combined CPU was not measured.",
+  "original_route_cpu_allocation_seconds": 10,
+  "revised_route_cpu_allocation_seconds_before_native": 20,
+  "corrected_invocation_cpu_limit_seconds": 10,
+  "corrected_invocation_measured_cpu_seconds": 6.3578410000000005,
+  "corrected_invocation_rss_upper_bytes": 124190720,
+  "historical_aggregate_cpu_seconds": null,
+  "total_route_cpu_seconds": null,
+  "accounting_limit": "The historical aggregate was not retained. Known measured invocation/audit subtotals do not establish a total-route numerical bound; no inferred prior charge is used.",
+  "native_status": "UNKNOWN",
+  "native_returncode": 0,
+  "native_stop": "Native six-second real-time limit, log reports UNKNOWN and returncode0. No outer-monitor cutoff occurred.",
+  "native_conflicts_reported": 147796,
+  "native_process_cpu_seconds_rounded_in_log": 5.99,
+  "candidate_template": null,
+  "partial_trace_complete": false,
+  "partial_trace_bytes": 15247111,
+  "partial_trace_scope": "Incomplete binary DRAT trace retained only as interrupted-run provenance; it is not an UNSAT certificate.",
+  "baseline_K": 960,
+  "baseline_Q": 12,
+  "baseline_density": "5/9",
+  "target_effective_minimum_K": 963,
+  "unchanged_cnf_after_launch_correction": true,
+  "frozen_source": "constructive-cayley.py",
+  "retained_preflight_source": "constructive-cayley-preflight-source.py",
+  "failed_source": "constructive-cayley-launch-failed.py",
+  "artifact": {
+    "constructive-cayley-audit.json": {
+      "bytes": 6511,
+      "sha256": "09d2a305b974e4f6d94659e1036125aa4bf8ec7f8abf8a3ffa51aadc28fc5c28"
+    },
+    "constructive-cayley-audit.py": {
+      "bytes": 13022,
+      "sha256": "74ea01176b3801608a3c3d2aa9607d606d6bb3db209a1ca7c4da28a3b26bbd1a"
+    },
+    "constructive-cayley-four-cycle3-control.json": {
+      "bytes": 7391,
+      "sha256": "c3406f9be54a48b1326faff4ad4b9d85a4538fd045739e220440bcbc632c5345"
+    },
+    "constructive-cayley-launch-failed-audit.json": {
+      "bytes": 5241,
+      "sha256": "4ef118997b36d97bba7b9e1c5b5f56625777c70f20728c907bf0e11585f6ad6d"
+    },
+    "constructive-cayley-launch-failed.py": {
+      "bytes": 18896,
+      "sha256": "7a5d5b341b656cbebb10c17f773287a504178d6870243a6c8a8fb78eecced600"
+    },
+    "constructive-cayley-pilot-corrected.cnf": {
+      "bytes": 2134863,
+      "sha256": "0a6e829c893ec62e0dd519f4c89ab48122c59cf469ffa22f3531b114fa35e89c"
+    },
+    "constructive-cayley-pilot-corrected.drat": {
+      "bytes": 15247111,
+      "sha256": "bb949823ea8d221bfb5300d2a9b32f00492677850327c821f4a5a45e54d8b625"
+    },
+    "constructive-cayley-pilot-corrected.json": {
+      "bytes": 5830,
+      "sha256": "e0be863d77e0d5eb99a4aa1833a1b6b698140037d05b138b35d97316042d4908"
+    },
+    "constructive-cayley-pilot-corrected.log": {
+      "bytes": 16646,
+      "sha256": "e21b5c8a8b5e88d1b26e45ba59aa8c297f94b570c187293fc86eb739fec8874d"
+    },
+    "constructive-cayley-pilot.cnf": {
+      "bytes": 2134863,
+      "sha256": "0a6e829c893ec62e0dd519f4c89ab48122c59cf469ffa22f3531b114fa35e89c"
+    },
+    "constructive-cayley-pilot.json": {
+      "bytes": 4702,
+      "sha256": "6ab4c68ab88a51c71d69d996d81fb938fc81455ef7a97143ac17c69dbf8d1a66"
+    },
+    "constructive-cayley-pilot.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "constructive-cayley-preflight-source.py": {
+      "bytes": 19724,
+      "sha256": "b36511bc00f05fe2f4e2081c2fb44ecebf29d6221b2be0610399dca39157c85e"
+    },
+    "constructive-cayley-preflight.json": {
+      "bytes": 5206,
+      "sha256": "2a2f841e18a1ebe27a8c3976d09e65edec1dfb72c9b9b6c1bfa99fc09ad24e20"
+    },
+    "constructive-cayley-preflight.log": {
+      "bytes": 2842,
+      "sha256": "d3bc9fa27a8f432c4529c1996b836a4fd877c78c357f1e4942c20831f28f0420"
+    },
+    "constructive-cayley-regular-control.json": {
+      "bytes": 7391,
+      "sha256": "c3406f9be54a48b1326faff4ad4b9d85a4538fd045739e220440bcbc632c5345"
+    },
+    "constructive-cayley.md": {
+      "bytes": 11661,
+      "sha256": "030951108c0e79a111588d922b3fb5597c4ab2b13d61241803804e4eb5a1f365"
+    },
+    "constructive-cayley.py": {
+      "bytes": 20079,
+      "sha256": "732e6bf0bd50854cced715d27d53d469a646d0d54335084f98f725affd62a03b"
+    }
+  },
+  "native_wrapper_wall_seconds": 6.028979916998651,
+  "whole_corrected_invocation_wall_seconds": null
+}

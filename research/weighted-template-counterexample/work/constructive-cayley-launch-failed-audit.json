@@ -1,0 +1,120 @@
+{
+  "status": "PASS",
+  "producer_source_sha256": "7a5d5b341b656cbebb10c17f773287a504178d6870243a6c8a8fb78eecced600",
+  "audit_source_sha256": "37795dc6440b6564b575be51f5723140553375f47cb7191f42faa78bab6a4877",
+  "receiver_source_sha256": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db",
+  "native_solver_calls": 0,
+  "package_installation": false,
+  "action": [
+    {
+      "action": "regular",
+      "edge_position_count": 352,
+      "orbit_count": 30,
+      "orbit_histogram": [
+        {
+          "edge_label_count": 2,
+          "orbit_size": 12,
+          "count": 11
+        },
+        {
+          "edge_label_count": 3,
+          "orbit_size": 4,
+          "count": 1
+        },
+        {
+          "edge_label_count": 3,
+          "orbit_size": 12,
+          "count": 18
+        }
+      ],
+      "multiset_type_count": {
+        "1111": 495,
+        "211": 660,
+        "22": 66,
+        "31": 132,
+        "4": 12
+      },
+      "complete_four_multiset_count": 1365,
+      "legality_clause_count": 104,
+      "literal_control_edge_count": 184,
+      "literal_control_ordered_K": 960,
+      "effective_strict_K": 972,
+      "target_variable_count": 640,
+      "target_clause_count": 7404
+    },
+    {
+      "action": "four-cycle3",
+      "edge_position_count": 352,
+      "orbit_count": 120,
+      "orbit_histogram": [
+        {
+          "edge_label_count": 2,
+          "orbit_size": 3,
+          "count": 44
+        },
+        {
+          "edge_label_count": 3,
+          "orbit_size": 1,
+          "count": 4
+        },
+        {
+          "edge_label_count": 3,
+          "orbit_size": 3,
+          "count": 72
+        }
+      ],
+      "multiset_type_count": {
+        "1111": 495,
+        "211": 660,
+        "22": 66,
+        "31": 132,
+        "4": 12
+      },
+      "complete_four_multiset_count": 1365,
+      "legality_clause_count": 407,
+      "literal_control_edge_count": 184,
+      "literal_control_ordered_K": 960,
+      "effective_strict_K": 963,
+      "target_variable_count": 3692,
+      "target_clause_count": 115030
+    }
+  ],
+  "totalizer_exhaustive_primary_assignments": 106,
+  "mathematical_scope": "Exact equivalence to all four-label multisets, complete orbit partition, independently counted ordered objective, and literal equality control. No exhaustive construction search.",
+  "finite_bound_scope": "The retained literature-dependent finite bound excludes the regular action. The semiregular action permits only A=51,T=135,K=963 under the retained bound; its aggregate necessary conditions are consistent.",
+  "totalizer_proof": "At every merge, each true child threshold forces the corresponding summed output threshold. Thus true missing weight above the bound forces the forbidden root threshold. Conversely, assigning outputs to the exact capped subtree sums satisfies every implication whenever the bound holds.",
+  "full_multiset_equivalence": {
+    "aaaa_aaab": "Automatically safe because an aaa face is absent.",
+    "aabb": "Exactly the clause forbidding simultaneous aab and abb, hence reciprocal arcs.",
+    "aabc": "Exactly the clause forbidding aab, aac, and abc simultaneously, hence selected triples have no outgoing two-star.",
+    "abcd": "Exactly the clause requiring at least one of the four distinct triple faces absent."
+  },
+  "resource_control_review": {
+    "one_pilot": "Exclusive x-mode reservation is written before a native solve; interruptions retain the reservation.",
+    "source_binding": "Pilot requires PASS for the exact producer and receiver source hashes.",
+    "cpu": "One solver process has 6-second native CPU and 7-second outer wall caps. Preparation has a 3-second admission gate; the optional 1-second proof checker starts only by 8.5 measured aggregate CPU seconds. Active-child CPU plus parent and reaped-child CPU is polled against 9.5 seconds, leaving a 0.5-second reserve. Final aggregate CPU is reported against 10 seconds.",
+    "memory": "The 200000000-byte combined-memory boundary is polled and checked after execution. macOS RLIMIT_RSS is advisory, so this audit does not characterize it as a hard operating-system memory cap.",
+    "exception_scope": "A ps timeout, parse error, or operating-system error is caught, the native process is killed, then waited for, and a censor reason is retained.",
+    "proof": "UNSAT is labeled verified only if the retained CNF/proof check returns zero and contains s VERIFIED. UNKNOWN and unchecked UNSAT make no certified exclusion claim.",
+    "execution_scope": "Static control-flow review only; this audit launches no native solver or proof checker."
+  },
+  "strict_semiregular_structure": {
+    "A": 51,
+    "T": 135,
+    "K": 963,
+    "row_outdegree_multiset": [
+      4,
+      4,
+      4,
+      5
+    ],
+    "forced_missing_distinct_triples": 84,
+    "additional_missing_distinct_triples": 1,
+    "selected_arc_orbits": 17,
+    "selected_size_three_distinct_orbits": 44,
+    "selected_fixed_distinct_orbits": 3,
+    "scope": "Necessary conditions from retained finite-bound premises plus invariance and star counting; they are not imposed as extra assumptions by the producer."
+  },
+  "cpu_seconds_before_export": 0.056898000000000004,
+  "maximum_rss_bytes_before_export": 42516480
+}
