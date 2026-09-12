@@ -1,0 +1,482 @@
+{
+   "actual_cross_only_fixtures" : {
+      "internal_pairs_absent" : true,
+      "patterns" : [
+         [
+            7,
+            6,
+            5
+         ],
+         [
+            7,
+            7,
+            4
+         ]
+      ],
+      "prove_improvement" : false
+   },
+   "all_count_seven_links_excluded" : false,
+   "all_links_with_same_diagonal_types_excluded" : false,
+   "all_saturated_cover_classification" : {
+      "all_assignments_actual_legal_links" : false,
+      "component_vertices" : 12,
+      "components" : 3,
+      "cover_equations" : 36,
+      "cover_relaxation_assignments" : 512,
+      "matchings_per_component" : 8,
+      "method" : "Hand perfect-matching classification of the four exact-one cover systems.",
+      "missing_cross_pair_indicators" : 54,
+      "opposite_count_patterns" : [
+         [
+            6,
+            6,
+            6
+         ],
+         [
+            4,
+            7,
+            7
+         ],
+         [
+            2,
+            8,
+            8
+         ],
+         [
+            5,
+            5,
+            8
+         ],
+         [
+            0,
+            9,
+            9
+         ],
+         [
+            3,
+            6,
+            9
+         ]
+      ],
+      "opposite_cross_counts_equal" : true,
+      "program_enumeration_executed" : false
+   },
+   "all_six_hand_frontier" : {
+      "actual_legality_established" : false,
+      "all_proper_principals_copositive" : true,
+      "copositivity_criterion" : "sum_i 1/(6-a_i)<=1",
+      "deficit_form" : "diag(6-a_i)-J",
+      "distinct_placements_by_type" : [
+         12,
+         24,
+         12,
+         4,
+         12,
+         12,
+         12
+      ],
+      "finite_premises" : [
+         "Checked unit maximum 80",
+         "Separate weighted score-80 copositivity"
+      ],
+      "improving_internal_sum_maximum" : 7,
+      "included_in_48_profile_union" : false,
+      "realization_program_executed" : false,
+      "sorted_negative_internal_types" : [
+         [
+            4,
+            3,
+            0,
+            0
+         ],
+         [
+            4,
+            2,
+            1,
+            0
+         ],
+         [
+            4,
+            2,
+            0,
+            0
+         ],
+         [
+            4,
+            1,
+            1,
+            1
+         ],
+         [
+            4,
+            1,
+            1,
+            0
+         ],
+         [
+            4,
+            1,
+            0,
+            0
+         ],
+         [
+            3,
+            3,
+            1,
+            0
+         ]
+      ],
+      "total_distinct_placements" : 88,
+      "type_4300_singular_proper_triples" : 2
+   },
+   "allocation_disposition" : "Terminal after one passing prescribed preflight, one solver and one complete proof check; unused balance does not authorize an expanded or repeated campaign.",
+   "analytic_commits" : {
+      "all_saturated_assembly" : "a1f5b13",
+      "cover_and_literal_seven_restriction" : "f62c2dd",
+      "formal_remaining_seven_obstruction" : "2d7b337",
+      "fourth_diagonal_loss" : "98fabae"
+   },
+   "best_actual_verified_limiting_density" : "5/9",
+   "complete_four_row_route_exclusion" : false,
+   "complete_remaining_criterion" : "det(C)<0 and adj(C)*1>0 componentwise for C=5J-A; requires actual legal link.",
+   "counterexample_found" : false,
+   "dependency_setup" : false,
+   "encoding" : {
+      "base_clauses" : 4121,
+      "base_variables" : 1188,
+      "clauses" : 5070,
+      "new_hand_theorems_encoded_in_base" : false,
+      "new_selectors" : 48,
+      "new_suffix_clauses" : 949,
+      "variables" : 1236
+   },
+   "exact_target_profile_count" : 48,
+   "exact_target_union" : [
+      {
+         "actual_legal_candidate" : false,
+         "distinct_placements" : 12,
+         "final_old_row_cell_weights" : [
+            18,
+            30,
+            46,
+            46
+         ],
+         "formal_K" : 41454840,
+         "formal_Q" : 421,
+         "formal_margin" : 1255,
+         "matrix" : [
+            [
+               0,
+               5,
+               6,
+               6
+            ],
+            [
+               5,
+               2,
+               6,
+               6
+            ],
+            [
+               6,
+               6,
+               4,
+               5
+            ],
+            [
+               6,
+               6,
+               5,
+               4
+            ]
+         ],
+         "new_label_weight" : 1,
+         "status" : "ALL_EXACT_PLACEMENTS_EXCLUDED_BY_VERIFIED_UNSAT",
+         "tag" : "A0"
+      },
+      {
+         "actual_legal_candidate" : false,
+         "distinct_placements" : 12,
+         "final_old_row_cell_weights" : [
+            9,
+            12,
+            19,
+            19
+         ],
+         "formal_K" : 3133254,
+         "formal_Q" : 178,
+         "formal_margin" : 526,
+         "matrix" : [
+            [
+               1,
+               5,
+               6,
+               6
+            ],
+            [
+               5,
+               2,
+               6,
+               6
+            ],
+            [
+               6,
+               6,
+               4,
+               5
+            ],
+            [
+               6,
+               6,
+               5,
+               4
+            ]
+         ],
+         "new_label_weight" : 1,
+         "status" : "ALL_EXACT_PLACEMENTS_EXCLUDED_BY_VERIFIED_UNSAT",
+         "tag" : "A1"
+      },
+      {
+         "actual_legal_candidate" : false,
+         "distinct_placements" : 24,
+         "final_old_row_cell_weights" : [
+            28,
+            18,
+            52,
+            26
+         ],
+         "formal_K" : 28830744,
+         "formal_Q" : 373,
+         "formal_margin" : 1111,
+         "matrix" : [
+            [
+               1,
+               7,
+               6,
+               6
+            ],
+            [
+               7,
+               2,
+               5,
+               5
+            ],
+            [
+               6,
+               5,
+               4,
+               6
+            ],
+            [
+               6,
+               5,
+               6,
+               2
+            ]
+         ],
+         "new_label_weight" : 1,
+         "status" : "ALL_EXACT_PLACEMENTS_EXCLUDED_BY_VERIFIED_UNSAT",
+         "tag" : "B"
+      }
+   ],
+   "execution_commit" : "59d8c86",
+   "failed_mathematical_invocations" : 0,
+   "file_allocation_bytes" : 20000000,
+   "file_pin_count" : 58,
+   "file_sha256" : {
+      "ENTRY.md" : "12827446f6d9bb6c137a4ce3d6745de11111122b5f2830bd7a99eb9c100aebd1",
+      "MATH-TOOL.md" : "3e360a5cfe9e39027ffbbebdc595d33af1886288a58b378e2c66c4a4141c92b1",
+      "README.md" : "420ed78c7e3c47868a197c2e527bdfc14fcb253dd867cfcfa5e6ed0cefb17e35",
+      "output/row-large-cross-report.md" : "4b09f8a466f97dbc5a5525a4a35c616e55467d8e3d115358ccdfc129c0b08b94",
+      "output/row-mass-report.md" : "85e5c0245ac665548868f4607729a02af30b538f8944382dba8edf1f1eff89bd",
+      "output/row-saturation-report.md" : "029921bd3f43d66a7effa8852ac5678ab14e3cec8bddd8f90f2f117d39151313",
+      "work/row-four-support-review.md" : "b2fb8935a10f25bec30d471ff53abed3688163cdf46d7ce51ea268506f8a6a72",
+      "work/row-four-support.md" : "b84a480ce7ccb25998e4d43e2d64f7baf1e6169bc15f40f4dfe93c4edc60022b",
+      "work/row-four-triangle-saturation-review.md" : "93a2676c51160764819135a1f6651759d248f1b6d774ef725daf2a755454df81",
+      "work/row-four-triangle-saturation.md" : "631a3531db33aaa66531887b7d14847f8720da48b34052ef1792e15cdca34e69",
+      "work/row-fourth-loss-four-review.md" : "31cfd28a9ff5b337dfe4df1e57ae7d500458543bfb3711cd712efe798f2e0d0d",
+      "work/row-fourth-loss-four.md" : "84d10ef388189baf760649027f8428af4a871f84e9ea5336d975951675dd8f5f",
+      "work/row-large-cross-four-review.md" : "9284fa3e95e52c8baeedabfe902ddb7ef96e75b1afa782ae3c80a96bf41b050b",
+      "work/row-large-cross-four.md" : "8855b4ce96ba55878943b4738efaa03061d0c64c9ab4de10d72e3843e986c726",
+      "work/row-large-cross-ledger.json" : "741b7bfca48ec957add629169f6e3ed059f72d8359868914ee056152caf2eb17",
+      "work/row-large-cross-report-review.md" : "8415ed22cf02f24788f8507e978f8e69b6c82dad59406d6486dfaed594f5d818",
+      "work/row-link-ledger.json" : "e0a51333745e91c1d9dd9ce8607533544fdefd265f71284b16006eea9436dcc7",
+      "work/row-link.md" : "04a0d3ba51fa22234ae3eaf37a4fef97dc4a9cb2d910389440765a143dcece55",
+      "work/row-mass-ledger.json" : "18f189c3351934be9ae0ff6c0c98207a646b8f9c37142d7c8b85d527e3aeb2cb",
+      "work/row-partial-anchor-execution-review.md" : "f7b2ea27ebec8808e8f487126fdab819fc296b76873ae46a45def392e72bc5f7",
+      "work/row-partial-anchor-experiment.md" : "184ed83097770311859f5fd5c3cece7c8078992dc5dcadd2ea25ccdd2aed240b",
+      "work/row-partial-anchor-model.py" : "04a0feab9b1e3cc9837d033c4c8d25b27e61c7f3cef8d863fe00c7899214c181",
+      "work/row-partial-anchor-pilot-check.log" : "6695d7ed82677f06e5a786d0217850f26f1ef13e656fef38512fad36c46389b0",
+      "work/row-partial-anchor-pilot-command.log" : "8c17f41c5d38efc49f62197314495462e19e46bfb3f1cc13dde475af0b053e62",
+      "work/row-partial-anchor-pilot-model.py" : "04a0feab9b1e3cc9837d033c4c8d25b27e61c7f3cef8d863fe00c7899214c181",
+      "work/row-partial-anchor-pilot-preflight.py" : "0fcb3824919c4db41c22f809ba3e520d852cdea657f447dd7c271f5699225f77",
+      "work/row-partial-anchor-pilot-run.json" : "751b8892d30994b86f0a174cc7c4623acc4bd14c81ca9d7c8e73bd8b6a2c49d9",
+      "work/row-partial-anchor-pilot-run.py" : "d5483fa53910055351987a2b98f4658676cd434f534abcced14f716a52334214",
+      "work/row-partial-anchor-pilot-source.json" : "af42f1aa5deba8dd94a511fc8a5c3c5b838864465a6a4c5ca497e8dd4f3ba4ee",
+      "work/row-partial-anchor-pilot.cnf" : "1ee7033e680ff5d161ce96e83e75d203da299aa4d4808f0e6a3708bf35bac8f9",
+      "work/row-partial-anchor-pilot.drat" : "104a5fd715b3c233f1edfd1598d6d0ab201c8d22c48cf790c2ed7bf661ad87d0",
+      "work/row-partial-anchor-pilot.log" : "c98a0b88231f7b5322e26ce0a0cc995ebd335473330d311d31d046a57b6ec33f",
+      "work/row-partial-anchor-pilot.time" : "0166fe8b94d027ba90f6eeca01df4816ad1851ec8b29ed9ebc8ce56e96d2bacd",
+      "work/row-partial-anchor-preflight-command.log" : "fc5a6f4e1439450167073c8bb5c508b39467200cf705d3a5b085e2a9a2f3e685",
+      "work/row-partial-anchor-preflight-model.py" : "04a0feab9b1e3cc9837d033c4c8d25b27e61c7f3cef8d863fe00c7899214c181",
+      "work/row-partial-anchor-preflight-preflight.py" : "0fcb3824919c4db41c22f809ba3e520d852cdea657f447dd7c271f5699225f77",
+      "work/row-partial-anchor-preflight-result.json" : "0a7cb545d4783e36516c87f98a92f7f83f37e1e06ef08b720f06d27bce7c4304",
+      "work/row-partial-anchor-preflight-run.json" : "4efae5e4463c1caa98b6716073a931eb8cc226c9eb3ef2ec6878abe27bab9907",
+      "work/row-partial-anchor-preflight-run.py" : "d5483fa53910055351987a2b98f4658676cd434f534abcced14f716a52334214",
+      "work/row-partial-anchor-preflight-source.json" : "af42f1aa5deba8dd94a511fc8a5c3c5b838864465a6a4c5ca497e8dd4f3ba4ee",
+      "work/row-partial-anchor-preflight.py" : "0fcb3824919c4db41c22f809ba3e520d852cdea657f447dd7c271f5699225f77",
+      "work/row-partial-anchor-preflight.time" : "924a1cd26683ee8cda788f03e5c2fc344c7894f1c9eb707900eaed109e220ea3",
+      "work/row-partial-anchor-run.py" : "d5483fa53910055351987a2b98f4658676cd434f534abcced14f716a52334214",
+      "work/row-partial-anchor-source-review.md" : "a30cf70d80748e69b3f4f27dc6f85d7e57ea46f6cef68fd7976b80f03d21de4f",
+      "work/row-partial-anchor-source.json" : "af42f1aa5deba8dd94a511fc8a5c3c5b838864465a6a4c5ca497e8dd4f3ba4ee",
+      "work/row-saturation-assembly-review.md" : "28a093eecea2496d9d5ce2fe1fffdb3cffa46eb6c1b84b59cf3cf9c83e039c97",
+      "work/row-saturation-assembly.md" : "415b82e238951906709fe1884511765d793c672e2c2d8ae9da3f89a379854596",
+      "work/row-seven-center-review.md" : "cc2091ab665409df363ee5f37d7b11653122ca761ade26aca9f093266375ca6a",
+      "work/row-seven-center.md" : "f2e8163d9887fcc1472b03b1218061bee25e5669bdf7d450bb91813a624d15d8",
+      "work/row-seven-contraction-review.md" : "b4d5449934310e8c6bdd055dd6c4e1bb06a21a4a5dce590036b0041303310b7c",
+      "work/row-seven-contraction.md" : "1af3e5bcdd2224522e72a51ed6d57e708de2c3fd148764328453bb2256118cc4",
+      "work/row-seven-pair-review.md" : "5d6cd3b86921187ffdacc7efae570b038469284519a0cf5480f3da71e1e435af",
+      "work/row-seven-pair.md" : "5fe90d1892773a114a23d8d3b71aef6c91627e0b558d0ed9e3e8a7afe2c58a7a",
+      "work/row-seven-triangle-review.md" : "b296835580487d91cb36a695edec06fbc0e25e1c960019276988dd38a575a6db",
+      "work/row-seven-triangle.md" : "303b7975aef9f4a509c6f59653f3c65a1e00b48e3da73bdbfe6f2c4cb8e661aa",
+      "work/row-triple-closure-review.md" : "2ab87a90231a51a7199f856166d0cb11de7e9c4ae2d384ae48e0a34836648813",
+      "work/row-triple-closure.md" : "a679369b2a48d31491eba0410831a56bfcf1f85696d015835973b33a244c982d",
+      "work/strategy-reassessment.md" : "caad62f33715e92568f4f023957d8ae2a80b54303c0e5b8613d9faeee00da9d8"
+   },
+   "final_assembly_review" : "Separately retained work/row-saturation-report-review.md pins this ledger and is not included in its own input ledger.",
+   "final_resource_guards" : {
+      "pilot" : true,
+      "preflight" : true
+   },
+   "improving_candidate_conditions" : {
+      "all_four_row_masses_positive" : true,
+      "all_four_triangles_saturated_requires_every_cross_count_six" : true,
+      "count_seven_endpoint_internal_maximum_each" : 2,
+      "count_seven_endpoint_internal_sum_maximum" : 3,
+      "count_seven_requires_saturated_triangle" : true,
+      "maximum_cross_count" : 7,
+      "maximum_internal_count_each" : 4,
+      "maximum_internal_count_sum" : 11,
+      "other_cross_counts" : [
+         [
+            5,
+            6
+         ],
+         [
+            4,
+            7
+         ]
+      ],
+      "principal_pair_determinants" : "strictly positive",
+      "principal_triple_determinants" : "nonnegative; equality retained",
+      "saturated_triangle_cross_sum" : 18,
+      "universal_legal_link_constraints" : false
+   },
+   "independent_execution_review" : "PASS",
+   "independent_hand_and_source_reviews" : "PASS",
+   "mathematical_complete_command_cpu_seconds" : {
+      "pilot_including_check" : 0.27,
+      "preflight" : 0.76,
+      "total_at_displayed_precision" : 1.03
+   },
+   "mathematical_complete_command_wall_seconds" : {
+      "pilot" : 0.28,
+      "preflight" : 0.92
+   },
+   "mathematical_invocations" : {
+      "candidate_decoder" : 0,
+      "formula_generation" : 2,
+      "historical_mathematical_replay" : 0,
+      "literal_receiver" : 0,
+      "native_proof_checker" : 1,
+      "native_solver" : 1,
+      "pilot_controller" : 1,
+      "preflight_controller" : 1,
+      "reviewer_mathematical_replay" : 0
+   },
+   "maximum_recorded_mathematical_process_rss_upper_bytes" : 136249344,
+   "measurement_scope" : "Complete-command external timers overlap narrower body snapshots and are not added. RSS is a conservative sum of peaks for controller, one native child and one synchronous monitor, excluding outer launchers; final export follows the last guard. Hand proof, metadata, editing and review costs lie outside mathematical command intervals and are not asserted zero.",
+   "memory_allocation_bytes" : 200000000,
+   "native_proof_checker_exit" : 0,
+   "native_retries" : 0,
+   "native_solver_exit" : 20,
+   "new_diagonal_twelve_strata_closed" : [
+      [
+         0,
+         4,
+         4,
+         4
+      ],
+      [
+         1,
+         3,
+         4,
+         4
+      ],
+      [
+         2,
+         2,
+         4,
+         4
+      ],
+      [
+         2,
+         3,
+         3,
+         4
+      ],
+      [
+         3,
+         3,
+         3,
+         3
+      ]
+   ],
+   "new_literal_theorems" : [
+      "Count-seven endpoint sum four forces every containing crossing-triangle sum at most seventeen.",
+      "Count-three endpoint of a count-seven edge in a saturated crossing triangle forces another cross count at least eight.",
+      "Cross counts 7,7,4 force internal count zero at the common count-seven center."
+   ],
+   "next_structural_question" : "Determine whether the cover-matching representation admits any of the seven formal all-six negative types after internal-pair and remaining old-edge clauses are imposed; the broader partially saturated remainder also remains open.",
+   "ordinary_turan_conjecture_resolved" : false,
+   "overlapping_body_cpu_seconds" : {
+      "combined" : 0.939673,
+      "pilot" : 0.227953,
+      "preflight" : 0.71172
+   },
+   "pilot_status" : "UNSAT_VERIFIED",
+   "preflight_controls" : {
+      "all_false_selector" : 48,
+      "cached_profile_metadata_only" : 1,
+      "cross_target_one_count_adjacencies" : 24,
+      "formal_arithmetic" : 48,
+      "one_count_shift" : 948,
+      "positive_suffix" : 48,
+      "wrong_selector" : 2256
+   },
+   "preflight_status" : "PASS",
+   "prior_report_commit" : "d95a2f6",
+   "proof_bytes" : 453049,
+   "proof_checker_verification_line" : "s VERIFIED",
+   "proper_support_orders_closed" : [
+      1,
+      2,
+      3
+   ],
+   "route_cpu_allocation_seconds" : 16,
+   "rss_bound_components_bytes" : {
+      "child_peak_multiplier" : 2,
+      "controller_peak" : 31227904,
+      "maximum_reaped_child_peak" : 52510720
+   },
+   "runtime_artifact_count" : 19,
+   "runtime_manifest_archives" : 2,
+   "runtime_program_archives" : 6,
+   "schema" : "row-saturation-ledger-v1",
+   "source_commit" : "a8bf093",
+   "source_manifest_pins" : 142,
+   "source_readiness" : "FULL_STATIC_PASS",
+   "status" : "ANALYTIC_PROGRESS_AND_VERIFIED_EXACT_UNION_EXCLUSION",
+   "theorem_scope" : "Actual old-pair links on the fixed ordered twelve-label RBRB equality seed, retaining old edges, equal cell weights within each row, one new label, and omitted outgoing repeated-new-label xxi.",
+   "trace_complete" : true
+}
