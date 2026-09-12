@@ -1,0 +1,217 @@
+{
+  "schema": "outgoing-and-incoming-extension-ledger-v1",
+  "status": "COMPLETE_OUTGOING_AND_CYCLIC_INCOMING_EXCLUSIONS_WITH_REMAINING_CONSTRUCTIONS",
+  "report": "output/outgoing-and-incoming-extension-report.md",
+  "baseline_commit": "d0edaae",
+  "best_actual_verified_limiting_density": "5/9",
+  "counterexample_found": false,
+  "ordinary_turan_conjecture_resolved": false,
+  "complete_fixed_one_label_row_route": {
+    "closed": true,
+    "old_seed": "Fixed ordered twelve-label RBRB seed with every old edge retained.",
+    "old_weights": "All three cells in row i have equal nonnegative mass z_i; S=sum_i z_i.",
+    "new_label_count": 1,
+    "incoming_link": "Every actual legal Boolean old-pair link, including old-label loops.",
+    "outgoing_edges": "Arbitrary legal xxi, with xxx omitted.",
+    "full_compatibility": "No selected incoming pair in R^2, including loops.",
+    "notation": "delta=5S^2-W_L; D=w(R); H=3D-5S.",
+    "sharp_inequality": "delta >= (5/16)*(3D-5S)_+^2.",
+    "sharpness": "Actual empty link, R all old labels: delta=5S^2, D=3S, H=4S.",
+    "proof": "Unconditional literal support caps; fixed-structure coordinate mass removal; two-group copositive scaling.",
+    "improvement_only_filters_used": false,
+    "positive_new_mass_margin": "t[-27delta+9Ht-5t^2]; for H<=0 at most -5t^3, and for H>0 at most -t[5(t-9H/10)^2+351H^2/80].",
+    "all_zero_old_mass_covered": true,
+    "zero_new_mass": "Old nonzero homogeneous seed attains5/9.",
+    "inequality_constant_optimal": true,
+    "equality_links_classified": false,
+    "unequal_within_row_weights_closed": false,
+    "arbitrary_old_permissions_or_cooperation_closed": false,
+    "independent_of_historical_computation": false,
+    "retained_premise": "Universal incoming-link copositivity from the preceding complete route report, including its accepted computational chain."
+  },
+  "cyclic_incoming_deletion_family": {
+    "closed": true,
+    "family": "Fixed exceptional distinct seed and complete xT_iB_j link. Each xaa deletes exactly the old opposite-row successor repeat; outgoing support is any one-row set disjoint from incoming.",
+    "weights": "Arbitrary nonnegative real weights; density at positive total mass.",
+    "strictness": "Strictly below5/9 whenever all seven labels have positive weight.",
+    "permission_reduction": "Clean nonpositive marginals; a nonempty beneficial support missing a column uses the retained convex endpoint, while empty incoming support uses the retained strict one-label scalar bound; complete coverage forces all incoming in one row, dominated by canonical I=B,O=T.",
+    "canonical_numerator": "K_cyc(A)+6sUV+3sum_i b_i^2(s-t_(i+1))+3s^2U.",
+    "cubic_averaging": "A fixed cyclically invariant cubic on fixed-row-total simplices has every interior local maximum equal in value to the row-uniform point; proof uses affine Hessian orbit average and q=c=0.",
+    "uniform_deficit": "(5Q^3-9K)/(9s^3)=(6+9r)v^2+(5-24r)v+15r^2-4r+5/9>0.",
+    "boundary_premise": "Accepted arbitrary-weight six-label computational theorem.",
+    "arbitrary_alternative_old_repeat_family_closed": false
+  },
+  "complete_row_arbitrary_old_repeat_optimizer": {
+    "closed": false,
+    "fixed_permission": "Exceptional distinct old seed, all xT_iB_j, incoming exactly xB_iB_i, outgoing exactly xxT_i, no constant triples.",
+    "old_repeats": "Every old repeated permission consistent with full multiset legality.",
+    "bottom_optimizer": "Maximum of the forward and reverse directed three-cycle scores; every inward star is dominated.",
+    "initial_top_optimizer": "18 profiles with states successor, predecessor, or max(mate+predecessor-bottom,successor-bottom); forbid successive successor/predecessor.",
+    "fixed_template_count": 84,
+    "fixed_top_profile_count": 42,
+    "profile_generation": "18 no-singleton profiles on F,R,Z plus 3*8 profiles with exactly one f; either bottom cycle.",
+    "singleton_rule": "Choose Z on ties. f is needed only before a bottom label with mass>V/2, so at most one.",
+    "fixed_templates_distinct_and_legal": true,
+    "optimum_attained": true,
+    "exact_numerator": "K_D+3Phi_B+3Phi_T+6sUV+3s*sum_i b_i^2+3s^2U.",
+    "invariant_templates_excluded": 6,
+    "invariant_scope": "All F, all R, or all Z, with either bottom cycle; arbitrary nonnegative weights, strict on seven positive labels.",
+    "noninvariant_labeled_templates": 78,
+    "remaining_cyclic_orbits": 26,
+    "orbit_size": 3,
+    "full_isomorphism_quotient_claimed": false,
+    "all_Z_uniform_deficit": "(6+9r)v^2+(5-24r-9r^2)v+9r^3+15r^2-4r+5/9>0.",
+    "piecewise_maximum_averaging_claimed": false,
+    "inserted_mass_test": "For deficit Delta+a*s+b*s^2+5s^3 and Delta>=0, improvement iff R=b^2-15a>0, r=(-b+sqrt(R))/15>0, and Delta<r^2(b+10r).",
+    "actual_control": {
+      "top_weights": [
+        1,
+        1,
+        1
+      ],
+      "bottom_weights": [
+        3,
+        1,
+        2
+      ],
+      "new_weight": 4,
+      "bottom_cycle": "reverse",
+      "top_profile": [
+        "Z",
+        "Z",
+        "F"
+      ],
+      "old_distinct_numerator": 246,
+      "Phi_B": 25,
+      "Phi_T": 13,
+      "K": 1104,
+      "Q": 13,
+      "margin_9K_minus_5Q3": -1049,
+      "cyclic_comparison_K": 1086,
+      "numerator_gain": 18,
+      "strict_density_improvement": false
+    },
+    "other_incoming_supports_covered": false
+  },
+  "hard_cross_row_clone": {
+    "whole_family_closed": false,
+    "images": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "old_seed": "Fixed RBRB with every old edge retained and positive homogeneous row masses.",
+    "new_masses": "Both positive, arbitrary and unequal allowed.",
+    "links": "Arbitrary deleted sublinks of the specified full containing clones.",
+    "paired_private_loss": "pi(R_x)+theta(R_y) >= (2/3)*(D_x+D_y-3S)_+^2; coefficient sharp uniformly over positive row masses.",
+    "coupled_deficit": "E>=m[kappa(C)+(2/3)(D_x+D_y-3S)_+^2]+(alpha-m)(D_x-S)_+^2+(beta-m)(D_y-S)_+^2.",
+    "coupled_bound_valid_for_all_actual_C": true,
+    "full_mixed_support_closed": true,
+    "full_mixed_support_strict": true,
+    "full_mixed_new_only_scope": "Includes either legal new-only edge and its required empty outgoing support.",
+    "full_intersection_floor": "kappa(V)>=3S^2/2.",
+    "additional_private_bound": "Each private graph has a half-square bound; normalized kappa(V)+private(U)>=3/2+(2/5)(y-1/2)_+^2.",
+    "small_mixed_support_corollary": "T<=2S satisfies the retained distinct-clone scalar relaxation since its mixed-deficit requirement is zero; strictly nonimproving.",
+    "remaining_necessary_mixed_mass": "2S<T<3S, with proper actual C; all old cell masses positive.",
+    "separate_coefficient_points_are_templates": false,
+    "correction": "Two first-draft precision issues corrected before final audit: subtraction order after(15), and positive derivative normalization1/3."
+  },
+  "new_execution": {
+    "mathematical_allocation_opened": false,
+    "mathematical_program_invocations": 0,
+    "formula_generations": 0,
+    "enumeration_or_classifier_runs": 0,
+    "source_import_or_compilation": 0,
+    "solver_calls": 0,
+    "proof_checker_calls": 0,
+    "candidate_receiver_calls": 0,
+    "historical_replays": 0,
+    "runtime_artifacts_created": 0,
+    "cpu_or_rss_measurement": null,
+    "preparation_cost_claimed_zero": false,
+    "unused_allowance_carried_forward": false,
+    "method": "Hand proof and full independent hand review, direct source reads, metadata hashes/JSON/local-link checks, and exact-path Git commits."
+  },
+  "proof_commit": {
+    "cyclic_incoming_deletion_family": {
+      "commit": "79b6e7a",
+      "file": [
+        "work/exceptional-three-column-incoming.md",
+        "work/exceptional-three-column-incoming-review.md"
+      ]
+    },
+    "complete_row_arbitrary_repeat_optimizer": {
+      "commit": "fde5596",
+      "file": [
+        "work/exceptional-complete-row-incoming.md",
+        "work/exceptional-complete-row-incoming-review.md"
+      ]
+    },
+    "arbitrary_one_label_outgoing": {
+      "commit": "6d85b21",
+      "file": [
+        "work/row-outgoing-support-deficit.md",
+        "work/row-outgoing-support-deficit-review.md"
+      ]
+    },
+    "finite_repeat_state_reduction": {
+      "commit": "e6cabe5",
+      "file": [
+        "work/exceptional-repeat-state-reduction.md",
+        "work/exceptional-repeat-state-reduction-review.md"
+      ]
+    },
+    "hard_clone_full_mixed_support": {
+      "commit": "1b47cbb",
+      "file": [
+        "work/row-cross-row-hard-phase.md",
+        "work/row-cross-row-hard-phase-review.md"
+      ]
+    }
+  },
+  "independent_new_proof_review": "PASS for all five complete primary notes; separate final assembly review.",
+  "next_question": "Actual weights for the 26 exceptional repeat-state orbits; proper hard-clone mixed supports with2S<T<3S; other incoming supports, within-row weight changes, old permission changes, and larger cooperation.",
+  "pin_policy": "Direct new proof/review pairs and report, plus direct retained interfaces. Earlier complete evidence remains under its original pinned ledgers without replay. Excludes this ledger, final assembly review, README, and strategy to avoid cycles; final review pins all four assembled documents.",
+  "file_sha256": {
+    "ENTRY.md": "12827446f6d9bb6c137a4ce3d6745de11111122b5f2830bd7a99eb9c100aebd1",
+    "MATH-TOOL.md": "3e360a5cfe9e39027ffbbebdc595d33af1886288a58b378e2c66c4a4141c92b1",
+    "input/statement.md": "c2d59f4d2d32cca435925e6ccfe3e737ed813a3625a881d6905b4ac2faf6a69e",
+    "output/outgoing-and-incoming-extension-report.md": "3ba34a813f7754518c4e1663b59235ac91847e5f5a3f4b93ff07ec5758fda7df",
+    "output/row-route-closure-report.md": "cafa27543d3bb8fb226be0aa5d3d3f330b676d74d6e2fce3d580506d391bbd3e",
+    "work/exceptional-complete-row-incoming-review.md": "70a1b7e158be83d05e9fed61df894c8ece20a669d88ae6cf14d396c1ed351193",
+    "work/exceptional-complete-row-incoming.md": "8984e30ce4613212bd3374178737cf2f4329bee929b85c8c831633e43f48be25",
+    "work/exceptional-repeat-state-reduction-review.md": "7e8e62c453a560c77fc2d254a204a04f9f3a193816aab7a1e4265c7edd8b9731",
+    "work/exceptional-repeat-state-reduction.md": "95636791ba35c10eebdcd85f7164e4387d8e408d17fe2752e441e642e4e59cec",
+    "work/exceptional-seed-cooperation-review.md": "e208fab575c062593dcf7e625a4630b3749c4114205b4dcc44379e3d51e42bc0",
+    "work/exceptional-seed-cooperation.md": "eeda2d244db8ecc33eae49c4b7ef9fbf51172b987777d1c16e338de38eee2eff",
+    "work/exceptional-three-column-incoming-review.md": "cb77cb74e748bc0758cd01ba368c13a3e4860598573c754567f2275f521202e8",
+    "work/exceptional-three-column-incoming.md": "2eebbec291d6074f1f48fc1ac9cf9773bd4692bfe808a44790911b3ba3ec476e",
+    "work/row-cross-row-clone-review.md": "849d372df0b6b850a9e1cb2adb89b06bbc3663b5812f67489fa24ae9a508224f",
+    "work/row-cross-row-clone.md": "caeb76758b18659b8a5667126c428b7f900715ef19ca9eb572aa397def61d723",
+    "work/row-cross-row-hard-phase-review.md": "1d6c3d7a7c6c97ce7da546e6751f7ba409e18c45e4e7ac4fe01afe22807b65c8",
+    "work/row-cross-row-hard-phase.md": "d0cc2d972e3a96a23c2f81bdc7da5671fa5409528f53eeb5913f42a6350336e2",
+    "work/row-distinct-clone-outgoing-review.md": "dd4fe12879a6c7bcdd85671c8db858813cf3c718b5b55c2dbb02bfa44c32c0c1",
+    "work/row-distinct-clone-outgoing.md": "b30b87d9016f4ebcbef4a580991a2a6c71dd12d2faa85ad5fc5c6571fa028e0f",
+    "work/row-internal-factorization-review.md": "ee723b21ed7f05ffa50e7a22740f3ea8be1e0192e7b24f3bb673046215a82bba",
+    "work/row-internal-factorization.md": "1f7cb797074706cdb2cc8692d97112cdb53f9d21cc71271813b014292b4d083c",
+    "work/row-link-model.py": "2dd57647be2d0d5909e3b57ceb612ecda25eea78606e3fd2042702eef1762a17",
+    "work/row-lower-crossing-mechanism-review.md": "937f4f4837ac2c46d701546cf438168813ffb6688c96dd6015c5a9b06071920c",
+    "work/row-lower-crossing-mechanism.md": "55230cb73059967f764c67dddf60c197a0bdc3f818187b2ca6ee30ac8b307d1c",
+    "work/row-outgoing-support-deficit-review.md": "4e509c6bfafb811f5c0d6f120b1a320f0054cd518950067097db7565b58a827d",
+    "work/row-outgoing-support-deficit.md": "dfcd26c9769241e65b49bb2f6c69bbde37ffd9d5eba15567773468f4b460ff54",
+    "work/row-route-closure-ledger.json": "273f0661089d0b226f498ae0ec01c7d4bb34d2402fcc3db68362de8d8b8a0938",
+    "work/row-route-closure-report-review.md": "23c1e13cb9d239b78e8c563b57828669ae0f4e3614b6813f82420e598646b850",
+    "work/row-two-label-low-score-review.md": "de9e36a2d114d2afc156d0c1af3c76a03a8fcc58e87ab506b922f637ad7fa6e9",
+    "work/row-two-label-low-score.md": "f5c533c61bc31e94b639826e47775afd04b978c6d85ecff437f34cafafcf5dbf",
+    "work/row-two-label-outgoing-review.md": "98c2e840c36f811e93b54c7b99d416db572a3240ea698bb1e7ec9b9ecc23a202",
+    "work/row-two-label-outgoing.md": "d9fb594270a9c04027b42550002f659e640d6e0845114be75ae35e15c687a198",
+    "work/six-label-complete-review.md": "6de89fe2455c266c4c8ce157bba54ba61e565f4843946d8fa97c0cef87430046",
+    "work/six-label-complete.md": "54fde4b881bf5bc7dd02e80d2110ef11a4dcba489c9514f524bd5f681294d939"
+  },
+  "file_pin_count": 34
+}
