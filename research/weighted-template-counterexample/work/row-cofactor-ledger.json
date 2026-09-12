@@ -1,0 +1,166 @@
+{
+  "status": "UNKNOWN",
+  "scope": "Complete five-support cofactor target for arbitrary positive old row masses of the fixed RBRB twelve-label seed; one arbitrary old-pair link, all outgoing xxi omitted; unit-score cutoff uses prior checked boundary closure.",
+  "source_commit": "c868adc",
+  "source_review": "PASS",
+  "prescribed_preflight": "PASS",
+  "counterexample_found": false,
+  "new_exclusion_established": false,
+  "native_solver_invocations": 1,
+  "native_proof_checker_invocations": 0,
+  "prescribed_preflight_invocations": 1,
+  "full_formula_generations": 2,
+  "extra_mathematical_replays": 0,
+  "cnf_variables": 12478,
+  "cnf_clauses": 42117,
+  "circuit_gates": 12394,
+  "solver_seed": 6091207,
+  "solver_returncode": -25,
+  "termination": "SIGXFSZ at the 20,000,000-byte proof-file limit",
+  "trace_complete": false,
+  "trace_bytes": 20000000,
+  "route_cpu_allocation_seconds": 30,
+  "complete_command_cpu_seconds": {
+    "preflight": 0.56,
+    "pilot": 12.52,
+    "total": 13.08
+  },
+  "invocation_body_cpu_seconds": {
+    "preflight": 0.520837,
+    "pilot": 12.47318,
+    "total": 12.994017
+  },
+  "timing_scope": "Body intervals overlap complete commands and are not additional cost; external totals are at displayed precision. Read-only source/metadata review and documentation are not mathematical replays.",
+  "memory_allowance_bytes": 200000000,
+  "maximum_combined_peak_rss_upper_bytes": 80166912,
+  "workers": 1,
+  "dependency_sha256": {
+    "row-cofactor-circuit.py": "1b10d12a63e9c04e07444a20349887555608d08085f596f0412971512bb7c91a",
+    "row-link-model.py": "2dd57647be2d0d5909e3b57ceb612ecda25eea78606e3fd2042702eef1762a17",
+    "constructive-cayley.py": "732e6bf0bd50854cced715d27d53d469a646d0d54335084f98f725affd62a03b",
+    "template.py": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db",
+    "row-link-run.py": "f478da284d2ee060045f8903b81479af51a0dd2cb8442e34587009dc52752ebe"
+  },
+  "analytic_premise_sha256": {
+    "row-cofactor-preflight.md": "abf6f92e8c035e79246fc6db075fbdc9443c0d5f83581da57cc33e62ab579871",
+    "row-mass-ledger.json": "18f189c3351934be9ae0ff6c0c98207a646b8f9c37142d7c8b85d527e3aeb2cb"
+  },
+  "unexecuted_handoff": "Exact external five-support checks with certified downward-cone threshold clauses; completeness proved, practical frontier size unknown.",
+  "artifact": [
+    {
+      "file": "row-cofactor.md",
+      "bytes": 12460,
+      "sha256": "f82560edbf59c79517fa81835b6898f6c35f97d4d65f1342b38874b555296ba5"
+    },
+    {
+      "file": "row-cofactor-circuit.py",
+      "bytes": 12924,
+      "sha256": "1b10d12a63e9c04e07444a20349887555608d08085f596f0412971512bb7c91a"
+    },
+    {
+      "file": "row-cofactor-model.py",
+      "bytes": 18037,
+      "sha256": "c30bc3327fb9ed40c36bae8c44e0301703415d900e0d3350b7a1e822b5074656"
+    },
+    {
+      "file": "row-cofactor-model-review.md",
+      "bytes": 15401,
+      "sha256": "2e8ee44db7f92dcfed9a049e581fcfcf39d35c9a272240d2542af7548bc1099a"
+    },
+    {
+      "file": "row-cofactor-preflight.md",
+      "bytes": 12359,
+      "sha256": "abf6f92e8c035e79246fc6db075fbdc9443c0d5f83581da57cc33e62ab579871"
+    },
+    {
+      "file": "row-cofactor-run.py",
+      "bytes": 15877,
+      "sha256": "5b9cf49e71ba9e3a686c091b392d21ff94bd11641dfeb8c91dbcf33f892f9069"
+    },
+    {
+      "file": "row-cofactor-execution-review.md",
+      "bytes": 14419,
+      "sha256": "f35f4b72eafd7e805ed1f3f8261310c4327b8a73daf7edee99bfc415329377e0"
+    },
+    {
+      "file": "row-cofactor-preflight-circuit.py",
+      "bytes": 12924,
+      "sha256": "1b10d12a63e9c04e07444a20349887555608d08085f596f0412971512bb7c91a"
+    },
+    {
+      "file": "row-cofactor-preflight-command.log",
+      "bytes": 111,
+      "sha256": "ac2343aab169e2f66332b7072ad55f07fc293dd2c65631710065df2252767b22"
+    },
+    {
+      "file": "row-cofactor-preflight-model.py",
+      "bytes": 18037,
+      "sha256": "c30bc3327fb9ed40c36bae8c44e0301703415d900e0d3350b7a1e822b5074656"
+    },
+    {
+      "file": "row-cofactor-preflight-result.json",
+      "bytes": 17790,
+      "sha256": "8ff3922c33fb3d9afd663e353a7511cd7b5357934b70d1da8dc1088a609047ec"
+    },
+    {
+      "file": "row-cofactor-preflight-run.json",
+      "bytes": 3464,
+      "sha256": "60430268f58fd28b6dc85f4f4696024429029f1e0ea50295f3b3e08e980aa9ee"
+    },
+    {
+      "file": "row-cofactor-preflight-runner.py",
+      "bytes": 15877,
+      "sha256": "5b9cf49e71ba9e3a686c091b392d21ff94bd11641dfeb8c91dbcf33f892f9069"
+    },
+    {
+      "file": "row-cofactor-preflight.time",
+      "bytes": 753,
+      "sha256": "2b3b137a76cfc650d7c92572643a39d9543e6c5ef31b47147ca59bc1d72c2ddc"
+    },
+    {
+      "file": "row-cofactor-pilot-circuit.py",
+      "bytes": 12924,
+      "sha256": "1b10d12a63e9c04e07444a20349887555608d08085f596f0412971512bb7c91a"
+    },
+    {
+      "file": "row-cofactor-pilot-command.log",
+      "bytes": 124,
+      "sha256": "f6440544a046980e4b4c8df88de4f342bb7164b5e15b2f17363d99b1aa923d1c"
+    },
+    {
+      "file": "row-cofactor-pilot-model.py",
+      "bytes": 18037,
+      "sha256": "c30bc3327fb9ed40c36bae8c44e0301703415d900e0d3350b7a1e822b5074656"
+    },
+    {
+      "file": "row-cofactor-pilot-run.json",
+      "bytes": 8193,
+      "sha256": "bed1004b1ec9393a93bf92dc073af424d83ae7294f6912a107a31f3e4bbe646d"
+    },
+    {
+      "file": "row-cofactor-pilot-runner.py",
+      "bytes": 15877,
+      "sha256": "5b9cf49e71ba9e3a686c091b392d21ff94bd11641dfeb8c91dbcf33f892f9069"
+    },
+    {
+      "file": "row-cofactor-pilot.cnf",
+      "bytes": 705070,
+      "sha256": "d6b8d627b0d09fc2c823f2f97688a4b7cb98e93262f9eddb45d193aafd2baa2a"
+    },
+    {
+      "file": "row-cofactor-pilot.drat",
+      "bytes": 20000000,
+      "sha256": "ac9e8965cbde50579388e8afac020a7a0b9799e7efb9462f199ee5b5f1a805e4"
+    },
+    {
+      "file": "row-cofactor-pilot.log",
+      "bytes": 19786,
+      "sha256": "aec3e66861c236c6703166d6979007f9eed8efb2d307876f4a98e533e580f88d"
+    },
+    {
+      "file": "row-cofactor-pilot.time",
+      "bytes": 755,
+      "sha256": "ee3b7a4f25c8f67e8813722e8c0b703b6b8577d82ea28cce7a1e1de1dfdd08e0"
+    }
+  ]
+}

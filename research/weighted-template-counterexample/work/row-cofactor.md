@@ -55,3 +55,47 @@ set -C
 ```
 
 No result is asserted in this pre-execution section. The complete ordinary counterexample goal remains open.
+
+## Retained result
+
+The prescribed preflight passed once. The formula has 12,478 variables, 42,117 clauses, and 12,394 recorded Boolean gates. All specified controls passed, including the independent determinant/Cramer comparisons and the full literal crossing-link receiver. The [result](row-cofactor-preflight-result.json), [execution record](row-cofactor-preflight-run.json), and archived sources retain the evidence. The complete command used 0.56 CPU second; its narrower invocation body records 0.520837 second.
+
+One native pilot returned **UNKNOWN**. The solver exited with return code \(-25\), corresponding to the file-size signal, and its retained binary DRAT file is exactly 20,000,000 bytes. No SAT assignment or complete UNSAT trace was obtained. The wrapper's `censor_reason` is null because its own polling guard did not stop the process; the child's inherited file-size limit did. The launcher correctly records `trace_complete: false`, and no proof checker was invoked. The incomplete trace is historical search evidence and is not eligible for the earlier routes' checker-only recovery procedure.
+
+The [pilot record](row-cofactor-pilot-run.json) pins the 705,070-byte CNF, partial trace, native log, and archived sources. The seed shown in the actual solver log agrees with 6091207. The complete pilot command used 12.52 CPU seconds; its invocation body records 12.473180 seconds. Across the two commands the total is **13.08 complete-command CPU seconds**, within the thirty-second allocation. The overlapping body measurements total 12.994017 seconds and must not be added to the complete-command total. The largest combined peak-RSS upper bound is 80,166,912 bytes, within the 200,000,000-byte allowance. There was one preflight, one solver call, no checker, no failed mathematical preflight, and no repeated solver search. Formula construction occurred in the preflight and again for the pilot's exported CNF, as the source prescribes.
+
+| Frozen artifact | SHA-256 |
+| --- | --- |
+| Mathematical model | `c30bc3327fb9ed40c36bae8c44e0301703415d900e0d3350b7a1e822b5074656` |
+| Circuit helper | `1b10d12a63e9c04e07444a20349887555608d08085f596f0412971512bb7c91a` |
+| Launcher | `5b9cf49e71ba9e3a686c091b392d21ff94bd11641dfeb8c91dbcf33f892f9069` |
+| Preflight result | `8ff3922c33fb3d9afd663e353a7511cd7b5357934b70d1da8dc1088a609047ec` |
+| Pilot record | `bed1004b1ec9393a93bf92dc073af424d83ae7294f6912a107a31f3e4bbe646d` |
+| CNF | `d6b8d627b0d09fc2c823f2f97688a4b7cb98e93262f9eddb45d193aafd2baa2a` |
+| Incomplete DRAT trace | `ac9e8965cbde50579388e8afac020a7a0b9799e7efb9462f199ee5b5f1a805e4` |
+
+The [independent execution review](row-cofactor-execution-review.md) audits these retained artifacts without replaying the model, controls, solver, or receiver. The [artifact ledger](row-cofactor-ledger.json) supplies the full file list and hashes.
+
+The pilot does not justify an immediate larger trace cap, longer timeout, or denominator scan. The new capability is a complete, reviewed finite encoding of all old row masses in this fixed family, with an exact conversion for any satisfying assignment. Its feasibility remains unresolved. A future computation should first change the representation or establish additional sound structure that substantially reduces this arithmetic target. The ordinary counterexample objective remains open and the best verified actual limiting density is still exactly \(5/9\).
+
+## Candidate representation change
+
+An independent analytic collaborator proposed removing determinant circuitry from the SAT formula. Retain original legality, the ten row counts, the selected-score cutoff, and unconditional necessary cuts. For each returned count matrix \(A^*\), check all five cofactor supports with exact integer arithmetic outside SAT. A passing support goes to the existing exact decoder. If all five fail, the reviewed support theorem and one-/two-row bound establish that \(5J-A^*\) is copositive.
+
+Every entrywise smaller matrix \(A\le A^*\) is then safe, since for nonnegative \(z\),
+
+\[
+z^{\mathsf T}(5J-A)z
+=z^{\mathsf T}(5J-A^*)z+z^{\mathsf T}(A^*-A)z
+\ge0.
+\]
+
+One clause can therefore remove the entire certified region:
+
+\[
+\bigvee_{0\le r\le s<4}(A_{rs}>A^*_{rs}).
+\]
+
+Under the proved legal ranges, at most 74 shared nonconstant count-threshold literals are needed: five for each of four diagonal counts and nine for each of six cross counts. Each rejection adds at most ten literals. This changes the representation and preserves every strict candidate. A rejected matrix eliminates itself, so exact iteration is finite. However, the crude range bound is still \(6^4\cdot10^6=1{,}296{,}000{,}000\) profiles; there may be many incomparable maximal safe matrices. Finite termination is not a practical resource estimate.
+
+Every added clause would need a retained, independently checked exact copositivity record, in addition to a final UNSAT certificate for any completed strengthened formula. A failed support test alone would not justify a clause unless the complete support theorem's legality premises are checked. No implementation or pilot of this proposed representation belongs to the present batch, and no improved density or new exclusion is claimed.

@@ -1,0 +1,87 @@
+{
+  "status": "PASS",
+  "stage": "preflight",
+  "source_archive": [
+    {
+      "file": "row-cofactor-preflight-model.py",
+      "sha256": "c30bc3327fb9ed40c36bae8c44e0301703415d900e0d3350b7a1e822b5074656"
+    },
+    {
+      "file": "row-cofactor-preflight-circuit.py",
+      "sha256": "1b10d12a63e9c04e07444a20349887555608d08085f596f0412971512bb7c91a"
+    },
+    {
+      "file": "row-cofactor-preflight-runner.py",
+      "sha256": "5b9cf49e71ba9e3a686c091b392d21ff94bd11641dfeb8c91dbcf33f892f9069"
+    }
+  ],
+  "native_solver_invocations": 0,
+  "native_proof_checker_invocations": 0,
+  "route_cpu_allocation_seconds": 30,
+  "pilot_cpu_watchdog_seconds": 24.5,
+  "preflight_parent_cpu_limits_seconds": [
+    4,
+    5
+  ],
+  "pilot_parent_cpu_limits_seconds": [
+    5,
+    30
+  ],
+  "solver_cpu_limit_seconds": 15,
+  "solver_wall_limit_seconds": 16,
+  "checker_cpu_limit_seconds": 8,
+  "checker_wall_limit_seconds": 9,
+  "checker_maximum_consumed_pilot_cpu_seconds": 15.5,
+  "native_file_size_limit_bytes": 20000000,
+  "parent_file_size_limit_bytes": 20000000,
+  "memory_allowance_bytes": 200000000,
+  "workers": 1,
+  "memory_guard_scope": "Producer peak plus sampled native RSS while live; combined peak upper bound at boundaries.",
+  "invocation": [
+    "research/weighted-template-counterexample/work/row-cofactor-run.py",
+    "preflight"
+  ],
+  "python": "3.14.6 (main, Jun 23 2026, 15:46:31) [Clang 22.1.3 ]",
+  "model_source_sha256": "c30bc3327fb9ed40c36bae8c44e0301703415d900e0d3350b7a1e822b5074656",
+  "dependency_sha256": {
+    "row-cofactor-circuit.py": "1b10d12a63e9c04e07444a20349887555608d08085f596f0412971512bb7c91a",
+    "row-link-model.py": "2dd57647be2d0d5909e3b57ceb612ecda25eea78606e3fd2042702eef1762a17",
+    "constructive-cayley.py": "732e6bf0bd50854cced715d27d53d469a646d0d54335084f98f725affd62a03b",
+    "template.py": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db",
+    "row-link-run.py": "f478da284d2ee060045f8903b81479af51a0dd2cb8442e34587009dc52752ebe"
+  },
+  "analytic_premise_sha256": {
+    "row-cofactor-preflight.md": "abf6f92e8c035e79246fc6db075fbdc9443c0d5f83581da57cc33e62ab579871",
+    "row-mass-ledger.json": "18f189c3351934be9ae0ff6c0c98207a646b8f9c37142d7c8b85d527e3aeb2cb"
+  },
+  "resource_boundary": [
+    {
+      "phase": "before model import",
+      "aggregate_cpu_seconds": 0.0008139999999999953,
+      "combined_peak_rss_upper_bytes": 26345472
+    },
+    {
+      "phase": "after model import",
+      "aggregate_cpu_seconds": 0.01083,
+      "combined_peak_rss_upper_bytes": 29835264
+    },
+    {
+      "phase": "after prescribed preflight",
+      "aggregate_cpu_seconds": 0.5206219999999999,
+      "combined_peak_rss_upper_bytes": 48922624
+    }
+  ],
+  "result_file": "row-cofactor-preflight-result.json",
+  "result_sha256": "8ff3922c33fb3d9afd663e353a7511cd7b5357934b70d1da8dc1088a609047ec",
+  "retained_native_output": [],
+  "producer_cpu_seconds_before_export": 0.520837,
+  "reaped_child_cpu_seconds": 0.0,
+  "aggregate_cpu_seconds_before_export": 0.520837,
+  "wall_seconds_before_export": 0.5223725410178304,
+  "producer_peak_rss_bytes": 48922624,
+  "child_peak_rss_bytes": 0,
+  "combined_peak_rss_upper_bytes": 48922624,
+  "route_body_cpu_seconds_before_export": 0.520837,
+  "final_resource_guard_pass": true,
+  "measurement_scope": "Invocation body before final export; external time captures the complete command, including startup. Body and external intervals overlap and must not be added."
+}
