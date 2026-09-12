@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "source_sha256": "b9c24249b9aee63b83d1e61b4a50a1fbab2efd3017fd44981ae9908462ac1d2a",
+  "dependency_sha256": {
+    "paired-link-model.py": "23a196073166656cb9a578af7dafd2a4577b14f50085b0e0f05865d8c90349ad",
+    "row-link-model.py": "2dd57647be2d0d5909e3b57ceb612ecda25eea78606e3fd2042702eef1762a17",
+    "constructive-cayley.py": "732e6bf0bd50854cced715d27d53d469a646d0d54335084f98f725affd62a03b",
+    "template.py": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db"
+  },
+  "guarded_cardinality_controls": 96,
+  "receiver_objects": 0,
+  "old_model_receiver_replays": 0,
+  "native_solver_invocations": 0,
+  "original_variables": 2056,
+  "original_clauses": 17558,
+  "frontier_selector": 2057,
+  "cnf_variables": 3918,
+  "cnf_clauses": 23135,
+  "process_cpu_seconds_before_export": 0.036378
+}

@@ -1,0 +1,249 @@
+{
+  "status": "FROZEN_UNSAT_VERIFIED_BALANCED_BOUNDARY",
+  "scope": "Fixed twelve-label RBRB unit-weight seed and all old edges retained; Wx=Wy=80, equal positive new weights, omitted xxx/xxy/xyy/yyy. The strengthened proof excludes B>=27 conditional on the recorded finite bound premises, checked single-link maximum, and reviewed analytic cuts and label-exchange symmetry.",
+  "candidate_template": null,
+  "best_verified_limiting_density": "5/9",
+  "mathematical_preflight_invocations": 2,
+  "native_solver_invocations": 2,
+  "native_proof_checker_invocations": 1,
+  "mathematical_replays": 0,
+  "independent_review_mathematical_invocations": 0,
+  "initial_status": "UNKNOWN_SIGXFSZ_INCOMPLETE_TRACE",
+  "strengthened_status": "UNSAT_VERIFIED",
+  "budget": {
+    "aggregate_cpu_seconds": 20,
+    "memory_bytes": 200000000,
+    "native_file_size_bytes": 20000000,
+    "workers": 1
+  },
+  "external_timing": [
+    {
+      "file": "paired-link-preflight.time",
+      "real": "0.31",
+      "user": "0.11",
+      "sys": "0.04"
+    },
+    {
+      "file": "paired-link-pilot.time",
+      "real": "5.89",
+      "user": "5.90",
+      "sys": "0.26"
+    },
+    {
+      "file": "paired-link-strengthened-preflight.time",
+      "real": "0.18",
+      "user": "0.08",
+      "sys": "0.03"
+    },
+    {
+      "file": "paired-link-strengthened-pilot.time",
+      "real": "6.97",
+      "user": "6.96",
+      "sys": "0.30"
+    }
+  ],
+  "complete_command_cpu_seconds_at_displayed_precision": "13.68",
+  "internal_aggregate_cpu_seconds_before_export_rounded": "13.458090",
+  "timer_scope": "Four complete mathematical commands including native solver/checker and monitor children. Body intervals are narrower. Metadata inspection, note writing, and commit assembly are not mathematical invocations and are not included in these timers.",
+  "combined_peak_rss_upper_bytes": 110051328,
+  "primary_edge_variables": 192,
+  "legality_clauses": 602,
+  "original_formula": {
+    "variables": 2056,
+    "clauses": 17558,
+    "status": "UNKNOWN",
+    "incomplete_trace_bytes": 20000000
+  },
+  "strengthened_formula": {
+    "variables": 3918,
+    "clauses": 23135,
+    "selector": 2057,
+    "original_clause_prefix_unchanged": true,
+    "status": "UNSAT_VERIFIED",
+    "complete_trace_bytes": 7582445
+  },
+  "preflight": {
+    "literal_symbolic_four_multisets": 2380,
+    "literal_receiver_objects": 3,
+    "literal_receiver_four_multisets": 7140,
+    "guarded_cardinality_controls": 96,
+    "old_receiver_replays_in_strengthened_preflight": 0
+  },
+  "seed_provenance": {
+    "requested": [
+      2026091204,
+      2026091205
+    ],
+    "displayed_effective_in_both_solver_logs": 2000000000,
+    "note": "Retained command seed values are requests; the logs do not establish distinct effective random seeds."
+  },
+  "source_dependency": {
+    "paired-link-model.py": "23a196073166656cb9a578af7dafd2a4577b14f50085b0e0f05865d8c90349ad",
+    "row-link-model.py": "2dd57647be2d0d5909e3b57ceb612ecda25eea78606e3fd2042702eef1762a17",
+    "constructive-cayley.py": "732e6bf0bd50854cced715d27d53d469a646d0d54335084f98f725affd62a03b",
+    "template.py": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db",
+    "row-link-run.py": "f478da284d2ee060045f8903b81479af51a0dd2cb8442e34587009dc52752ebe"
+  },
+  "analytic_premise": {
+    "paired-link-frontier.md": "48769fb7888128d9f27a5daa0374ed3878881eb1a3a8f6c3a97c7fdfede888a2",
+    "paired-link-strengthening-review.md": "df89824a299523b0013d77ffa98e1efba866756eb0c03fe059e620ccc008639a",
+    "row-link-ledger.json": "e0a51333745e91c1d9dd9ce8607533544fdefd265f71284b16006eea9436dcc7",
+    "finite-bound-transfer.md": "b1c019851491c01d8a28ba35bb3b04ecdb95f8df5de7167e404e2a99edc94271"
+  },
+  "initial_review_handoff": "The adapter static review was saved completely. The launcher static PASS was delivered in a collaboration message before the reviewer service limit, and the root retained that handoff in paired-link.md without altering the independent original preflight review.",
+  "artifact": {
+    "paired-link-execution-review.md": {
+      "bytes": 6642,
+      "sha256": "90367ff54d335823a1eb93c8772986cf1ba9f40a88ffb196b6e32854c9d60a2e"
+    },
+    "paired-link-frontier.md": {
+      "bytes": 12168,
+      "sha256": "48769fb7888128d9f27a5daa0374ed3878881eb1a3a8f6c3a97c7fdfede888a2"
+    },
+    "paired-link-model.py": {
+      "bytes": 7131,
+      "sha256": "23a196073166656cb9a578af7dafd2a4577b14f50085b0e0f05865d8c90349ad"
+    },
+    "paired-link-pilot-command.log": {
+      "bytes": 113,
+      "sha256": "8c4f7924552aa87de006f30e9078fe2dfb7a9da1ad13b011e1c75a73f7565fb7"
+    },
+    "paired-link-pilot-model.py": {
+      "bytes": 7131,
+      "sha256": "23a196073166656cb9a578af7dafd2a4577b14f50085b0e0f05865d8c90349ad"
+    },
+    "paired-link-pilot-run.json": {
+      "bytes": 10776,
+      "sha256": "4899d7dfc74d6f7355f7462c56f1105fbcbd30efdcf280c863f73ae4b8999225"
+    },
+    "paired-link-pilot-runner.py": {
+      "bytes": 7474,
+      "sha256": "871198d0e97991982475d1e1fd58cdc777c54acf37db7089939b4831dbac93ea"
+    },
+    "paired-link-pilot.cnf": {
+      "bytes": 294253,
+      "sha256": "f8068a2ad4fa80b50a605e4dc98b0a1f8b2075f1363f735c7acb5b6c06c8d6fb"
+    },
+    "paired-link-pilot.drat": {
+      "bytes": 20000000,
+      "sha256": "db20b37cbd1bc3af38eb9fe3b87f38b5aae71a3aa72d8c5ab0e56307c2a1776b"
+    },
+    "paired-link-pilot.log": {
+      "bytes": 21395,
+      "sha256": "0a5852c003ada75ee662520493b4e53343cef0b8c3944bd415ce499eace63c97"
+    },
+    "paired-link-pilot.time": {
+      "bytes": 753,
+      "sha256": "8b6a8a10063b0c655b70b8f0768bdc9380c73dca3ae218f45f6c456814998e5f"
+    },
+    "paired-link-preflight-command.log": {
+      "bytes": 111,
+      "sha256": "9a3f2b3532222d0d550b9fa28129abe28c4f3169456a8e114a7f144dbab2a12f"
+    },
+    "paired-link-preflight-model.py": {
+      "bytes": 7131,
+      "sha256": "23a196073166656cb9a578af7dafd2a4577b14f50085b0e0f05865d8c90349ad"
+    },
+    "paired-link-preflight-result.json": {
+      "bytes": 62453,
+      "sha256": "e49b05a36b6cf2db224f4029a23c2af21bcfa51adc10743ed9f152f25f14653e"
+    },
+    "paired-link-preflight-run.json": {
+      "bytes": 1809,
+      "sha256": "0d86804589df9fecf5da7e2b5641c175ba4c91f79f7bd0d3dd7e57656c8685fe"
+    },
+    "paired-link-preflight-runner.py": {
+      "bytes": 7474,
+      "sha256": "871198d0e97991982475d1e1fd58cdc777c54acf37db7089939b4831dbac93ea"
+    },
+    "paired-link-preflight.md": {
+      "bytes": 24562,
+      "sha256": "3b79934d61a228b9e2475a5388ae128ae237f6ccb3a06068cb3533349c16d572"
+    },
+    "paired-link-preflight.time": {
+      "bytes": 753,
+      "sha256": "92a9f39e7ff29516d2e1cc07f492914045ba8beb33915af43425892127453d6f"
+    },
+    "paired-link-run.py": {
+      "bytes": 7474,
+      "sha256": "871198d0e97991982475d1e1fd58cdc777c54acf37db7089939b4831dbac93ea"
+    },
+    "paired-link-strengthened-model.py": {
+      "bytes": 5561,
+      "sha256": "b9c24249b9aee63b83d1e61b4a50a1fbab2efd3017fd44981ae9908462ac1d2a"
+    },
+    "paired-link-strengthened-pilot-check.log": {
+      "bytes": 461,
+      "sha256": "2fe932ff23f7189ba5c0b282a3e2407792d92021fcde884bc8659f64f57ae5f6"
+    },
+    "paired-link-strengthened-pilot-command.log": {
+      "bytes": 122,
+      "sha256": "50bd8ddb875ce5637c4f8f3891d357d99c75a9f75aefee040c3942d1091fe725"
+    },
+    "paired-link-strengthened-pilot-model.py": {
+      "bytes": 5561,
+      "sha256": "b9c24249b9aee63b83d1e61b4a50a1fbab2efd3017fd44981ae9908462ac1d2a"
+    },
+    "paired-link-strengthened-pilot-run.json": {
+      "bytes": 12433,
+      "sha256": "a37d42005af47f26ad2f5f50b4a4b7d4e68f0ac106659e041ef9fbe8cd377abb"
+    },
+    "paired-link-strengthened-pilot-runner.py": {
+      "bytes": 8100,
+      "sha256": "681d6880e8d1d2afd1c569cc39ce48502e200a3ce87fa6dc216c8d02de7e237e"
+    },
+    "paired-link-strengthened-pilot.cnf": {
+      "bytes": 395818,
+      "sha256": "8071779563f5fb2519080f72c3318e09baa9971d4bce438d620b8407af5d6a98"
+    },
+    "paired-link-strengthened-pilot.drat": {
+      "bytes": 7582445,
+      "sha256": "a57392a803e096f2ce99d6c7f489b2c01f3b5ec6658bb041b914cf50ff5fb03a"
+    },
+    "paired-link-strengthened-pilot.log": {
+      "bytes": 19055,
+      "sha256": "8e78ecca70d92969d594098722749bd07ebc72e1e699640bf76473b25ad4f43e"
+    },
+    "paired-link-strengthened-pilot.time": {
+      "bytes": 753,
+      "sha256": "f8b9f41a13c6ca1fca36161eb6e4a1ec76045fef441025721360c5b4060ab980"
+    },
+    "paired-link-strengthened-preflight-command.log": {
+      "bytes": 123,
+      "sha256": "8c78ecf1546f5ecbe971adb036d5726519ab3f351b56bdb477c8e6a50d56799c"
+    },
+    "paired-link-strengthened-preflight-model.py": {
+      "bytes": 5561,
+      "sha256": "b9c24249b9aee63b83d1e61b4a50a1fbab2efd3017fd44981ae9908462ac1d2a"
+    },
+    "paired-link-strengthened-preflight-result.json": {
+      "bytes": 831,
+      "sha256": "4ef882103b472eb94e218681dbbc51ec8cea00af467208eb4e0862a1b5b59974"
+    },
+    "paired-link-strengthened-preflight-run.json": {
+      "bytes": 2470,
+      "sha256": "68a4bcfb5acfe705a27356b0cf8e7428d90d75defe6b5662a8b63e12d932ad9c"
+    },
+    "paired-link-strengthened-preflight-runner.py": {
+      "bytes": 8100,
+      "sha256": "681d6880e8d1d2afd1c569cc39ce48502e200a3ce87fa6dc216c8d02de7e237e"
+    },
+    "paired-link-strengthened-preflight.time": {
+      "bytes": 753,
+      "sha256": "e5fc3fd1f7ebd6e7edb1247746c5a3b493c36c52702ffd71fdee35b25ac6bdd1"
+    },
+    "paired-link-strengthened-run.py": {
+      "bytes": 8100,
+      "sha256": "681d6880e8d1d2afd1c569cc39ce48502e200a3ce87fa6dc216c8d02de7e237e"
+    },
+    "paired-link-strengthening-review.md": {
+      "bytes": 16494,
+      "sha256": "df89824a299523b0013d77ffa98e1efba866756eb0c03fe059e620ccc008639a"
+    },
+    "paired-link.md": {
+      "bytes": 15611,
+      "sha256": "273861119a12598e49c1f68be852cabcbc2937257abf6bea6045ef5729d121ef"
+    }
+  },
+  "independent_execution_review": "paired-link-execution-review.md"
+}
