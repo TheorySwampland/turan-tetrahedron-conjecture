@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "scope": "Two analytic family exclusions and nine fixed exact examples; no weight or orientation campaign.",
+  "allocation_process_cpu_seconds": 5,
+  "allocation_memory_bytes": 200000000,
+  "workers": 1,
+  "failed_invocations": 0,
+  "censored_invocations": 0,
+  "attempt": [
+    {
+      "role": "producer",
+      "status": "PASS",
+      "source": "distinct-insertion-frontier.py",
+      "source_sha256": "ae8a6933384e7731ca6a9f78483c7a7071700f6f6538cc91416835adfbe70165",
+      "result": "distinct-insertion-frontier-result.json",
+      "result_sha256": "9618a5a22d59b4b507587291d8fb74a69ba5df9461d7b6a2e4d11f2782b291f2",
+      "command": "UV_CACHE_DIR=/private/tmp/weighted-template-uv-cache PYTHONPYCACHEPREFIX=/private/tmp/turan-pycache /usr/bin/time -l uv run --no-project python research/weighted-template-counterexample/work/distinct-insertion-frontier.py",
+      "soft_cpu_limit_seconds": 2,
+      "hard_cpu_limit_seconds": 3,
+      "process_cpu_before_export_seconds": 0.050488,
+      "body_wall_before_export_seconds": 0.04382895800517872,
+      "peak_rss_before_export_bytes": 28459008,
+      "external_wrapper": {
+        "user_seconds_reported_to_0_01": 0.05,
+        "system_seconds_reported_to_0_01": 0.01,
+        "wall_seconds_reported_to_0_01": 0.07,
+        "maximum_rss_bytes": 28901376
+      },
+      "scope": "Seven pair-star fixtures and two internal coalitions. Nine literal minimum-repair calculations, full original receivers on 3105 multisets, grouped pullbacks, four prescribed transfers and a repeated dominator."
+    },
+    {
+      "role": "independent_review",
+      "status": "PASS",
+      "source": "distinct-insertion-frontier-review.py",
+      "source_sha256": "12a1d0178c461a2de3120ad28b944d2508899435805e01c06419d3909567002d",
+      "result": "distinct-insertion-frontier-review.json",
+      "result_sha256": "8e2f0d3b6b819787bd17c3efa2e4a4eeb8a8bdb168d0201dd03bf6b56ea92260",
+      "command": "PYTHONDONTWRITEBYTECODE=1 UV_CACHE_DIR=/tmp/uv-cache /usr/bin/time -l uv run --no-project python research/weighted-template-counterexample/work/distinct-insertion-frontier-review.py",
+      "hard_cpu_limit_seconds": 1,
+      "process_cpu_before_export_seconds": 0.041557,
+      "body_wall_before_export_seconds": 0.03452370798913762,
+      "peak_rss_before_export_bytes": 26034176,
+      "external_wrapper": {
+        "user_seconds_reported_to_0_01": 0.04,
+        "system_seconds_reported_to_0_01": 0.00,
+        "maximum_rss_bytes": 26132480
+      },
+      "scope": "31 receiver occurrences and 8604 multiset checks, or 18 unique weight-and-edge certificates and 4743 multisets; no hitting-set rerun."
+    }
+  ],
+  "measured_process_cpu_subtotal_before_exports_seconds": 0.092045,
+  "configured_hard_cpu_limit_sum_seconds": 4,
+  "timing_scope": "Process counters include startup through their finally measurement. JSON export and teardown follow. External reports cover each wrapper command at hundredth-second CPU precision. These are distinct timing scopes, not additive measurements.",
+  "failure_record_scope": "CPU limits are installed before substantive imports. The bottom try/finally record applies after imports and state initialization; no claim is made that it would record earlier import failures. None occurred.",
+  "analytical_review_execution": "No mathematical execution in the proof derivation or second analytic challenge.",
+  "prior_files_modified": false
+}

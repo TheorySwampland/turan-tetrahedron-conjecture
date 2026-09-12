@@ -1,0 +1,84 @@
+{
+  "status": "PASS",
+  "failure": [],
+  "record": [
+    {
+      "name": "spoke_positive_to_six_groups",
+      "delta_K": 33,
+      "margin": -1814
+    },
+    {
+      "name": "common_positive_to_equal_endpoints",
+      "delta_K": 21,
+      "margin": -1922
+    },
+    {
+      "name": "branch_tie",
+      "delta_K": 6,
+      "margin": -1647
+    },
+    {
+      "name": "balanced_multiple_targets",
+      "delta_K": -51,
+      "margin": -459
+    },
+    {
+      "name": "lighter_second_endpoint",
+      "delta_K": 24,
+      "margin": -1485
+    },
+    {
+      "name": "cross_pair_common",
+      "delta_K": -18,
+      "margin": -490
+    },
+    {
+      "name": "cross_pair_spoke",
+      "delta_K": 48,
+      "margin": -2237
+    },
+    {
+      "name": "mixed_internal_repeats_and_distinct",
+      "delta_K": -111,
+      "strict_change_upper_bound": "-69/5",
+      "margin": -999
+    },
+    {
+      "name": "three_internal_cycles",
+      "delta_K": -279,
+      "strict_change_upper_bound": "-63",
+      "margin": -2511
+    }
+  ],
+  "source_sha256": "12a1d0178c461a2de3120ad28b944d2508899435805e01c06419d3909567002d",
+  "primary_source_sha256": "ae8a6933384e7731ca6a9f78483c7a7071700f6f6538cc91416835adfbe70165",
+  "primary_result_sha256": "9618a5a22d59b4b507587291d8fb74a69ba5df9461d7b6a2e4d11f2782b291f2",
+  "dependency_sha256": {
+    "double-insertion-check.py": "36b1e84b52bb8ec63c85309a014a8f19340d3fe9480416f27919394d5ac195f7",
+    "double-insertion.md": "ce515f452d71e30ac43778ab1673d9e9709fbcec6c330d53ab0a45dec550458f",
+    "template.py": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db",
+    "six-label-complete.md": "54fde4b881bf5bc7dd02e80d2110ef11a4dcba489c9514f524bd5f681294d939",
+    "baseline-neighborhood.md": "f7d5e5d945f4976bebfd63134841a24535e65e60b2a44d86a98d0ce6c075b1bc"
+  },
+  "counts": {
+    "receiver_occurrences": 31,
+    "four_multiset_occurrences": 8604,
+    "pair_cover_rows": 11,
+    "pullback_positions": 817,
+    "repair_records": 9,
+    "transfer_records": 4,
+    "repeated_dominators": 1
+  },
+  "unique_certificate_count": 18,
+  "unique_four_multiset_count": 4743,
+  "scope": "Nine named fixtures, saved repair feasibility and clause counts, formula optimality for seven fans, two internal quantitative bounds, pullbacks and prescribed transfers. No hitting-set solver or campaign replay.",
+  "process_cpu_before_export": 0.041557,
+  "body_wall_before_export": 0.03452370798913762,
+  "peak_rss_bytes": 26034176,
+  "resource_limits": {
+    "hard_cpu_seconds": 1,
+    "memory_ceiling_bytes": 200000000,
+    "workers": 1
+  },
+  "timing_scope": "Total process CPU through finally measurement; excludes subsequent JSON export and teardown. Imports before the main guard are outside its failure recorder."
+}
