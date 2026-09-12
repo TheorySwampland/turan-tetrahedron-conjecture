@@ -73,4 +73,38 @@ set -C
 
 The [static source review](row-completion-source-review.md) checks the completion helper, worker, controller, and prescribed delta controls. The new covering inequality has a separate [hand review](row-triple-cover-review.md). These reviews use source inspection and hand reasoning, with syntax parsing only; they do not execute the mathematical program. A missing parenthesis was corrected before any mathematical preflight.
 
-No delta preflight or completion pilot has yet been executed. The best actual verified limiting density remains exactly \(5/9\); the full ordinary counterexample objective is still open.
+The delta preflight passed and the single pilot completed its prescribed 128 profiles. No counterexample was obtained. The best actual verified limiting density remains exactly \(5/9\); the full ordinary counterexample objective is still open.
+
+## Retained execution
+
+The preflight checked the unchanged 3,963-clause prefix and the 45 new clauses, all nine covering triples and their 27-pair partition, 180 new-clause truth values, five hand addition controls, and the two score-boundary controls. It made five completion calls, with 107 independent accepted-step/endpoint canonical checks and 218 final omitted-addition checks. All five final links were independently certified non-improving. No old arithmetic suite or native backend calibration was rerun; there was no historical cone-certificate replay or literal-receiver invocation.
+
+| Preflight link | Initial unit score | Completed unit score | Added pair |
+| --- | ---: | ---: | ---: |
+| Empty | 0 | 77 | 41 |
+| Crossing rows 0/2 | 18 | 54 | 18 |
+| Crossing rows 1/3 | 18 | 66 | 25 |
+| First prior profile | 55 | 73 | 9 |
+| Last prior profile, with 127 prior clauses | 53 | 61 | 4 |
+
+The pilot returned 128 SAT assignments. All 128 completed anchors were legal and passed the independent exact cone checker; the controller rechecked their certificates and monotone provenance. It accepted 593 pair additions, and 126 anchors had strictly larger unit score after completion. Raw scores ranged from 45 to 71, completed scores from 59 to 77. Their score sums were 7,561 and 8,661, a gain of 1,100. This is direct evidence that completion enlarges the certified region for most sampled raw anchors. It does not estimate the complete feasible frontier or guarantee a shorter complete search.
+
+All 128 SAT calls finished before their corresponding cuts were added. After the final cut, the profile cap stopped the worker without another solve. The final CNF has 1,188 variables and 4,136 clauses, exactly the 4,008 base clauses followed by 128 independently certified cone clauses. It has no terminal SAT or UNSAT answer. No final CaDiCaL call, proof trace, proof checker, or positive candidate export was produced. The worker exited normally with code zero and no censor reason; all started/completed solve, completion, and cut counters reconcile.
+
+| Complete mathematical command | CPU second | Overlapping body CPU second |
+| --- | ---: | ---: |
+| Delta preflight | 0.45 | 0.404699 |
+| Completion pilot, including controller audit | 3.67 | 3.627075 |
+| Total | **4.12** | **4.031774** |
+
+The intervals overlap and are not added. The recorded invocation-body combined peak-RSS upper bound is 76,939,264 bytes. Adding the external timer's 39,174,144-byte process peak to the recorded 37,928,960-byte child peak gives the conservative complete-command upper bound 77,103,104 bytes. Both are below the allocation. No environment setup was needed. There was one MiniSat instance and 128 solver calls in the pilot, zero in the preflight, one external worker process, three full formula generations across the two stages, and no retry. The independent static and execution reviewers did not rerun the mathematics.
+
+The preceding pilot's complete command cost 1.50 CPU seconds for its 128 raw-anchor profiles, compared with 3.67 here. The anchors and clause sequences differ, so these are observed costs of the two retained campaigns, not a controlled measure of total-search speed. The five fixed preflight inputs and the 128 within-profile comparisons demonstrate the enlargement effect directly. A global efficiency claim remains unproved.
+
+The [execution audit](row-completion-execution-review.md) checks source identities, counters, provenance, resources, and exact CNF assembly from the retained records. The [ledger](row-completion-ledger.json) pins the artifact set. Sources did not change between preflight and pilot.
+
+## Next decision
+
+The new [pair and saturated-star constraints](row-count-geometry.md) expose specific incompatibilities between row-count entries that the current aggregate cuts omit. They follow from original legality and are already proved; adding them to a subsequent encoding would preserve all strict candidates. This is a concrete further representation change to assess before extending the profile campaign. Their effect on SAT propagation or on the number of independently certified anchors has not been measured.
+
+This batch establishes neither that the full count target is empty nor that the collected structural inequalities suffice for copositivity. The original exact five-support criterion remains the complete constructive test for the unresolved family. No second native campaign or larger profile cap is part of this recorded execution.

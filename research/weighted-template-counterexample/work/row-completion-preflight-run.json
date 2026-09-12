@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "stage": "preflight",
+  "source_archive": [
+    {
+      "file": "row-completion-preflight-completion.py",
+      "sha256": "fdabfff206255abdc083bbae369390f2a708c3526261bf7221adcc210014996c"
+    },
+    {
+      "file": "row-completion-preflight-completion-worker.py",
+      "sha256": "cfecf5dfa4e4d83ec1ed1e325ce3038ab6c36ab04041cffaccd1552bb71a481d"
+    },
+    {
+      "file": "row-completion-preflight-completion-preflight.py",
+      "sha256": "87bf82c3022009868236bc88e1f278b2de28a87910e9fe245afa2b513ed7dc75"
+    },
+    {
+      "file": "row-completion-preflight-completion-run.py",
+      "sha256": "063d58e11af5474ceed6bc37761745dae846069a82e6362b7d6b316027b39edb"
+    }
+  ],
+  "native_proof_checker_invocations": 0,
+  "route_cpu_allocation_seconds": 40,
+  "pilot_cpu_watchdog_seconds": 30.5,
+  "memory_allowance_bytes": 200000000,
+  "file_limit_bytes": 20000000,
+  "worker_limit": 1,
+  "profile_limit": 128,
+  "worker_cpu_limit_seconds": 15,
+  "worker_wall_limit_seconds": 16,
+  "invocation": [
+    "research/weighted-template-counterexample/work/row-completion-run.py",
+    "preflight"
+  ],
+  "python": "3.14.6 (main, Jun 23 2026, 15:46:31) [Clang 22.1.3 ]",
+  "source_manifest_sha256": "8c3f8967e9bafd00bc5e219ed27a6b3d8b2d3e984193165681f2c2c9e82b65df",
+  "runtime": {
+    "python-sat": "1.9.dev15",
+    "six": "1.17.0",
+    "pysolvers_sha256": "fd8ef9f882ef51d27e6ed727574b1ddb361d798d2b4f37072f4b26a4233bf3d7",
+    "solvers_source_sha256": "253654d8efabae650a0d136ad2f2e6d30b57206b1fb70846c714197468a28f7e"
+  },
+  "boundary": [
+    {
+      "phase": "sources checked",
+      "cpu_seconds": 0.013686999999999998,
+      "combined_peak_rss_upper_bytes": 32210944
+    },
+    {
+      "phase": "preflight completed",
+      "cpu_seconds": 0.40451899999999996,
+      "combined_peak_rss_upper_bytes": 38436864
+    }
+  ],
+  "strict_control_candidates": [],
+  "result_file": "row-completion-preflight-result.json",
+  "result_sha256": "ce3908a9d7ea6cbdf936337249757f025aec696f6d939a2b859291e6e5ab8b82",
+  "retained_output": [],
+  "native_process_launches": 0,
+  "producer_cpu_seconds_before_export": 0.404699,
+  "reaped_child_cpu_seconds": 0.0,
+  "aggregate_cpu_seconds_before_export": 0.404699,
+  "wall_seconds_before_export": 0.435842499951832,
+  "combined_peak_rss_upper_bytes": 38436864,
+  "final_resource_guard_pass": true,
+  "measurement_scope": "Invocation body before final export; external command timers overlap this interval and are not additional CPU."
+}
