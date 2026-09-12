@@ -9,7 +9,7 @@
   "native_solver_invocations": 1,
   "native_proof_checker_invocations": 2,
   "censored_proof_checker_invocations": 1,
-  "mathematical_replays": 0,
+  "mathematical_model_replays": 0,
   "independent_review_mathematical_invocations": 0,
   "budget": {
     "initial_aggregate_cpu_seconds": 16,
