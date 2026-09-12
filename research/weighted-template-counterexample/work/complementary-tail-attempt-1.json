@@ -1,0 +1,18 @@
+{
+  "status": "resource-limit initialization failure before any mathematical check",
+  "source_sha256_before_platform_fix": "0b1b5f10e2aa094f0f6f76cdb3323cc21920a99d6e76d79a1a5c928f5a945a4a",
+  "frozen_initial_source": "complementary-tail-attempt-1.py",
+  "exact_command": "UV_CACHE_DIR=/private/tmp/weighted-template-uv-cache PYTHONPYCACHEPREFIX=/private/tmp/turan-pycache uv run --no-project research/weighted-template-counterexample/work/complementary-tail-check.py",
+  "command_working_directory": "/Users/Reiko/Project/Research/turan-tetrahedron-conjecture",
+  "exception": "ValueError: current limit exceeds maximum limit",
+  "operation": "resource.setrlimit(resource.RLIMIT_AS, (200*1024**2, 200*1024**2))",
+  "exit_code": 1,
+  "tool_reported_wall_seconds_rounded": 0.1,
+  "process_cpu_seconds": null,
+  "peak_rss_bytes": null,
+  "cpu_limit_installed_before_failure": true,
+  "conservative_cpu_budget_charge_seconds": 1,
+  "budget_charge_qualification": "The one-second amount is an accounting allowance, not a measured process CPU time. It conservatively rounds up the entire visible tool call's 0.1-second wall-time report for this single-worker failed launch. The successful mathematical run separately measured 0.028587 CPU seconds before export, so the combined conservative charge is 1.028587 seconds, below the five-second allocation. No exact total process CPU measurement is claimed.",
+  "resource_note": "No mathematical identities, fixtures, receiver calls, or imports of the receiver had run. The five-second CPU limit was installed immediately before the unsupported address-space limit. Per-process CPU/RSS were not exported by this failed startup. The successful version retains the CPU cap and checks measured peak RSS against 200 MiB.",
+  "mathematical_execution_count": 0
+}
