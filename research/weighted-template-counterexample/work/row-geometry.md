@@ -4,7 +4,7 @@
 
 This continuation adds the [proved joint-pair and fixed saturated-star implications](row-count-geometry.md) to the fixed RBRB row-mass link model. It also imports the 128 independently certified cones from the [preceding completion pilot](row-completion.md), so those already excluded regions stay excluded. The ordinary tetrahedron-free counterexample objective remains open; the best actual verified limiting density remains exactly \(5/9\).
 
-The constructive family is unchanged: fixed old edges on twelve labels, arbitrary positive masses equal within each of four rows, one old-pair link, and no outgoing repeated edges \(xxi\). The exact five-support certificate and positive-integer template conversion remain the final constructive test. No count matrix without a legal primary realization is a candidate.
+The constructive family is unchanged: fixed old edges on twelve labels, arbitrary positive masses equal within each of four rows, one old-pair link, and no outgoing repeated edges \(xxi\). The previously closed score-80 boundary leaves the unchanged unit-score cutoff \(W\le79\). The exact five-support certificate and positive-integer template conversion remain the final constructive test. No count matrix without a legal primary realization is a candidate.
 
 ## Encoding
 
@@ -56,4 +56,32 @@ set -C
 
 ## Status
 
-Allocation and source review precede execution. Actual outcomes and resource measurements will be appended after the single admitted campaign. No result is inferred from the expected formula sizes or planned profile count.
+The [source review](row-geometry-source-review.md) passed before source commit `9fa80af`. The single delta preflight passed, and the single pilot exited normally with `PROFILE_LIMIT`. No counterexample was obtained. The final formula remains undecided.
+
+## Retained execution
+
+The preflight checked all 198 pair and seven star controls, including 13,735 synthetic clause truth values and 205 direct-predicate comparisons. It verified all 128 historical mappings and the old replay, then completed the seven actual compatibility calls. All five old maximal finals stayed unchanged. The first and last historical raw links reproduced their complete records, with scores 55 to 73 and 68 to 71 and nine and two additions respectively. No historical support arithmetic, omitted-bit maximality suite, native calibration, positive decoder, or receiver was rerun.
+
+The pilot began from the 4,203-clause initial formula and returned 128 new SAT profiles. All completed anchors passed the exact independent cone checker, and the controller rechecked each new certificate and both endpoint assignments. The run accepted 390 pair additions and strictly increased 123 unit scores. Raw scores ranged from 50 to 68 and final scores from 57 to 74; their sums were 7,463 and 8,157, a gain of 694. These are within-profile completion comparisons, not evidence about the entire remaining frontier.
+
+The 128 new cuts were all logged and added, alongside the 128 cached premises. New and historical cut clauses are distinct; no irredundancy or incomparability claim is made. The final replay contains 1,188 variables and 4,331 clauses: structural base, cached cones, then new cones in exact stream order. The 128th cut followed the 128th SAT result, and the cap stopped execution without another solve. Thus there is no terminal feasibility answer for that replay. No CaDiCaL call, proof trace, DRAT check, positive support, or candidate export occurred.
+
+The worker exited with code zero and no censor reason. Started/completed solve and completion counters and logged/added cut counters all equal 128. It used one MiniSat instance and one external worker process. The two stages generated the formula three times in total; there were seven preflight and 128 worker completion calls, and 128 worker plus 128 controller certificate checks. Cached support arithmetic was not replayed. Source and execution reviewers inspected the evidence without mathematical reruns.
+
+| Complete command | CPU second | Overlapping body CPU second |
+| --- | ---: | ---: |
+| Geometry delta preflight | 0.23 | 0.177195 |
+| Seeded geometry pilot and controller audit | 3.88 | 3.832671 |
+| Total | **4.11** | **4.009866** |
+
+The measured intervals overlap and are not added. The invocation-body combined peak-RSS upper bound was 77,561,856 bytes. The external pilot peak of 39,288,832 bytes plus the recorded child peak of 38,420,480 bytes gives a conservative complete-command upper bound of 77,709,312 bytes. Both fit the allocation. No setup, failed preflight, resource interruption, or retry was needed.
+
+The preceding completion pilot cost 3.67 CPU seconds; this pilot cost 3.88. The changed structural clauses and 128 cached premises alter the sampled anchors and subsequent cut sequence. This campaign demonstrates working clause integration and exact reuse of prior work, but does not isolate their effect on propagation or establish a complete-search speedup. The retained 256 cones do not estimate the size of an irredundant frontier.
+
+The [execution review](row-geometry-execution-review.md) checks the retained identities, counts, resources, and CNF assembly. The [ledger](row-geometry-ledger.json) pins the artifacts. Sources remained unchanged between preflight and pilot.
+
+## Next decision
+
+The [new structural frontier](row-star-frontier.md) supplies a further necessary reduction: improving links have total diagonal count at most 16, with selected negative triple sum at most 11 or minimal negative four-support sum at most 15. The latter two bounds depend on the negative support and cannot be imposed on every support as unconditional count cuts. The remaining eleven star clauses also follow from legality. Encoding the global bound 16 requires a deliberate completion-guard update and a focused delta check; it must not be silently appended to the current base while retaining incompatible direct guards.
+
+The smaller-diagonal strata remain the unresolved mathematical obstacle. A larger repeat of this same profile campaign is not justified by unused allocation alone. The new diagonal-loss theorem gives a concrete structural change to assess before another computation. Neither this pilot nor the theorem settles the full ordinary counterexample objective.

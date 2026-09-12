@@ -1,0 +1,1235 @@
+{
+  "status": "PROFILE_LIMIT",
+  "stage": "pilot",
+  "source_archive": [
+    {
+      "file": "row-geometry-pilot-geometry-model.py",
+      "sha256": "1d7ad19fe17ec0bb27bd2c12205d4625a7bdfc0cb99bcb725a6941c0b1bf9a60"
+    },
+    {
+      "file": "row-geometry-pilot-geometry-history.py",
+      "sha256": "8e00c42a9bc6a1286a43ee98406526b2f1f83cb4122913e1ebaa5ca2877ef0eb"
+    },
+    {
+      "file": "row-geometry-pilot-geometry-preflight.py",
+      "sha256": "c5b96246aa3bef140392953f03c807f03d85a56fb9bb3e14edec79184046b6cb"
+    },
+    {
+      "file": "row-geometry-pilot-geometry-worker.py",
+      "sha256": "fd18dd3ce6336908e838808a588a0c6fff771ff105e7921ff8f8f3ee6f5daae9"
+    },
+    {
+      "file": "row-geometry-pilot-geometry-run.py",
+      "sha256": "a0f7001bfd304180a34332cb7c92dc0d6215ac27ce5681a1cedac29e2d76a17f"
+    }
+  ],
+  "native_proof_checker_invocations": 0,
+  "route_cpu_allocation_seconds": 40,
+  "pilot_cpu_watchdog_seconds": 30.5,
+  "memory_allowance_bytes": 200000000,
+  "file_limit_bytes": 20000000,
+  "worker_limit": 1,
+  "profile_limit": 128,
+  "worker_cpu_limit_seconds": 15,
+  "worker_wall_limit_seconds": 16,
+  "invocation": [
+    "research/weighted-template-counterexample/work/row-geometry-run.py",
+    "pilot"
+  ],
+  "python": "3.14.6 (main, Jun 23 2026, 15:46:31) [Clang 22.1.3 ]",
+  "source_manifest_sha256": "99dcee6e1f026d169ec1a53aa41a1a2adc4354c26277be56206f2fb36bcf326f",
+  "runtime": {
+    "python-sat": "1.9.dev15",
+    "six": "1.17.0",
+    "pysolvers_sha256": "fd8ef9f882ef51d27e6ed727574b1ddb361d798d2b4f37072f4b26a4233bf3d7",
+    "solvers_source_sha256": "253654d8efabae650a0d136ad2f2e6d30b57206b1fb70846c714197468a28f7e"
+  },
+  "boundary": [
+    {
+      "phase": "sources checked",
+      "cpu_seconds": 0.014630999999999998,
+      "combined_peak_rss_upper_bytes": 32292864
+    },
+    {
+      "phase": "worker reaped",
+      "cpu_seconds": 2.643549,
+      "combined_peak_rss_upper_bytes": 71663616
+    },
+    {
+      "phase": "all retained cone certificates audited",
+      "cpu_seconds": 3.8287440000000004,
+      "combined_peak_rss_upper_bytes": 75710464
+    },
+    {
+      "phase": "pilot completed",
+      "cpu_seconds": 3.8305990000000003,
+      "combined_peak_rss_upper_bytes": 75857920
+    }
+  ],
+  "preflight_run_sha256": "9508a2d88c358285990c7f39e9fb9131bb2f7e2737ecf9a0f00392ffc91671e4",
+  "prior_preflight_body_cpu_seconds": 0.177195,
+  "native_solver_launch_attempts": 1,
+  "worker_process": {
+    "command": [
+      "/Users/Reiko/Project/Research/turan-tetrahedron-conjecture/research/weighted-template-counterexample/.venv-row-cone/bin/python",
+      "-u",
+      "/Users/Reiko/Project/Research/turan-tetrahedron-conjecture/research/weighted-template-counterexample/work/row-geometry-worker.py"
+    ],
+    "returncode": 0,
+    "censor_reason": null,
+    "maximum_polled_rss_bytes": 38420480,
+    "native_cpu_limit_seconds": 15,
+    "outer_wall_limit_seconds": 16,
+    "wall_seconds": 2.6088600420043804,
+    "child_cpu_seconds_including_monitor": 2.570824,
+    "maximum_child_rss_bytes": 38420480
+  },
+  "worker_state": {
+    "accepted_completion_additions": 390,
+    "base_cnf": {
+      "bytes": 56796,
+      "file": "row-geometry-pilot-base.cnf",
+      "sha256": "995ec36109c63916ef5227c8e401f80b19490f390af589a0e6b8777ce9bead46"
+    },
+    "base_cnf_clauses": 4075,
+    "checked_profiles": 128,
+    "cnf_variables": 1188,
+    "completion_calls_completed": 128,
+    "completion_calls_started": 128,
+    "cut_additions_started": 128,
+    "cuts_added": 128,
+    "cuts_logged": 128,
+    "dependency_sha256": {
+      "constructive-cayley.py": "732e6bf0bd50854cced715d27d53d469a646d0d54335084f98f725affd62a03b",
+      "row-cofactor-circuit.py": "1b10d12a63e9c04e07444a20349887555608d08085f596f0412971512bb7c91a",
+      "row-cofactor-model.py": "c30bc3327fb9ed40c36bae8c44e0301703415d900e0d3350b7a1e822b5074656",
+      "row-link-model.py": "2dd57647be2d0d5909e3b57ceb612ecda25eea78606e3fd2042702eef1762a17",
+      "template.py": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db"
+    },
+    "executable": "/Users/Reiko/Project/Research/turan-tetrahedron-conjecture/research/weighted-template-counterexample/.venv-row-cone/bin/python",
+    "history_summary": {
+      "base_prefix_matches": true,
+      "literal_mapping_checks": 128,
+      "old_model_generations": 0,
+      "old_support_arithmetic_replays": 0,
+      "prior_evidence_commit": "fc319d5",
+      "prior_replay_text_matches": true,
+      "prior_source_commit": "d8e0639",
+      "scope": "Reuse of previously verified cone theorems by immutable identity; no new arithmetic certification.",
+      "seed_cone_count": 128,
+      "source_sha256": {
+        "row-completion-execution-review.md": "dcecb201699c3a3413386409b9768b92ecfc9f3438906c371e3d9a3702c13bea",
+        "row-completion-ledger.json": "a8fbe3051851497d15f5d34704eec8381610bc9682fc15d300172de0e92d9f72",
+        "row-completion-pilot-base.cnf": "b4c921a12bd2ecc7bf57c4710d8ee6ba120fe9b8f510dfeecb4f4186395eeb7d",
+        "row-completion-pilot-profiles.jsonl": "e2480669b3d76d0f9b8fb3d845d2a08f3ff974e9798278e38d5b24819e5feecf",
+        "row-completion-pilot-replay.cnf": "a4129e9763a10deb3be2773111b51120eaf6eb1fae4ea71e10cf5816eb9d683c",
+        "row-completion-pilot-run.json": "3f7aae7e087faedd9eaf3c65668c7b7a5a874eaa3274eff0fa3e9394cb15f159",
+        "row-completion-pilot-state.json": "873e43dcf6f5a47ad1ebe6f7b29c50f6b2631bf818b1c8e5de6cdc200fba5c48",
+        "row-completion-source-review.md": "2a728e7aa79a377cac0fb076d2344fb267d1eef8c269b101591ead0f7573e0c9",
+        "row-completion-source.json": "8c3f8967e9bafd00bc5e219ed27a6b3d8b2d3e984193165681f2c2c9e82b65df"
+      },
+      "status": "CACHED_CERTIFIED_PREMISES"
+    },
+    "initial_cnf": {
+      "bytes": 63830,
+      "file": "row-geometry-pilot-initial.cnf",
+      "sha256": "9d506e4ea3fc53a04a8c10cb40cb1253221a3a74f3101d11eee2d61068b1d35c"
+    },
+    "initial_cnf_clauses": 4203,
+    "invocation": [
+      "/Users/Reiko/Project/Research/turan-tetrahedron-conjecture/research/weighted-template-counterexample/work/row-geometry-worker.py"
+    ],
+    "last_phase": "worker complete",
+    "last_solve_result": true,
+    "native_pysolvers_file": "/Users/Reiko/Project/Research/turan-tetrahedron-conjecture/research/weighted-template-counterexample/.venv-row-cone/lib/python3.14/site-packages/pysolvers.cpython-314-darwin.so",
+    "native_pysolvers_sha256": "fd8ef9f882ef51d27e6ed727574b1ddb361d798d2b4f37072f4b26a4233bf3d7",
+    "native_solve_calls_completed": 128,
+    "native_solve_calls_started": 128,
+    "native_solver_closed": true,
+    "native_solver_instances_completed": 1,
+    "native_solver_instances_started": 1,
+    "new_cut_counter_scope": "New cones only; cached seeds excluded",
+    "peak_rss_bytes": 38404096,
+    "phase_preference": "positive primary literals; heuristic only",
+    "primary_pair_map": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        3,
+        11
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        4,
+        10
+      ],
+      [
+        4,
+        11
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        10
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        7,
+        10
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        8,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        8,
+        11
+      ],
+      [
+        9,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        9,
+        11
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        11,
+        11
+      ]
+    ],
+    "process_cpu_seconds": 2.476099,
+    "profile_limit": 128,
+    "profiles": {
+      "bytes": 1718239,
+      "file": "row-geometry-pilot-profiles.jsonl",
+      "sha256": "543319a870c611e91e26918dc8887110adcd925037009651f8a42054060ea9b2"
+    },
+    "proof_status": "none",
+    "python": "3.14.6 (main, Jun 23 2026, 15:46:31) [Clang 22.1.3 ]",
+    "python_sat_version": "1.9.dev15",
+    "returned_profiles": 128,
+    "returned_profiles_definition": "True solve results, including any model not yet extracted or checked",
+    "seed_cone_count": 128,
+    "solvers_source_sha256": "253654d8efabae650a0d136ad2f2e6d30b57206b1fb70846c714197468a28f7e",
+    "source_sha256": {
+      "row-completion.py": "fdabfff206255abdc083bbae369390f2a708c3526261bf7221adcc210014996c",
+      "row-cone-certificate.py": "211fcd1813d8b1cee14f38c739e2076bb8642500916eef3d76060d25020a1702",
+      "row-cone-model.py": "88cf97410882c9b0b1ffb5b5a217b63884c4a8074d429ad27f38c46b142653d9",
+      "row-geometry-history.py": "8e00c42a9bc6a1286a43ee98406526b2f1f83cb4122913e1ebaa5ca2877ef0eb",
+      "row-geometry-model.py": "1d7ad19fe17ec0bb27bd2c12205d4625a7bdfc0cb99bcb725a6941c0b1bf9a60",
+      "row-geometry-worker.py": "fd18dd3ce6336908e838808a588a0c6fff771ff105e7921ff8f8f3ee6f5daae9"
+    },
+    "status": "PROFILE_LIMIT",
+    "verified_cone_profiles": 128,
+    "wall_seconds": 2.5621363329701126,
+    "worker_cpu_boundary_seconds": 13,
+    "worker_rss_boundary_bytes": 150000000,
+    "workers": 1
+  },
+  "worker_state_sha256": "a8ef5ff89d34d7008f7ce967fc8c65f4b5b7f9f3169e1d4635ad94400519b455",
+  "history_summary": {
+    "status": "CACHED_CERTIFIED_PREMISES",
+    "seed_cone_count": 128,
+    "source_sha256": {
+      "row-completion-pilot-run.json": "3f7aae7e087faedd9eaf3c65668c7b7a5a874eaa3274eff0fa3e9394cb15f159",
+      "row-completion-pilot-state.json": "873e43dcf6f5a47ad1ebe6f7b29c50f6b2631bf818b1c8e5de6cdc200fba5c48",
+      "row-completion-pilot-profiles.jsonl": "e2480669b3d76d0f9b8fb3d845d2a08f3ff974e9798278e38d5b24819e5feecf",
+      "row-completion-pilot-base.cnf": "b4c921a12bd2ecc7bf57c4710d8ee6ba120fe9b8f510dfeecb4f4186395eeb7d",
+      "row-completion-pilot-replay.cnf": "a4129e9763a10deb3be2773111b51120eaf6eb1fae4ea71e10cf5816eb9d683c",
+      "row-completion-ledger.json": "a8fbe3051851497d15f5d34704eec8381610bc9682fc15d300172de0e92d9f72",
+      "row-completion-execution-review.md": "dcecb201699c3a3413386409b9768b92ecfc9f3438906c371e3d9a3702c13bea",
+      "row-completion-source.json": "8c3f8967e9bafd00bc5e219ed27a6b3d8b2d3e984193165681f2c2c9e82b65df",
+      "row-completion-source-review.md": "2a728e7aa79a377cac0fb076d2344fb267d1eef8c269b101591ead0f7573e0c9"
+    },
+    "prior_source_commit": "d8e0639",
+    "prior_evidence_commit": "fc319d5",
+    "old_support_arithmetic_replays": 0,
+    "old_model_generations": 0,
+    "literal_mapping_checks": 128,
+    "prior_replay_text_matches": true,
+    "base_prefix_matches": true,
+    "scope": "Reuse of previously verified cone theorems by immutable identity; no new arithmetic certification."
+  },
+  "cached_seed_cones": 128,
+  "initial_cnf_clauses": 4203,
+  "initial_cnf_sha256": "9d506e4ea3fc53a04a8c10cb40cb1253221a3a74f3101d11eee2d61068b1d35c",
+  "profile_stream_sha256": "543319a870c611e91e26918dc8887110adcd925037009651f8a42054060ea9b2",
+  "incomplete_profile_tail": false,
+  "audited_completion_profiles": 128,
+  "completion_metrics": [
+    {
+      "initial_unit_score": 68,
+      "final_unit_score": 69,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 66,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 65,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 63,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 52,
+      "final_unit_score": 59,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 54,
+      "final_unit_score": 59,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 56,
+      "final_unit_score": 62,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 56,
+      "final_unit_score": 62,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 56,
+      "final_unit_score": 60,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 63,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 62,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 62,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 62,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 61,
+      "final_unit_score": 65,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 63,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 61,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 64,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 53,
+      "final_unit_score": 65,
+      "added_pairs": 7
+    },
+    {
+      "initial_unit_score": 55,
+      "final_unit_score": 64,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 55,
+      "final_unit_score": 67,
+      "added_pairs": 7
+    },
+    {
+      "initial_unit_score": 55,
+      "final_unit_score": 62,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 63,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 65,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 65,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 63,
+      "final_unit_score": 67,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 65,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 52,
+      "final_unit_score": 64,
+      "added_pairs": 6
+    },
+    {
+      "initial_unit_score": 54,
+      "final_unit_score": 66,
+      "added_pairs": 6
+    },
+    {
+      "initial_unit_score": 53,
+      "final_unit_score": 65,
+      "added_pairs": 6
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 65,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 55,
+      "final_unit_score": 66,
+      "added_pairs": 6
+    },
+    {
+      "initial_unit_score": 56,
+      "final_unit_score": 66,
+      "added_pairs": 6
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 63,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 65,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 65,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 62,
+      "final_unit_score": 63,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 64,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 63,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 55,
+      "final_unit_score": 63,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 64,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 64,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 64,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 65,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 60,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 61,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 63,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 61,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 66,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 69,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 62,
+      "final_unit_score": 70,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 70,
+      "added_pairs": 6
+    },
+    {
+      "initial_unit_score": 65,
+      "final_unit_score": 71,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 66,
+      "final_unit_score": 74,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 67,
+      "final_unit_score": 71,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 64,
+      "final_unit_score": 66,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 64,
+      "final_unit_score": 66,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 54,
+      "final_unit_score": 65,
+      "added_pairs": 6
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 64,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 63,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 64,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 61,
+      "final_unit_score": 65,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 63,
+      "final_unit_score": 67,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 63,
+      "final_unit_score": 65,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 63,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 62,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 61,
+      "final_unit_score": 63,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 62,
+      "final_unit_score": 64,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 64,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 62,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 61,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 50,
+      "final_unit_score": 62,
+      "added_pairs": 7
+    },
+    {
+      "initial_unit_score": 56,
+      "final_unit_score": 61,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 52,
+      "final_unit_score": 60,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 52,
+      "final_unit_score": 62,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 55,
+      "final_unit_score": 62,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 61,
+      "final_unit_score": 62,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 61,
+      "final_unit_score": 61,
+      "added_pairs": 0
+    },
+    {
+      "initial_unit_score": 56,
+      "final_unit_score": 68,
+      "added_pairs": 7
+    },
+    {
+      "initial_unit_score": 56,
+      "final_unit_score": 64,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 56,
+      "final_unit_score": 64,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 68,
+      "added_pairs": 6
+    },
+    {
+      "initial_unit_score": 65,
+      "final_unit_score": 66,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 63,
+      "final_unit_score": 63,
+      "added_pairs": 0
+    },
+    {
+      "initial_unit_score": 64,
+      "final_unit_score": 66,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 64,
+      "final_unit_score": 64,
+      "added_pairs": 0
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 62,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 63,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 63,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 61,
+      "final_unit_score": 63,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 63,
+      "final_unit_score": 66,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 56,
+      "final_unit_score": 60,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 56,
+      "final_unit_score": 58,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 52,
+      "final_unit_score": 60,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 54,
+      "final_unit_score": 62,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 55,
+      "final_unit_score": 61,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 56,
+      "final_unit_score": 60,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 55,
+      "final_unit_score": 60,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 56,
+      "final_unit_score": 62,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 61,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 60,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 60,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 60,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 62,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 55,
+      "final_unit_score": 69,
+      "added_pairs": 8
+    },
+    {
+      "initial_unit_score": 55,
+      "final_unit_score": 68,
+      "added_pairs": 7
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 67,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 64,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 64,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 61,
+      "final_unit_score": 66,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 63,
+      "final_unit_score": 66,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 65,
+      "final_unit_score": 66,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 64,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 64,
+      "final_unit_score": 64,
+      "added_pairs": 0
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 65,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 65,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 55,
+      "final_unit_score": 63,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 56,
+      "final_unit_score": 63,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 54,
+      "final_unit_score": 63,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 55,
+      "final_unit_score": 63,
+      "added_pairs": 4
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 66,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 59,
+      "final_unit_score": 62,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 56,
+      "final_unit_score": 64,
+      "added_pairs": 5
+    },
+    {
+      "initial_unit_score": 60,
+      "final_unit_score": 64,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 63,
+      "added_pairs": 3
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 61,
+      "added_pairs": 2
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 59,
+      "added_pairs": 1
+    },
+    {
+      "initial_unit_score": 57,
+      "final_unit_score": 57,
+      "added_pairs": 0
+    },
+    {
+      "initial_unit_score": 58,
+      "final_unit_score": 60,
+      "added_pairs": 1
+    }
+  ],
+  "accepted_completion_additions": 390,
+  "strictly_increased_scores": 123,
+  "audited_cone_profiles": 128,
+  "total_retained_cones": 256,
+  "cnf_variables": 1188,
+  "base_cnf_clauses": 4075,
+  "threshold_keys": 74,
+  "unit_score_histogram": {
+    "57": 1,
+    "58": 1,
+    "59": 3,
+    "60": 11,
+    "61": 9,
+    "62": 17,
+    "63": 21,
+    "64": 20,
+    "65": 16,
+    "66": 14,
+    "67": 4,
+    "68": 3,
+    "69": 3,
+    "70": 2,
+    "71": 2,
+    "74": 1
+  },
+  "replay_cnf_sha256": "0af434936f8ac78f6d224ba579278a4f0083798f67c0cb264e73a8e30e8e3dec",
+  "retained_output": [
+    {
+      "file": "row-geometry-pilot-worker.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "row-geometry-pilot-state.json",
+      "bytes": 5422,
+      "sha256": "a8ef5ff89d34d7008f7ce967fc8c65f4b5b7f9f3169e1d4635ad94400519b455"
+    },
+    {
+      "file": "row-geometry-pilot-profiles.jsonl",
+      "bytes": 1718239,
+      "sha256": "543319a870c611e91e26918dc8887110adcd925037009651f8a42054060ea9b2"
+    },
+    {
+      "file": "row-geometry-pilot-base.cnf",
+      "bytes": 56796,
+      "sha256": "995ec36109c63916ef5227c8e401f80b19490f390af589a0e6b8777ce9bead46"
+    },
+    {
+      "file": "row-geometry-pilot-initial.cnf",
+      "bytes": 63830,
+      "sha256": "9d506e4ea3fc53a04a8c10cb40cb1253221a3a74f3101d11eee2d61068b1d35c"
+    },
+    {
+      "file": "row-geometry-pilot-replay.cnf",
+      "bytes": 71391,
+      "sha256": "0af434936f8ac78f6d224ba579278a4f0083798f67c0cb264e73a8e30e8e3dec"
+    }
+  ],
+  "native_process_launches": 1,
+  "producer_cpu_seconds_before_export": 1.2618470000000002,
+  "reaped_child_cpu_seconds": 2.570824,
+  "aggregate_cpu_seconds_before_export": 3.8326710000000004,
+  "wall_seconds_before_export": 3.8542355420067906,
+  "combined_peak_rss_upper_bytes": 77561856,
+  "final_resource_guard_pass": true,
+  "measurement_scope": "Invocation body before final export; external command timers overlap this interval and are not additional CPU."
+}
