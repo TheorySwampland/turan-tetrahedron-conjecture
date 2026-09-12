@@ -1,0 +1,389 @@
+{
+  "method": "exact integer polynomial identities and positive coefficient remainders; no grid",
+  "first_cone": {
+    "variables": [
+      "r",
+      "b",
+      "t",
+      "q"
+    ],
+    "substitution": {
+      "s": "3r+2b",
+      "p": "2r+2b",
+      "u": "4r+4b+t",
+      "z": "5(r+b)/6+q"
+    },
+    "gram_matrix_times4": [
+      [
+        [
+          4800,
+          0,
+          -480
+        ],
+        [
+          0,
+          1400,
+          -865
+        ],
+        [
+          -480,
+          -865,
+          600
+        ]
+      ],
+      [
+        [
+          3600,
+          1260,
+          -690
+        ],
+        [
+          1260,
+          1880,
+          -1015
+        ],
+        [
+          -690,
+          -1015,
+          600
+        ]
+      ]
+    ],
+    "leading_principal_minors": [
+      [
+        4800,
+        6720000,
+        117960000
+      ],
+      [
+        3600,
+        5180400,
+        269244000
+      ]
+    ],
+    "remainder_coefficient": [
+      {
+        "exponent": [
+          4,
+          0,
+          0,
+          0
+        ],
+        "coefficient": "93359/36"
+      },
+      {
+        "exponent": [
+          3,
+          1,
+          0,
+          0
+        ],
+        "coefficient": "198265/18"
+      },
+      {
+        "exponent": [
+          3,
+          0,
+          1,
+          0
+        ],
+        "coefficient": "876035/216"
+      },
+      {
+        "exponent": [
+          3,
+          0,
+          0,
+          1
+        ],
+        "coefficient": "1885/2"
+      },
+      {
+        "exponent": [
+          2,
+          2,
+          0,
+          0
+        ],
+        "coefficient": "49771/3"
+      },
+      {
+        "exponent": [
+          2,
+          1,
+          1,
+          0
+        ],
+        "coefficient": "763205/72"
+      },
+      {
+        "exponent": [
+          2,
+          1,
+          0,
+          1
+        ],
+        "coefficient": "6315/2"
+      },
+      {
+        "exponent": [
+          2,
+          0,
+          2,
+          0
+        ],
+        "coefficient": "3178/3"
+      },
+      {
+        "exponent": [
+          2,
+          0,
+          1,
+          1
+        ],
+        "coefficient": "3685/12"
+      },
+      {
+        "exponent": [
+          2,
+          0,
+          0,
+          2
+        ],
+        "coefficient": "105"
+      },
+      {
+        "exponent": [
+          1,
+          3,
+          0,
+          0
+        ],
+        "coefficient": "186475/18"
+      },
+      {
+        "exponent": [
+          1,
+          2,
+          1,
+          0
+        ],
+        "coefficient": "630575/72"
+      },
+      {
+        "exponent": [
+          1,
+          2,
+          0,
+          1
+        ],
+        "coefficient": "3855/2"
+      },
+      {
+        "exponent": [
+          1,
+          1,
+          2,
+          0
+        ],
+        "coefficient": "4604/3"
+      },
+      {
+        "exponent": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "coefficient": "7255/6"
+      },
+      {
+        "exponent": [
+          1,
+          0,
+          3,
+          0
+        ],
+        "coefficient": "65/2"
+      },
+      {
+        "exponent": [
+          0,
+          4,
+          0,
+          0
+        ],
+        "coefficient": "78869/36"
+      },
+      {
+        "exponent": [
+          0,
+          3,
+          1,
+          0
+        ],
+        "coefficient": "472745/216"
+      },
+      {
+        "exponent": [
+          0,
+          3,
+          0,
+          1
+        ],
+        "coefficient": "25/2"
+      },
+      {
+        "exponent": [
+          0,
+          2,
+          2,
+          0
+        ],
+        "coefficient": "1408/3"
+      },
+      {
+        "exponent": [
+          0,
+          2,
+          1,
+          1
+        ],
+        "coefficient": "2545/12"
+      },
+      {
+        "exponent": [
+          0,
+          1,
+          3,
+          0
+        ],
+        "coefficient": "5/2"
+      }
+    ],
+    "all_remainder_coefficients_nonnegative": true
+  },
+  "second_cone": {
+    "variables": [
+      "a",
+      "v",
+      "t",
+      "q"
+    ],
+    "substitution": {
+      "s": "3a+v",
+      "p": "2a",
+      "u": "4a+2v+t",
+      "z": "5a/6+q"
+    },
+    "positive_square_cubic_C1_times480": "(120q-250v-173t)^2(5q+7v)+616580v^3+570980v^2t+164417vt^2+15600t^3+q(35500v^2+244540vt+18355t^2)",
+    "positive_square_cubic_C0_times5": "(5q-6v-6t)^2(5q+3v)+557v^3+354v^2t+42vt^2+q(720vt+195t^2)",
+    "remainder_coefficient": [
+      {
+        "exponent": [
+          4,
+          0,
+          0,
+          0
+        ],
+        "coefficient": "93359/36"
+      },
+      {
+        "exponent": [
+          3,
+          1,
+          0,
+          0
+        ],
+        "coefficient": "806753/108"
+      },
+      {
+        "exponent": [
+          3,
+          0,
+          1,
+          0
+        ],
+        "coefficient": "876035/216"
+      },
+      {
+        "exponent": [
+          3,
+          0,
+          0,
+          1
+        ],
+        "coefficient": "1885/2"
+      },
+      {
+        "exponent": [
+          2,
+          2,
+          0,
+          0
+        ],
+        "coefficient": "12955/2"
+      },
+      {
+        "exponent": [
+          2,
+          1,
+          1,
+          0
+        ],
+        "coefficient": "69653/12"
+      },
+      {
+        "exponent": [
+          2,
+          1,
+          0,
+          1
+        ],
+        "coefficient": "1705/6"
+      },
+      {
+        "exponent": [
+          2,
+          0,
+          2,
+          0
+        ],
+        "coefficient": "3178/3"
+      },
+      {
+        "exponent": [
+          2,
+          0,
+          1,
+          1
+        ],
+        "coefficient": "3685/12"
+      },
+      {
+        "exponent": [
+          2,
+          0,
+          0,
+          2
+        ],
+        "coefficient": "105"
+      }
+    ],
+    "all_remainder_coefficients_nonnegative": true
+  },
+  "additional_zero_polynomial_identity": [
+    "small_u_atom_gap",
+    "I_stability_square_completion"
+  ],
+  "process_cpu_seconds_before_export": 0.026886,
+  "peak_rss_bytes": 22134784,
+  "prior_process_cpu_seconds": [
+    0.020508,
+    0.026441
+  ],
+  "cumulative_process_cpu_seconds_before_export": 0.073835,
+  "within_cumulative_allocation": true,
+  "source_sha256": "14378b8ac0c533ffb6e75c826fe0887c5029c91444829060b3e1fc0ae7954d5c",
+  "polynomial_dependency_sha256": "f19406bded19e181bab17d6a5b3625ae4d065e5d005787a3f369525e830e4d0c"
+}
