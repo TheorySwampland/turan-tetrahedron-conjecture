@@ -1,5 +1,13 @@
 # Four-row anchor experiment allocation
 
+## Final decision
+
+**NOT RUN: the exact target was excluded by a complete hand proof before either execution stage.** The independently reviewed [count-three centered equality obstruction](row-low-centered-equality.md) proves that a count-three row joined by two count-six blocks to count-four rows forces their mutual count at most four. Every one of the twelve prescribed targets instead has mutual count five. All twelve are therefore unrealizable on the fixed seed.
+
+The root read the complete proof and its [full independent review](row-low-centered-equality-review.md), then retired this particular realization attempt. The source-preparation batch remains frozen in commit `4fde1bb`, with static source-readiness PASS. No mathematical preflight, model generation, source import, native solver, proof checker, candidate decoder, or literal receiver was invoked. There is no generated CNF, runtime source archive, command timer, or execution result for this attempt. Expected formula dimensions below describe reviewed source, not generated evidence. No execution review or runtime PASS is claimed.
+
+The sixteen-second allocation was unused and is not automatically reassigned. The historical decision and commands below are retained to explain the prepared artifact; they are not an instruction to rerun an analytically closed target. This outcome excludes the twelve profiles by literal geometry, rather than by a native UNSAT proof. The full four-row route and original counterexample objective remain open.
+
 ## Decision before execution
 
 The preceding batch closes every proper support by hand and produces a formal four-row negative matrix that survives the resulting necessary filters. Lacia allocates one small realization attempt for that exact matrix. The decision is to test twelve exact target placements, not to continue cone sampling or to run the now-closed three-row mass tests. At this allocation point no new mathematical program, model import, preflight, solver, or proof checker has run in this batch. Source preparation and proof review used reading, hand reasoning, text editing, and metadata inspection only.
@@ -31,9 +39,9 @@ The preflight controller has CPU soft/hard limits of 2/3 seconds. The pilot cont
 
 The final CPU guard includes preflight body plus controller and reaped children. External `/usr/bin/time -lp` records the complete commands; its CPU measurement overlaps the body and is not added to it. The conservative memory check is controller peak plus twice the maximum reaped-child peak, covering a worker and its one synchronous `ps` monitor. It is an upper-bound accounting rule, not a simultaneous OS measurement; outer command launchers are reported separately and are outside that mathematical-process bound. All result and source-archive files use exclusive creation. A failed control or exhausted bound stops the attempt and is retained without a retry.
 
-## Prescribed command
+## Prepared command, not executed
 
-Run from the repository root, sequentially. Shell noclobber preserves command logs and timers. The pilot command is used only after the root has inspected the complete passing preflight record. Existing output files intentionally prevent an in-place replay.
+These were the prepared repository-root commands. They were not executed because the final hand proof closed the target. In the original allocation, shell noclobber would preserve command logs and timers, and the pilot would require root inspection of a complete passing preflight record.
 
 ```sh
 set -C
@@ -43,4 +51,4 @@ set -C
 
 ## Outcome record
 
-Execution has not started. The final result, actual resource use, invocation and artifact hashes, and independent execution review will be recorded after the prescribed attempt. The ordinary-density counterexample objective remains open.
+No mathematical execution occurred. The final result is the reviewed analytic exclusion stated above, with no measured mathematical CPU/RSS interval or native result. Normal source preparation, reading, text editing, metadata hashing, and commits are not described as cost-free tool activity. The [canonical report](../output/row-support-report.md) and its ledger record this distinction and the remaining full-support boundary.

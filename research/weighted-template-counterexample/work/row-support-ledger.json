@@ -1,0 +1,202 @@
+{
+  "schema": "row-support-ledger-v1",
+  "status": "ANALYTIC_PROGRESS_NO_MATHEMATICAL_EXECUTION",
+  "prior_report_commit": "5a456dc",
+  "analytic_commits": {
+    "arbitrary_row_star": "7555e3c",
+    "two_four_four_and_three_three_four": "aed5c72",
+    "triple_deficit": "0410bec",
+    "unrestricted_third_interior": "0265810",
+    "four_row_second_loss": "4cd8d5b",
+    "last_triple_strata_and_four_support_criterion": "6a3b0e5",
+    "proper_support_assembly": "558da2b",
+    "low_centered_equality": "7fe9671",
+    "four_row_third_loss": "0868c11"
+  },
+  "prepared_source_commit": "4fde1bb",
+  "counterexample_found": false,
+  "best_actual_verified_limiting_density": "5/9",
+  "complete_four_row_route_exclusion": false,
+  "ordinary_turan_conjecture_resolved": false,
+  "theorem_scope": "Actual legal old-pair links on the fixed RBRB equality seed; homogeneous positive masses within each row, one new label, omitted outgoing repeated-new-label xxi. Arbitrary-row theorem separately covers only all internal counts in {4,5}.",
+  "proper_support_orders_closed": [
+    1,
+    2,
+    3
+  ],
+  "complete_remaining_criterion": "det(C)<0 and adj(C)*1>0 componentwise, C=5J-A",
+  "improving_candidate_maximum_internal_count_each": 4,
+  "improving_candidate_maximum_internal_count_sum": 13,
+  "only_unexcluded_sum_13_diagonal_multiset": [
+    3,
+    3,
+    3,
+    4
+  ],
+  "global_bound_12_established": false,
+  "new_full_four_row_strata_closed": [
+    [
+      2,
+      4,
+      4,
+      4
+    ],
+    [
+      3,
+      3,
+      4,
+      4
+    ],
+    [
+      1,
+      4,
+      4,
+      4
+    ],
+    [
+      2,
+      3,
+      4,
+      4
+    ]
+  ],
+  "canonical_integer_construction": {
+    "old_cell_multiplier": 2,
+    "cofactor_row_sum_maximum": 3000,
+    "total_mass_maximum": 72001,
+    "exact_margin_minimum": 67,
+    "requires_actual_legal_sign_satisfying_link": true
+  },
+  "exact_anchor": {
+    "matrix": [
+      [
+        2,
+        6,
+        6,
+        4
+      ],
+      [
+        6,
+        4,
+        5,
+        6
+      ],
+      [
+        6,
+        5,
+        4,
+        6
+      ],
+      [
+        4,
+        6,
+        6,
+        3
+      ]
+    ],
+    "determinant": -1,
+    "cofactor_vector": [
+      3,
+      8,
+      8,
+      6
+    ],
+    "formal_total_mass": 151,
+    "formal_numerator": 1912800,
+    "formal_margin": 445,
+    "distinct_placements": 12,
+    "status": "ALL_PLACEMENTS_EXCLUDED_BY_LITERAL_HAND_THEOREM",
+    "actual_legal_candidate": false
+  },
+  "source_readiness": "STATIC_PASS",
+  "source_manifest_pins": 99,
+  "mathematical_preflight_status": "NOT_RUN",
+  "native_solver_status": "NOT_RUN",
+  "native_proof_status": "NONE",
+  "execution_review_status": "NOT_APPLICABLE",
+  "expected_source_cnf": {
+    "variables": 1200,
+    "clauses": 4362,
+    "base_variables": 1188,
+    "base_clauses": 4121,
+    "new_selectors": 12,
+    "new_clauses": 241
+  },
+  "generated_cnf": null,
+  "route_cpu_allocation_seconds": 16,
+  "memory_allocation_bytes": 200000000,
+  "file_allocation_bytes": 20000000,
+  "allocation_disposition": "Retired before either stage after independent full hand review excluded all targets; no automatic reallocation.",
+  "mathematical_invocations": {
+    "preflight": 0,
+    "model_generation": 0,
+    "mathematical_model_import": 0,
+    "native_solver": 0,
+    "native_proof_checker": 0,
+    "candidate_decoder": 0,
+    "literal_receiver": 0,
+    "old_arithmetic_replay": 0,
+    "reviewer_mathematical_replay": 0
+  },
+  "dependency_setup": false,
+  "native_retries": 0,
+  "runtime_source_archives": 0,
+  "mathematical_complete_command_cpu_seconds": null,
+  "mathematical_peak_rss_bytes": null,
+  "measurement_scope": "No mathematical execution interval. Hand/source review, source-text parsing, metadata-only scripts, text editing and Git operations occurred; their ordinary tool costs are not asserted to be zero.",
+  "independent_hand_and_static_reviews": "PASS",
+  "metadata_hash_scope": "Unit-relative frozen proof/review and prepared-source records, plus final canonical documentation. Final assembly review is not included in its own input ledger.",
+  "file_sha256": {
+    "README.md": "88a6255327371d89222a4e0a428dec8cafb5cfabe0214271fb7f12e217fdd187",
+    "output/row-support-report.md": "23288e3e2ef58e1ab67738e5ffbaf792d6778b59e94a19a9269a6b8404988db3",
+    "output/row-frontier-report.md": "c7cdf362cc0f13b0162cc4ad6d956676717e55509e8060a624886da6652b667e",
+    "output/row-mass-report.md": "85e5c0245ac665548868f4607729a02af30b538f8944382dba8edf1f1eff89bd",
+    "work/strategy-reassessment.md": "364d40dc3699a6318edc6f5f0a4f2f2edbcac555d15b10b72e30679d9f196d2a",
+    "work/row-four-anchor-experiment.md": "ea24f2b816c5c6fd961a032554b510106e7599c9a9eaf5fad4993f16c624e20c",
+    "work/row-four-anchor-model.py": "ad80573a615c2e608ef345c89f2d839a8dac3150d0322b14b1d88d66661fb0b6",
+    "work/row-four-anchor-preflight.py": "a5d91d01849e1e82c544a3ccd33ec1916460c80508cc0b16f3a5dd4605126d74",
+    "work/row-four-anchor-run.py": "afb157c8b48894deb2f2c7ab5f7ea46104feae1d30c439a7e3f1f34e15a0a08f",
+    "work/row-four-anchor-source.json": "63fc430bce4d0593bf81aadab3b7a605e61327ff8f73df046a3c4111b3883878",
+    "work/row-four-anchor-source-review.md": "18b1e56ff1600632afba6f0c9131be1b953435c06318ba70890388892920298c",
+    "work/row-frontier-ledger.json": "ed555c0051a0d6acc271ffc8fa14256598901a4a96293fcb8837250d16635424",
+    "work/row-link-ledger.json": "e0a51333745e91c1d9dd9ce8607533544fdefd265f71284b16006eea9436dcc7",
+    "work/row-mass-ledger.json": "18f189c3351934be9ae0ff6c0c98207a646b8f9c37142d7c8b85d527e3aeb2cb",
+    "work/row-star-compression.md": "0898cc5c565480efb1f108ceb9f28a0bf26a849bce8857d300837630ec649701",
+    "work/row-star-compression-review.md": "f6bdf874a39888290aec929c7efc2d576e6a3c4f1c326f63155daf9ae6d72b76",
+    "work/row-two-four-four.md": "cca32a9e894426c95e70448eec8c6def0fc571c981b8c323bddc447c6e734990",
+    "work/row-two-four-four-review.md": "8d597ff47742b3da3a45f276ce796f59517a64288696d7cbab1c48e95fd7f233",
+    "work/row-three-three-four.md": "17b71fe28bd5df3c3e56dd11d4d8fd09ab06cf2d36c7cd72e6a93d69bde5c38a",
+    "work/row-three-three-four-review.md": "f663a67eb2a34b28b1a9946ee88c194d0fda22640662c9ba8dd289a8aea38321",
+    "work/row-triple-deficit.md": "d2fc7bd239d260a950377d1d3401f5393d58c2229a25fb71b5268306a9087135",
+    "work/row-triple-deficit-review.md": "0c4a918980fbd1698c7a98cedb329e963f6d7901712c96fa47b81b287b8b5c88",
+    "work/row-zero-one-four-four.md": "e836f78fb72003048247d39edeb12eba9c69bda5cb9be9184ac81c161b0c63e5",
+    "work/row-zero-one-four-four-review.md": "12a8aa4275b3801fe35d1f50deeb9680767976a459f9782c33eb72d399502d79",
+    "work/row-second-loss-four.md": "3b620469d8045567f389d2a1e4e1df5430a668627b1f4961bc78b799609709c6",
+    "work/row-second-loss-four-review.md": "0938a8c82a04d8d6d2ad52caa7ab38c3a499945a693e82d2fcd268ed1d0c8170",
+    "work/row-one-two-three-four.md": "3263958986d03364c413a8e4d412dbe8966cab25d92666fcc8df031bc16854f3",
+    "work/row-one-two-three-four-review.md": "95f43de0add234827402cdc29ad1315bea3ec5ae834e730ab27528a778461cba",
+    "work/row-four-support.md": "b84a480ce7ccb25998e4d43e2d64f7baf1e6169bc15f40f4dfe93c4edc60022b",
+    "work/row-four-support-review.md": "b2fb8935a10f25bec30d471ff53abed3688163cdf46d7ce51ea268506f8a6a72",
+    "work/row-triple-closure.md": "a679369b2a48d31491eba0410831a56bfcf1f85696d015835973b33a244c982d",
+    "work/row-triple-closure-review.md": "2ab87a90231a51a7199f856166d0cb11de7e9c4ae2d384ae48e0a34836648813",
+    "work/row-low-centered-equality.md": "9bf94bb41be322cf8005c96c668bba84bdac274935d4938ec74b71a8665addae",
+    "work/row-low-centered-equality-review.md": "369f6057f3202f7e185d81d6ee2886d0967da55b2e0f8847dd6aa25db62df19f",
+    "work/row-third-loss-four.md": "b863df44afb5ab8b7591737d8fe00418395a611b0f31b5b1a7cc58ce117f5c2f",
+    "work/row-third-loss-four-review.md": "7af947c4661919e51a21b836d521a03c8a5911644b5a378e86ed91c1c6bc98df",
+    "work/row-low-diagonal.md": "c631044c62c387be43ee38285ed1248855abaaa0112a9a22d2fbcc633571ef23",
+    "work/row-low-diagonal-review.md": "cb034b2d885b6a8eb0ce2d194f5ef9bb9a58cabd4dcb66939b0c315274aa3c43",
+    "work/row-first-loss-four.md": "07877b38c2772e4f29903b47da0691d7a4e458536c7e29265afecc4365316c4b",
+    "work/row-first-loss-four-review.md": "d36311801511884ca07a597ad45fa664fd56c8ea27f55726a459b1d1b687d961",
+    "work/row-fifth-row.md": "0041d0a86ae8f928b2e8c1b5f908cfddc0cdeb72f8211724da0a3ea8e46c3b72",
+    "work/row-fifth-row-review.md": "c27791e0034831e0e929f5547bb24ba110d928cc135704a417a23415f3631d01",
+    "work/row-star-frontier.md": "ebb11ecbe4fa910f973ee1cfe4f44fb1f77e74e7dd988f3dfa7958a5d8e982bb",
+    "work/row-star-frontier-review.md": "6cc52715a7cee938f2b4fb612ec6c849d4e1761a3b25a06bec90545c43c0052e",
+    "work/row-count-geometry.md": "1e89fa32c3a1c9ec2db0c1ff499108f99a3af5e329eb2d74c39dd81e6ee91547",
+    "work/row-count-geometry-review.md": "5928691179d59c256ff4e9a1b93f6ddaebd82a166c454fa0ae07983eda1ebef6",
+    "work/row-triple-cover.md": "daed7d284cac39e902b0c3da7ef07da61bd64aa62417f6b7a83ec7bad7c743c7",
+    "work/row-triple-cover-review.md": "516305fff24ca480c3b470a4eb3f411695076bbdaf16494411a054187af8b7eb",
+    "work/row-mass-mechanism.md": "c986ddf74433d838cd01adde98f73197ab5ab0e48254f085ab535fcd189c1afa",
+    "work/row-mass-mechanism-review.md": "e4855845ad92210198289427a3d03f4b81136053f61c00fa078fba2c536f8eed"
+  },
+  "file_pin_count": 50
+}
