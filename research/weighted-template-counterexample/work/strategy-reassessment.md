@@ -48,3 +48,15 @@ A lightweight status check found the old aggregate-audit agent `/root/exact_solv
 Both fresh constructive agents and their independent preflights reported active progress. Completed proof and review agents have explicit final artifacts and do not need further work merely to remain active. Status names alone are not evidence of a successful computation: source audit, invocation records, and final certificate checks determine acceptance.
 
 Only frozen, explicitly named paths in this research unit are staged for a batch. Concurrent constructive files remain outside proof commits. Historical reports and failed source snapshots remain available; new canonical reporting supersedes their current-status claims without rewriting their experimental record.
+
+## Constructive frontier continuation
+
+The [next report](../output/constructive-frontier-report.md) records three completed routes from baseline `06f804c`. The count-based compression justified a new fixed-action computation: 261 variables and 3,508 clauses now encode every strict invariant candidate. One solver and proof check returned verified UNSAT, deciding the fixed uniform action. The earlier UNKNOWN result above remains its historical experiment record. This action should not receive another larger run.
+
+The independent coupled lift first rejected an outside-color averaging mechanism analytically, then developed bidirectional links with an exact nine-pair repair formula. Its block-uniform density gap and 486 prescribed nonpositive boundary directions provide no current basis for enlarging the weight scan. Arbitrary color weights remain open, but that scope distinction is not itself evidence of constructive promise.
+
+The colored-row seed supplies a different equality template. Its arbitrary new-label link with all outgoing edges omitted has exact maximum score 80, proved by a checked UNSAT threshold and clone controls. The initial proof check was censored; a checker-only recovery verified the already complete trace within the original twelve-CPU-second route allocation. No model generation or solver search was repeated.
+
+A subsequent analytic preflight changes the extension mechanism: allow outgoing repeated edges at the zero first-derivative boundary. The exact target is a legal score-80 link compatible with seven outgoing edges. Such an object would give a thirteen-label template with margin four. This untested satisfiability condition has a direct counterexample conversion. Its complete legality and scoring conditions are in the [quadratic extension review](row-second-order-review.md); no native pilot for it belongs to this batch.
+
+The best actual verified density remains \(5/9\). Source review and one prescribed mathematical preflight per new model were sufficient here; launcher corrections were reviewed by source comparison. The two checked exclusions help avoid repeat searches, while the new quadratic target is the most concrete constructive handoff from this continuation.
