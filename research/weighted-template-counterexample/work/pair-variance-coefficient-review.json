@@ -1,0 +1,96 @@
+{
+  "status": "PASS",
+  "scope": "Complete closed-domain union-of-quartics certificate; analytic bridge reviewed separately",
+  "source_sha256": "994b6eea6657323d86c22b7556b580c5ecfac2ee34b4f75083a23bddb4dc3588",
+  "input_sha256": {
+    "pair-variance-coefficient.py": "4255a1d0806f90fb32862bdac6be3c743b992e59a6db9ce342b41f4bc8493ffd",
+    "pair-variance-coefficient.json": "1152b29884c80a80ff4adc572b8a0fec720b1e3f38aedaaa606ba206d37ef5b8",
+    "pair-variance-coefficient-refined.py": "9ed7cabec465cfeafe234f2bd82361f9407eff4e15e6f20d8d189afdf5b03f42",
+    "pair-variance-coefficient-refined.json": "318e3d18995b40b3eac1533e1022d39d9356d30e405ff2b015a5df159ad421e8",
+    "pair-variance-extension-check.py": "a8d72ab3781e992babb1c15936cbb88aa4d30e4cfa0f475885c5b6a766e52cfe",
+    "pair-variance-extension-review.py": "3f990ccc1bbea0e21c32b5402d36932d27a7746049644803f917f096e574a3f4"
+  },
+  "geometry_dependency": "pair-variance-extension-review.py",
+  "producer_modules_imported": false,
+  "cell": [
+    {
+      "first": true,
+      "second": true,
+      "roots": 16,
+      "volume": "5/972",
+      "counter": {
+        "terminal": 34,
+        "internal": 18,
+        "positive_coefficient": 1142,
+        "zero_coefficient": 48,
+        "bound_0_leaf": 27,
+        "bound_1_leaf": 7
+      }
+    },
+    {
+      "first": true,
+      "second": false,
+      "roots": 12,
+      "volume": "1/972",
+      "counter": {
+        "terminal": 12,
+        "positive_coefficient": 302,
+        "zero_coefficient": 118,
+        "bound_1_leaf": 2,
+        "bound_0_leaf": 10
+      }
+    },
+    {
+      "first": false,
+      "second": true,
+      "roots": 24,
+      "volume": "23/1944",
+      "counter": {
+        "terminal": 49,
+        "internal": 25,
+        "positive_coefficient": 1715,
+        "zero_coefficient": 0,
+        "bound_0_leaf": 36,
+        "bound_1_leaf": 13
+      }
+    },
+    {
+      "first": false,
+      "second": false,
+      "roots": 22,
+      "volume": "13/1944",
+      "counter": {
+        "terminal": 22,
+        "positive_coefficient": 722,
+        "zero_coefficient": 48,
+        "bound_0_leaf": 20,
+        "bound_1_leaf": 2
+      }
+    }
+  ],
+  "counter": {
+    "terminal": 117,
+    "internal": 43,
+    "positive_coefficient": 3881,
+    "zero_coefficient": 214,
+    "bound_0_leaf": 93,
+    "bound_1_leaf": 24,
+    "root": 74
+  },
+  "domain_volume": "2/81",
+  "scalar_checks": {
+    "uniform_coefficient_identities": 2,
+    "point": [
+      "11/96",
+      "1/16",
+      "19/96"
+    ],
+    "P0": "-2639/4718592",
+    "P1": "16081/14155776",
+    "actual_template_claimed": false
+  },
+  "program_run_count": 1,
+  "failed_or_discarded_runs": 0,
+  "process_cpu_seconds": 0.098963,
+  "peak_rss_bytes": 27607040
+}
