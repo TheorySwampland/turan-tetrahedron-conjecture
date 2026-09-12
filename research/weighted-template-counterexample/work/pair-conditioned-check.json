@@ -1,0 +1,787 @@
+{
+  "status": "PASS",
+  "scope": "six coefficient identities and four deliberately constructed templates; no search",
+  "source_sha256": "1e4b82f89628c2b391e0e6448b47e728ef2b78faefc7ea753f926d68fdbdc6f1",
+  "read_only_dependency": "quantitative-pair-check.py",
+  "dependency_sha256": "19be901e7f383737a1be3559fa05c93d5c1e3e5bbc40a3e6e524f3bad8b5b797",
+  "coefficient_identities": [
+    "endpoint_variance",
+    "three_group_centering",
+    "mean_completion_beta_15/8",
+    "mean_completion_beta_2",
+    "joint_formula_beta_15_8",
+    "joint_formula_beta_2"
+  ],
+  "fixtures": [
+    {
+      "name": "initial one-heavy-part illustration",
+      "scale": 1,
+      "weights": [
+        10,
+        10,
+        10,
+        1
+      ],
+      "scores": [
+        "1",
+        "11",
+        "11",
+        "0"
+      ],
+      "N": 31,
+      "Q_part": "501",
+      "R_part": "9001",
+      "energy": "2430",
+      "variance": "22430/31",
+      "C": "812/9",
+      "groups": {
+        "00": "1",
+        "01": "0",
+        "10": "10",
+        "11": "0"
+      },
+      "V3": "1820/3",
+      "actual_target_gap": "5585/9",
+      "bounds": [
+        {
+          "beta": "15/8",
+          "conditioned_mass_bound": {
+            "beta": "15/8",
+            "endpoint_mean": "6",
+            "endpoint_internal_variance": "500",
+            "mean_interval": [
+              "230/31",
+              "561/62"
+            ],
+            "unconstrained_mean": "1132/141",
+            "clipped_mean": "1132/141",
+            "bound": "526325/282"
+          },
+          "exact_variance_joint_value": "798439/372",
+          "exact_variance_joint_target_gap": "-105521/372"
+        },
+        {
+          "beta": "2",
+          "conditioned_mass_bound": {
+            "beta": "2",
+            "endpoint_mean": "6",
+            "endpoint_internal_variance": "500",
+            "mean_interval": [
+              "230/31",
+              "561/62"
+            ],
+            "unconstrained_mean": "581/73",
+            "clipped_mean": "581/73",
+            "bound": "428560/219"
+          },
+          "exact_variance_joint_value": "208021/93",
+          "exact_variance_joint_target_gap": "-17969/93"
+        }
+      ],
+      "template": {
+        "integer_weights": [
+          10,
+          10,
+          10,
+          1
+        ],
+        "arcs": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            2
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            2,
+            2,
+            3
+          ]
+        ],
+        "ordered_numerator": 13500,
+        "total_mass": 31,
+        "four_multisets_checked": 35
+      }
+    },
+    {
+      "name": "hard two-heavy-part obstruction",
+      "scale": 1,
+      "weights": [
+        10,
+        10,
+        11,
+        1
+      ],
+      "scores": [
+        "1",
+        "12",
+        "11",
+        "0"
+      ],
+      "N": 32,
+      "Q_part": "522",
+      "R_part": "9332",
+      "energy": "2781",
+      "variance": "25991/32",
+      "C": "-812/9",
+      "groups": {
+        "00": "1",
+        "01": "0",
+        "10": "11",
+        "11": "0"
+      },
+      "V3": "21450/31",
+      "actual_target_gap": "6133/9",
+      "bounds": [
+        {
+          "beta": "15/8",
+          "conditioned_mass_bound": {
+            "beta": "15/8",
+            "endpoint_mean": "13/2",
+            "endpoint_internal_variance": "605",
+            "mean_interval": [
+              "251/32",
+              "39/4"
+            ],
+            "unconstrained_mean": "837/98",
+            "clipped_mean": "837/98",
+            "bound": "2334025/1176"
+          },
+          "exact_variance_joint_value": "1757123/768",
+          "exact_variance_joint_target_gap": "-109117/768"
+        },
+        {
+          "beta": "2",
+          "conditioned_mass_bound": {
+            "beta": "2",
+            "endpoint_mean": "13/2",
+            "endpoint_internal_variance": "605",
+            "mean_interval": [
+              "251/32",
+              "39/4"
+            ],
+            "unconstrained_mean": "161/19",
+            "clipped_mean": "161/19",
+            "bound": "118970/57"
+          },
+          "exact_variance_joint_value": "229387/96",
+          "exact_variance_joint_target_gap": "-3893/96"
+        }
+      ],
+      "template": {
+        "integer_weights": [
+          10,
+          10,
+          11,
+          1
+        ],
+        "arcs": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            2
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            2,
+            2,
+            3
+          ]
+        ],
+        "ordered_numerator": 15093,
+        "total_mass": 32,
+        "four_multisets_checked": 35
+      }
+    },
+    {
+      "name": "terminal balanced three-cycle illustration",
+      "scale": 3,
+      "weights": [
+        30,
+        30,
+        33,
+        1,
+        1,
+        1
+      ],
+      "scores": [
+        "3",
+        "36",
+        "33",
+        "1",
+        "1",
+        "1"
+      ],
+      "N": 96,
+      "Q_part": "4692",
+      "R_part": "251940",
+      "energy": "75090",
+      "variance": "174333/8",
+      "C": "-1884",
+      "groups": {
+        "00": "3",
+        "01": "0",
+        "10": "33",
+        "11": "0"
+      },
+      "V3": "579150/31",
+      "actual_target_gap": "6128/9",
+      "bounds": [
+        {
+          "beta": "15/8",
+          "conditioned_mass_bound": {
+            "beta": "15/8",
+            "endpoint_mean": "39/2",
+            "endpoint_internal_variance": "16335",
+            "mean_interval": [
+              "753/32",
+              "117/4"
+            ],
+            "unconstrained_mean": "2511/98",
+            "clipped_mean": "2511/98",
+            "bound": "21006225/392"
+          },
+          "exact_variance_joint_value": "3927195/64",
+          "exact_variance_joint_target_gap": "-30205/192"
+        },
+        {
+          "beta": "2",
+          "conditioned_mass_bound": {
+            "beta": "2",
+            "endpoint_mean": "39/2",
+            "endpoint_internal_variance": "16335",
+            "mean_interval": [
+              "753/32",
+              "117/4"
+            ],
+            "unconstrained_mean": "483/19",
+            "clipped_mean": "483/19",
+            "bound": "1070730/19"
+          },
+          "exact_variance_joint_value": "512691/8",
+          "exact_variance_joint_target_gap": "-4063/72"
+        }
+      ],
+      "template": {
+        "integer_weights": [
+          30,
+          30,
+          33,
+          1,
+          1,
+          1
+        ],
+        "arcs": [
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            3
+          ]
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            4
+          ],
+          [
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            2,
+            2
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            1,
+            1,
+            5
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            2,
+            2,
+            5
+          ],
+          [
+            3,
+            3,
+            4
+          ],
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            3,
+            5,
+            5
+          ],
+          [
+            4,
+            4,
+            5
+          ]
+        ],
+        "ordered_numerator": 407526,
+        "total_mass": 96,
+        "four_multisets_checked": 126
+      }
+    },
+    {
+      "name": "arbitrary-cross mass-region illustration",
+      "scale": 1,
+      "weights": [
+        20,
+        25,
+        40,
+        5,
+        5,
+        5
+      ],
+      "scores": [
+        "10",
+        "55",
+        "30",
+        "25",
+        "10",
+        "40"
+      ],
+      "N": 100,
+      "Q_part": "3700",
+      "R_part": "155500",
+      "energy": "125250",
+      "variance": "26025",
+      "C": "69500/9",
+      "groups": {
+        "00": "10",
+        "01": "0",
+        "10": "45",
+        "11": "0"
+      },
+      "V3": "22500",
+      "actual_target_gap": "713750/9",
+      "bounds": [
+        {
+          "beta": "15/8",
+          "conditioned_mass_bound": {
+            "beta": "15/8",
+            "endpoint_mean": "35",
+            "endpoint_internal_variance": "22500",
+            "mean_interval": [
+              "117/4",
+              "319/8"
+            ],
+            "unconstrained_mean": "13525/399",
+            "clipped_mean": "13525/399",
+            "bound": "11296875/266"
+          },
+          "exact_variance_joint_value": "1195325/24",
+          "exact_variance_joint_target_gap": "1015325/24"
+        },
+        {
+          "beta": "2",
+          "conditioned_mass_bound": {
+            "beta": "2",
+            "endpoint_mean": "35",
+            "endpoint_internal_variance": "22500",
+            "mean_interval": [
+              "117/4",
+              "319/8"
+            ],
+            "unconstrained_mean": "1730/51",
+            "clipped_mean": "1730/51",
+            "bound": "770000/17"
+          },
+          "exact_variance_joint_value": "159175/3",
+          "exact_variance_joint_target_gap": "136675/3"
+        }
+      ],
+      "template": {
+        "integer_weights": [
+          20,
+          25,
+          40,
+          5,
+          5,
+          5
+        ],
+        "arcs": [
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            2
+          ]
+        ],
+        "edges": [
+          [
+            0,
+            0,
+            4
+          ],
+          [
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            2,
+            2
+          ],
+          [
+            0,
+            2,
+            5
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            4
+          ],
+          [
+            1,
+            1,
+            5
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            4,
+            5
+          ],
+          [
+            2,
+            5,
+            5
+          ],
+          [
+            3,
+            3,
+            5
+          ],
+          [
+            3,
+            4,
+            4
+          ],
+          [
+            4,
+            4,
+            5
+          ]
+        ],
+        "ordered_numerator": 468750,
+        "total_mass": 100,
+        "four_multisets_checked": 126
+      }
+    }
+  ],
+  "terminal_family_true_gap_lower": "6128/9",
+  "terminal_family_beta_15_8_joint_gap_upper": "-108637/768",
+  "terminal_family_beta_2_joint_gap_upper": "-3829/96",
+  "four_multisets_checked": 322,
+  "process_cpu_seconds": 0.029083,
+  "peak_rss_bytes": 22740992,
+  "failed_or_discarded_executions": 0
+}
