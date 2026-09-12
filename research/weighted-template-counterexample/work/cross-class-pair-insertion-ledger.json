@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "scope": "Complete arbitrary-weight exclusion of the specified AAC/ABB two-insertion family and six named exact fixtures; no weight or orientation campaign.",
+  "allocation_process_cpu_seconds": 5,
+  "allocation_memory_bytes": 200000000,
+  "workers": 1,
+  "failed_invocations": 0,
+  "censored_invocations": 0,
+  "attempt": [
+    {
+      "role": "producer",
+      "status": "PASS",
+      "source": "cross-class-pair-insertion.py",
+      "source_sha256": "60d4aa11af51d73bcbcdc8e1c323b7eeba49920fcc0c45011ff073bb89735aa2",
+      "result": "cross-class-pair-insertion-result.json",
+      "result_sha256": "fb6d99ab1e26b59367ff0472239c9b97566e99718688c00597c7294036f678a5",
+      "command": "UV_CACHE_DIR=/private/tmp/weighted-template-uv-cache PYTHONPYCACHEPREFIX=/private/tmp/turan-pycache /usr/bin/time -l uv run --no-project python research/weighted-template-counterexample/work/cross-class-pair-insertion.py",
+      "soft_cpu_limit_seconds": 2,
+      "hard_cpu_limit_seconds": 3,
+      "process_cpu_before_export_seconds": 0.061328,
+      "body_wall_before_export_seconds": 0.05371908302186057,
+      "peak_rss_before_export_bytes": 26673152,
+      "external_wrapper": {
+        "user_seconds_reported_to_0_01": 0.06,
+        "system_seconds_reported_to_0_01": 0.01,
+        "wall_seconds_reported_to_0_01": 0.09,
+        "maximum_rss_bytes": 28000256
+      },
+      "scope": "Six named fine fixtures, six literal minimum-repair calculations with at most 13 cache states, grouped pullbacks, four transfer points and three reduced leaves per fixture. All four core choices and one original tie occur."
+    },
+    {
+      "role": "independent_review",
+      "status": "PASS",
+      "source": "cross-class-pair-insertion-review.py",
+      "source_sha256": "ef0a5d84000b3af3c6c1128458e5219c912c94929ffa4f5f14b90c256fa9ecab",
+      "result": "cross-class-pair-insertion-review.json",
+      "result_sha256": "3c4c59fbfbdcad57ce61af031fb214d40ac1b42b38a6ecbeb1f482d67a27528f",
+      "command": "PYTHONDONTWRITEBYTECODE=1 UV_CACHE_DIR=/tmp/uv-cache /usr/bin/time -l uv run --no-project python research/weighted-template-counterexample/work/cross-class-pair-insertion-review.py",
+      "hard_cpu_limit_seconds": 1,
+      "process_cpu_before_export_seconds": 0.073955,
+      "body_wall_before_export_seconds": 0.061363874992821366,
+      "peak_rss_before_export_bytes": 27934720,
+      "external_wrapper": {
+        "user_seconds_reported_to_0_01": 0.07,
+        "system_seconds_reported_to_0_01": 0.02,
+        "wall_seconds_reported_to_0_01": 0.14,
+        "maximum_rss_bytes": 28016640
+      },
+      "scope": "60 receiver occurrences and 17134 four-multiset checks, or 48 unique weight-and-edge certificates and 12763 multisets; 30 formula rows, 210 grouped clauses, six convex certificates, 12 single-insertion reductions and six positive-support reductions. No producer or hitting-set rerun."
+    }
+  ],
+  "measured_process_cpu_subtotal_before_exports_seconds": 0.135283,
+  "configured_hard_cpu_limit_sum_seconds": 4,
+  "timing_scope": "Process counters include startup through their finally measurement. JSON export and teardown follow. External reports cover each wrapper command at hundredth-second CPU precision. These are distinct timing scopes, not additive measurements.",
+  "failure_record_scope": "CPU limits are installed before substantive imports. The producer bottom try/finally applies after imports and state initialization. The reviewer main recorder includes its local helper import, after initial standard-library imports. No earlier import-failure recording is claimed. Neither run failed.",
+  "memory_scope": "A 200 MB allocation with assertions on observed peak RSS; no memory rlimit is installed. Both complete external wrapper peaks were below 29 MB.",
+  "analytical_review_execution": "No mathematical execution in proof derivation or either independent analytic review.",
+  "prior_files_modified": false
+}

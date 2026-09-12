@@ -1,0 +1,87 @@
+{
+  "status": "PASS",
+  "failure": [],
+  "record": [
+    {
+      "name": "private_plus_BBC",
+      "delta_K": -36,
+      "margin": -1373,
+      "core_branch": 0,
+      "convex_slack": "0"
+    },
+    {
+      "name": "shared_ab_e",
+      "delta_K": -48,
+      "margin": -675,
+      "core_branch": 1,
+      "convex_slack": "0"
+    },
+    {
+      "name": "shared_ac_e",
+      "delta_K": -48,
+      "margin": -675,
+      "core_branch": 2,
+      "convex_slack": "3"
+    },
+    {
+      "name": "both_shared_positive_change",
+      "delta_K": 90,
+      "margin": -5206,
+      "core_branch": 3,
+      "convex_slack": "44/3"
+    },
+    {
+      "name": "core_tie",
+      "delta_K": -36,
+      "margin": -779,
+      "core_branch": 1,
+      "convex_slack": "4"
+    },
+    {
+      "name": "balanced_nonuniform_pullback",
+      "delta_K": -108,
+      "margin": -972,
+      "core_branch": 1,
+      "convex_slack": "87/2"
+    }
+  ],
+  "source_sha256": "ef0a5d84000b3af3c6c1128458e5219c912c94929ffa4f5f14b90c256fa9ecab",
+  "primary_source_sha256": "60d4aa11af51d73bcbcdc8e1c323b7eeba49920fcc0c45011ff073bb89735aa2",
+  "primary_result_sha256": "fb6d99ab1e26b59367ff0472239c9b97566e99718688c00597c7294036f678a5",
+  "dependency_sha256": {
+    "double-insertion-check.py": "36b1e84b52bb8ec63c85309a014a8f19340d3fe9480416f27919394d5ac195f7",
+    "template.py": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db",
+    "six-label-complete.md": "54fde4b881bf5bc7dd02e80d2110ef11a4dcba489c9514f524bd5f681294d939",
+    "distinct-insertion-frontier.md": "e33b4b2ec3960938fcc7acab349f8d9dec56e21df916d4e3c5a48e0007b50efd",
+    "distinct-insertion-frontier-review.md": "20afe15850ed74ebb756ddfd3a46646f35384ca32b044357321149267b68eb66",
+    "distinct-insertion-frontier-review.py": "12a1d0178c461a2de3120ad28b944d2508899435805e01c06419d3909567002d"
+  },
+  "counts": {
+    "receiver_occurrences": 60,
+    "four_multiset_occurrences": 17134,
+    "pair_cover_rows": 0,
+    "pullback_positions": 835,
+    "repair_records": 6,
+    "transfer_records": 0,
+    "repeated_dominators": 0,
+    "formula_rows": 30,
+    "literal_grouped_clauses": 210,
+    "convex_certificates": 6,
+    "single_insertion_leaves": 12,
+    "positive_support_leaves": 6,
+    "core_branch_count": 4,
+    "tied_original_rows": 1
+  },
+  "unique_certificate_count": 48,
+  "unique_four_multiset_count": 12763,
+  "scope": "All six originals, grouped pullbacks, stored repairs, four transfer points and three reduced leaves per fixture; exact clauses, formula lower bounds, and Jensen coefficients. No producer or hitting-set rerun.",
+  "process_cpu_before_export": 0.073955,
+  "body_wall_before_export": 0.061363874992821366,
+  "peak_rss_bytes": 27934720,
+  "resource_limits": {
+    "hard_cpu_seconds": 1,
+    "memory_ceiling_bytes": 200000000,
+    "workers": 1
+  },
+  "timing_scope": "Process CPU through finally measurement; export and teardown follow. Initial standard-library imports precede the main failure recorder; the local independent receiver import is inside it."
+}
