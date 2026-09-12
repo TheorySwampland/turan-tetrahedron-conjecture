@@ -1,0 +1,523 @@
+{
+  "status": "PROFILE_LIMIT",
+  "stage": "pilot",
+  "source_archive": [
+    {
+      "file": "row-cone-pilot-model.py",
+      "sha256": "88cf97410882c9b0b1ffb5b5a217b63884c4a8074d429ad27f38c46b142653d9"
+    },
+    {
+      "file": "row-cone-pilot-certificate.py",
+      "sha256": "211fcd1813d8b1cee14f38c739e2076bb8642500916eef3d76060d25020a1702"
+    },
+    {
+      "file": "row-cone-pilot-worker.py",
+      "sha256": "bb1512408bbc40aa92200526075d7916de2ae040e8b66dd07071036daa64e863"
+    },
+    {
+      "file": "row-cone-pilot-preflight.py",
+      "sha256": "99217c729854b356b77f92f54cfb7d3f72afcc566bbe3f508802b419945627d3"
+    },
+    {
+      "file": "row-cone-pilot-run.py",
+      "sha256": "eedae295567190e3e7d22642f9901b7d0115194978e7ee9579519914e03d9a31"
+    }
+  ],
+  "native_proof_checker_invocations": 0,
+  "route_cpu_allocation_seconds": 40,
+  "pilot_cpu_watchdog_seconds": 30.5,
+  "memory_allowance_bytes": 200000000,
+  "file_limit_bytes": 20000000,
+  "worker_limit": 1,
+  "profile_limit": 128,
+  "worker_cpu_limit_seconds": 15,
+  "worker_wall_limit_seconds": 16,
+  "invocation": [
+    "research/weighted-template-counterexample/work/row-cone-run.py",
+    "pilot"
+  ],
+  "python": "3.14.6 (main, Jun 23 2026, 15:46:31) [Clang 22.1.3 ]",
+  "source_manifest_sha256": "72494b93af964d9dc65721edef5cb7532db3e278efa720d8767a532a29c96959",
+  "runtime": {
+    "python-sat": "1.9.dev15",
+    "six": "1.17.0",
+    "pysolvers_sha256": "fd8ef9f882ef51d27e6ed727574b1ddb361d798d2b4f37072f4b26a4233bf3d7",
+    "solvers_source_sha256": "253654d8efabae650a0d136ad2f2e6d30b57206b1fb70846c714197468a28f7e"
+  },
+  "boundary": [
+    {
+      "phase": "sources checked",
+      "cpu_seconds": 0.012759,
+      "combined_peak_rss_upper_bytes": 31719424
+    },
+    {
+      "phase": "worker reaped",
+      "cpu_seconds": 0.930082,
+      "combined_peak_rss_upper_bytes": 69730304
+    },
+    {
+      "phase": "all retained cone certificates audited",
+      "cpu_seconds": 1.4367069999999997,
+      "combined_peak_rss_upper_bytes": 71122944
+    },
+    {
+      "phase": "pilot completed",
+      "cpu_seconds": 1.4385459999999999,
+      "combined_peak_rss_upper_bytes": 71139328
+    }
+  ],
+  "preflight_run_sha256": "4ca38800bf42588d7062650a9499970708cfacd7e61f67dd4ff0b475a5fac029",
+  "prior_preflight_body_cpu_seconds": 0.615454,
+  "native_solver_launch_attempts": 1,
+  "worker_process": {
+    "command": [
+      "/Users/Reiko/Project/Research/turan-tetrahedron-conjecture/research/weighted-template-counterexample/.venv-row-cone/bin/python",
+      "-u",
+      "/Users/Reiko/Project/Research/turan-tetrahedron-conjecture/research/weighted-template-counterexample/work/row-cone-worker.py"
+    ],
+    "returncode": 0,
+    "censor_reason": null,
+    "maximum_polled_rss_bytes": 37126144,
+    "native_cpu_limit_seconds": 15,
+    "outer_wall_limit_seconds": 16,
+    "wall_seconds": 0.9404294589767233,
+    "child_cpu_seconds_including_monitor": 0.891299,
+    "maximum_child_rss_bytes": 37142528
+  },
+  "worker_state": {
+    "base_cnf": {
+      "bytes": 55018,
+      "file": "row-cone-pilot-base.cnf",
+      "sha256": "ba0a8fcb58fc497ddc6a2ef14d1f5b1ca7e9c356e825199df3a7e81a845b81b8"
+    },
+    "base_cnf_clauses": 3963,
+    "checked_profiles": 128,
+    "cnf_variables": 1188,
+    "cut_additions_started": 128,
+    "cuts_added": 128,
+    "cuts_logged": 128,
+    "dependency_sha256": {
+      "constructive-cayley.py": "732e6bf0bd50854cced715d27d53d469a646d0d54335084f98f725affd62a03b",
+      "row-cofactor-circuit.py": "1b10d12a63e9c04e07444a20349887555608d08085f596f0412971512bb7c91a",
+      "row-cofactor-model.py": "c30bc3327fb9ed40c36bae8c44e0301703415d900e0d3350b7a1e822b5074656",
+      "row-link-model.py": "2dd57647be2d0d5909e3b57ceb612ecda25eea78606e3fd2042702eef1762a17",
+      "template.py": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db"
+    },
+    "executable": "/Users/Reiko/Project/Research/turan-tetrahedron-conjecture/research/weighted-template-counterexample/.venv-row-cone/bin/python",
+    "invocation": [
+      "/Users/Reiko/Project/Research/turan-tetrahedron-conjecture/research/weighted-template-counterexample/work/row-cone-worker.py"
+    ],
+    "last_phase": "worker complete",
+    "last_solve_result": true,
+    "native_pysolvers_file": "/Users/Reiko/Project/Research/turan-tetrahedron-conjecture/research/weighted-template-counterexample/.venv-row-cone/lib/python3.14/site-packages/pysolvers.cpython-314-darwin.so",
+    "native_pysolvers_sha256": "fd8ef9f882ef51d27e6ed727574b1ddb361d798d2b4f37072f4b26a4233bf3d7",
+    "native_solve_calls_completed": 128,
+    "native_solve_calls_started": 128,
+    "native_solver_closed": true,
+    "native_solver_instances_completed": 1,
+    "native_solver_instances_started": 1,
+    "peak_rss_bytes": 37126144,
+    "phase_preference": "positive primary literals; heuristic only",
+    "primary_pair_map": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        3,
+        11
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        4,
+        10
+      ],
+      [
+        4,
+        11
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        10
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        7,
+        10
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        8,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        8,
+        11
+      ],
+      [
+        9,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        9,
+        11
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        11,
+        11
+      ]
+    ],
+    "process_cpu_seconds": 0.848749,
+    "profile_limit": 128,
+    "profiles": {
+      "bytes": 298546,
+      "file": "row-cone-pilot-profiles.jsonl",
+      "sha256": "bf599efb4167837a4149ac71b060318a02dc809e9239b6851b970c9e5210f16d"
+    },
+    "proof_status": "none",
+    "python": "3.14.6 (main, Jun 23 2026, 15:46:31) [Clang 22.1.3 ]",
+    "python_sat_version": "1.9.dev15",
+    "returned_profiles": 128,
+    "returned_profiles_definition": "True solve results, including any model not yet extracted or checked",
+    "solvers_source_sha256": "253654d8efabae650a0d136ad2f2e6d30b57206b1fb70846c714197468a28f7e",
+    "source_sha256": {
+      "row-cone-certificate.py": "211fcd1813d8b1cee14f38c739e2076bb8642500916eef3d76060d25020a1702",
+      "row-cone-model.py": "88cf97410882c9b0b1ffb5b5a217b63884c4a8074d429ad27f38c46b142653d9",
+      "row-cone-worker.py": "bb1512408bbc40aa92200526075d7916de2ae040e8b66dd07071036daa64e863"
+    },
+    "status": "PROFILE_LIMIT",
+    "verified_cone_profiles": 128,
+    "wall_seconds": 0.8919150420115329,
+    "worker_cpu_boundary_seconds": 13,
+    "worker_rss_boundary_bytes": 150000000,
+    "workers": 1
+  },
+  "worker_state_sha256": "081f96009ba0c9bda07bca500bd5aa9ece983ad77fc916d1f4ddfe99d1b43299",
+  "profile_stream_sha256": "bf599efb4167837a4149ac71b060318a02dc809e9239b6851b970c9e5210f16d",
+  "incomplete_profile_tail": false,
+  "audited_cone_profiles": 128,
+  "cnf_variables": 1188,
+  "base_cnf_clauses": 3963,
+  "threshold_keys": 74,
+  "unit_score_histogram": {
+    "45": 1,
+    "46": 1,
+    "47": 3,
+    "48": 2,
+    "49": 6,
+    "50": 6,
+    "51": 12,
+    "52": 11,
+    "53": 24,
+    "54": 17,
+    "55": 19,
+    "56": 9,
+    "57": 7,
+    "58": 3,
+    "59": 1,
+    "60": 1,
+    "61": 4,
+    "65": 1
+  },
+  "replay_cnf_sha256": "26b7bf62d13ed62252073cbac2e96293735684d8ef20b33040ce9a2ca34b4d3d",
+  "retained_output": [
+    {
+      "file": "row-cone-pilot-worker.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "row-cone-pilot-state.json",
+      "bytes": 3386,
+      "sha256": "081f96009ba0c9bda07bca500bd5aa9ece983ad77fc916d1f4ddfe99d1b43299"
+    },
+    {
+      "file": "row-cone-pilot-profiles.jsonl",
+      "bytes": 298546,
+      "sha256": "bf599efb4167837a4149ac71b060318a02dc809e9239b6851b970c9e5210f16d"
+    },
+    {
+      "file": "row-cone-pilot-base.cnf",
+      "bytes": 55018,
+      "sha256": "ba0a8fcb58fc497ddc6a2ef14d1f5b1ca7e9c356e825199df3a7e81a845b81b8"
+    },
+    {
+      "file": "row-cone-pilot-replay.cnf",
+      "bytes": 61856,
+      "sha256": "26b7bf62d13ed62252073cbac2e96293735684d8ef20b33040ce9a2ca34b4d3d"
+    }
+  ],
+  "native_process_launches": 1,
+  "producer_cpu_seconds_before_export": 0.548799,
+  "reaped_child_cpu_seconds": 0.891299,
+  "aggregate_cpu_seconds_before_export": 1.4400979999999999,
+  "wall_seconds_before_export": 1.4937351250555366,
+  "combined_peak_rss_upper_bytes": 71434240,
+  "final_resource_guard_pass": true,
+  "measurement_scope": "Invocation body before final export; external command timers overlap this interval and are not additional CPU."
+}

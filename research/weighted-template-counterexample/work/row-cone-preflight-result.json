@@ -1,0 +1,2337 @@
+{
+  "status": "PASS",
+  "source_sha256": "99217c729854b356b77f92f54cfb7d3f72afcc566bbe3f508802b419945627d3",
+  "dependency_sha256": {
+    "row-cone-model.py": "88cf97410882c9b0b1ffb5b5a217b63884c4a8074d429ad27f38c46b142653d9",
+    "row-cone-certificate.py": "211fcd1813d8b1cee14f38c739e2076bb8642500916eef3d76060d25020a1702"
+  },
+  "model_dependency_sha256": {
+    "row-cofactor-model.py": "c30bc3327fb9ed40c36bae8c44e0301703415d900e0d3350b7a1e822b5074656",
+    "row-cofactor-circuit.py": "1b10d12a63e9c04e07444a20349887555608d08085f596f0412971512bb7c91a",
+    "row-link-model.py": "2dd57647be2d0d5909e3b57ceb612ecda25eea78606e3fd2042702eef1762a17",
+    "constructive-cayley.py": "732e6bf0bd50854cced715d27d53d469a646d0d54335084f98f725affd62a03b",
+    "template.py": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db"
+  },
+  "full_formula_generations": 1,
+  "cnf_variables": 1188,
+  "cnf_clauses": 3963,
+  "circuit_gates": 1109,
+  "primary_variables": 78,
+  "legality_clauses": 184,
+  "threshold_literals": 74,
+  "old_edge_predicate_controls": 364,
+  "illegal_link_rejection_controls": 1,
+  "illegal_link_rejection": {
+    "name": "all_true_old_link",
+    "rejected": true,
+    "reason": "illegal link completes the old edge [0, 0, 2]"
+  },
+  "primary_count_controls": 83,
+  "primary_threshold_checks": 6142,
+  "valid_canonical_assignment_checks": 80,
+  "primary_control_records": [
+    {
+      "name": "onehot_0",
+      "unit_score": 1,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_1",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_2",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_3",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_4",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_5",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_6",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_7",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_8",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_9",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_10",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_11",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_12",
+      "unit_score": 1,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_13",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_14",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_15",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_16",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_17",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_18",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_19",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_20",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_21",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_22",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_23",
+      "unit_score": 1,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_24",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_25",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_26",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_27",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_28",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_29",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_30",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_31",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_32",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_33",
+      "unit_score": 1,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_34",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_35",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_36",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_37",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_38",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_39",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_40",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_41",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_42",
+      "unit_score": 1,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_43",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_44",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_45",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_46",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_47",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_48",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_49",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_50",
+      "unit_score": 1,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_51",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_52",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_53",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_54",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_55",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_56",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_57",
+      "unit_score": 1,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_58",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_59",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_60",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_61",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_62",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_63",
+      "unit_score": 1,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_64",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_65",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_66",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_67",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_68",
+      "unit_score": 1,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_69",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_70",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_71",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_72",
+      "unit_score": 1,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_73",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_74",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_75",
+      "unit_score": 1,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_76",
+      "unit_score": 2,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "onehot_77",
+      "unit_score": 1,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "empty",
+      "unit_score": 0,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "cross02",
+      "unit_score": 18,
+      "legal": true,
+      "full_cnf_satisfied": true
+    },
+    {
+      "name": "clone0",
+      "unit_score": 80,
+      "legal": true,
+      "full_cnf_satisfied": false
+    },
+    {
+      "name": "all_true",
+      "unit_score": 144,
+      "legal": false,
+      "full_cnf_satisfied": false
+    },
+    {
+      "name": "alternating",
+      "unit_score": 72,
+      "legal": false,
+      "full_cnf_satisfied": false
+    }
+  ],
+  "raw_count_controls": 110,
+  "raw_threshold_checks": 8140,
+  "raw_control_records": [
+    {
+      "name": "entry_0_0_0",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_0_0_1",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_0_0_2",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_0_0_3",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_0_0_4",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_0_0_5",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_0_0_6",
+      "cuts_satisfied": false
+    },
+    {
+      "name": "entry_0_0_7",
+      "cuts_satisfied": false
+    },
+    {
+      "name": "entry_0_0_8",
+      "cuts_satisfied": false
+    },
+    {
+      "name": "entry_0_0_9",
+      "cuts_satisfied": false
+    },
+    {
+      "name": "entry_0_1_0",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_0_1_1",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_0_1_2",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_0_1_3",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_0_1_4",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_0_1_5",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_0_1_6",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_0_1_7",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_0_1_8",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_0_1_9",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_0_2_0",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_0_2_1",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_0_2_2",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_0_2_3",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_0_2_4",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_0_2_5",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_0_2_6",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_0_2_7",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_0_2_8",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_0_2_9",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_0_3_0",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_0_3_1",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_0_3_2",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_0_3_3",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_0_3_4",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_0_3_5",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_0_3_6",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_0_3_7",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_0_3_8",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_0_3_9",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_1_1_0",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_1_1_1",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_1_1_2",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_1_1_3",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_1_1_4",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_1_1_5",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_1_1_6",
+      "cuts_satisfied": false
+    },
+    {
+      "name": "entry_1_1_7",
+      "cuts_satisfied": false
+    },
+    {
+      "name": "entry_1_1_8",
+      "cuts_satisfied": false
+    },
+    {
+      "name": "entry_1_1_9",
+      "cuts_satisfied": false
+    },
+    {
+      "name": "entry_1_2_0",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_1_2_1",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_1_2_2",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_1_2_3",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_1_2_4",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_1_2_5",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_1_2_6",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_1_2_7",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_1_2_8",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_1_2_9",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_1_3_0",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_1_3_1",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_1_3_2",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_1_3_3",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_1_3_4",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_1_3_5",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_1_3_6",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_1_3_7",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_1_3_8",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_1_3_9",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_2_2_0",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_2_2_1",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_2_2_2",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_2_2_3",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_2_2_4",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_2_2_5",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_2_2_6",
+      "cuts_satisfied": false
+    },
+    {
+      "name": "entry_2_2_7",
+      "cuts_satisfied": false
+    },
+    {
+      "name": "entry_2_2_8",
+      "cuts_satisfied": false
+    },
+    {
+      "name": "entry_2_2_9",
+      "cuts_satisfied": false
+    },
+    {
+      "name": "entry_2_3_0",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_2_3_1",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_2_3_2",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_2_3_3",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_2_3_4",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_2_3_5",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_2_3_6",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_2_3_7",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_2_3_8",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_2_3_9",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_3_3_0",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_3_3_1",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_3_3_2",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_3_3_3",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_3_3_4",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_3_3_5",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "entry_3_3_6",
+      "cuts_satisfied": false
+    },
+    {
+      "name": "entry_3_3_7",
+      "cuts_satisfied": false
+    },
+    {
+      "name": "entry_3_3_8",
+      "cuts_satisfied": false
+    },
+    {
+      "name": "entry_3_3_9",
+      "cuts_satisfied": false
+    },
+    {
+      "name": "pair_10",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "pair_11",
+      "cuts_satisfied": false
+    },
+    {
+      "name": "triple012_18",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "triple012_19",
+      "cuts_satisfied": false
+    },
+    {
+      "name": "triple023_21",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "triple023_22",
+      "cuts_satisfied": false
+    },
+    {
+      "name": "diagonal_17",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "diagonal_18",
+      "cuts_satisfied": false
+    },
+    {
+      "name": "score_79",
+      "cuts_satisfied": true
+    },
+    {
+      "name": "score_80",
+      "cuts_satisfied": false
+    }
+  ],
+  "cone_certificates": [
+    {
+      "name": "empty",
+      "certificate": {
+        "schema": "row-cone-v1",
+        "primary": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "row_matrix": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "unit_score": 0,
+        "support_records": [
+          {
+            "support": [
+              0,
+              1,
+              2
+            ],
+            "determinant": 0,
+            "adjugate_row_sum": [
+              0,
+              0,
+              0
+            ],
+            "accepted": false
+          },
+          {
+            "support": [
+              0,
+              1,
+              3
+            ],
+            "determinant": 0,
+            "adjugate_row_sum": [
+              0,
+              0,
+              0
+            ],
+            "accepted": false
+          },
+          {
+            "support": [
+              0,
+              2,
+              3
+            ],
+            "determinant": 0,
+            "adjugate_row_sum": [
+              0,
+              0,
+              0
+            ],
+            "accepted": false
+          },
+          {
+            "support": [
+              1,
+              2,
+              3
+            ],
+            "determinant": 0,
+            "adjugate_row_sum": [
+              0,
+              0,
+              0
+            ],
+            "accepted": false
+          },
+          {
+            "support": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "determinant": 0,
+            "adjugate_row_sum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "accepted": false
+          }
+        ]
+      },
+      "verification": {
+        "status": "CONE_VERIFIED",
+        "schema": "row-cone-v1",
+        "seed_source_sha256": "2dd57647be2d0d5909e3b57ceb612ecda25eea78606e3fd2042702eef1762a17",
+        "row_matrix": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "unit_score": 0,
+        "checked_old_edges": 184,
+        "support_checks": 5,
+        "support_records": [
+          {
+            "support": [
+              0,
+              1,
+              2
+            ],
+            "determinant": 0,
+            "adjugate_row_sum": [
+              0,
+              0,
+              0
+            ],
+            "accepted": false
+          },
+          {
+            "support": [
+              0,
+              1,
+              3
+            ],
+            "determinant": 0,
+            "adjugate_row_sum": [
+              0,
+              0,
+              0
+            ],
+            "accepted": false
+          },
+          {
+            "support": [
+              0,
+              2,
+              3
+            ],
+            "determinant": 0,
+            "adjugate_row_sum": [
+              0,
+              0,
+              0
+            ],
+            "accepted": false
+          },
+          {
+            "support": [
+              1,
+              2,
+              3
+            ],
+            "determinant": 0,
+            "adjugate_row_sum": [
+              0,
+              0,
+              0
+            ],
+            "accepted": false
+          },
+          {
+            "support": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "determinant": 0,
+            "adjugate_row_sum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "accepted": false
+          }
+        ],
+        "clause_specification": [
+          {
+            "rows": [
+              0,
+              0
+            ],
+            "minimum": 1
+          },
+          {
+            "rows": [
+              0,
+              1
+            ],
+            "minimum": 1
+          },
+          {
+            "rows": [
+              0,
+              2
+            ],
+            "minimum": 1
+          },
+          {
+            "rows": [
+              0,
+              3
+            ],
+            "minimum": 1
+          },
+          {
+            "rows": [
+              1,
+              1
+            ],
+            "minimum": 1
+          },
+          {
+            "rows": [
+              1,
+              2
+            ],
+            "minimum": 1
+          },
+          {
+            "rows": [
+              1,
+              3
+            ],
+            "minimum": 1
+          },
+          {
+            "rows": [
+              2,
+              2
+            ],
+            "minimum": 1
+          },
+          {
+            "rows": [
+              2,
+              3
+            ],
+            "minimum": 1
+          },
+          {
+            "rows": [
+              3,
+              3
+            ],
+            "minimum": 1
+          }
+        ]
+      },
+      "clause": [
+        -1051,
+        -1062,
+        -1078,
+        -1094,
+        -1110,
+        -1121,
+        -1137,
+        -1153,
+        -1164,
+        -1180
+      ]
+    },
+    {
+      "name": "cross02",
+      "certificate": {
+        "schema": "row-cone-v1",
+        "primary": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "row_matrix": [
+          [
+            0,
+            0,
+            9,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            9,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "unit_score": 18,
+        "support_records": [
+          {
+            "support": [
+              0,
+              1,
+              2
+            ],
+            "determinant": -405,
+            "adjugate_row_sum": [
+              0,
+              -81,
+              0
+            ],
+            "accepted": false
+          },
+          {
+            "support": [
+              0,
+              1,
+              3
+            ],
+            "determinant": 0,
+            "adjugate_row_sum": [
+              0,
+              0,
+              0
+            ],
+            "accepted": false
+          },
+          {
+            "support": [
+              0,
+              2,
+              3
+            ],
+            "determinant": -405,
+            "adjugate_row_sum": [
+              0,
+              0,
+              -81
+            ],
+            "accepted": false
+          },
+          {
+            "support": [
+              1,
+              2,
+              3
+            ],
+            "determinant": 0,
+            "adjugate_row_sum": [
+              0,
+              0,
+              0
+            ],
+            "accepted": false
+          },
+          {
+            "support": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "determinant": 0,
+            "adjugate_row_sum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "accepted": false
+          }
+        ]
+      },
+      "verification": {
+        "status": "CONE_VERIFIED",
+        "schema": "row-cone-v1",
+        "seed_source_sha256": "2dd57647be2d0d5909e3b57ceb612ecda25eea78606e3fd2042702eef1762a17",
+        "row_matrix": [
+          [
+            0,
+            0,
+            9,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            9,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "unit_score": 18,
+        "checked_old_edges": 184,
+        "support_checks": 5,
+        "support_records": [
+          {
+            "support": [
+              0,
+              1,
+              2
+            ],
+            "determinant": -405,
+            "adjugate_row_sum": [
+              0,
+              -81,
+              0
+            ],
+            "accepted": false
+          },
+          {
+            "support": [
+              0,
+              1,
+              3
+            ],
+            "determinant": 0,
+            "adjugate_row_sum": [
+              0,
+              0,
+              0
+            ],
+            "accepted": false
+          },
+          {
+            "support": [
+              0,
+              2,
+              3
+            ],
+            "determinant": -405,
+            "adjugate_row_sum": [
+              0,
+              0,
+              -81
+            ],
+            "accepted": false
+          },
+          {
+            "support": [
+              1,
+              2,
+              3
+            ],
+            "determinant": 0,
+            "adjugate_row_sum": [
+              0,
+              0,
+              0
+            ],
+            "accepted": false
+          },
+          {
+            "support": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "determinant": 0,
+            "adjugate_row_sum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "accepted": false
+          }
+        ],
+        "clause_specification": [
+          {
+            "rows": [
+              0,
+              0
+            ],
+            "minimum": 1
+          },
+          {
+            "rows": [
+              0,
+              1
+            ],
+            "minimum": 1
+          },
+          {
+            "rows": [
+              0,
+              3
+            ],
+            "minimum": 1
+          },
+          {
+            "rows": [
+              1,
+              1
+            ],
+            "minimum": 1
+          },
+          {
+            "rows": [
+              1,
+              2
+            ],
+            "minimum": 1
+          },
+          {
+            "rows": [
+              1,
+              3
+            ],
+            "minimum": 1
+          },
+          {
+            "rows": [
+              2,
+              2
+            ],
+            "minimum": 1
+          },
+          {
+            "rows": [
+              2,
+              3
+            ],
+            "minimum": 1
+          },
+          {
+            "rows": [
+              3,
+              3
+            ],
+            "minimum": 1
+          }
+        ]
+      },
+      "clause": [
+        -1051,
+        -1062,
+        -1094,
+        -1110,
+        -1121,
+        -1137,
+        -1153,
+        -1164,
+        -1180
+      ]
+    },
+    {
+      "name": "cross13",
+      "certificate": {
+        "schema": "row-cone-v1",
+        "primary": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "row_matrix": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            9
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            9,
+            0,
+            0
+          ]
+        ],
+        "unit_score": 18,
+        "support_records": [
+          {
+            "support": [
+              0,
+              1,
+              2
+            ],
+            "determinant": 0,
+            "adjugate_row_sum": [
+              0,
+              0,
+              0
+            ],
+            "accepted": false
+          },
+          {
+            "support": [
+              0,
+              1,
+              3
+            ],
+            "determinant": -405,
+            "adjugate_row_sum": [
+              -81,
+              0,
+              0
+            ],
+            "accepted": false
+          },
+          {
+            "support": [
+              0,
+              2,
+              3
+            ],
+            "determinant": 0,
+            "adjugate_row_sum": [
+              0,
+              0,
+              0
+            ],
+            "accepted": false
+          },
+          {
+            "support": [
+              1,
+              2,
+              3
+            ],
+            "determinant": -405,
+            "adjugate_row_sum": [
+              0,
+              -81,
+              0
+            ],
+            "accepted": false
+          },
+          {
+            "support": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "determinant": 0,
+            "adjugate_row_sum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "accepted": false
+          }
+        ]
+      },
+      "verification": {
+        "status": "CONE_VERIFIED",
+        "schema": "row-cone-v1",
+        "seed_source_sha256": "2dd57647be2d0d5909e3b57ceb612ecda25eea78606e3fd2042702eef1762a17",
+        "row_matrix": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            9
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            9,
+            0,
+            0
+          ]
+        ],
+        "unit_score": 18,
+        "checked_old_edges": 184,
+        "support_checks": 5,
+        "support_records": [
+          {
+            "support": [
+              0,
+              1,
+              2
+            ],
+            "determinant": 0,
+            "adjugate_row_sum": [
+              0,
+              0,
+              0
+            ],
+            "accepted": false
+          },
+          {
+            "support": [
+              0,
+              1,
+              3
+            ],
+            "determinant": -405,
+            "adjugate_row_sum": [
+              -81,
+              0,
+              0
+            ],
+            "accepted": false
+          },
+          {
+            "support": [
+              0,
+              2,
+              3
+            ],
+            "determinant": 0,
+            "adjugate_row_sum": [
+              0,
+              0,
+              0
+            ],
+            "accepted": false
+          },
+          {
+            "support": [
+              1,
+              2,
+              3
+            ],
+            "determinant": -405,
+            "adjugate_row_sum": [
+              0,
+              -81,
+              0
+            ],
+            "accepted": false
+          },
+          {
+            "support": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "determinant": 0,
+            "adjugate_row_sum": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "accepted": false
+          }
+        ],
+        "clause_specification": [
+          {
+            "rows": [
+              0,
+              0
+            ],
+            "minimum": 1
+          },
+          {
+            "rows": [
+              0,
+              1
+            ],
+            "minimum": 1
+          },
+          {
+            "rows": [
+              0,
+              2
+            ],
+            "minimum": 1
+          },
+          {
+            "rows": [
+              0,
+              3
+            ],
+            "minimum": 1
+          },
+          {
+            "rows": [
+              1,
+              1
+            ],
+            "minimum": 1
+          },
+          {
+            "rows": [
+              1,
+              2
+            ],
+            "minimum": 1
+          },
+          {
+            "rows": [
+              2,
+              2
+            ],
+            "minimum": 1
+          },
+          {
+            "rows": [
+              2,
+              3
+            ],
+            "minimum": 1
+          },
+          {
+            "rows": [
+              3,
+              3
+            ],
+            "minimum": 1
+          }
+        ]
+      },
+      "clause": [
+        -1051,
+        -1062,
+        -1078,
+        -1094,
+        -1110,
+        -1121,
+        -1153,
+        -1164,
+        -1180
+      ]
+    }
+  ],
+  "dominance_controls": [
+    {
+      "anchor": "empty",
+      "relation": "down",
+      "clause_satisfied": false
+    },
+    {
+      "anchor": "empty",
+      "relation": "equal",
+      "clause_satisfied": false
+    },
+    {
+      "anchor": "empty",
+      "relation": "up",
+      "clause_satisfied": true
+    },
+    {
+      "anchor": "cross02",
+      "relation": "down",
+      "clause_satisfied": false
+    },
+    {
+      "anchor": "cross02",
+      "relation": "equal",
+      "clause_satisfied": false
+    },
+    {
+      "anchor": "cross02",
+      "relation": "up",
+      "clause_satisfied": true
+    },
+    {
+      "anchor": "cross13",
+      "relation": "down",
+      "clause_satisfied": false
+    },
+    {
+      "anchor": "cross13",
+      "relation": "equal",
+      "clause_satisfied": false
+    },
+    {
+      "anchor": "cross13",
+      "relation": "up",
+      "clause_satisfied": true
+    }
+  ],
+  "assignment_rejections": [
+    {
+      "name": "missing_assignment",
+      "rejected": true,
+      "reason": "SAT mapping must assign every variable exactly"
+    },
+    {
+      "name": "duplicate_literal",
+      "rejected": true,
+      "reason": "invalid, duplicate, or out-of-range SAT literal"
+    },
+    {
+      "name": "wrong_constant",
+      "rejected": true,
+      "reason": "SAT assignment fails a retained clause"
+    },
+    {
+      "name": "violated_extra_cone",
+      "rejected": true,
+      "reason": "SAT assignment fails a retained clause"
+    }
+  ],
+  "certificate_corruption_rejections": [
+    {
+      "name": "determinant",
+      "rejected": true,
+      "reason": "support determinant mismatch"
+    },
+    {
+      "name": "matrix",
+      "rejected": true,
+      "reason": "declared row matrix disagrees with the primary link"
+    },
+    {
+      "name": "primary",
+      "rejected": true,
+      "reason": "declared row matrix disagrees with the primary link"
+    },
+    {
+      "name": "schema",
+      "rejected": true,
+      "reason": "unsupported certificate schema"
+    },
+    {
+      "name": "accepted_type",
+      "rejected": true,
+      "reason": "support accepted flag must be Boolean"
+    }
+  ],
+  "scope_rejections": [
+    {
+      "name": "producer_clone80",
+      "rejected": true,
+      "reason": "primary link is outside the remaining count target"
+    },
+    {
+      "name": "checker_clone80",
+      "rejected": true,
+      "reason": "unit_score must be an integer in [0, 79]"
+    }
+  ],
+  "gaussian_controls": [
+    {
+      "name": "identity",
+      "matrix": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "determinant": 1,
+      "adjugate_row_sum": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "accepted": false
+    },
+    {
+      "name": "negative_determinant",
+      "matrix": [
+        [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          1
+        ]
+      ],
+      "determinant": -16,
+      "adjugate_row_sum": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "accepted": true
+    },
+    {
+      "name": "singular_nonzero_adjugate",
+      "matrix": [
+        [
+          -3,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -3,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          -3,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          -3
+        ]
+      ],
+      "determinant": 0,
+      "adjugate_row_sum": [
+        -64,
+        -64,
+        -64,
+        -64
+      ],
+      "accepted": false
+    }
+  ],
+  "native_solver_instances": 1,
+  "native_solve_calls": 4,
+  "native_proof_checker_invocations": 0,
+  "full_model_sat_calls": 0,
+  "backend": "Minisat22",
+  "backend_calibration": [
+    true,
+    true,
+    false,
+    false
+  ],
+  "python_sat_version": "1.9.dev15",
+  "six_version": "1.17.0",
+  "literal_receiver_objects": 0,
+  "positive_sat_decoder_executions": 0,
+  "fixture_scope": "Raw count and Gaussian matrices are arithmetic controls, not legal candidates.",
+  "process_cpu_seconds_before_export": 0.5445629999999999
+}
