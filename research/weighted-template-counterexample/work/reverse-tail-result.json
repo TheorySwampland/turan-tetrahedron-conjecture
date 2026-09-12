@@ -1,0 +1,2323 @@
+{
+  "status": "PASS",
+  "scope": "Two exact identities and eleven deliberately fixed actual fixtures; no search",
+  "identities": [
+    "source_collapse_correction",
+    "exact_deficit_decomposition"
+  ],
+  "counts": {
+    "fixtures": 11,
+    "receiver_objects": 29,
+    "four_label_multisets": 1547,
+    "zero_total_homogeneous_objects": 4,
+    "homogeneous_equality_fixtures": 2
+  },
+  "fixtures": [
+    {
+      "name": "empty_tail",
+      "tail_types": [],
+      "tail_arcs": [],
+      "original": {
+        "certificate": {
+          "weights": [
+            1,
+            2,
+            3
+          ],
+          "edges": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              1,
+              1,
+              2
+            ]
+          ]
+        },
+        "receiver": {
+          "valid": true,
+          "checked_four_label_multisets": 15,
+          "violation_count": 0,
+          "first_violation": null,
+          "Q": 6,
+          "K": 72,
+          "density": "1/3",
+          "margin_9K_minus_5Q3": -432,
+          "double_edge_correction_L": 6,
+          "counterexample": false
+        }
+      },
+      "remainder_tournament": {
+        "certificate": {
+          "weights": [
+            4
+          ],
+          "edges": []
+        },
+        "receiver": {
+          "valid": true,
+          "checked_four_label_multisets": 1,
+          "violation_count": 0,
+          "first_violation": null,
+          "Q": 4,
+          "K": 0,
+          "density": "0",
+          "margin_9K_minus_5Q3": -320,
+          "double_edge_correction_L": 0,
+          "counterexample": false
+        }
+      },
+      "source_tournament": {
+        "certificate": {
+          "weights": [
+            2,
+            4
+          ],
+          "edges": [
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "receiver": {
+          "valid": true,
+          "checked_four_label_multisets": 5,
+          "violation_count": 0,
+          "first_violation": null,
+          "Q": 6,
+          "K": 48,
+          "density": "2/9",
+          "margin_9K_minus_5Q3": -648,
+          "double_edge_correction_L": 8,
+          "counterexample": false
+        }
+      },
+      "x": 1,
+      "y": 2,
+      "z": 3,
+      "r": 4,
+      "N": 6,
+      "S_R": 64,
+      "ordinary_gap": "320/9",
+      "square": "3",
+      "positive_term": "85/9",
+      "deficit": "48"
+    },
+    {
+      "name": "only_010",
+      "tail_types": [
+        2,
+        2
+      ],
+      "tail_arcs": [
+        [
+          0,
+          1
+        ]
+      ],
+      "original": {
+        "certificate": {
+          "weights": [
+            2,
+            3,
+            1,
+            1,
+            2
+          ],
+          "edges": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              0,
+              3,
+              3
+            ],
+            [
+              0,
+              4,
+              4
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              1,
+              1,
+              3
+            ],
+            [
+              1,
+              1,
+              4
+            ],
+            [
+              2,
+              3,
+              3
+            ],
+            [
+              2,
+              4,
+              4
+            ],
+            [
+              3,
+              3,
+              4
+            ]
+          ]
+        },
+        "receiver": {
+          "valid": true,
+          "checked_four_label_multisets": 70,
+          "violation_count": 0,
+          "first_violation": null,
+          "Q": 9,
+          "K": 303,
+          "density": "101/243",
+          "margin_9K_minus_5Q3": -918,
+          "double_edge_correction_L": 23,
+          "counterexample": false
+        }
+      },
+      "remainder_tournament": {
+        "certificate": {
+          "weights": [
+            3,
+            1,
+            2
+          ],
+          "edges": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              2,
+              2
+            ],
+            [
+              1,
+              1,
+              2
+            ]
+          ]
+        },
+        "receiver": {
+          "valid": true,
+          "checked_four_label_multisets": 15,
+          "violation_count": 0,
+          "first_violation": null,
+          "Q": 6,
+          "K": 51,
+          "density": "17/72",
+          "margin_9K_minus_5Q3": -621,
+          "double_edge_correction_L": 11,
+          "counterexample": false
+        }
+      },
+      "source_tournament": {
+        "certificate": {
+          "weights": [
+            3,
+            3,
+            1,
+            2
+          ],
+          "edges": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              3,
+              3
+            ],
+            [
+              2,
+              2,
+              3
+            ]
+          ]
+        },
+        "receiver": {
+          "valid": true,
+          "checked_four_label_multisets": 35,
+          "violation_count": 0,
+          "first_violation": null,
+          "Q": 9,
+          "K": 213,
+          "density": "71/243",
+          "margin_9K_minus_5Q3": -1728,
+          "double_edge_correction_L": 29,
+          "counterexample": false
+        }
+      },
+      "x": 2,
+      "y": 3,
+      "z": 1,
+      "r": 6,
+      "N": 9,
+      "S_R": 165,
+      "ordinary_gap": "69",
+      "square": "9/8",
+      "positive_term": "255/8",
+      "deficit": "102"
+    },
+    {
+      "name": "only_111",
+      "tail_types": [
+        7,
+        7
+      ],
+      "tail_arcs": [
+        [
+          0,
+          1
+        ]
+      ],
+      "original": {
+        "certificate": {
+          "weights": [
+            2,
+            3,
+            1,
+            1,
+            2
+          ],
+          "edges": [
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              0,
+              2,
+              3
+            ],
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              1,
+              1,
+              3
+            ],
+            [
+              1,
+              1,
+              4
+            ],
+            [
+              2,
+              2,
+              3
+            ],
+            [
+              2,
+              2,
+              4
+            ],
+            [
+              3,
+              3,
+              4
+            ]
+          ]
+        },
+        "receiver": {
+          "valid": true,
+          "checked_four_label_multisets": 70,
+          "violation_count": 0,
+          "first_violation": null,
+          "Q": 9,
+          "K": 339,
+          "density": "113/243",
+          "margin_9K_minus_5Q3": -594,
+          "double_edge_correction_L": 23,
+          "counterexample": false
+        }
+      },
+      "remainder_tournament": {
+        "certificate": {
+          "weights": [
+            3,
+            1,
+            2
+          ],
+          "edges": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2
+            ],
+            [
+              1,
+              1,
+              2
+            ]
+          ]
+        },
+        "receiver": {
+          "valid": true,
+          "checked_four_label_multisets": 15,
+          "violation_count": 0,
+          "first_violation": null,
+          "Q": 6,
+          "K": 87,
+          "density": "29/72",
+          "margin_9K_minus_5Q3": -297,
+          "double_edge_correction_L": 11,
+          "counterexample": false
+        }
+      },
+      "source_tournament": {
+        "certificate": {
+          "weights": [
+            3,
+            3,
+            1,
+            2
+          ],
+          "edges": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              1,
+              1,
+              3
+            ],
+            [
+              2,
+              2,
+              3
+            ]
+          ]
+        },
+        "receiver": {
+          "valid": true,
+          "checked_four_label_multisets": 35,
+          "violation_count": 0,
+          "first_violation": null,
+          "Q": 9,
+          "K": 249,
+          "density": "83/243",
+          "margin_9K_minus_5Q3": -1404,
+          "double_edge_correction_L": 29,
+          "counterexample": false
+        }
+      },
+      "x": 2,
+      "y": 3,
+      "z": 1,
+      "r": 6,
+      "N": 9,
+      "S_R": 129,
+      "ordinary_gap": "33",
+      "square": "9/8",
+      "positive_term": "255/8",
+      "deficit": "66"
+    },
+    {
+      "name": "cross_010_to_111",
+      "tail_types": [
+        2,
+        7
+      ],
+      "tail_arcs": [
+        [
+          0,
+          1
+        ]
+      ],
+      "original": {
+        "certificate": {
+          "weights": [
+            3,
+            2,
+            1,
+            2,
+            1
+          ],
+          "edges": [
+            [
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              0,
+              3,
+              3
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              1,
+              1,
+              3
+            ],
+            [
+              1,
+              1,
+              4
+            ],
+            [
+              2,
+              2,
+              4
+            ],
+            [
+              2,
+              3,
+              3
+            ],
+            [
+              3,
+              3,
+              4
+            ]
+          ]
+        },
+        "receiver": {
+          "valid": true,
+          "checked_four_label_multisets": 70,
+          "violation_count": 0,
+          "first_violation": null,
+          "Q": 9,
+          "K": 300,
+          "density": "100/243",
+          "margin_9K_minus_5Q3": -945,
+          "double_edge_correction_L": 22,
+          "counterexample": false
+        }
+      },
+      "remainder_tournament": {
+        "certificate": {
+          "weights": [
+            4,
+            2,
+            1
+          ],
+          "edges": [
+            [
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              2
+            ]
+          ]
+        },
+        "receiver": {
+          "valid": true,
+          "checked_four_label_multisets": 15,
+          "violation_count": 0,
+          "first_violation": null,
+          "Q": 7,
+          "K": 108,
+          "density": "108/343",
+          "margin_9K_minus_5Q3": -743,
+          "double_edge_correction_L": 14,
+          "counterexample": false
+        }
+      },
+      "source_tournament": {
+        "certificate": {
+          "weights": [
+            2,
+            4,
+            2,
+            1
+          ],
+          "edges": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              1,
+              1,
+              3
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              3
+            ]
+          ]
+        },
+        "receiver": {
+          "valid": true,
+          "checked_four_label_multisets": 35,
+          "violation_count": 0,
+          "first_violation": null,
+          "Q": 9,
+          "K": 192,
+          "density": "64/243",
+          "margin_9K_minus_5Q3": -1917,
+          "double_edge_correction_L": 28,
+          "counterexample": false
+        }
+      },
+      "x": 3,
+      "y": 2,
+      "z": 1,
+      "r": 7,
+      "N": 9,
+      "S_R": 235,
+      "ordinary_gap": "743/9",
+      "square": "0",
+      "positive_term": "202/9",
+      "deficit": "105"
+    },
+    {
+      "name": "cross_111_to_010",
+      "tail_types": [
+        2,
+        7
+      ],
+      "tail_arcs": [
+        [
+          1,
+          0
+        ]
+      ],
+      "original": {
+        "certificate": {
+          "weights": [
+            3,
+            2,
+            1,
+            2,
+            1
+          ],
+          "edges": [
+            [
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              0,
+              3,
+              3
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              1,
+              1,
+              3
+            ],
+            [
+              1,
+              1,
+              4
+            ],
+            [
+              2,
+              2,
+              4
+            ],
+            [
+              2,
+              3,
+              3
+            ],
+            [
+              2,
+              3,
+              4
+            ],
+            [
+              3,
+              4,
+              4
+            ]
+          ]
+        },
+        "receiver": {
+          "valid": true,
+          "checked_four_label_multisets": 70,
+          "violation_count": 0,
+          "first_violation": null,
+          "Q": 9,
+          "K": 342,
+          "density": "38/81",
+          "margin_9K_minus_5Q3": -567,
+          "double_edge_correction_L": 22,
+          "counterexample": false
+        }
+      },
+      "remainder_tournament": {
+        "certificate": {
+          "weights": [
+            4,
+            2,
+            1
+          ],
+          "edges": [
+            [
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              1,
+              2,
+              2
+            ]
+          ]
+        },
+        "receiver": {
+          "valid": true,
+          "checked_four_label_multisets": 15,
+          "violation_count": 0,
+          "first_violation": null,
+          "Q": 7,
+          "K": 150,
+          "density": "150/343",
+          "margin_9K_minus_5Q3": -365,
+          "double_edge_correction_L": 14,
+          "counterexample": false
+        }
+      },
+      "source_tournament": {
+        "certificate": {
+          "weights": [
+            2,
+            4,
+            2,
+            1
+          ],
+          "edges": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              1,
+              1,
+              3
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              2,
+              3,
+              3
+            ]
+          ]
+        },
+        "receiver": {
+          "valid": true,
+          "checked_four_label_multisets": 35,
+          "violation_count": 0,
+          "first_violation": null,
+          "Q": 9,
+          "K": 234,
+          "density": "26/81",
+          "margin_9K_minus_5Q3": -1539,
+          "double_edge_correction_L": 28,
+          "counterexample": false
+        }
+      },
+      "x": 3,
+      "y": 2,
+      "z": 1,
+      "r": 7,
+      "N": 9,
+      "S_R": 193,
+      "ordinary_gap": "365/9",
+      "square": "0",
+      "positive_term": "202/9",
+      "deficit": "63"
+    },
+    {
+      "name": "mixed_cross_and_internal_cycle",
+      "tail_types": [
+        2,
+        2,
+        2,
+        7,
+        7
+      ],
+      "tail_arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "original": {
+        "certificate": {
+          "weights": [
+            3,
+            4,
+            2,
+            1,
+            2,
+            3,
+            2,
+            1
+          ],
+          "edges": [
+            [
+              0,
+              0,
+              6
+            ],
+            [
+              0,
+              0,
+              7
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              0,
+              1,
+              6
+            ],
+            [
+              0,
+              1,
+              7
+            ],
+            [
+              0,
+              2,
+              6
+            ],
+            [
+              0,
+              2,
+              7
+            ],
+            [
+              0,
+              3,
+              3
+            ],
+            [
+              0,
+              3,
+              7
+            ],
+            [
+              0,
+              4,
+              4
+            ],
+            [
+              0,
+              4,
+              6
+            ],
+            [
+              0,
+              5,
+              5
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              1,
+              1,
+              3
+            ],
+            [
+              1,
+              1,
+              4
+            ],
+            [
+              1,
+              1,
+              5
+            ],
+            [
+              1,
+              1,
+              6
+            ],
+            [
+              1,
+              1,
+              7
+            ],
+            [
+              2,
+              2,
+              6
+            ],
+            [
+              2,
+              2,
+              7
+            ],
+            [
+              2,
+              3,
+              3
+            ],
+            [
+              2,
+              3,
+              7
+            ],
+            [
+              2,
+              4,
+              4
+            ],
+            [
+              2,
+              4,
+              6
+            ],
+            [
+              2,
+              5,
+              5
+            ],
+            [
+              3,
+              3,
+              4
+            ],
+            [
+              3,
+              3,
+              6
+            ],
+            [
+              3,
+              4,
+              5
+            ],
+            [
+              3,
+              4,
+              7
+            ],
+            [
+              3,
+              5,
+              5
+            ],
+            [
+              3,
+              6,
+              7
+            ],
+            [
+              3,
+              7,
+              7
+            ],
+            [
+              4,
+              4,
+              5
+            ],
+            [
+              4,
+              4,
+              7
+            ],
+            [
+              4,
+              5,
+              6
+            ],
+            [
+              4,
+              6,
+              6
+            ],
+            [
+              5,
+              5,
+              6
+            ],
+            [
+              5,
+              5,
+              7
+            ],
+            [
+              6,
+              6,
+              7
+            ]
+          ]
+        },
+        "receiver": {
+          "valid": true,
+          "checked_four_label_multisets": 330,
+          "violation_count": 0,
+          "first_violation": null,
+          "Q": 18,
+          "K": 2244,
+          "density": "187/486",
+          "margin_9K_minus_5Q3": -8964,
+          "double_edge_correction_L": 120,
+          "counterexample": false
+        }
+      },
+      "remainder_tournament": {
+        "certificate": {
+          "weights": [
+            5,
+            1,
+            2,
+            3,
+            2,
+            1
+          ],
+          "edges": [
+            [
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              0,
+              5
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              0,
+              2,
+              2
+            ],
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              0,
+              3,
+              3
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              1,
+              1,
+              4
+            ],
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              5
+            ],
+            [
+              1,
+              3,
+              3
+            ],
+            [
+              1,
+              4,
+              5
+            ],
+            [
+              1,
+              5,
+              5
+            ],
+            [
+              2,
+              2,
+              3
+            ],
+            [
+              2,
+              2,
+              5
+            ],
+            [
+              2,
+              3,
+              4
+            ],
+            [
+              2,
+              4,
+              4
+            ],
+            [
+              3,
+              3,
+              4
+            ],
+            [
+              3,
+              3,
+              5
+            ],
+            [
+              4,
+              4,
+              5
+            ]
+          ]
+        },
+        "receiver": {
+          "valid": true,
+          "checked_four_label_multisets": 126,
+          "violation_count": 0,
+          "first_violation": null,
+          "Q": 14,
+          "K": 924,
+          "density": "33/98",
+          "margin_9K_minus_5Q3": -5404,
+          "double_edge_correction_L": 76,
+          "counterexample": false
+        }
+      },
+      "source_tournament": {
+        "certificate": {
+          "weights": [
+            4,
+            5,
+            1,
+            2,
+            3,
+            2,
+            1
+          ],
+          "edges": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              0,
+              5
+            ],
+            [
+              0,
+              0,
+              6
+            ],
+            [
+              1,
+              1,
+              5
+            ],
+            [
+              1,
+              1,
+              6
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              2,
+              6
+            ],
+            [
+              1,
+              3,
+              3
+            ],
+            [
+              1,
+              3,
+              5
+            ],
+            [
+              1,
+              4,
+              4
+            ],
+            [
+              2,
+              2,
+              3
+            ],
+            [
+              2,
+              2,
+              5
+            ],
+            [
+              2,
+              3,
+              4
+            ],
+            [
+              2,
+              3,
+              6
+            ],
+            [
+              2,
+              4,
+              4
+            ],
+            [
+              2,
+              5,
+              6
+            ],
+            [
+              2,
+              6,
+              6
+            ],
+            [
+              3,
+              3,
+              4
+            ],
+            [
+              3,
+              3,
+              6
+            ],
+            [
+              3,
+              4,
+              5
+            ],
+            [
+              3,
+              5,
+              5
+            ],
+            [
+              4,
+              4,
+              5
+            ],
+            [
+              4,
+              4,
+              6
+            ],
+            [
+              5,
+              5,
+              6
+            ]
+          ]
+        },
+        "receiver": {
+          "valid": true,
+          "checked_four_label_multisets": 210,
+          "violation_count": 0,
+          "first_violation": null,
+          "Q": 18,
+          "K": 1596,
+          "density": "133/486",
+          "margin_9K_minus_5Q3": -14796,
+          "double_edge_correction_L": 132,
+          "counterexample": false
+        }
+      },
+      "x": 3,
+      "y": 4,
+      "z": 2,
+      "r": 14,
+      "N": 18,
+      "S_R": 1820,
+      "ordinary_gap": "5404/9",
+      "square": "216",
+      "positive_term": "1616/9",
+      "deficit": "996"
+    },
+    {
+      "name": "zero_a",
+      "tail_types": [
+        2,
+        7
+      ],
+      "tail_arcs": [
+        [
+          1,
+          0
+        ]
+      ],
+      "original": {
+        "certificate": {
+          "weights": [
+            0,
+            2,
+            3,
+            2,
+            1
+          ],
+          "edges": [
+            [
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              0,
+              3,
+              3
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              1,
+              1,
+              3
+            ],
+            [
+              1,
+              1,
+              4
+            ],
+            [
+              2,
+              2,
+              4
+            ],
+            [
+              2,
+              3,
+              3
+            ],
+            [
+              2,
+              3,
+              4
+            ],
+            [
+              3,
+              4,
+              4
+            ]
+          ]
+        },
+        "receiver": {
+          "valid": true,
+          "checked_four_label_multisets": 70,
+          "violation_count": 0,
+          "first_violation": null,
+          "Q": 8,
+          "K": 177,
+          "density": "177/512",
+          "margin_9K_minus_5Q3": -967,
+          "double_edge_correction_L": 23,
+          "counterexample": false
+        }
+      },
+      "remainder_tournament": {
+        "certificate": {
+          "weights": [
+            3,
+            2,
+            1
+          ],
+          "edges": [
+            [
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              1,
+              2,
+              2
+            ]
+          ]
+        },
+        "receiver": {
+          "valid": true,
+          "checked_four_label_multisets": 15,
+          "violation_count": 0,
+          "first_violation": null,
+          "Q": 6,
+          "K": 105,
+          "density": "35/72",
+          "margin_9K_minus_5Q3": -135,
+          "double_edge_correction_L": 11,
+          "counterexample": false
+        }
+      },
+      "source_tournament": {
+        "certificate": {
+          "weights": [
+            2,
+            3,
+            2,
+            1
+          ],
+          "edges": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              1,
+              1,
+              3
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              2,
+              3,
+              3
+            ]
+          ]
+        },
+        "receiver": {
+          "valid": true,
+          "checked_four_label_multisets": 35,
+          "violation_count": 0,
+          "first_violation": null,
+          "Q": 8,
+          "K": 177,
+          "density": "177/512",
+          "margin_9K_minus_5Q3": -967,
+          "double_edge_correction_L": 23,
+          "counterexample": false
+        }
+      },
+      "x": 0,
+      "y": 2,
+      "z": 3,
+      "r": 6,
+      "N": 8,
+      "S_R": 111,
+      "ordinary_gap": "15",
+      "square": "75",
+      "positive_term": "157/9",
+      "deficit": "967/9"
+    },
+    {
+      "name": "zero_c",
+      "tail_types": [
+        2,
+        7
+      ],
+      "tail_arcs": [
+        [
+          0,
+          1
+        ]
+      ],
+      "original": {
+        "certificate": {
+          "weights": [
+            3,
+            2,
+            0,
+            2,
+            1
+          ],
+          "edges": [
+            [
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              0,
+              3,
+              3
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              1,
+              1,
+              3
+            ],
+            [
+              1,
+              1,
+              4
+            ],
+            [
+              2,
+              2,
+              4
+            ],
+            [
+              2,
+              3,
+              3
+            ],
+            [
+              3,
+              3,
+              4
+            ]
+          ]
+        },
+        "receiver": {
+          "valid": true,
+          "checked_four_label_multisets": 70,
+          "violation_count": 0,
+          "first_violation": null,
+          "Q": 8,
+          "K": 219,
+          "density": "219/512",
+          "margin_9K_minus_5Q3": -589,
+          "double_edge_correction_L": 17,
+          "counterexample": false
+        }
+      },
+      "remainder_tournament": {
+        "certificate": {
+          "weights": [
+            3,
+            2,
+            1
+          ],
+          "edges": [
+            [
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              2
+            ]
+          ]
+        },
+        "receiver": {
+          "valid": true,
+          "checked_four_label_multisets": 15,
+          "violation_count": 0,
+          "first_violation": null,
+          "Q": 6,
+          "K": 75,
+          "density": "25/72",
+          "margin_9K_minus_5Q3": -405,
+          "double_edge_correction_L": 11,
+          "counterexample": false
+        }
+      },
+      "source_tournament": {
+        "certificate": {
+          "weights": [
+            2,
+            3,
+            2,
+            1
+          ],
+          "edges": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              1,
+              1,
+              3
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              3
+            ]
+          ]
+        },
+        "receiver": {
+          "valid": true,
+          "checked_four_label_multisets": 35,
+          "violation_count": 0,
+          "first_violation": null,
+          "Q": 8,
+          "K": 147,
+          "density": "147/512",
+          "margin_9K_minus_5Q3": -1237,
+          "double_edge_correction_L": 23,
+          "counterexample": false
+        }
+      },
+      "x": 3,
+      "y": 2,
+      "z": 0,
+      "r": 6,
+      "N": 8,
+      "S_R": 141,
+      "ordinary_gap": "45",
+      "square": "3",
+      "positive_term": "157/9",
+      "deficit": "589/9"
+    },
+    {
+      "name": "zero_b_balanced_cycle_equality",
+      "tail_types": [
+        2,
+        7
+      ],
+      "tail_arcs": [
+        [
+          1,
+          0
+        ]
+      ],
+      "original": {
+        "certificate": {
+          "weights": [
+            1,
+            0,
+            1,
+            2,
+            2
+          ],
+          "edges": [
+            [
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              0,
+              3,
+              3
+            ],
+            [
+              0,
+              3,
+              4
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              1,
+              1,
+              3
+            ],
+            [
+              1,
+              1,
+              4
+            ],
+            [
+              2,
+              2,
+              4
+            ],
+            [
+              2,
+              3,
+              3
+            ],
+            [
+              2,
+              3,
+              4
+            ],
+            [
+              3,
+              4,
+              4
+            ]
+          ]
+        },
+        "receiver": {
+          "valid": true,
+          "checked_four_label_multisets": 70,
+          "violation_count": 0,
+          "first_violation": null,
+          "Q": 6,
+          "K": 120,
+          "density": "5/9",
+          "margin_9K_minus_5Q3": 0,
+          "double_edge_correction_L": 12,
+          "counterexample": false
+        }
+      },
+      "remainder_tournament": {
+        "certificate": {
+          "weights": [
+            2,
+            2,
+            2
+          ],
+          "edges": [
+            [
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              1,
+              2,
+              2
+            ]
+          ]
+        },
+        "receiver": {
+          "valid": true,
+          "checked_four_label_multisets": 15,
+          "violation_count": 0,
+          "first_violation": null,
+          "Q": 6,
+          "K": 120,
+          "density": "5/9",
+          "margin_9K_minus_5Q3": 0,
+          "double_edge_correction_L": 12,
+          "counterexample": false
+        }
+      },
+      "source_tournament": {
+        "certificate": {
+          "weights": [
+            0,
+            2,
+            2,
+            2
+          ],
+          "edges": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              1,
+              1,
+              3
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              2,
+              3,
+              3
+            ]
+          ]
+        },
+        "receiver": {
+          "valid": true,
+          "checked_four_label_multisets": 35,
+          "violation_count": 0,
+          "first_violation": null,
+          "Q": 6,
+          "K": 120,
+          "density": "5/9",
+          "margin_9K_minus_5Q3": 0,
+          "double_edge_correction_L": 12,
+          "counterexample": false
+        }
+      },
+      "x": 1,
+      "y": 0,
+      "z": 1,
+      "r": 6,
+      "N": 6,
+      "S_R": 96,
+      "ordinary_gap": "0",
+      "square": "0",
+      "positive_term": "0",
+      "deficit": "0"
+    },
+    {
+      "name": "only_b_positive",
+      "tail_types": [],
+      "tail_arcs": [],
+      "original": {
+        "certificate": {
+          "weights": [
+            0,
+            2,
+            0
+          ],
+          "edges": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              1,
+              1,
+              2
+            ]
+          ]
+        },
+        "receiver": {
+          "valid": true,
+          "checked_four_label_multisets": 15,
+          "violation_count": 0,
+          "first_violation": null,
+          "Q": 2,
+          "K": 0,
+          "density": "0",
+          "margin_9K_minus_5Q3": -40,
+          "double_edge_correction_L": 0,
+          "counterexample": false
+        }
+      },
+      "remainder_tournament": {
+        "certificate": {
+          "weights": [
+            0
+          ],
+          "edges": []
+        },
+        "status": "homogeneous zero; no density or receiver call"
+      },
+      "source_tournament": {
+        "certificate": {
+          "weights": [
+            2,
+            0
+          ],
+          "edges": [
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "receiver": {
+          "valid": true,
+          "checked_four_label_multisets": 5,
+          "violation_count": 0,
+          "first_violation": null,
+          "Q": 2,
+          "K": 0,
+          "density": "0",
+          "margin_9K_minus_5Q3": -40,
+          "double_edge_correction_L": 0,
+          "counterexample": false
+        }
+      },
+      "x": 0,
+      "y": 2,
+      "z": 0,
+      "r": 0,
+      "N": 2,
+      "S_R": 0,
+      "ordinary_gap": "0",
+      "square": "3",
+      "positive_term": "13/9",
+      "deficit": "40/9"
+    },
+    {
+      "name": "zero_total_homogeneous",
+      "tail_types": [],
+      "tail_arcs": [],
+      "original": {
+        "certificate": {
+          "weights": [
+            0,
+            0,
+            0
+          ],
+          "edges": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              1,
+              1,
+              2
+            ]
+          ]
+        },
+        "status": "homogeneous zero; no density or receiver call"
+      },
+      "remainder_tournament": {
+        "certificate": {
+          "weights": [
+            0
+          ],
+          "edges": []
+        },
+        "status": "homogeneous zero; no density or receiver call"
+      },
+      "source_tournament": {
+        "certificate": {
+          "weights": [
+            0,
+            0
+          ],
+          "edges": [
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "status": "homogeneous zero; no density or receiver call"
+      },
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "r": 0,
+      "N": 0,
+      "S_R": 0,
+      "ordinary_gap": "0",
+      "square": "0",
+      "positive_term": "0",
+      "deficit": "0"
+    }
+  ],
+  "process_cpu_seconds_before_export": 0.028629999999999996,
+  "checking_cpu_seconds": 0.0022579999999999996,
+  "peak_rss_bytes": 23265280,
+  "source_sha256": "68c88df8ab7f62881de33afba4dbf88a2c17af9c403aa65c5559dc32c9cc4552",
+  "dependencies": {
+    "quantitative-pair-check.py": "19be901e7f383737a1be3559fa05c93d5c1e3e5bbc40a3e6e524f3bad8b5b797",
+    "template.py": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db"
+  },
+  "successful_mathematical_invocation": 1,
+  "failed_mathematical_invocations": [],
+  "search_runs": 0,
+  "native_solver_runs": 0
+}
