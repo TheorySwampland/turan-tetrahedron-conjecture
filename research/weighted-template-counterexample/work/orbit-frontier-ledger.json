@@ -1,0 +1,189 @@
+{
+  "status": "FROZEN_UNSAT_VERIFIED_FIXED_ACTION",
+  "scope": "Under the accepted finite count frontier, every strict uniform twelve-label template invariant under diagonal C3 is excluded. The fixed-action maximum is 5/9; no unrestricted upper bound follows.",
+  "mathematical_preflight_invocations": 1,
+  "native_search_invocations": 1,
+  "native_proof_checker_invocations": 1,
+  "resource_format_probe_invocations": 1,
+  "metadata_freeze_invocations": 1,
+  "failed_computational_invocations": 0,
+  "mathematical_replays": 0,
+  "independent_audit_team_computational_invocations": 0,
+  "prelaunch_control_correction": "The literal cyclic equality arcs are not saturated. This was corrected analytically before the single preflight; it did not cause a failed mathematical run.",
+  "execution_command": {
+    "probe": "/usr/bin/time -lp -o research/weighted-template-counterexample/work/orbit-frontier-time-probe.time /usr/bin/true",
+    "preflight": "UV_CACHE_DIR=/private/tmp/weighted-template-uv PYTHONDONTWRITEBYTECODE=1 /usr/bin/time -lp -o research/weighted-template-counterexample/work/orbit-frontier-preflight.time uv run --no-project python -B research/weighted-template-counterexample/work/orbit-frontier-audit.py",
+    "pilot": "UV_CACHE_DIR=/private/tmp/weighted-template-uv PYTHONDONTWRITEBYTECODE=1 /usr/bin/time -lp -o research/weighted-template-counterexample/work/orbit-frontier-pilot.time uv run --no-project python -B research/weighted-template-counterexample/work/orbit-frontier-run.py",
+    "freeze": "External /usr/bin/time wrapped a standard-library heredoc that checked hashes and wrote this manifest; no model, audit, solver, or proof checker was executed."
+  },
+  "budget": {
+    "aggregate_cpu_seconds": 20,
+    "solver_cpu_seconds": 8,
+    "checker_cpu_seconds": 3,
+    "memory_bytes": 200000000,
+    "solver_workers": 1
+  },
+  "externally_timed_computational_cpu_seconds_at_displayed_precision": "0.85",
+  "timing_breakdown": [
+    {
+      "kind": "resource format probe",
+      "file": "orbit-frontier-time-probe.time",
+      "real": "0.00",
+      "user": "0.00",
+      "sys": "0.00"
+    },
+    {
+      "kind": "independent mathematical preflight",
+      "file": "orbit-frontier-preflight.time",
+      "real": "0.12",
+      "user": "0.07",
+      "sys": "0.01"
+    },
+    {
+      "kind": "whole pilot including solver and checker",
+      "file": "orbit-frontier-pilot.time",
+      "real": "0.76",
+      "user": "0.72",
+      "sys": "0.05"
+    }
+  ],
+  "metadata_freeze_external_time_file": "orbit-frontier-freeze.time",
+  "metadata_freeze_time_scope": "External time wrote this file after the manifest-producing process exited. Its subsequently read values and hash are retained separately from the 0.85-second computational subtotal.",
+  "metadata_freeze_wall_seconds_at_displayed_precision": "0.03",
+  "metadata_freeze_user_cpu_seconds_at_displayed_precision": "0.02",
+  "metadata_freeze_system_cpu_seconds_at_displayed_precision": "0.00",
+  "all_timed_invocation_cpu_subtotal_seconds_at_displayed_precision": "0.87",
+  "measured_controller_and_children_cpu_seconds": 0.727864,
+  "measured_controller_wall_seconds": 0.7055193340056576,
+  "native_wrapper_wall_seconds": 0.3486502909800038,
+  "proof_checker_wrapper_wall_seconds": 0.3442895410116762,
+  "combined_peak_rss_upper_bytes": 83492864,
+  "model_variables": 261,
+  "model_clauses": 3508,
+  "arc_variables": 44,
+  "fan_auxiliaries": 216,
+  "selector_variables": 1,
+  "strict_frontier": {
+    "A": 51,
+    "T": 135,
+    "K": 963,
+    "margin": 27,
+    "row_outdegrees": [
+      5,
+      4,
+      4,
+      4
+    ],
+    "selected_deleted_row_cases": [
+      0,
+      1
+    ]
+  },
+  "known_equality_density": "5/9",
+  "candidate_template": null,
+  "proof_complete": true,
+  "proof_verified": true,
+  "seed": 2026091202,
+  "premise_file": {
+    "next-finite-branch.md": "eed114da06b3fca46e0dd56587d19adae7bbd39ed10ee78c5d8a7edd344f48f4",
+    "finite-bound-transfer.md": "b1c019851491c01d8a28ba35bb3b04ecdb95f8df5de7167e404e2a99edc94271"
+  },
+  "artifact": {
+    "orbit-frontier-freeze.time": {
+      "bytes": 753,
+      "sha256": "0d35f43b07b263091659342bf3a71accb7f1cdc1c4381f5a2ee0089f0b4f92c0"
+    },
+    "orbit-frontier-audit.json": {
+      "bytes": 1625,
+      "sha256": "c38877b641705c56743989806188eb9eb273816b29985d7066309ece3ba3b9d4"
+    },
+    "orbit-frontier-audit.md": {
+      "bytes": 5562,
+      "sha256": "2c176d1a46e13df9884be7be5eb87c0df123724e1efbe227553c4bdbaf160de5"
+    },
+    "orbit-frontier-audit.py": {
+      "bytes": 13975,
+      "sha256": "905efaa7ef93edf651f76fbf7f2c489940a9928d0d684278480b6ef79ed7f2cb"
+    },
+    "orbit-frontier-control.json": {
+      "bytes": 40450,
+      "sha256": "553d57e568d16040af94cdbc5c82a62efa672931bbdc7c7b7963f1dcb83c1282"
+    },
+    "orbit-frontier-model.py": {
+      "bytes": 5937,
+      "sha256": "dbc2dbeec64acd2e616bc7e3898b8aa370e790fa1f4878f5e08f854d2a6a83c7"
+    },
+    "orbit-frontier-native.log": {
+      "bytes": 11191,
+      "sha256": "ea067b3bd6c47557d39923af29df983f09a39ce208ce374950bd1b8534d11857"
+    },
+    "orbit-frontier-pilot.log": {
+      "bytes": 207,
+      "sha256": "1cebec4ad32cc673609f5bfa6c672418d8db6bc7126ed6c2969cb94de3f1e4ef"
+    },
+    "orbit-frontier-pilot.time": {
+      "bytes": 753,
+      "sha256": "1d0acf0fc40141145a0cdf0bf434d4fb148b309b93446bbe24c7c6efa1a7a460"
+    },
+    "orbit-frontier-preflight.log": {
+      "bytes": 379,
+      "sha256": "e0e2106ee98796dbfc6f7192602fbd4053f80bb63c7ec584c9ba9947a71f773f"
+    },
+    "orbit-frontier-preflight.time": {
+      "bytes": 753,
+      "sha256": "31c1c37cbf203f98956d39f549dfda23cdafb6eac68039787f947a55fcdee842"
+    },
+    "orbit-frontier-proof-check.log": {
+      "bytes": 453,
+      "sha256": "804b6f635384b75527cd3d83870ee1616b8ea1eb83c17db06191d58e49df4630"
+    },
+    "orbit-frontier-result.json": {
+      "bytes": 3982,
+      "sha256": "c78c9a1a1a07f5c1a310ccea95add2c1ef86cc5ee07b21baacdf0bf387ee3c42"
+    },
+    "orbit-frontier-run.py": {
+      "bytes": 12307,
+      "sha256": "7125ce1498c3f7541276a03ce7a497e65a4ecd98517054346ffbedab4412e49a"
+    },
+    "orbit-frontier-snapshot-audit.json": {
+      "bytes": 1625,
+      "sha256": "c38877b641705c56743989806188eb9eb273816b29985d7066309ece3ba3b9d4"
+    },
+    "orbit-frontier-snapshot-audit.py": {
+      "bytes": 13975,
+      "sha256": "905efaa7ef93edf651f76fbf7f2c489940a9928d0d684278480b6ef79ed7f2cb"
+    },
+    "orbit-frontier-snapshot-model.py": {
+      "bytes": 5937,
+      "sha256": "dbc2dbeec64acd2e616bc7e3898b8aa370e790fa1f4878f5e08f854d2a6a83c7"
+    },
+    "orbit-frontier-snapshot-run.py": {
+      "bytes": 12307,
+      "sha256": "7125ce1498c3f7541276a03ce7a497e65a4ecd98517054346ffbedab4412e49a"
+    },
+    "orbit-frontier-snapshot-template.py": {
+      "bytes": 4765,
+      "sha256": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db"
+    },
+    "orbit-frontier-time-probe.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "orbit-frontier-time-probe.time": {
+      "bytes": 753,
+      "sha256": "555a57a5739dc1b04cff11e11750cb7ad41e594aceba3a1f0bc2b3e5e5b94eb9"
+    },
+    "orbit-frontier.cnf": {
+      "bytes": 73673,
+      "sha256": "e522603cfeab4a645c242e2b5d7d9122d1dcd642212531bbe64e4d4e52e640c3"
+    },
+    "orbit-frontier.drat": {
+      "bytes": 979599,
+      "sha256": "9d79101e22e3903b02b41b877120b3a9d77843c0c583296caa2611a3aba6ebe3"
+    },
+    "orbit-frontier.md": {
+      "bytes": 9795,
+      "sha256": "015dc3fa658eb28755e72243d2d84bc064ba286cd16643574f2104908fd9f2b8"
+    }
+  }
+}

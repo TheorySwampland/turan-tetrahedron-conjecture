@@ -1,0 +1,105 @@
+{
+  "status": "UNSAT_VERIFIED_FIXED_ACTION",
+  "native_search_invocations": 1,
+  "proof_checker_invocations": 1,
+  "seed": 2026091202,
+  "budget": {
+    "aggregate_cpu_seconds": 20,
+    "solver_cpu_seconds": 8,
+    "checker_cpu_seconds": 3,
+    "memory_bytes": 200000000,
+    "solver_workers": 1
+  },
+  "external_time_record": "orbit-frontier-pilot.time",
+  "external_time_scope": "Authoritative whole-invocation resource output is written by /usr/bin/time after this process exits.",
+  "prior_timed_cpu_seconds": 0.08,
+  "source_snapshot": {
+    "model": {
+      "file": "orbit-frontier-snapshot-model.py",
+      "sha256": "dbc2dbeec64acd2e616bc7e3898b8aa370e790fa1f4878f5e08f854d2a6a83c7"
+    },
+    "audit": {
+      "file": "orbit-frontier-snapshot-audit.py",
+      "sha256": "905efaa7ef93edf651f76fbf7f2c489940a9928d0d684278480b6ef79ed7f2cb"
+    },
+    "run": {
+      "file": "orbit-frontier-snapshot-run.py",
+      "sha256": "7125ce1498c3f7541276a03ce7a497e65a4ecd98517054346ffbedab4412e49a"
+    },
+    "template": {
+      "file": "orbit-frontier-snapshot-template.py",
+      "sha256": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db"
+    }
+  },
+  "audit_record_sha256": "c38877b641705c56743989806188eb9eb273816b29985d7066309ece3ba3b9d4",
+  "cnf_file": "orbit-frontier.cnf",
+  "cnf_sha256": "e522603cfeab4a645c242e2b5d7d9122d1dcd642212531bbe64e4d4e52e640c3",
+  "variables": 261,
+  "clauses": 3508,
+  "arc_variables": 44,
+  "selector": 261,
+  "row_degrees": [
+    5,
+    4,
+    4,
+    4
+  ],
+  "deleted_row": "0 or 1, selected jointly",
+  "expected_K": 963,
+  "expected_margin": 27,
+  "expected_density": "107/192",
+  "solver_binary_sha256": "601c9fa8ba5d09fd81bb00c89b3e54832f138bccc3422bd8652e8cda4d74d1fa",
+  "solver_version": "3.0.1",
+  "solver": {
+    "command": [
+      "/opt/homebrew/bin/cadical",
+      "--seed=2026091202",
+      "--sat",
+      "-t",
+      "8",
+      "/Users/Reiko/Project/Research/turan-tetrahedron-conjecture/research/weighted-template-counterexample/work/orbit-frontier.cnf",
+      "/Users/Reiko/Project/Research/turan-tetrahedron-conjecture/research/weighted-template-counterexample/work/orbit-frontier.drat"
+    ],
+    "started": true,
+    "returncode": 20,
+    "cpu_limit_seconds": 8,
+    "outer_wall_limit_seconds": 9,
+    "censor_reason": null,
+    "error": null,
+    "maximum_polled_rss_bytes": 8536064,
+    "wrapper_wall_seconds": 0.3486502909800038,
+    "measured_children_cpu_seconds_including_monitor": 0.357981,
+    "maximum_child_rss_bytes": 8699904
+  },
+  "checker_binary_sha256": "f58f63b0f76945d4c4c9ff6e87afaf870f579e67c0f7cca589492df8fc7ebd47",
+  "checker": {
+    "command": [
+      "/Users/Reiko/.local/bin/drat-trim",
+      "/Users/Reiko/Project/Research/turan-tetrahedron-conjecture/research/weighted-template-counterexample/work/orbit-frontier.cnf",
+      "/Users/Reiko/Project/Research/turan-tetrahedron-conjecture/research/weighted-template-counterexample/work/orbit-frontier.drat",
+      "-t",
+      "3"
+    ],
+    "started": true,
+    "returncode": 0,
+    "cpu_limit_seconds": 3,
+    "outer_wall_limit_seconds": 4,
+    "censor_reason": null,
+    "error": null,
+    "maximum_polled_rss_bytes": 54558720,
+    "wrapper_wall_seconds": 0.3442895410116762,
+    "measured_children_cpu_seconds_including_monitor": 0.3409629999999999,
+    "maximum_child_rss_bytes": 54607872
+  },
+  "proof_file": "orbit-frontier.drat",
+  "proof_sha256": "9d79101e22e3903b02b41b877120b3a9d77843c0c583296caa2611a3aba6ebe3",
+  "proof_bytes": 979599,
+  "proof_complete": true,
+  "measured_controller_and_children_cpu_seconds": 0.727864,
+  "measured_controller_wall_seconds": 0.7055193340056576,
+  "maximum_producer_rss_bytes": 28884992,
+  "combined_peak_rss_upper_bytes": 83492864,
+  "within_monitored_memory_boundary": true,
+  "accounted_cpu_before_external_time": 0.8078639999999999,
+  "scope": "Complete strict uniform twelve-label diagonal C3 frontier, modulo row permutations, conditional on the accepted finite count reduction."
+}

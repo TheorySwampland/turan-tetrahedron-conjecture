@@ -1,0 +1,1 @@
+{"status": "PASS", "model_source_sha256": "dbc2dbeec64acd2e616bc7e3898b8aa370e790fa1f4878f5e08f854d2a6a83c7", "audit_source_sha256": "905efaa7ef93edf651f76fbf7f2c489940a9928d0d684278480b6ef79ed7f2cb", "receiver_source_sha256": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db", "cpu_seconds_before_export": 0.051192, "maximum_rss_bytes_before_export": 28180480}

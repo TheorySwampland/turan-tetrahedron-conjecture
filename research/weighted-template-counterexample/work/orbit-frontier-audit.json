@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "model_source_sha256": "dbc2dbeec64acd2e616bc7e3898b8aa370e790fa1f4878f5e08f854d2a6a83c7",
+  "audit_source_sha256": "905efaa7ef93edf651f76fbf7f2c489940a9928d0d684278480b6ef79ed7f2cb",
+  "receiver_source_sha256": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db",
+  "run_source_sha256": "7125ce1498c3f7541276a03ce7a497e65a4ecd98517054346ffbedab4412e49a",
+  "model_file": "orbit-frontier-model.py",
+  "auditor_file": "orbit-frontier-audit.py",
+  "receiver_file": "template.py",
+  "formula": {
+    "arc_variables": 44,
+    "rooted_fan_orbits": 220,
+    "impossible_fan_orbits": 4,
+    "fan_auxiliaries": 216,
+    "fan_truth_table_cases": 1728,
+    "degree_clauses": 2673,
+    "quartet_orbits": 165,
+    "four_multiset_basis_count": 1365,
+    "four_multiset_type_count": {
+      "(1, 1, 1, 1)": 495,
+      "(2, 1, 1)": 660,
+      "(2, 2)": 66,
+      "(3, 1)": 132,
+      "(4,)": 12
+    },
+    "selector_relative_cases": 2,
+    "row_symmetry_cases": 16,
+    "variables": 261,
+    "clauses": 3508
+  },
+  "control_file": "orbit-frontier-control.json",
+  "control_sha256": "553d57e568d16040af94cdbc5c82a62efa672931bbdc7c7b7963f1dcb83c1282",
+  "literal_control_count": 4,
+  "literal_four_multisets_checked": 5460,
+  "native_invocations": 0,
+  "mathematical_preflight_invocations": 1,
+  "cpu_seconds_before_export": 0.051192,
+  "maximum_rss_bytes_before_export": 28180480,
+  "scope": "One deterministic source preflight: symbolic multiset coverage, exact degree and fan clauses, both selector branches, row symmetry, and four fixed literal controls. No search, random grid, or native solve."
+}
