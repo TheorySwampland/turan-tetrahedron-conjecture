@@ -1,0 +1,19 @@
+{"status": "pass", "process_cpu_seconds_before_export": 0.149641, "peak_rss_bytes": 35864576}
+        0.19 real         0.16 user         0.02 sys
+            35897344  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                5467  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   1  messages sent
+                   1  messages received
+                   1  signals received
+                   3  voluntary context switches
+                  26  involuntary context switches
+            79872401  instructions retired
+            31161060  cycles elapsed
+             8421880  peak memory footprint

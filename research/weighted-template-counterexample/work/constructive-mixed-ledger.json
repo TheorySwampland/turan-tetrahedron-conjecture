@@ -1,0 +1,65 @@
+{
+  "route": "nine-insertion repeated-and-distinct cyclic shared repair",
+  "budget": {
+    "process_cpu_seconds": 10,
+    "memory_bytes": 200000000,
+    "worker_count": 1,
+    "configured_hard_cpu_seconds_sum": 9
+  },
+  "preliminary_discard": {
+    "pattern": "six insertions aac,bba,ccb,apc,bqa,crb",
+    "reason": "independently reviewed separate convexity reduces to at most six positive groups",
+    "mathematical_invocation_count": 0
+  },
+  "attempt": [
+    {
+      "kind": "single producer pilot",
+      "status": "complete",
+      "command": "/usr/bin/time -l env UV_CACHE_DIR=/private/tmp/turan-constructive-mixed-uv-cache PYTHONPYCACHEPREFIX=/private/tmp/turan-constructive-mixed-pycache uv run --no-project python research/weighted-template-counterexample/work/constructive-mixed.py",
+      "command_log": "constructive-mixed-command.log",
+      "source": "constructive-mixed.py",
+      "source_sha256": "373fa8de7d8f15992f657d684ad72f0ef54b404ee0c6762e1ed4eb0a45e42954",
+      "result": "constructive-mixed-result.json",
+      "result_sha256": "638eb3c106573f8351be1080cffbc31f0a627cc91ac16ac76026ed4fd05e4284",
+      "visited_states": 166375,
+      "strict_positive_delta_states": 0,
+      "process_cpu_seconds_before_export": 0.532720,
+      "search_process_cpu_seconds": 0.335957,
+      "in_process_peak_rss_bytes": 37388288,
+      "external_user_seconds_rounded": 0.53,
+      "external_system_seconds_rounded": 0.04,
+      "external_peak_rss_bytes": 37437440,
+      "hard_cpu_seconds": 8
+    },
+    {
+      "kind": "independent retained-certificate replay",
+      "status": "pass",
+      "command_log": "constructive-mixed-replay-command.log",
+      "source": "constructive-mixed-replay.py",
+      "source_sha256": "ed6fabb41615ac3ba43cd1abcae3323f0c4e30579a1dcd6a41f782c2624fd268",
+      "result": "constructive-mixed-replay-result.json",
+      "result_sha256": "1fcd1b6e23682f695d534255b49989305c41c3ef6a5109e43c3393338aca2d5e",
+      "retained_certificate_occurrences": 10,
+      "four_multiset_checks": 4950,
+      "process_cpu_seconds_before_export": 0.149641,
+      "in_process_peak_rss_bytes": 35864576,
+      "external_user_seconds_rounded": 0.16,
+      "external_system_seconds_rounded": 0.02,
+      "external_peak_rss_bytes": 35897344,
+      "hard_cpu_seconds": 1,
+      "grid_rerun": false,
+      "producer_import": false
+    }
+  ],
+  "receiver_sha256": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db",
+  "aggregate": {
+    "mathematical_invocations": 2,
+    "failed_invocations": 0,
+    "censored_invocations": 0,
+    "repeated_or_expanded_pilots": 0,
+    "process_cpu_seconds_before_exports_sum": 0.682361,
+    "largest_observed_peak_rss_bytes": 37437440,
+    "counterexample_found": false
+  },
+  "measurement_limit": "Internal CPU snapshots exclude the following JSON exports and teardown. External wrapper intervals overlap internal intervals and are not added. RSS is observed, not enforced by a memory resource limit."
+}
