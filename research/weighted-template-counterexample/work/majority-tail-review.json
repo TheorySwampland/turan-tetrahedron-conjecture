@@ -1,0 +1,227 @@
+{
+  "status": "PASS",
+  "scope": "All four direct-completion joint-formula bounds for the actual arbitrary-U family",
+  "producer_modules_imported": [],
+  "exact_polynomial_identities": 8,
+  "domain": "0<=Q<=4 and 0<=E<=8/3; actual family also has positive reference variance",
+  "beta_star_premise": "2<beta_star<52/25, with the part-moment term fixed",
+  "rows": [
+    {
+      "arc": "ab",
+      "full_energy_constant": 128,
+      "part_moment_constant": 17,
+      "variance_polynomial": [
+        {
+          "Q_power": 0,
+          "E_power": 0,
+          "coefficient": "128/9"
+        },
+        {
+          "Q_power": 0,
+          "E_power": 1,
+          "coefficient": "1"
+        },
+        {
+          "Q_power": 1,
+          "E_power": 0,
+          "coefficient": "14/9"
+        },
+        {
+          "Q_power": 2,
+          "E_power": 0,
+          "coefficient": "-1/36"
+        }
+      ],
+      "joint_coefficient_two_polynomial": [
+        {
+          "Q_power": 0,
+          "E_power": 0,
+          "coefficient": "331/9"
+        },
+        {
+          "Q_power": 0,
+          "E_power": 1,
+          "coefficient": "2"
+        },
+        {
+          "Q_power": 1,
+          "E_power": 0,
+          "coefficient": "13/9"
+        },
+        {
+          "Q_power": 2,
+          "E_power": 0,
+          "coefficient": "1/36"
+        }
+      ],
+      "variance_upper": "208/9",
+      "joint_coefficient_two_upper": "145/3",
+      "joint_beta_star_strict_upper": "11291/225",
+      "payment": 72,
+      "seed_joint_at_52_over_25": "223/5"
+    },
+    {
+      "arc": "ac",
+      "full_energy_constant": 106,
+      "part_moment_constant": 21,
+      "variance_polynomial": [
+        {
+          "Q_power": 0,
+          "E_power": 0,
+          "coefficient": "6"
+        },
+        {
+          "Q_power": 0,
+          "E_power": 1,
+          "coefficient": "1"
+        },
+        {
+          "Q_power": 1,
+          "E_power": 0,
+          "coefficient": "4/3"
+        },
+        {
+          "Q_power": 2,
+          "E_power": 0,
+          "coefficient": "-1/36"
+        }
+      ],
+      "joint_coefficient_two_polynomial": [
+        {
+          "Q_power": 0,
+          "E_power": 0,
+          "coefficient": "15"
+        },
+        {
+          "Q_power": 0,
+          "E_power": 1,
+          "coefficient": "2"
+        },
+        {
+          "Q_power": 1,
+          "E_power": 0,
+          "coefficient": "5/3"
+        },
+        {
+          "Q_power": 2,
+          "E_power": 0,
+          "coefficient": "1/36"
+        }
+      ],
+      "variance_upper": "14",
+      "joint_coefficient_two_upper": "247/9",
+      "joint_beta_star_strict_upper": "6427/225",
+      "payment": 36,
+      "seed_joint_at_52_over_25": "5171/225"
+    },
+    {
+      "arc": "ba",
+      "full_energy_constant": 120,
+      "part_moment_constant": 17,
+      "variance_polynomial": [
+        {
+          "Q_power": 0,
+          "E_power": 0,
+          "coefficient": "56/9"
+        },
+        {
+          "Q_power": 0,
+          "E_power": 1,
+          "coefficient": "1"
+        },
+        {
+          "Q_power": 1,
+          "E_power": 0,
+          "coefficient": "14/9"
+        },
+        {
+          "Q_power": 2,
+          "E_power": 0,
+          "coefficient": "-1/36"
+        }
+      ],
+      "joint_coefficient_two_polynomial": [
+        {
+          "Q_power": 0,
+          "E_power": 0,
+          "coefficient": "187/9"
+        },
+        {
+          "Q_power": 0,
+          "E_power": 1,
+          "coefficient": "2"
+        },
+        {
+          "Q_power": 1,
+          "E_power": 0,
+          "coefficient": "13/9"
+        },
+        {
+          "Q_power": 2,
+          "E_power": 0,
+          "coefficient": "1/36"
+        }
+      ],
+      "variance_upper": "136/9",
+      "joint_coefficient_two_upper": "97/3",
+      "joint_beta_star_strict_upper": "7547/225",
+      "payment": 48,
+      "seed_joint_at_52_over_25": "699/25"
+    },
+    {
+      "arc": "ca",
+      "full_energy_constant": 100,
+      "part_moment_constant": 21,
+      "variance_polynomial": [
+        {
+          "Q_power": 0,
+          "E_power": 1,
+          "coefficient": "1"
+        },
+        {
+          "Q_power": 1,
+          "E_power": 0,
+          "coefficient": "4/3"
+        },
+        {
+          "Q_power": 2,
+          "E_power": 0,
+          "coefficient": "-1/36"
+        }
+      ],
+      "joint_coefficient_two_polynomial": [
+        {
+          "Q_power": 0,
+          "E_power": 0,
+          "coefficient": "3"
+        },
+        {
+          "Q_power": 0,
+          "E_power": 1,
+          "coefficient": "2"
+        },
+        {
+          "Q_power": 1,
+          "E_power": 0,
+          "coefficient": "5/3"
+        },
+        {
+          "Q_power": 2,
+          "E_power": 0,
+          "coefficient": "1/36"
+        }
+      ],
+      "variance_upper": "8",
+      "joint_coefficient_two_upper": "139/9",
+      "joint_beta_star_strict_upper": "3619/225",
+      "payment": 18,
+      "seed_joint_at_52_over_25": "2363/225"
+    }
+  ],
+  "search_runs": 0,
+  "failed_mathematical_process_runs": [],
+  "source_sha256": "9e41495ee9f3759f85bf5ea8dbfccce4b7c28e1d71da33e9479b581dad3511af",
+  "checking_cpu_seconds": 0.000375,
+  "process_cpu_seconds": 0.02124,
+  "peak_rss_bytes": 22069248
+}

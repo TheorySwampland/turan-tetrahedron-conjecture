@@ -1,0 +1,479 @@
+{
+  "additional_analytic_dependencies": {
+    "marked-template-connection.md": "8d81fced671b0c956bdbbb4be57fd8a30a3968240ec80f2900ea818eda3599ae",
+    "missing-pair.md": "7bdfeeb7b4281321e36d7622504d4c9f874826be6334b8df6bfda5bbe2f23726",
+    "pair-variance-optimal-review.md": "f6d8b58b6e91419a5ded14c0b8cd95443bd5bf5ad10e31c90cd4e74a572b1c94",
+    "private-closure.md": "8e563e9332d5fdf4cc2a93889356a1474ded9ad38e560e377482954598757b51",
+    "two-mark-collapse-reduction.md": "ea32fa03cb80d49296ecc744b67cfdfdfb8d44f51f56eb914e08220d6f892451"
+  },
+  "all_three_mathematical_process_cpu_seconds": 0.101904,
+  "analytic_checks": [
+    "Legal no-repair saturation and actual tail formula",
+    "Actual one-pair merge identity",
+    "Compact fixed-total core optimization and stationary equations",
+    "Unique global core maximum with arbitrary internal U tournament",
+    "Elementary moment bounds and density at most130/243",
+    "All four actual completion payments, energies, and part moments",
+    "Uniform upper bounds on the optimal joint formula with actual variance",
+    "Eight exact target transformations with correct target types and repairs",
+    "Discarded scalar evaluation has only intermediate-bound scope",
+    "No claim excluding combinations of moves or stronger methods"
+  ],
+  "counts": {
+    "completion_references": 20,
+    "four_label_multisets": 13858,
+    "receiver_objects": 65,
+    "source_fixtures": 5,
+    "target_fixtures": 40
+  },
+  "discarded_marked_only_bound": {
+    "fixed_ninefold_gap": "-9801/40000",
+    "search": false
+  },
+  "failed_mathematical_process_runs": [],
+  "fixture_summary": [
+    {
+      "U_internal_score_energy": "0",
+      "U_second_moment": "4",
+      "U_third_moment": "8",
+      "completion_payments": [
+        72,
+        36,
+        48,
+        18
+      ],
+      "density": "130/243",
+      "joint_at_52_over_25": [
+        "223/5",
+        "5171/225",
+        "699/25",
+        "2363/225"
+      ],
+      "name": "atom",
+      "numerator": 390,
+      "scale": 1,
+      "target_gains": {
+        "001_111_same_weight": "-6",
+        "001_111_weight_swap": "-12",
+        "aV_to_000_111": "-24",
+        "bU_to_100_101": "-48",
+        "bV_to_110_111": "-48",
+        "cU_to_100_110": "-18",
+        "cV_to_101_111": "-30",
+        "reverse_all_a_tail": "-72"
+      }
+    },
+    {
+      "U_internal_score_energy": "1",
+      "U_second_moment": "2",
+      "U_third_moment": "2",
+      "completion_payments": [
+        72,
+        36,
+        48,
+        18
+      ],
+      "density": "127/243",
+      "joint_at_52_over_25": [
+        "9728/225",
+        "4772/225",
+        "5984/225",
+        "1964/225"
+      ],
+      "name": "two_atom",
+      "numerator": 381,
+      "scale": 1,
+      "target_gains": {
+        "001_111_same_weight": "-6",
+        "001_111_weight_swap": "-12",
+        "aV_to_000_111": "-24",
+        "bU_to_100_101": "-60",
+        "bV_to_110_111": "-48",
+        "cU_to_100_110": "-24",
+        "cV_to_101_111": "-30",
+        "reverse_all_a_tail": "-84"
+      }
+    },
+    {
+      "U_internal_score_energy": "8/9",
+      "U_second_moment": "4/3",
+      "U_third_moment": "8/9",
+      "completion_payments": [
+        1944,
+        972,
+        1296,
+        486
+      ],
+      "density": "3406/6561",
+      "joint_at_52_over_25": [
+        "84851/75",
+        "39971/75",
+        "10231/15",
+        "14699/75"
+      ],
+      "name": "balanced_cycle",
+      "numerator": 10218,
+      "scale": 3,
+      "target_gains": {
+        "001_111_same_weight": "-6",
+        "001_111_weight_swap": "-12",
+        "aV_to_000_111": "-24",
+        "bU_to_100_101": "-64",
+        "bV_to_110_111": "-48",
+        "cU_to_100_110": "-26",
+        "cV_to_101_111": "-30",
+        "reverse_all_a_tail": "-88"
+      }
+    },
+    {
+      "U_internal_score_energy": "7/4",
+      "U_second_moment": "1",
+      "U_third_moment": "1/2",
+      "completion_payments": [
+        576,
+        288,
+        384,
+        144
+      ],
+      "density": "499/972",
+      "joint_at_52_over_25": [
+        "1726/5",
+        "37654/225",
+        "5302/25",
+        "3038/45"
+      ],
+      "name": "four_transitive",
+      "numerator": 2994,
+      "scale": 2,
+      "target_gains": {
+        "001_111_same_weight": "-6",
+        "001_111_weight_swap": "-12",
+        "aV_to_000_111": "-24",
+        "bU_to_100_101": "-66",
+        "bV_to_110_111": "-48",
+        "cU_to_100_110": "-27",
+        "cV_to_101_111": "-30",
+        "reverse_all_a_tail": "-90"
+      }
+    },
+    {
+      "U_internal_score_energy": "5/4",
+      "U_second_moment": "1",
+      "U_third_moment": "1/2",
+      "completion_payments": [
+        576,
+        288,
+        384,
+        144
+      ],
+      "density": "167/324",
+      "joint_at_52_over_25": [
+        "8422/25",
+        "35782/225",
+        "5094/25",
+        "13318/225"
+      ],
+      "name": "four_cycle_extension",
+      "numerator": 3006,
+      "scale": 2,
+      "target_gains": {
+        "001_111_same_weight": "-6",
+        "001_111_weight_swap": "-12",
+        "aV_to_000_111": "-24",
+        "bU_to_100_101": "-66",
+        "bV_to_110_111": "-48",
+        "cU_to_100_110": "-27",
+        "cV_to_101_111": "-30",
+        "reverse_all_a_tail": "-90"
+      }
+    }
+  ],
+  "full_payload_comparison": {
+    "all_eight_primary_dependency_hashes_current": true,
+    "excluded_fields": [
+      "process_cpu_seconds",
+      "checking_cpu_seconds",
+      "peak_rss_bytes"
+    ],
+    "status": "PASS"
+  },
+  "independent_algebra": {
+    "domain": "0<=Q<=4 and 0<=E<=8/3; actual family also has positive reference variance",
+    "exact_polynomial_identities": 8,
+    "producer_modules_imported": [],
+    "record": "majority-tail-review.json",
+    "resources": {
+      "checking_cpu_seconds": 0.000375,
+      "peak_rss_bytes": 22069248,
+      "process_cpu_seconds": 0.02124
+    },
+    "rows": [
+      {
+        "arc": "ab",
+        "full_energy_constant": 128,
+        "joint_beta_star_strict_upper": "11291/225",
+        "joint_coefficient_two_polynomial": [
+          {
+            "E_power": 0,
+            "Q_power": 0,
+            "coefficient": "331/9"
+          },
+          {
+            "E_power": 1,
+            "Q_power": 0,
+            "coefficient": "2"
+          },
+          {
+            "E_power": 0,
+            "Q_power": 1,
+            "coefficient": "13/9"
+          },
+          {
+            "E_power": 0,
+            "Q_power": 2,
+            "coefficient": "1/36"
+          }
+        ],
+        "joint_coefficient_two_upper": "145/3",
+        "part_moment_constant": 17,
+        "payment": 72,
+        "seed_joint_at_52_over_25": "223/5",
+        "variance_polynomial": [
+          {
+            "E_power": 0,
+            "Q_power": 0,
+            "coefficient": "128/9"
+          },
+          {
+            "E_power": 1,
+            "Q_power": 0,
+            "coefficient": "1"
+          },
+          {
+            "E_power": 0,
+            "Q_power": 1,
+            "coefficient": "14/9"
+          },
+          {
+            "E_power": 0,
+            "Q_power": 2,
+            "coefficient": "-1/36"
+          }
+        ],
+        "variance_upper": "208/9"
+      },
+      {
+        "arc": "ac",
+        "full_energy_constant": 106,
+        "joint_beta_star_strict_upper": "6427/225",
+        "joint_coefficient_two_polynomial": [
+          {
+            "E_power": 0,
+            "Q_power": 0,
+            "coefficient": "15"
+          },
+          {
+            "E_power": 1,
+            "Q_power": 0,
+            "coefficient": "2"
+          },
+          {
+            "E_power": 0,
+            "Q_power": 1,
+            "coefficient": "5/3"
+          },
+          {
+            "E_power": 0,
+            "Q_power": 2,
+            "coefficient": "1/36"
+          }
+        ],
+        "joint_coefficient_two_upper": "247/9",
+        "part_moment_constant": 21,
+        "payment": 36,
+        "seed_joint_at_52_over_25": "5171/225",
+        "variance_polynomial": [
+          {
+            "E_power": 0,
+            "Q_power": 0,
+            "coefficient": "6"
+          },
+          {
+            "E_power": 1,
+            "Q_power": 0,
+            "coefficient": "1"
+          },
+          {
+            "E_power": 0,
+            "Q_power": 1,
+            "coefficient": "4/3"
+          },
+          {
+            "E_power": 0,
+            "Q_power": 2,
+            "coefficient": "-1/36"
+          }
+        ],
+        "variance_upper": "14"
+      },
+      {
+        "arc": "ba",
+        "full_energy_constant": 120,
+        "joint_beta_star_strict_upper": "7547/225",
+        "joint_coefficient_two_polynomial": [
+          {
+            "E_power": 0,
+            "Q_power": 0,
+            "coefficient": "187/9"
+          },
+          {
+            "E_power": 1,
+            "Q_power": 0,
+            "coefficient": "2"
+          },
+          {
+            "E_power": 0,
+            "Q_power": 1,
+            "coefficient": "13/9"
+          },
+          {
+            "E_power": 0,
+            "Q_power": 2,
+            "coefficient": "1/36"
+          }
+        ],
+        "joint_coefficient_two_upper": "97/3",
+        "part_moment_constant": 17,
+        "payment": 48,
+        "seed_joint_at_52_over_25": "699/25",
+        "variance_polynomial": [
+          {
+            "E_power": 0,
+            "Q_power": 0,
+            "coefficient": "56/9"
+          },
+          {
+            "E_power": 1,
+            "Q_power": 0,
+            "coefficient": "1"
+          },
+          {
+            "E_power": 0,
+            "Q_power": 1,
+            "coefficient": "14/9"
+          },
+          {
+            "E_power": 0,
+            "Q_power": 2,
+            "coefficient": "-1/36"
+          }
+        ],
+        "variance_upper": "136/9"
+      },
+      {
+        "arc": "ca",
+        "full_energy_constant": 100,
+        "joint_beta_star_strict_upper": "3619/225",
+        "joint_coefficient_two_polynomial": [
+          {
+            "E_power": 0,
+            "Q_power": 0,
+            "coefficient": "3"
+          },
+          {
+            "E_power": 1,
+            "Q_power": 0,
+            "coefficient": "2"
+          },
+          {
+            "E_power": 0,
+            "Q_power": 1,
+            "coefficient": "5/3"
+          },
+          {
+            "E_power": 0,
+            "Q_power": 2,
+            "coefficient": "1/36"
+          }
+        ],
+        "joint_coefficient_two_upper": "139/9",
+        "part_moment_constant": 21,
+        "payment": 18,
+        "seed_joint_at_52_over_25": "2363/225",
+        "variance_polynomial": [
+          {
+            "E_power": 1,
+            "Q_power": 0,
+            "coefficient": "1"
+          },
+          {
+            "E_power": 0,
+            "Q_power": 1,
+            "coefficient": "4/3"
+          },
+          {
+            "E_power": 0,
+            "Q_power": 2,
+            "coefficient": "-1/36"
+          }
+        ],
+        "variance_upper": "8"
+      }
+    ]
+  },
+  "independent_analytic_reviewer": "/root/missing_pair/cover_review/one_arc_audit",
+  "independent_analytic_status": "PASS",
+  "independent_mathematical_process_cpu_seconds": 0.062216,
+  "measurement_scope": "Sequential total Python process CPU snapshots include startup and exclude final export/teardown. Checking intervals are separate. Bookkeeping reads are excluded.",
+  "native_solver_runs": 0,
+  "numerical_optimization_runs": 0,
+  "older_artifacts_edited_by_reviewer": false,
+  "primary_dependencies": {
+    "adjacent-two-type-check.py": "e677581e09756f47c3c57e1ae2e41c8edadc4896130eabb1d2a1004c3387d478",
+    "adjacent-two-type.md": "eed24ea99f1e925d4c130d884e767c5b40c64ab9597662a141e04729fc2747ba",
+    "marked-tournament.md": "b00062f3ec7a9c25af96a96a434b250fe369049896b23bc32e13112322e030ae",
+    "matching-theorem.md": "5b8eff8b0d7f1e25ceeda1e4236b217944e99481382ff4f5e5a89e0fc0835e74",
+    "pair-variance-optimal.md": "84e1c81fa3e9614443f335e6ce78e9075564c0113f2905065cb55c8e0a10d192",
+    "sink-closure.md": "ab12a1891e4f005658b0ec941ffc573f295dc257310720464573f5ea4043e776",
+    "symmetric-private.md": "d7565990b4fb205c2b1e9818625ac56082392f6b162ad76635980ecef89f26ed",
+    "template.py": "49c8a5263b4f00841aaa710c3155489fd2cefbecd481e4929114d8b52b1972db"
+  },
+  "primary_fixture_identities": [
+    "actual_merge",
+    "fixed_core_total",
+    "stationary_difference",
+    "stationary_mass_relation",
+    "global_core_maximum_square",
+    "global_core_maximum_cubic",
+    "arbitrary_U_variance",
+    "arbitrary_U_joint"
+  ],
+  "primary_records_overwritten": false,
+  "primary_resources": {
+    "checking_cpu_seconds": 0.012491,
+    "peak_rss_bytes": 23871488,
+    "process_cpu_seconds": 0.039688
+  },
+  "replay": {
+    "command": "UV_CACHE_DIR=/private/tmp/weighted-template-uv-cache PYTHONPYCACHEPREFIX=/private/tmp/turan-pycache uv run --no-project research/weighted-template-counterexample/work/majority-tail-check.py research/weighted-template-counterexample/work/majority-tail-replay.json",
+    "record": "majority-tail-replay.json",
+    "resources": {
+      "checking_cpu_seconds": 0.013159,
+      "peak_rss_bytes": 23412736,
+      "process_cpu_seconds": 0.040976
+    }
+  },
+  "reviewed_artifacts": {
+    "majority-tail-check.py": "20ad5c0ca809ce282e334541c9cb246b3a246ffcaf2446b32ecd8771e3fc1d06",
+    "majority-tail-replay.json": "03707e043ea6694834ae571c88b3576e9c8185add59eb1db31effd245fbc4932",
+    "majority-tail-result.json": "89eb5fa5fa54b61b8a424ff3e799733e61a77cbe59b5b7d57ea43eebd8ba6ace",
+    "majority-tail-review.json": "4da0cbcfeae389e887a03078d830857b8548b81eb4cb6936bd713ba8017187d3",
+    "majority-tail-review.md": "b7bce22c9265fc9e8374386435f09b5576201f74d681c048b6d27763b40c7247",
+    "majority-tail-review.py": "9e41495ee9f3759f85bf5ea8dbfccce4b7c28e1d71da33e9479b581dad3511af",
+    "majority-tail.md": "7e4a1b07fc8660f6497cf2b41d4d70717587a1b03d11383b9ada46c8dc4875cf"
+  },
+  "reviewer": "/root/missing_pair/cover_review",
+  "scope": "Actual arbitrary-support subthreshold obstruction to fixed-total core boundary transfer, all four specified direct-completion joint-bound payments, and eight specified individual target transformations. The full100/111 family remains open.",
+  "status": "PASS",
+  "template_search_runs": 0
+}
