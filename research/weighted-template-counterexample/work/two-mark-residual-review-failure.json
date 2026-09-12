@@ -1,0 +1,15 @@
+{
+  "failures": [
+    {
+      "exception": "AssertionError in independent check_qp group-index comparison",
+      "cause": "Reviewer used outgoing-type order, while the saved endpoint KKT certificate uses incoming-bit order.",
+      "source_sha256": "b380bb71116c58c5c255f8cb2bfb3650a5cc755ffab0c85c31efc4b6e931d8a7",
+      "cpu_seconds": null,
+      "reported_tool_wall_seconds": 0.083561084,
+      "timing_scope": "The failed body CPU timer was not retained; reported tool wall duration is not substituted for CPU time.",
+      "resolution": "Order independently reconstructed groups by incoming incidence bits and assert their correspondence to the saved group data.",
+      "producer_defect": false,
+      "producer_or_result_modified": false
+    }
+  ]
+}

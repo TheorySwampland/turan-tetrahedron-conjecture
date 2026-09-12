@@ -1,0 +1,216 @@
+{
+  "passed": true,
+  "count": {
+    "retained_certificates": 12,
+    "retained_four_multisets": 11452,
+    "qp_kkt_certificates": 12,
+    "independent_bound_values": 108,
+    "direct_orientation_switches": 24,
+    "retrospective_records": 12,
+    "retrospective_predicates": 108,
+    "retrospective_transfer_identities": 24
+  },
+  "records": [
+    {
+      "phase": "probe",
+      "collection": "boundary_fixtures",
+      "labels": 8,
+      "H": 30057831,
+      "maximum_bound_margin": "784915900/237",
+      "full_conjunction_pass": false
+    },
+    {
+      "phase": "probe",
+      "collection": "boundary_fixtures",
+      "labels": 12,
+      "H": 33137370,
+      "maximum_bound_margin": "51458368107/14278",
+      "full_conjunction_pass": false
+    },
+    {
+      "phase": "probe",
+      "collection": "boundary_fixtures",
+      "labels": 10,
+      "H": 27030483,
+      "maximum_bound_margin": "234279577/79",
+      "full_conjunction_pass": false
+    },
+    {
+      "phase": "probe",
+      "collection": "boundary_fixtures",
+      "labels": 7,
+      "H": 29807595,
+      "maximum_bound_margin": "3311920",
+      "full_conjunction_pass": false
+    },
+    {
+      "phase": "probe",
+      "collection": "boundary_fixtures",
+      "labels": 9,
+      "H": 28614600,
+      "maximum_bound_margin": "223229714627/74576",
+      "full_conjunction_pass": false
+    },
+    {
+      "phase": "probe",
+      "collection": "boundary_fixtures",
+      "labels": 11,
+      "H": 29766609,
+      "maximum_bound_margin": "120539957173/36660",
+      "full_conjunction_pass": false
+    },
+    {
+      "phase": "guided",
+      "collection": "boundary_fixtures",
+      "labels": 10,
+      "H": 24175665,
+      "maximum_bound_margin": "2557198551/952",
+      "full_conjunction_pass": false
+    },
+    {
+      "phase": "guided",
+      "collection": "boundary_fixtures",
+      "labels": 7,
+      "H": 65005308,
+      "maximum_bound_margin": "288798027/40",
+      "full_conjunction_pass": false
+    },
+    {
+      "phase": "guided",
+      "collection": "boundary_fixtures",
+      "labels": 9,
+      "H": 21147372,
+      "maximum_bound_margin": "39941508/17",
+      "full_conjunction_pass": false
+    },
+    {
+      "phase": "guided",
+      "collection": "boundary_fixtures",
+      "labels": 12,
+      "H": 22738590,
+      "maximum_bound_margin": "601299373/238",
+      "full_conjunction_pass": false
+    },
+    {
+      "phase": "guided",
+      "collection": "boundary_fixtures",
+      "labels": 11,
+      "H": 24129252,
+      "maximum_bound_margin": "3203273538/1195",
+      "full_conjunction_pass": false
+    },
+    {
+      "phase": "guided",
+      "collection": "boundary_fixtures",
+      "labels": 8,
+      "H": 28444635,
+      "maximum_bound_margin": "755164327/239",
+      "full_conjunction_pass": false
+    }
+  ],
+  "studies": [
+    {
+      "result": "two-mark-residual-probe-result.json",
+      "sha256": "6297c2b9c4d47e8d29de6d1851810b13a3be7defa6249609f02b2e4a6119233b",
+      "count": {
+        "seed_started": 12000,
+        "seed_global_pass": 3658,
+        "oriented_arc_examined": 140671,
+        "interior_arc": 16826,
+        "cheap_small_pair_moment": 4824,
+        "ineligible_arc": 123845,
+        "cheap_exact_part_cubic_incoming": 4944,
+        "global_energy": 8342,
+        "cheap_partial_type_compression": 2378,
+        "cheap_conjunction_pass": 305,
+        "analytic_bound_rejected": 305,
+        "dominant_expanded_group": 255,
+        "cheap_global_stability": 1041,
+        "cheap_all_vertex_marked": 2056,
+        "cheap_full_incoming_variance": 342,
+        "cheap_elementary_b_completion": 461,
+        "cheap_elementary_c_completion": 387,
+        "dominant_fixed_weights_actual_group": 34,
+        "cheap_marked_reversal": 36,
+        "dominant_cubic_actual_group": 16,
+        "cheap_unanimous_type_family": 33,
+        "cheap_source": 19
+      },
+      "cpu_seconds": 1.863558,
+      "stop_reason": "seed_count_completed"
+    },
+    {
+      "result": "two-mark-residual-guided-result.json",
+      "sha256": "0fad83db0c439997a4a1f79d571ebe495019d1479052165d38422bac103e6ead",
+      "count": {
+        "seed_started": 12000,
+        "energy_repair_flips": 127311,
+        "seed_global_pass": 8788,
+        "oriented_arc_examined": 341033,
+        "ineligible_arc": 283728,
+        "interior_arc": 57305,
+        "cheap_exact_part_cubic_incoming": 11317,
+        "cheap_small_pair_moment": 16273,
+        "cheap_full_incoming_variance": 3185,
+        "global_energy": 3212,
+        "cheap_partial_type_compression": 2710,
+        "cheap_conjunction_pass": 363,
+        "analytic_bound_rejected": 363,
+        "dominant_fixed_weights_actual_group": 344,
+        "cheap_global_stability": 939,
+        "dominant_cubic_actual_group": 18,
+        "cheap_all_vertex_marked": 17833,
+        "cheap_unanimous_type_family": 604,
+        "cheap_source": 1901,
+        "cheap_elementary_b_completion": 1770,
+        "cheap_elementary_c_completion": 378,
+        "cheap_alternating_uniform_I_to_P": 31,
+        "dominant_expanded_group": 1,
+        "cheap_marked_reversal": 1
+      },
+      "cpu_seconds": 3.778744,
+      "stop_reason": "seed_count_completed"
+    }
+  ],
+  "source_sha256": "a3f9a67f39776ca446c45f8015b5c40ba36631d24632b42b61664586425395fe",
+  "independent_helper_sha256": "3a62180ae9b7a2d058d1c7dc893e599e6ef61d6141119c48ab9966340da6a204",
+  "review_source_sha256": "f99a24d06a3e8f8b22eb5d86b4a853ed625e1401215f85030111cc194ba4a848",
+  "heavy_screen_proof_sha256": "1a4a1d6522c6eba98c34e7c2efe78e532682683c8e38b9ab02c79f90b4b76023",
+  "failure_ledger_sha256": "5b189aea78e5d7ca735a34fba8b4c132becb2fab26e773eb2f5c2c7ba4b67675",
+  "recorded_setup_failures": 2,
+  "setup_failure_cpu_fully_recorded": false,
+  "retrospective": {
+    "result_sha256": "b397f713195a25c1c952629d87d85389c4a17f4d6aa722adad099a3de5559974",
+    "dependency_sha256": {
+      "two-mark-residual-retrospective.py": "c572338114eed7ac18db9573bf563ca6a2001542ceec2e2d8c5fabb5dd8a9b62",
+      "two-mark-residual.py": "a3f9a67f39776ca446c45f8015b5c40ba36631d24632b42b61664586425395fe",
+      "two-mark-residual-probe-result.json": "6297c2b9c4d47e8d29de6d1851810b13a3be7defa6249609f02b2e4a6119233b",
+      "two-mark-residual-guided-result.json": "0fad83db0c439997a4a1f79d571ebe495019d1479052165d38422bac103e6ead",
+      "arc-transfer-envelope-check.py": "6ceb3ffc70da9925688a7709ed8a60c2f9fa553dc27eb02cafc354b7760e0e89",
+      "arc-transfer-envelope.md": "3c81d64c96a3845182c9ef2e379879e6004f3948fbe320f40d5b0e1b1c1ad131",
+      "pair-heavy-bound.md": "1a4a1d6522c6eba98c34e7c2efe78e532682683c8e38b9ab02c79f90b4b76023",
+      "dominating-arc.md": "9ac0026501d60fb2e2cc581d66503800a5bfec5de911e2637fe27a9412e97e9a",
+      "dominating-arc-review.md": "65af332d42e467f42150171aeba59c3ae56965cdef58dee78c8e9f4dff78a934",
+      "alternating-extension.md": "0cede9d56ae276640093da1735fa89d9d12388c08217c96a16190d9b39c2d8dc",
+      "alternating-extension-child-review.md": "49dfe1cb742f6ed057553f396b5ba7213ba5c1d64b19abc67cd63c64e9353d5e"
+    },
+    "count": {
+      "transfer_envelope": 0,
+      "transfer_uniform_condition": 0,
+      "full_heavy_vertex_region": 0,
+      "dominating_arc": 0,
+      "small_cyclic_shift_region": 0,
+      "nonnegative_actual_shift_from_matching_endpoint": 0,
+      "alternating_sequential_compression": 0,
+      "001_111_uniform_I_to_P_region": 0,
+      "001_111_uniform_P_to_I_region": 0
+    }
+  },
+  "review_failure_ledger_sha256": "8d14a02b6d919902c2e6181b14831192dd094cafcbd8fa4b12e371443e605e10",
+  "review_failed_invocations": 1,
+  "cpu_seconds": 0.024337,
+  "numerical_search_performed": false,
+  "producer_routines_imported": false,
+  "qp_optimizer_called": false,
+  "scope": "Every retained fixture, complete template, cheap screen, scalar bound, orientation-switch identity, all-cut KKT certificate, and retrospective field/predicate; aggregate counter consistency only for unsaved seeds. No seed campaign, energy-repair trajectory, or calibration rerun."
+}

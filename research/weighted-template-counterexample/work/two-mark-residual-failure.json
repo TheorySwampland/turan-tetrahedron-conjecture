@@ -1,0 +1,44 @@
+{
+  "failures": [
+    {
+      "phase": "pre-search calibration",
+      "exception": "KeyError: 1 in cheap_screens on a sole type 110 fixture",
+      "cause": "subset guard allowed a missing I-group before accessing gg[1]",
+      "search_started": false,
+      "cpu_seconds": null,
+      "timing_note": "The failed invocation did not retain its process CPU timer. No seed campaign ran.",
+      "failed_source_sha256": "c2a94aa8d03857e7a552841dc284cbb8e4303bcfc03a79cddf7048fe1d52e916",
+      "resolution": "Require both positive groups, supported == {1,6}, for the two-group formula; sole types remain covered by prior elementary/source checks."
+    },
+    {
+      "phase": "seed construction after successful calibration",
+      "exception": "TypeError: composition() missing rng argument in regime2 seed",
+      "search_started": true,
+      "completed_seed_indices_before_failure": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "failed_seed_index": 12,
+      "calibration_cpu_seconds": 0.054507,
+      "calibration_counts": {
+        "orientation_switch": 146,
+        "actual_marked_fixture": 73,
+        "bound_values": 657
+      },
+      "cpu_seconds": null,
+      "timing_note": "Full invocation and partial study CPU timers were not retained; partial search stage counts were not retained.",
+      "failed_source_sha256": "8cbfa72e05a69853ebf79977ea7c5212e29408b297febda2da7c7a37ee18107e",
+      "resolution": "Pass rng to the four-major composition, and add calibration of all 24 size/regime seed combinations."
+    }
+  ]
+}
