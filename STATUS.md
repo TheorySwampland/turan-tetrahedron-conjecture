@@ -16,4 +16,4 @@
 ### weighted-template-counterexample
 
 * `Program`: M4 选题后的 Turán 四面体猜想完整反例研究。
-* `Status`: 已初始化，尚未启动。见[研究入口](research/weighted-template-counterexample/ENTRY.md)。
+* `Status`: 首轮因额度限制停止，后续待评估（2026-09-22 核验，goal 仍为 usage_limited）。已有局部排除及 outgoing／incoming 扩展阶段报告，完整反例目标未解决；工作区试验脚本不作为完成证据。见[研究入口](research/weighted-template-counterexample/ENTRY.md)。
