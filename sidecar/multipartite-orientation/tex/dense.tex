@@ -1,0 +1,309 @@
+\section{\bi{Dense underlying graphs}{稠密底图}}\label{sec:dense}
+
+\bi{We first use the pair marks in Theorem~\ref{thm:cover} to handle graphs close to a balanced complete tripartite graph, measuring the error at each vertex.}{先用定理~\ref{thm:cover} 中的点对标记处理接近均衡完全三部图的底图，误差逐点衡量。}
+\bi{To prove Theorem~\ref{thm:dense}, we vary the weights with $D$ and $H$ fixed and find the required partition at a maximiser of a penalised density.}{为证明定理~\ref{thm:dense}，我们固定 $D,H$，改变点权，在带罚项的密度函数达到最大值时找到所需的划分。}
+
+\subsection{\bi{An edit bound for a tripartition}{三部划分的编辑估计}}
+
+\bi{Given a partition, call an unordered pair an error if it spans an arc within a part or spans no arc between parts.}{给定一个划分，若无序点对在同一部内有弧，或在不同部间无弧，就称它为错误对。}
+\bi{Write $e_i$ for the weight of errors within part $i$ and $m_{ij}$ for the weight of errors between parts $i$ and $j$, counting each pair once with the product of its endpoint masses.}{记第 $i$ 部内的错误对总权为 $e_i$，第 $i,j$ 两部间的错误对总权为 $m_{ij}$，每对按端点质量之积计一次。}
+\bi{Let $\delta_x$ be the mass of vertices forming an error with $x$, so the total error weight is}{记与 $x$ 构成错误对的点的质量为 $\delta_x$，则错误对总权为}
+\begin{equation*}
+    \mathcal{E}=\sum_i e_i+\sum_{i<j}m_{ij}=\frac{1}{2}\int\delta_x.
+\end{equation*}
+
+\begin{lemma}\label{den:near}
+    \bi{Suppose there is a partition into three parts of masses $\alpha_i$ with $|\alpha_i-1|<0.30$ for every $i$ and $\delta_x\le 0.22$ for every $x$.}{设有一个三部划分，各部质量 $\alpha_i$ 满足 $|\alpha_i-1|<0.30$，且每个点 $x$ 都满足 $\delta_x\le 0.22$。}
+    \bi{Then $p\le 5/9$, with equality only if $\mathcal{E}=0$ and $Q=3$.}{则 $p\le 5/9$，且等号成立时必有 $\mathcal{E}=0$ 和 $Q=3$。}
+\end{lemma}
+
+\begin{proof}
+    \bi{Order the parts $A,B,C$ by mass $a=\alpha_1\ge b=\alpha_2\ge c=\alpha_3$ and put $\eta=0.22$.}{将三部 $A,B,C$ 按质量 $a=\alpha_1\ge b=\alpha_2\ge c=\alpha_3$ 排序，令 $\eta=0.22$。}
+    \bi{For the complete tripartite graph on these parts, the corresponding values are}{在同一划分的完全三部图上，相应的量为}
+    \begin{equation*}
+        Q_*=\sum_i\alpha_i^2,\qquad I_*=\sum_i\alpha_i^3,\qquad
+        T_*=-(a-1)(b-1)(c-1).
+    \end{equation*}
+    \bi{Each error changes the ordered pair count twice, giving}{每个错误对影响两个有序点对，故}
+    \begin{equation*}
+        Q=Q_*-2\sum_i e_i+2\sum_{i<j}m_{ij}.
+    \end{equation*}
+
+    \bi{To bound $I$ from below, count one unit on each triple lying in one part.}{为给出 $I$ 的下界，对三个位置都落在同一部的三元组计一次。}
+    \bi{On triples meeting exactly two parts, count one unit for each missing cross-pair of positions.}{对恰好涉及两部的三元组，每有一对跨部位置之间无弧，就计一次。}
+    \bi{If this count exceeds the indicator that some position is isolated, the excess is at most the number of positions incident with two errors.}{若计数超过三元组有孤立位置的指示值，超出量至多等于同时属于两个错误对的位置数。}
+    \bi{Indeed, within one part at least two arcs are needed to remove all isolated positions.}{事实上，在同一部内至少要加两条弧才能消除所有孤立位置。}
+    \bi{With two parts, a single missing cross-pair gives an isolated position unless an internal arc meets it.}{涉及两部时，若只缺一条跨部弧，除非有部内弧与它共用端点，否则必有孤立位置。}
+    \bi{Two missing cross-pairs always isolate their common position.}{若两条跨部弧都缺，共同端点必孤立。}
+    \bi{For each fixed position, the mass of triples with two errors there is $\int\delta_x^2$, even allowing the other two positions to have the same label.}{固定一个位置后，在该位置发生两次错误的三元组质量为 $\int\delta_x^2$，其中包括其余两个位置标签相同的情形。}
+    \bi{There are six placements of the endpoints of each missing cross-pair, so}{每个缺弧跨部点对的两个端点有六种放法，故}
+    \begin{equation*}
+        I\ge I_*+6\sum_{i<j}(\alpha_i+\alpha_j)m_{ij}-3\int\delta_x^2.
+    \end{equation*}
+    \bi{Using $\int\delta_x^2\le 2\eta\mathcal{E}$ now yields}{再由 $\int\delta_x^2\le 2\eta\mathcal{E}$ 得}
+    \begin{equation}\label{den:edit}
+        T\le T_*-(2-2\eta)\sum_i e_i
+        -2\sum_{i<j}(\alpha_i+\alpha_j-1-\eta)m_{ij}.
+    \end{equation}
+    \bi{The coefficients of the subtracted terms are $1.56$ for internal arcs and greater than $0.96$ for missing cross-pairs, since every part has mass less than $1.30$.}{由于每部质量都小于 $1.30$，上式扣除部内弧的系数为 $1.56$，扣除跨部缺弧的系数大于 $0.96$。}
+    \bi{If $b\le 1$, then $T\le T_*\le 0$ and \eqref{den:identity} proves the claim.}{若 $b\le 1$，则 $T\le T_*\le 0$，由式~\eqref{den:identity} 即得结论。}
+    \bi{Equality then forces $\mathcal{E}=0$ by \eqref{den:edit}.}{此时若取等号，由式~\eqref{den:edit} 必有 $\mathcal{E}=0$。}
+    \bi{The underlying graph on the positive support is therefore complete tripartite, and equality in Theorem~\ref{thm:multi} gives $Q=3$.}{故正权支撑上的底图为完全三部图，由定理~\ref{thm:multi} 的等号条件得 $Q=3$。}
+
+    \bi{Suppose $b>1$ and put $t=a+b-2=1-c$, so $0<t<0.30$.}{以下设 $b>1$，令 $t=a+b-2=1-c$，则 $0<t<0.30$。}
+    \bi{Apply \Lem{lem:shift} with $X=A$, $Y=B$ and $h=0$.}{取 $X=A$、$Y=B$ 及 $h=0$ 应用\Lem{lem:shift}。}
+    \bi{Then $w=t$ and}{此时 $w=t$，且}
+    \begin{equation*}
+        J_*>\frac{t^3}{4}-2t(e_1+e_2+m_{12}).
+    \end{equation*}
+    \bi{As $2t<0.60<0.96$, subtracting \eqref{den:edit} gives}{由于 $2t<0.60<0.96$，减去式~\eqref{den:edit} 的上界得}
+    \begin{equation*}
+        5-9p=\mathcal{V}+\frac{R}{3}-T
+        >\frac{t^3}{4}-t(a-1)(b-1)=\frac{t}{4}(a-b)^2.
+        \qedhere
+    \end{equation*}
+\end{proof}
+
+\subsection{\bi{A bound from the triangle density}{由三角形密度得到的估计}}
+
+\bi{Write $x\sim y$ when there is no arc between $x$ and $y$, including $x\sim x$.}{用 $x\sim y$ 表示 $x,y$ 间无弧，约定 $x\sim x$。}
+\bi{Put $U_x=\{y:x\sim y\}$ and $m_x=\mu(U_x)$, so $Q=\int m_x$.}{令 $U_x=\{y:x\sim y\}$，$m_x=\mu(U_x)$，于是 $Q=\int m_x$。}
+\bi{To measure the failure of transitivity of $\sim$, define}{为衡量关系 $\sim$ 偏离传递性的程度，定义}
+\begin{equation*}
+    P_x=\int_{y\sim x}\mu(U_y\setminus U_x)\,\mathrm{d}\mu(y),
+    \qquad P=\int P_x,\qquad G=\int m_x^2.
+\end{equation*}
+\bi{Let $J$ and $K$ be the masses of ordered triples spanning no arcs and three arcs, respectively.}{记 $J,K$ 分别为没有弧和恰有三条弧的有序三元组质量。}
+\bi{Splitting $U_y$ according to membership in $U_x$ gives $J=G-P$.}{按是否属于 $U_x$ 拆分 $U_y$，得 $J=G-P$。}
+\bi{Inclusion--exclusion for the three isolation events and for the three missing pairs gives}{分别对三个位置孤立的事件和三个点对缺弧的事件使用容斥原理，得}
+\begin{align*}
+    I&=3G-2J=G+2P,\\
+    K&=27-9Q+3G-J=27-9Q+2G+P,\\
+    T&=\frac{5}{2}-\frac{Q}{2}-\frac{K}{6}-\frac{P}{2}.
+\end{align*}
+\bi{We will use $G\ge Q^2/3$, which follows from Cauchy--Schwarz.}{下文将用到柯西不等式给出的 $G\ge Q^2/3$。}
+
+\bi{For $3<Q\le 9/2$, write $Q=3+3z^2/2$, so $0<z\le 1$ and $\rho=2/3-z^2/6$.}{当 $3<Q\le 9/2$ 时，写成 $Q=3+3z^2/2$，则 $0<z\le 1$ 且 $\rho=2/3-z^2/6$。}
+\bi{At this edge density, Razborov's triangle density theorem~\cite{triangle} bounds $K$ from below by its value on the complete tripartite graph with part masses $1+z/2,1+z/2,1-z$.}{在这一边密度下，Razborov 的三角形密度定理~\cite{triangle} 给出 $K$ 的下界，等于三部质量为 $1+z/2,1+z/2,1-z$ 的完全三部图上的取值。}
+\bi{For rational weights this follows by replacing vertices by independent sets of proportional sizes and letting the common scale tend to infinity.}{对有理权，将每个点替换为大小与其权重成比例的独立集，并令放大倍数趋于无穷，即可应用该定理。}
+\bi{Continuity gives the result for real weights.}{实权情形由连续性得到。}
+\bi{Thus}{于是}
+\begin{equation*}
+    K\ge 6(1+z/2)^2(1-z),\qquad
+    T\le \frac{z^3}{4}-\frac{P}{2}.
+\end{equation*}
+\bi{The mean $\bar{u}=\frac{1}{3}\int u_x$ equals $(Q-3)/6=z^2/4$.}{均值 $\bar{u}=\frac{1}{3}\int u_x$ 等于 $(Q-3)/6=z^2/4$。}
+\bi{With $W=\int(u_x-\bar{u})^2$, we have $\mathcal{V}=W+3\bar{u}^2$, so \eqref{den:identity} gives}{记 $W=\int(u_x-\bar{u})^2$，则 $\mathcal{V}=W+3\bar{u}^2$，故由式~\eqref{den:identity} 得}
+\begin{equation}\label{den:variance}
+    9p-5\le h(z)-W-\frac{P}{2},
+    \qquad h(z)=\frac{z^3(4-3z)}{16}.
+\end{equation}
+
+\subsection{\bi{A penalised maximum}{带罚项的最大值}}
+
+\bi{Keeping $D$ and $H$ fixed, put}{保持 $D,H$ 不变，令}
+\begin{equation*}
+    Q_0=3+\frac{3}{50},\qquad Q_1=3+\frac{3}{32},\qquad
+    \lambda_0=\frac{19}{200}.
+\end{equation*}
+\bi{The hypothesis $\rho\ge 33/50$ is equivalent to $Q\le Q_0$.}{假设 $\rho\ge 33/50$ 等价于 $Q\le Q_0$。}
+\bi{We allow $Q$ to increase to $Q_1$ and penalise the excess over $Q_0$ by maximising}{将 $Q$ 的上限放宽至 $Q_1$，对超过 $Q_0$ 的部分加上罚项，即最大化}
+\begin{equation}\label{den:objective}
+    F=9p-5-\lambda_0(Q-Q_0)_+.
+\end{equation}
+
+\begin{lemma}\label{den:local}
+    \bi{Let $\mu$ maximise $F$ over nonnegative masses of sum $3$ with $Q\le Q_1$.}{设 $\mu$ 在总和为 $3$ 且 $Q\le Q_1$ 的非负点质量中使 $F$ 取到最大值。}
+    \bi{If $F\ge 0$ and $Q>3$ at this maximiser, then}{若在此最大值点有 $F\ge 0$ 且 $Q>3$，则}
+    \begin{equation}\label{den:global}
+        3<Q<3+\frac{3}{32},\qquad 6P<0.039.
+    \end{equation}
+    \bi{Moreover, for some $k>0.889$, every vertex $x$ of positive mass satisfies}{此外，存在 $k>0.889$，使得每个正质量点 $x$ 都满足}
+    \begin{equation}\label{den:point}
+        \frac{1}{2}<m_x<1.37,\qquad
+        (m_x-k)^2+2P_x+6P<0.148.
+    \end{equation}
+\end{lemma}
+
+\begin{proof}
+    \bi{Since $F\ge 0$, we have $p\ge 5/9$.}{由 $F\ge 0$ 得 $p\ge 5/9$。}
+    \bi{At $Q=Q_1$ we have $z=1/4$ and \eqref{den:variance} gives}{当 $Q=Q_1$ 时，$z=1/4$，由式~\eqref{den:variance} 得}
+    \begin{equation*}
+        9p-5\le h(1/4)=\frac{13}{4096}
+        <\lambda_0(Q_1-Q_0)=\frac{513}{160000}.
+    \end{equation*}
+    \bi{This would make $F$ negative, so $Q<Q_1$ and $0<z<1/4$.}{这会使 $F$ 为负，故 $Q<Q_1$ 且 $0<z<1/4$。}
+    \bi{Since $h$ is strictly increasing on $[0,1]$, \eqref{den:variance} gives}{因 $h$ 在 $[0,1]$ 上严格递增，故由式~\eqref{den:variance} 得}
+    \begin{equation}\label{den:joint}
+        \bar{u}\le \frac{1}{64},\qquad
+        W+\frac{P}{2}<\frac{13}{4096}.
+    \end{equation}
+    \bi{In particular $6P<39/1024<0.039$, proving \eqref{den:global}.}{特别地，$6P<39/1024<0.039$，式~\eqref{den:global} 得证。}
+
+    \bi{Discard the vertices of zero mass and restrict differentials to the tangent space $\sum_x \mathrm{d}\mu_x=0$.}{去掉零质量点，将微分限制在切空间 $\sum_x \mathrm{d}\mu_x=0$ 上。}
+    \bi{There exists $\lambda\in[0,\lambda_0]$ such that $\mathrm{d}(9p)=\lambda\,\mathrm{d}Q$ on this space.}{存在 $\lambda\in[0,\lambda_0]$，使得在此空间上 $\mathrm{d}(9p)=\lambda\,\mathrm{d}Q$。}
+    \bi{Away from $Q=Q_0$ this is ordinary stationarity with $\lambda=0$ or $\lambda_0$.}{当 $Q\ne Q_0$ 时，这就是通常的驻点条件，$\lambda$ 取 $0$ 或 $\lambda_0$。}
+    \bi{At $Q=Q_0$, both signs of a variation in the kernel of $\mathrm{d}Q$ change the penalty only to second order, so $\mathrm{d}(9p)$ vanishes on that kernel.}{当 $Q=Q_0$ 时，沿 $\mathrm{d}Q$ 的核中任一方向作正反变动，罚项的变化都是二阶小量，故 $\mathrm{d}(9p)$ 在该核上为零。}
+    \bi{If $\mathrm{d}Q$ vanishes identically, take $\lambda=0$.}{若 $\mathrm{d}Q$ 恒为零，取 $\lambda=0$ 即可。}
+    \bi{Otherwise take a tangent vector $v$ with $\mathrm{d}Q(v)=1$.}{否则取切向量 $v$ 使得 $\mathrm{d}Q(v)=1$。}
+    \bi{The one-sided derivatives of $F$ along $v$ and $-v$ are nonpositive, giving $0\le\lambda=\mathrm{d}(9p)(v)\le\lambda_0$.}{沿 $v$ 和 $-v$ 的单侧导数均非正，故 $0\le\lambda=\mathrm{d}(9p)(v)\le\lambda_0$。}
+
+    \bi{Let $L_x$ be the mass of ordered pairs $(y,z)$ for which $(x,y,z)$ is an edge.}{记 $L_x$ 为使 $(x,y,z)$ 成为边的有序对 $(y,z)$ 的质量。}
+    \bi{As a homogeneous polynomial in the masses, $9p$ is one third of the ordered edge mass, so its partial derivative in $\mu_x$ is $L_x$, counting all three positions.}{将 $9p$ 写成点质量的齐次多项式，它等于有序边质量的三分之一，对 $\mu_x$ 求偏导时三个位置都计入，故偏导数为 $L_x$。}
+    \bi{Similarly $\partial Q/\partial\mu_x=2m_x$.}{同理，$\partial Q/\partial\mu_x=2m_x$。}
+    \bi{Hence $L_x-2\lambda m_x$ is constant in $x$.}{所以 $L_x-2\lambda m_x$ 与 $x$ 无关。}
+    \bi{Averaging and using $\int L_x=27p$ gives}{取平均并用 $\int L_x=27p$，得到}
+    \begin{equation}\label{den:link}
+        9-L_x=9-9p+2\lambda(Q/3-m_x)\le 4+2\lambda(Q/3-m_x).
+    \end{equation}
+    \bi{Write $R_x$ for the mass counted by $R$ with the first position fixed at $x$, omitting the factor $\mu_x$.}{将 $R$ 中的首位固定为 $x$，去掉因子 $\mu_x$ 后的质量记为 $R_x$。}
+    \bi{If $x$ is isolated its contribution is $m_x^2$.}{若 $x$ 孤立，相应质量为 $m_x^2$。}
+    \bi{When $x$ is not isolated, isolation of the second position requires $y\sim x$ and $z\in U_y\setminus U_x$, giving $P_x$, and the third position gives the same amount.}{若 $x$ 不孤立，则第二个位置孤立要求 $y\sim x$ 且 $z\in U_y\setminus U_x$，相应质量为 $P_x$，第三个位置同理。}
+    \bi{Including the three possible positions of outdegree two and using the indegree mass $r_x=2-m_x+u_x$, we obtain}{再计入三个位置各自出度为二的情形，并利用入度质量 $r_x=2-m_x+u_x$，得到}
+    \begin{align*}
+        9-L_x
+        &=\hat{s}_x^2+2\int_{y\to x}\hat{s}_y\,\mathrm{d}\mu(y)+m_x^2+2P_x+R_x\\
+        &=4+u_x^2+(m_x-1)^2-2\int_{y\to x}u_y\,\mathrm{d}\mu(y)+2P_x+R_x.
+    \end{align*}
+    \bi{The centred indicator $\mathbf{1}_{y\to x}-r_x/3$ has squared norm $r_x(3-r_x)/3\le 3/4$, so Cauchy--Schwarz gives}{中心化指示函数 $\mathbf{1}_{y\to x}-r_x/3$ 的范数平方为 $r_x(3-r_x)/3\le 3/4$，故由柯西不等式得}
+    \begin{equation*}
+        2\int_{y\to x}u_y\,\mathrm{d}\mu(y)\le 2\bar{u}r_x+\sqrt{3W}.
+    \end{equation*}
+    \bi{Substitution in \eqref{den:link} and completion of squares using $Q/3=1+2\bar{u}$, $\beta=\bar{u}+\lambda$ and $k=1-\beta$ give}{代入式~\eqref{den:link}，利用 $Q/3=1+2\bar{u}$，并令 $\beta=\bar{u}+\lambda$，$k=1-\beta$，配方得到}
+    \begin{equation*}
+        (m_x-k)^2+(u_x-\bar{u})^2+2P_x+R_x
+        \le 2\bar{u}+\bar{u}^2+4\bar{u}\lambda+\beta^2+\sqrt{3W}.
+    \end{equation*}
+
+    \bi{We retain the dependence between $W$ and $P$ in \eqref{den:joint}.}{这里需要保留式~\eqref{den:joint} 对 $W$ 和 $P$ 的联合约束。}
+    \bi{For $\sigma=\sqrt{39}/64<1/8$, the tangent bound for the square root gives}{令 $\sigma=\sqrt{39}/64<1/8$，由平方根函数的切线上界得}
+    \begin{equation*}
+        \sqrt{3W}\le \sqrt{\sigma^2-3P/2}
+        \le \sigma-\frac{3P}{4\sigma}\le \sigma-6P.
+    \end{equation*}
+    \bi{Since $\beta<0.111$ and}{由 $\beta<0.111$ 及}
+    \begin{equation*}
+        2\bar{u}+\bar{u}^2+4\bar{u}\lambda+\sigma
+        \le \frac{1}{32}+\frac{1}{4096}+\frac{19}{3200}+\frac{\sqrt{39}}{64}<0.1351,
+    \end{equation*}
+    \bi{we have $k>0.889$ and $(m_x-k)^2+2P_x+6P<0.1351+\beta^2<0.148$.}{可得 $k>0.889$ 且 $(m_x-k)^2+2P_x+6P<0.1351+\beta^2<0.148$。}
+    \bi{Thus $m_x>0.889-\sqrt{0.148}>1/2$ and $m_x<1-\beta+\sqrt{0.1351+\beta^2}\le 1+\sqrt{0.1351}<1.37$.}{于是 $m_x>0.889-\sqrt{0.148}>1/2$ 且 $m_x<1-\beta+\sqrt{0.1351+\beta^2}\le 1+\sqrt{0.1351}<1.37$。}
+\end{proof}
+
+\subsection{\bi{Finding the partition}{构造划分}}
+
+\begin{proof}[\bi{Proof of Theorem~\ref{thm:dense}}{定理~\ref{thm:dense} 的证明}]
+    \bi{Take initial weights with $\rho\ge 33/50$ and suppose that $p\ge 5/9$.}{取满足 $\rho\ge 33/50$ 的初始点权，并设 $p\ge 5/9$。}
+    \bi{Their value of $F$ in \eqref{den:objective} is $9p-5\ge 0$.}{此时式~\eqref{den:objective} 中的 $F$ 等于 $9p-5\ge 0$。}
+    \bi{For the same $D,H$, the feasible set in Lemma~\ref{den:local} is compact and contains these masses.}{保持 $D,H$ 不变，引理~\ref{den:local} 中的可行集是包含这组点质量的紧集。}
+    \bi{Take any maximiser of $F$ on this set and restrict to its positive support.}{任取一组使 $F$ 在此集合上达到最大值的点质量，并限制到其正权支撑。}
+    \bi{All quantities below refer to this maximiser, at which $p\ge 5/9$.}{以下各量均按这组点质量计算，此时仍有 $p\ge 5/9$。}
+
+    \bi{If $Q\le 3$, then \eqref{den:identity}, $I=G+2P$ and $G\ge Q^2/3$ give}{若 $Q\le 3$，由式~\eqref{den:identity}、$I=G+2P$ 和 $G\ge Q^2/3$ 得}
+    \begin{equation*}
+        0\le 9p-5\le T\le Q-2-\frac{Q^2}{9}-\frac{2P}{3}\le 0.
+    \end{equation*}
+    \bi{Thus $p=5/9$, $Q=3$ and $P=0$.}{于是 $p=5/9$，$Q=3$，$P=0$。}
+    \bi{Since each remaining mass is positive, $P=0$ makes $\sim$ transitive.}{由于保留的每个点都有正质量，$P=0$ 意味着 $\sim$ 具有传递性。}
+    \bi{The underlying graph is complete multipartite with the equivalence classes as parts, so the equality criterion in Theorem~\ref{thm:multi} applies.}{因此底图为以等价类为各部的完全多部图，可应用定理~\ref{thm:multi} 的等号判据。}
+
+    \bi{We rule out $Q>3$ by constructing a partition satisfying Lemma~\ref{den:near}.}{下面构造满足引理~\ref{den:near} 的划分，以排除 $Q>3$ 的情形。}
+    \bi{Assume $Q>3$, so Lemma~\ref{den:local} gives \eqref{den:global} and \eqref{den:point}.}{设 $Q>3$，则由引理~\ref{den:local} 得到式~\eqref{den:global} 和式~\eqref{den:point}。}
+    \bi{Choose a partition minimising $\mathcal{E}$ over all numbers of parts.}{在部数不限的所有划分中取使 $\mathcal{E}$ 最小的一个。}
+    \bi{We claim that}{我们先证}
+    \begin{equation}\label{den:total}
+        2\mathcal{E}\le 6P<0.039.
+    \end{equation}
+    \bi{To see this, give each vertex $v$ an independent exponential clock of rate $\mu_v$.}{给每个点 $v$ 配一个速率为 $\mu_v$ 的独立指数时钟。}
+    \bi{Assign to $x$ the first vertex whose clock rings in $U_x$, grouping vertices with the same assignment together.}{将 $U_x$ 中时钟最先响的点指定给 $x$，按指定的点是否相同来分部。}
+    \bi{In $U_x\cup U_y$, each clock rings first with probability proportional to the mass of its vertex.}{在 $U_x\cup U_y$ 中，每个点的时钟最先响的概率与其质量成正比。}
+    \bi{The assignments agree exactly when this vertex lies in the intersection.}{两个点的指定结果相同，当且仅当最先响的时钟属于交集中的点。}
+    \bi{Thus the probability of an error on $x,y$ is}{故 $x,y$ 构成错误对的概率为}
+    \begin{equation*}
+        \frac{1}{\mu(U_x\cup U_y)}
+        \begin{cases}
+            \mu(U_x\triangle U_y), & x\sim y,\\
+            \mu(U_x\cap U_y), & x\not\sim y.
+        \end{cases}
+    \end{equation*}
+    \bi{The two numerators integrate over their respective ordered pairs to $2P$ and $P$.}{将两个分子分别在对应的有序点对上积分，得到 $2P$ 和 $P$。}
+    \bi{The first identity follows by symmetry, and the second counts the same triples as $P$ with the common nonneighbour in the third position.}{第一个等式来自对称性，第二个等式把 $P$ 所计三元组中与另两点均无弧的点放在第三个位置。}
+    \bi{Every denominator exceeds $1/2$ by \eqref{den:point}, so the minimum ordered error weight $2\mathcal{E}$ is at most the expected weight, which is at most $6P$.}{由式~\eqref{den:point}，所有分母均大于 $1/2$，故最小有序错误对总权 $2\mathcal{E}$ 不超过期望值，而期望值至多为 $6P$。}
+
+    \bi{Write $S_i$ for the parts of the minimising partition and $\alpha_i=\mu(S_i)$.}{记使错误对总权最小的划分的各部为 $S_i$，令 $\alpha_i=\mu(S_i)$。}
+    \bi{Fix $x\in S_j$ and put $f_i=\mu(U_x\cap S_i)$.}{固定 $x\in S_j$，令 $f_i=\mu(U_x\cap S_i)$。}
+    \bi{Moving $x$ to a new singleton part changes the error weight by $\mu_x(2f_j-\alpha_j-\mu_x)$, since $f_j$ includes $x$ itself.}{将 $x$ 移出单独成部，错误对总权的改变量为 $\mu_x(2f_j-\alpha_j-\mu_x)$，其中减去 $\mu_x$ 是因为 $f_j$ 包含 $x$ 自身的质量。}
+    \bi{Placing it instead in $S_i$ adds $\mu_x(\alpha_i-2f_i)$ to this change.}{若将移出的点放入 $S_i$，则改变量还要加上 $\mu_x(\alpha_i-2f_i)$。}
+    \bi{Minimality gives}{由极小性得}
+    \begin{equation}\label{den:move}
+        2f_j-\alpha_j\ge 0,\qquad
+        2f_j-\alpha_j\ge 2f_i-\alpha_i\quad(i\ne j).
+    \end{equation}
+    \bi{The quantity $P_x$ counts nonadjacent pairs across $U_x$ and its complement.}{$P_x$ 计数一端在 $U_x$ 中、另一端在其补集中的无弧点对。}
+    \bi{Within each part, all pairs across this cut contribute except for internal arcs.}{每部中跨越这一划分的点对，除部内弧外都对 $P_x$ 有贡献。}
+    \bi{Hence $\sum_i f_i(\alpha_i-f_i)\le P_x+\mathcal{E}$.}{故 $\sum_i f_i(\alpha_i-f_i)\le P_x+\mathcal{E}$。}
+    \bi{Combining \eqref{den:point} and \eqref{den:total} yields}{合并式~\eqref{den:point} 与式~\eqref{den:total} 得}
+    \begin{equation}\label{den:split}
+        (m_x-k)^2+2\sum_i f_i(\alpha_i-f_i)<0.148.
+    \end{equation}
+
+    \bi{For $x\in S_j$ we have $\delta_x=m_x+\alpha_j-2f_j\ge |m_x-\alpha_j|$.}{当 $x\in S_j$ 时，$\delta_x=m_x+\alpha_j-2f_j\ge |m_x-\alpha_j|$。}
+    \bi{Integrating over a single part and using \eqref{den:point} and \eqref{den:total} gives}{在一部上积分，并用式~\eqref{den:point} 和式~\eqref{den:total} 得}
+    \begin{equation*}
+        \alpha_i(0.5-\alpha_i)<0.039,\qquad
+        \alpha_i(\alpha_i-1.37)<0.039.
+    \end{equation*}
+    \bi{Since $0.097\cdot 0.403>0.039$ and $1.4\cdot 0.03>0.039$, each part has mass either below $0.097$ or in $(0.403,1.4)$.}{由于 $0.097\cdot 0.403>0.039$ 且 $1.4\cdot 0.03>0.039$，每部质量要么小于 $0.097$，要么属于 $(0.403,1.4)$。}
+    \bi{On the small parts $\delta_x>0.403$, so their combined mass is less than $0.039/0.403<0.097$.}{小部中的每个点都有 $\delta_x>0.403$，故所有小部的总质量小于 $0.039/0.403<0.097$。}
+
+    \bi{If $x$ belonged to a small part $S_j$, then \eqref{den:move} would give $2(\alpha_i-f_i)\ge\alpha_i-\alpha_j>0.306$ on every large part.}{若 $x$ 位于小部 $S_j$，则由式~\eqref{den:move}，对每个大部都有 $2(\alpha_i-f_i)\ge\alpha_i-\alpha_j>0.306$。}
+    \bi{Summing over the large parts, the left side of \eqref{den:split} would be at least}{只对大部求和，式~\eqref{den:split} 左端就至少为}
+    \begin{equation*}
+        (m_x-k)^2+0.306(m_x-0.097)
+        \ge 0.306(0.889-0.097)-0.153^2>0.148,
+    \end{equation*}
+    \bi{a contradiction.}{矛盾。}
+    \bi{Thus all parts are large, and at least three are needed to reach total mass $3$.}{故所有部均为大部，且总质量为 $3$ 至少需要三部。}
+
+    \bi{If there were four or more parts, the decreasing sequence of their masses would be majorised by $(1.4,0.794,0.403,0.403)$ padded with zeros.}{若至少有四部，将各部质量降序排列，则其各阶部分和都不超过向量 $(1.4,0.794,0.403,0.403)$ 补零后的相应部分和。}
+    \bi{Indeed, the first three partial sums are bounded by $1.4$, $3-2(0.403)$ and $3-0.403$, respectively, since each remaining part has mass greater than $0.403$.}{事实上，由最大部的上界和其余各部的下界，前三个部分和依次不超过 $1.4$、$3-2(0.403)$ 和 $3-0.403$。}
+    \bi{By convexity,}{由凸性得}
+    \begin{equation*}
+        \sum_i\alpha_i^2\le 1.4^2+0.794^2+2(0.403)^2<3-0.039.
+    \end{equation*}
+    \bi{Yet $|Q-\sum_i\alpha_i^2|\le 2\mathcal{E}<0.039$ because only errors change the count of pairs spanning no arc.}{然而，只有错误对才会改变无弧点对的计数，故 $|Q-\sum_i\alpha_i^2|\le 2\mathcal{E}<0.039$。}
+    \bi{This contradicts $Q>3$, leaving exactly three parts.}{这与 $Q>3$ 矛盾，因此恰有三部。}
+
+    \bi{Now \eqref{den:global} implies}{于是由式~\eqref{den:global} 得}
+    \begin{equation*}
+        \sum_i(\alpha_i-1)^2=\sum_i\alpha_i^2-3<\frac{3}{32}+0.039.
+    \end{equation*}
+    \bi{The three deviations sum to zero, so each squared deviation is at most two thirds of their sum of squares.}{三个偏差之和为零，故每个偏差的平方至多为平方和的三分之二。}
+    \bi{In particular $|\alpha_i-1|<0.30$ for each $i$.}{特别地，对每个 $i$ 都有 $|\alpha_i-1|<0.30$。}
+    \bi{By \eqref{den:split} no $f_i$ lies in $[0.14,\alpha_i-0.14]$, since $2(0.14)(0.70-0.14)>0.148$.}{由式~\eqref{den:split}，任何 $f_i$ 都不在 $[0.14,\alpha_i-0.14]$ 内，因为 $2(0.14)(0.70-0.14)>0.148$。}
+    \bi{For $x\in S_j$, \eqref{den:move} gives $f_j\ge\alpha_j/2$, hence $f_j>\alpha_j-0.14$.}{对 $x\in S_j$，由式~\eqref{den:move} 得 $f_j\ge\alpha_j/2$，故 $f_j>\alpha_j-0.14$。}
+    \bi{If also $f_i>\alpha_i-0.14$ for some $i\ne j$, then $m_x>\alpha_i+\alpha_j-0.28>1.42$, contradicting \eqref{den:point}.}{若另有 $i\ne j$ 使得 $f_i>\alpha_i-0.14$，则 $m_x>\alpha_i+\alpha_j-0.28>1.42$，与式~\eqref{den:point} 矛盾。}
+    \bi{Thus $f_i<0.14$ for $i\ne j$, and \eqref{den:split} gives}{所以当 $i\ne j$ 时 $f_i<0.14$，再由式~\eqref{den:split} 得}
+    \begin{equation*}
+        0.70\,\delta_x
+        =0.70\biggl(\alpha_j-f_j+\sum_{i\ne j} f_i\biggr)
+        \le 2\sum_i f_i(\alpha_i-f_i)<0.148.
+    \end{equation*}
+    \bi{Every vertex therefore has $\delta_x<0.22$.}{于是每个点都满足 $\delta_x<0.22$。}
+    \bi{By Lemma~\ref{den:near}, $p\ge 5/9$ now forces $Q=3$, a contradiction.}{由引理~\ref{den:near}，此时 $p\ge 5/9$ 迫使 $Q=3$，矛盾。}
+
+    \bi{Every maximiser therefore has $Q=3$ and $p=5/9$, and the maximum of $F$ is zero.}{故每个最大值点都满足 $Q=3$ 和 $p=5/9$，且 $F$ 的最大值为零。}
+    \bi{Our initial weights also attain this maximum, since their value of $F$ is nonnegative.}{初始点权给出的 $F$ 非负，故也取到了这一最大值。}
+    \bi{Thus the original weights give $p=5/9$ and satisfy the equality criterion in Theorem~\ref{thm:multi}.}{所以初始点权给出 $p=5/9$，并满足定理~\ref{thm:multi} 的等号判据。}
+    \bi{Conversely, the equality conditions in Theorem~\ref{thm:multi} give $\rho=2/3$ and $p=5/9$.}{反之，定理~\ref{thm:multi} 的等号条件给出 $\rho=2/3$ 和 $p=5/9$。}
+\end{proof}
+
+\begin{remark}
+    \bi{The argument at the maximiser uses only that the maximum of $F$ is nonnegative, and in that case proves that it is zero.}{上述最大值点处的论证只用到 $F$ 的最大值非负，并由此推出最大值为零。}
+    \bi{Consequently $F\le 0$ throughout $Q\le Q_1$, which gives the quantitative bound}{因此只要 $Q\le Q_1$ 就有 $F\le 0$，即有如下定量估计}
+    \begin{equation}\label{den:extension}
+        p\le \frac{5}{9}+\frac{19}{200}\biggl(\frac{33}{50}-\rho\biggr)_+
+        \qquad \biggl(\rho\ge \frac{21}{32}\biggr).
+    \end{equation}
+    \bi{In particular, $\liminf_{n\to\infty}\rho_n\ge 33/50$ suffices for $\limsup_{n\to\infty}p_n\le 5/9$.}{特别地，只要 $\liminf_{n\to\infty}\rho_n\ge 33/50$，就有 $\limsup_{n\to\infty}p_n\le 5/9$。}
+\end{remark}

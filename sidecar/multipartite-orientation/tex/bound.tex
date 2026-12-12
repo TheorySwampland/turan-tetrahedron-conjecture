@@ -1,0 +1,142 @@
+\section{\bi{The multipartite bound}{完全多部图的上界}}\label{sec:bound}
+
+\bi{Return to probability weights and write $p_i$ for the weight of part $i$.}{恢复总权为一的约定，用 $p_i$ 表示第 $i$ 部的权重。}
+\bi{Only in this section set $q=\sum_i p_i^2$ and $z=\sum_i p_i^3$.}{本节记 $q=\sum_i p_i^2$，$z=\sum_i p_i^3$。}
+\bi{The weight $s_v$ of the outneighbours of $v$ now refers to the entire oriented graph.}{出邻居总权 $s_v$ 按整个定向图计算。}
+
+\subsection{\bi{A density identity}{密度恒等式}}
+
+\bi{In three independent draws, consider the event that all three positions belong to one part, and for each of the three positions consider the event that it points to both others.}{独立抽取三次，考虑三个位置同部的事件，并对每个位置分别考虑它指向另两个位置的事件。}
+\bi{These four events are pairwise disjoint.}{这四个事件两两互斥。}
+\bi{Even with repeated labels, two positions cannot point to each other.}{即使标签重复，也不可能有两个位置相互指向。}
+\bi{In a complete multipartite graph a triple has an isolated position precisely when all three positions lie in the same part.}{在完全多部图中，三元组有孤立位置当且仅当三个位置同部。}
+\bi{Thus, writing $R$ for the probability of an eligible but omitted triple, we have}{所以，若 $R$ 表示抽到合格但被删去的三元组的概率，就有}
+\begin{equation*}
+    1-p=z+3\int s_v^2+R,\qquad
+    2\int s_v=1-q.
+\end{equation*}
+\bi{The second identity counts the unique orientation of each cross-pair.}{第二式用到每个跨部点对只有一个方向。}
+\bi{Completing the square gives}{配方得到}
+\begin{equation}\label{eq:gap}
+    \frac{5}{9}-p
+     =z-q+\frac{2}{9}+3\int\left(s_v-\frac{1}{3}\right)^2+R.
+\end{equation}
+\bi{This is the complete multipartite form of the complement of the count in~\cite[(4)]{raz}, with the omitted mass $R$ retained.}{这是文献~\cite[式~(4)]{raz} 的计数在完全多部情形取补后的形式，这里还保留了删去的质量 $R$。}
+
+\begin{proof}[\bi{Proof of \Thm{thm:multi}}{\Thm{thm:multi} 的证明}]
+\bi{Discard zero-weight labels.}{去掉零权标签。}
+\bi{With only one part there are no eligible triples, so suppose the largest two part weights are $a\ge b>0$.}{若只余一部便没有合格三元组，以下设最大的两部权重为 $a\ge b>0$。}
+\bi{Put $f(u)=u^2(1-u)$, so $q-z=\sum_i f(p_i)$.}{令 $f(u)=u^2(1-u)$，则 $q-z=\sum_i f(p_i)$。}
+
+\bi{If $a\le 1/3$, then $p_i(1-p_i)\le 2/9$ for every $i$, yielding $q-z\le 2/9$.}{若 $a\le 1/3$，则每个 $p_i$ 均满足 $p_i(1-p_i)\le 2/9$，故 $q-z\le 2/9$。}
+\bi{If $a>1/3$ and $a+b\le 2/3$, all weights except $a$ are at most $2/3-a<1/3$.}{若 $a>1/3$ 且 $a+b\le 2/3$，则除 $a$ 外各部权重至多为 $2/3-a<1/3$。}
+\bi{Monotonicity of $u(1-u)$ on this interval gives}{利用 $u(1-u)$ 在该区间上的单调性，得到}
+\begin{equation*}
+    q-z\le (1-a)\left[a^2+\left(\frac{2}{3}-a\right)
+                   \left(\frac{1}{3}+a\right)\right]
+          =\frac{2}{9}-\frac{a(3a-1)}{9}<\frac{2}{9}.
+\end{equation*}
+
+\bi{It remains to consider $a+b>2/3$.}{以下只需讨论 $a+b>2/3$。}
+\bi{Write $c=1-a-b<1/3$ and $t=1/3-c$.}{记 $c=1-a-b<1/3$，$t=1/3-c$。}
+\bi{Merging all remaining parts into one of weight $c$ can only increase $\sum_i f(p_i)$, since}{将其余各部合并为一个权重为 $c$ 的部只会使 $\sum_i f(p_i)$ 不减，因为}
+\begin{equation*}
+    f(u+v)-f(u)-f(v)=uv\bigl(2-3(u+v)\bigr)\ge 0
+    \qquad (u+v\le c).
+\end{equation*}
+\bi{Expanding with $a+b+c=1$ gives}{用 $a+b+c=1$ 展开可得}
+\begin{equation}\label{eq:merge}
+    z-q+\frac{2}{9}\ge\frac{2}{9}-f(a)-f(b)-f(c)
+           =-3t\left(a-\frac{1}{3}\right)\left(b-\frac{1}{3}\right).
+\end{equation}
+\bi{When $b\le 1/3$, this is nonnegative and \eqref{eq:gap} suffices.}{当 $b\le 1/3$ 时，右边非负，代入式~\eqref{eq:gap} 即可。}
+
+\bi{Suppose now that $b>1/3$ and let $X,Y$ be the two largest parts.}{现设 $b>1/3$，取最大的两部 $X,Y$。}
+\bi{In the complete bipartite orientation between them, mark each directed two-edge path by $1$ if its triple is absent from $H$ and by $0$ otherwise.}{在两部间的完全二部定向中，若一条有向二步路对应的三元组不在 $H$ 中，就将该路标为 $1$，否则标为 $0$。}
+\bi{Take all pair marks to be zero.}{所有点对均标为零。}
+\bi{Every directed four-cycle here is induced in $D$, so \Lem{lem:cycle} supplies the cover required in \Thm{thm:cover}.}{这里的每个有向四圈都是 $D$ 中的诱导四圈，故由\Lem{lem:cycle} 得到\Thm{thm:cover} 所需的覆盖。}
+\bi{Each marked path has three distinct vertices, is eligible, and contributes exactly six ordered triples to the event counted by $R$.}{每条被标记的路有三个互异顶点，所对应的三元组合格，恰有六种排列计入 $R$。}
+\bi{No two such paths give the same triple.}{不同的这种路对应不同的三元组。}
+\bi{Consequently $R\ge 6M$.}{因此 $R\ge 6M$。}
+
+\bi{For $v\in X\cup Y$ write $d_v$ for its outdegree weight towards the opposite part.}{对 $v\in X\cup Y$，用 $d_v$ 表示它指向对侧的出邻居总权。}
+\bi{Since $s_v\le d_v+c$, we have $(s_v-1/3)^2\ge(t-d_v)_+^2$.}{由 $s_v\le d_v+c$ 得 $(s_v-1/3)^2\ge(t-d_v)_+^2$。}
+\bi{Both part weights exceed $t$ because $0<t\le 1/3<b$.}{因 $0<t\le 1/3<b$，两部的权重都大于 $t$。}
+\bi{Thus \eqref{eq:cover} has no boundary term, and its strict form gives}{所以式~\eqref{eq:cover} 的边界项为零，由其严格形式得到}
+\begin{equation}\label{eq:pay}
+    3\int\left(s_v-\frac{1}{3}\right)^2+R
+    \ge 3\left(\int_{v\in X\cup Y}(t-d_v)_+^2+2M\right)
+    >\frac{3t^3}{4}.
+\end{equation}
+\bi{As $t=(a-1/3)+(b-1/3)$, combining \eqref{eq:gap}, \eqref{eq:merge} and \eqref{eq:pay} yields}{注意 $t=(a-1/3)+(b-1/3)$，联立式~\eqref{eq:gap}、\eqref{eq:merge} 和~\eqref{eq:pay}，得到}
+\begin{equation}\label{eq:surplus}
+    \frac{5}{9}-p>
+    \frac{3t^3}{4}-3t\left(a-\frac{1}{3}\right)\left(b-\frac{1}{3}\right)
+    =\frac{3t}{4}(a-b)^2\ge 0.
+\end{equation}
+\bi{In particular the case $a=b>1/3$ also gives a strict bound.}{特别地，即使 $a=b>1/3$，上界也严格成立。}
+
+\bi{In all other cases the three terms on the right of \eqref{eq:gap} are nonnegative.}{其余情形下式~\eqref{eq:gap} 右侧三项均非负。}
+\bi{Equality forces $R=0$ and $s_v=1/3$ for each remaining vertex.}{等号迫使 $R=0$ 且每个剩余顶点都满足 $s_v=1/3$。}
+\bi{Then $2\int s_v=1-q$ gives $q=1/3$, and \eqref{eq:gap} gives $z=1/9$.}{此时 $2\int s_v=1-q$ 给出 $q=1/3$，式~\eqref{eq:gap} 给出 $z=1/9$。}
+\bi{It follows that}{于是}
+\begin{equation*}
+    \sum_i p_i\left(p_i-\frac{1}{3}\right)^2
+        =z-\frac{2}{3}q+\frac{1}{9}=0 .
+\end{equation*}
+\bi{Every remaining part has weight $1/3$, and $R=0$ means that all eligible triples on the support are present.}{故每个剩余部的权重都等于 $1/3$，而 $R=0$ 意味着支撑上的合格三元组全部保留。}
+\bi{Conversely these conditions, including $s_v=1/3$, give equality in \eqref{eq:gap}.}{反之，这些条件连同 $s_v=1/3$ 代入式~\eqref{eq:gap} 即给出等号。}
+\end{proof}
+
+\subsection{\bi{Equality and the tournament case}{等号与竞赛图情形}}
+
+\bi{At equality the positive support has no induced directed four-cycle by \Lem{lem:cycle}.}{取等时，由\Lem{lem:cycle} 可知正权支撑上没有诱导有向四圈。}
+\bi{For the full construction on three equally large independent sets, Fon-der-Flaass~\cite[Theorem~2]{fdf} had already related the finite equality case to the constructions of Kostochka~\cite{kostochka}.}{对于三个等大独立部上的完整构造，Fon-der-Flaass~\cite[定理~2]{fdf} 已将有限等号情形与 Kostochka 的构造~\cite{kostochka} 联系起来。}
+\bi{Our criterion concerns weighted templates and does not classify arbitrary extremal sequences up to isomorphism.}{这里给出的是加权模板的等号判据，不涉及对任意极值序列作同构分类。}
+
+\bi{For instance, split each part into two labels indexed by $0,1$ of weight $1/6$ each.}{例如，每部放置下标为 $0,1$ 的两个不同标签，各重 $1/6$。}
+\bi{Orient the three pairs of parts cyclically and reverse the arc between the two $0$ labels in each pair of parts.}{先将三部循环定向，再将每对部之间两个 $0$ 标签所连的弧反向。}
+\bi{Each vertex has two outneighbours, and no pair of parts contains a directed four-cycle, since its four arcs split three to one.}{每个点有两个出邻点，每对部之间的四条弧有三条同向、一条反向，因而没有有向四圈。}
+\bi{Keeping all eligible triples gives equality although the directions between two parts are not constant.}{取全合格三元组即达等号，可见同一对部之间的方向无须一致。}
+
+\bi{Restrict to the positive support. In a tournament each part is a singleton.}{现在只考虑正权支撑。竞赛图的每部只有一个标签。}
+\bi{A tetrahedron-free template in which every pair of distinct labels $i,j$ has one of $iij,jji$ determines such a tournament by $i\to j$ for $iij$.}{若无四面体模板的每对正权标签 $i,j$ 都含有 $iij,jji$ 中的一种，便可按 $iij$ 对应 $i\to j$ 得到竞赛图。}
+\bi{The positions $iijj$ exclude having both, and $iijk$ excludes $ijk$ when $i\to j$ and $i\to k$.}{四个位置 $iijj$ 排除了两种同时出现，而 $iijk$ 排除了 $i\to j$ 且 $i\to k$ 时保留 $ijk$ 的可能。}
+\bi{Hence all retained triples are eligible.}{所以所保留的三元组全部合格。}
+\bi{Equality now requires exactly three equal positive weights, a cyclic triangle and its distinct-label triple.}{此时取等恰需三个等权正标签构成有向三圈，且它们的异标签三元组被保留。}
+\bi{The upper bound for this case follows already from~\cite[Theorem~2.3(a)]{raz} by blowing each label up to an independent part.}{把每个标签放大为一个独立部，由文献~\cite[定理~2.3(a)]{raz} 已可得到这种情形的上界。}
+\bi{All arcs between any two such parts point the same way, precluding an induced directed four-cycle.}{这是因为任意两部间的弧方向一致，从而排除了诱导有向四圈。}
+
+\subsection{\bi{Finite correction and ordinary density}{有限修正与普通密度}}
+
+\begin{proof}[\bi{Proof of \eqref{eq:finite}}{式~\eqref{eq:finite} 的证明}]
+\bi{Adjoin $iij$ for every arc $i\to j$ to the simple $3$-graph viewed as a template.}{把简单三图视为模板，对每条弧 $i\to j$ 加入 $iij$。}
+\bi{These triples are eligible and cannot create a tetrahedron by \Lem{lem:cycle}, since the four labels of any obstruction are distinct.}{所加三元组均合格，且由\Lem{lem:cycle} 知它们不会产生四面体，因为任何障碍的四个标签都互异。}
+\bi{Their mass is $3\sum_i w_i^2s_i$.}{新增的质量为 $3\sum_i w_i^2s_i$。}
+\bi{Apply the relevant theorem to the enlarged template.}{对扩充后的模板应用相应的定理即可。}
+\end{proof}
+
+\bi{If an arc has both endpoints of positive weight then the correction is positive, and otherwise the edge mass is zero.}{若某条弧的两端均为正权点，则修正项为正，若无这样的弧，则边质量为零。}
+\bi{Thus, under any of the three hypotheses, a finite simple $3$-graph has uncorrected edge mass strictly below $5/9$.}{所以在三项定理任一项的假设下，有限简单三图未加修正的边质量都严格小于 $5/9$。}
+\bi{For equal weights and $n\ge 3$, ordinary density satisfies}{等权且 $n\ge 3$ 时，普通密度满足}
+\begin{equation}\label{eq:ordinary}
+    \frac{|H|}{\binom{n}{3}}
+     =\frac{6|H|/n^3}{(1-1/n)(1-2/n)}
+     \le\frac{5/9-3\rho/(2n)}{(1-1/n)(1-2/n)}.
+\end{equation}
+\bi{Here $\rho=2|E(D)|/n^2$ counts adjacency with replacement.}{这里 $\rho=2|E(D)|/n^2$ 按有放回抽样计算相邻概率。}
+\bi{Thus the upper limit of ordinary densities along any such sequence with $n\to\infty$ is at most $5/9$.}{因而满足相应条件且 $n\to\infty$ 的任意序列，其普通密度的上极限至多为 $5/9$。}
+
+\bi{More generally, blow each label $i$ of a fixed template up to $n_i$ vertices, with $N=\sum_i n_i$ and $x_i=n_i/N$, and take the simple $3$-graph $H_N$ on distinct copies prescribed by $H$.}{更一般地，将固定模板的标签 $i$ 放大为 $n_i$ 个顶点，记 $N=\sum_i n_i$，$x_i=n_i/N$，按 $H$ 的多重集在互异副本上取边，得到简单三图 $H_N$。}
+\bi{A triple $iij$ contributes $\binom{n_i}{2}n_j$ edges, so}{每个 $iij$ 贡献 $\binom{n_i}{2}n_j$ 条边，故}
+\begin{equation}\label{eq:blowup}
+    \frac{6|H_N|}{N^3}=p(x)-\frac{3}{N}\sum_{iij\in H}x_i x_j .
+\end{equation}
+\bi{Taking $N\to\infty$ with $x_i\to w_i$ yields ordinary density tending to $p(w)$.}{令 $x_i\to w_i$ 且 $N\to\infty$，普通密度便趋于 $p(w)$。}
+\bi{For the cyclic tournament on three labels, keep $112,223,331,123$.}{在三标签循环竞赛图上，取 $112,223,331,123$。}
+\bi{With $m$ copies per label we get $n=3m$, $\rho=2/3$ and}{每个标签取 $m$ 个副本，就有 $n=3m$，$\rho=2/3$，且}
+\begin{equation*}
+    |H_n|=m^3+3\binom{m}{2}m=\frac{5m^3-3m^2}{2},
+    \qquad \frac{6|H_n|}{n^3}=\frac{5}{9}-\frac{1}{n}.
+\end{equation*}
+\bi{This attains \eqref{eq:finite} and \eqref{eq:ordinary}, and the ordinary density tends to $5/9$ from above.}{此例使式~\eqref{eq:finite} 和~\eqref{eq:ordinary} 都取等，普通密度从上方趋于 $5/9$。}

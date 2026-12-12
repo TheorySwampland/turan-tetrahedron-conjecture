@@ -1,0 +1,294 @@
+\section{\bi{Three-colourable underlying graphs}{可三着色底图}}\label{sec:colour}
+
+\bi{Suppose that the underlying graph of $D$ has three independent colour classes $A,B,C$ and that $H$ is a tetrahedron-free template of eligible triples.}{设 $D$ 的底图可划分为三个独立的色类 $A,B,C$，且 $H$ 是由合格三元组构成的无四面体模板。}
+\bi{We keep the measure $\mu$ of total mass $3$ and the notation of \eqref{den:identity}, so that}{沿用总质量为 $3$ 的测度 $\mu$ 和式~\eqref{den:identity} 的记号，于是}
+\begin{equation*}
+    9p-5=T-J_*,
+    \qquad J_*=\mathcal{V}+\frac{R}{3},
+    \qquad D_*=\int(1-\hat{s}_z).
+\end{equation*}
+\bi{We first bound $T$ by counting missing pairs, without using the directions of the arcs.}{我们先通过计数缺弧点对给出 $T$ 的上界，这一步与弧向无关。}
+\bi{We then apply \eqref{eq:shift} to several choices of two groups to bound $J_*$ from below.}{再选取不同的两组点，分别用式~\eqref{eq:shift} 给出 $J_*$ 的下界。}
+\bi{The key choice is how much of the smallest class to merge into another class.}{关键在于将最小色类中的多少质量并入另一色类。}
+
+\subsection{\bi{The distribution of missing pairs}{缺弧点对的分布}}
+
+\bi{Order the classes by mass, allowing empty classes, and write}{将各色类按质量排序，允许空类，记}
+\begin{equation*}
+    a=\mu(A)=1+u\ge b=\mu(B)=1+v\ge c=\mu(C)=1-t,
+    \qquad t=u+v.
+\end{equation*}
+\bi{Thus $0\le t\le 1$ and $t/2\le u\le 2t$.}{于是 $0\le t\le 1$ 且 $t/2\le u\le 2t$。}
+\bi{If $b=0$, there are no eligible triples of positive weight, so assume $b>0$.}{若 $b=0$，则没有正权的合格三元组，故以下设 $b>0$。}
+\bi{Let $m$ be the weight of missing pairs between $A$ and $B$, counting each pair once with the product of its endpoint masses.}{记 $m$ 为 $A,B$ 间缺弧点对的总权，每对按两端质量之积计一次。}
+\bi{For $z\in C$, let $f(z)$ and $g(z)$ be the masses of its nonneighbours in $A$ and $B$, respectively.}{对 $z\in C$，记 $f(z),g(z)$ 分别为 $A,B$ 中与 $z$ 不相邻的点的质量。}
+\bi{Separate the common part of these two masses from their difference by putting}{将这两个质量的公共部分与差额分开，令}
+\begin{equation*}
+    d=f-g,\qquad d_+=\max(d,0),\qquad d_-=\max(-d,0),
+    \qquad l=\int_C\min(f,g),
+\end{equation*}
+\begin{equation*}
+    ax=\int_C d_+,\qquad by=\int_C d_-,
+    \qquad E_+=\frac{1}{a}\int_C d_+(a-d_+),\qquad
+    E_-=\frac{1}{b}\int_C d_-(b-d_-).
+\end{equation*}
+\bi{Since $d_+/a+d_-/b\le 1$ pointwise, $x,y\ge 0$ and $x+y\le c$.}{由逐点不等式 $d_+/a+d_-/b\le 1$ 得 $x,y\ge 0$ 且 $x+y\le c$。}
+\bi{The weights of the missing pairs between $A,C$ and between $B,C$ are $ax+l$ and $by+l$.}{$A,C$ 间和 $B,C$ 间缺弧点对的总权分别为 $ax+l$ 和 $by+l$。}
+\bi{Define}{定义}
+\begin{equation}\label{col:quantity}
+    \begin{aligned}
+        G&=uvt+ax(v-c+x)+by(u-c+y),\\
+        D_0&=t^2-uv+ax+by,\qquad F(m)=(b+t-m/a)m.
+    \end{aligned}
+\end{equation}
+
+\begin{lemma}\label{col:missing}
+    \bi{The underlying graph satisfies}{底图满足}
+    \begin{equation}\label{col:underlying}
+        \begin{aligned}
+            D_*&=D_0+m+2l,\\
+            T&\le G-F(m)-2l-(a-c)E_+-(b-c)E_-.
+        \end{aligned}
+    \end{equation}
+\end{lemma}
+
+\begin{proof}
+    \bi{Each arc contributes its weight once to $\int\hat{s}_z$, so the first identity follows from $3-ab-ac-bc=t^2-uv$.}{每条弧的权重在 $\int\hat{s}_z$ 中恰计一次，故第一式由 $3-ab-ac-bc=t^2-uv$ 得出。}
+    \bi{For the complete tripartite graph, $Q=a^2+b^2+c^2$ and $I=a^3+b^3+c^3$, giving $T=uvt$.}{对完全三部图，$Q=a^2+b^2+c^2$ 且 $I=a^3+b^3+c^3$，因此 $T=uvt$。}
+
+    \bi{Consider two classes $X,Y$ of masses $\alpha\ge\beta$ with $\alpha>0$.}{取两个色类 $X,Y$，质量分别为 $\alpha\ge\beta$，其中 $\alpha>0$。}
+    \bi{Write $\delta$ for the mass of nonneighbours in the opposite class and $m'=\int_X\delta=\int_Y\delta$.}{记 $\delta$ 为对侧色类中不相邻点的质量，令 $m'=\int_X\delta=\int_Y\delta$。}
+    \bi{Let $\Delta_{XY}$ be the decrease in $T$ due to these missing pairs, counting only the triples that meet exactly $X$ and $Y$ in $I$.}{记 $\Delta_{XY}$ 为两类间缺弧使 $T$ 减少的量，其中 $I$ 只计恰好涉及 $X,Y$ 两类的三元组。}
+    \bi{Such a triple has an isolated position exactly when at least one of its two cross-pairs is missing.}{这样的三元组有孤立位置当且仅当两个跨部点对中至少一对缺弧。}
+    \bi{With a single position in $Y$, the increase in $I$ is $3\int_Y(2\alpha\delta-\delta^2)$, and there is a similar term with the classes interchanged.}{恰有一个位置在 $Y$ 时，$I$ 的增量为 $3\int_Y(2\alpha\delta-\delta^2)$，交换两类还有一项。}
+    \bi{As $Q$ increases by $2m'$, we obtain}{由 $Q$ 增加 $2m'$ 得}
+    \begin{equation*}
+        \Delta_{XY}=2(\alpha+\beta-1)m'-\int_{X\cup Y}\delta^2.
+    \end{equation*}
+
+    \bi{The common nonneighbours in $X$ of two points of $Y$ have mass at most $\min(\delta,\delta')$, where a prime denotes the second point.}{$Y$ 中两点在 $X$ 中的公共非邻点质量至多为 $\min(\delta,\delta')$，其中撇号表示在第二点取值。}
+    \bi{Thus $\int_X\delta^2\le\beta m'-\frac{1}{2}\int_{Y^2}|\delta-\delta'|$, or equivalently}{于是 $\int_X\delta^2\le\beta m'-\frac{1}{2}\int_{Y^2}|\delta-\delta'|$，等价地，}
+    \begin{equation}\label{col:pair}
+        \Delta_{XY}\ge (2\alpha+\beta-2)m'-\Phi_Y(\delta),
+        \qquad \Phi_Y(r)=\int_Y r^2-\frac{1}{2}\int_{Y^2}|r-r'|.
+    \end{equation}
+    \bi{For $0\le r\le\alpha$ on $Y$ with $\int_Y r=\alpha q$, the inequality $|r-r'|\ge (r-r')^2/\alpha$ gives}{若 $Y$ 上 $0\le r\le\alpha$ 且 $\int_Y r=\alpha q$，则由 $|r-r'|\ge (r-r')^2/\alpha$ 得}
+    \begin{equation}\label{col:spread}
+        \begin{aligned}
+            \Phi_Y(r)&\le (1-\beta/\alpha)\int_Y r^2+\alpha q^2\\
+            &=\alpha q(\alpha-\beta+q)-\frac{\alpha-\beta}{\alpha}\int_Y r(\alpha-r).
+        \end{aligned}
+    \end{equation}
+    \bi{Taking $X=A,Y=B$ and $q=m/a$ gives $\Delta_{AB}\ge (a+2b-2-m/a)m=F(m)$.}{取 $X=A,Y=B$ 及 $q=m/a$，得 $\Delta_{AB}\ge (a+2b-2-m/a)m=F(m)$。}
+
+    \bi{On triples meeting all three classes, isolation of the position in $C$ alone decreases $T$ by $2\int_C fg$, accounting for all six orders.}{对每个色类各占一个位置的三元组，仅计 $C$ 中的位置孤立这一事件，六种次序合计已使 $T$ 减少 $2\int_C fg$。}
+    \bi{By the triangle inequality and $|d-d'|=|d_+-d_+'|+|d_--d_-'|$,}{由三角不等式和 $|d-d'|=|d_+-d_+'|+|d_--d_-'|$ 得}
+    \begin{equation*}
+        \Phi_C(f)+\Phi_C(g)-2\int_C fg\le\Phi_C(d_+)+\Phi_C(d_-).
+    \end{equation*}
+    \bi{Applying \eqref{col:pair} to $A,C$ and $B,C$ and then \eqref{col:spread} to $d_+$ and $d_-$ yields}{对 $A,C$ 和 $B,C$ 应用式~\eqref{col:pair}，再对 $d_+$ 和 $d_-$ 应用式~\eqref{col:spread}，得到}
+    \begin{align*}
+        uvt-T-F(m)
+        &\ge (a-v)(ax+l)+(b-u)(by+l)-\Phi_C(d_+)-\Phi_C(d_-)\\
+        &\ge 2l-ax(v-c+x)-by(u-c+y)+(a-c)E_++(b-c)E_-.
+    \end{align*}
+    \bi{This proves the second assertion.}{第二式得证。}
+\end{proof}
+
+\subsection{\bi{The parameter range}{参数范围}}
+
+\bi{For the rest of this section suppose that $p>5/9$, so $J_*<T$.}{本节余下部分假设 $p>5/9$，于是 $J_*<T$。}
+\bi{Put}{令}
+\begin{equation*}
+    Z=J_*+F(m)+2l,\qquad J=G-\frac{D_0^2}{3}.
+\end{equation*}
+\bi{Since $m\le ab$, we have $F(m)\ge tm\ge 0$.}{由 $m\le ab$ 得 $F(m)\ge tm\ge 0$。}
+\bi{Also $D_0\ge t^2-uv\ge 3t^2/4$.}{又有 $D_0\ge t^2-uv\ge 3t^2/4$。}
+\bi{Lemma~\ref{col:missing} and $\mathcal{V}\ge D_*^2/3$ give}{由引理~\ref{col:missing} 和 $\mathcal{V}\ge D_*^2/3$ 得}
+\begin{equation}\label{col:slack}
+    G-Z>(a-c)E_++(b-c)E_-,
+    \qquad Z\ge\frac{(D_0+m)^2}{3}+F(m).
+\end{equation}
+
+\begin{lemma}\label{col:range}
+    \bi{The four parameters satisfy}{四个参数满足}
+    \begin{equation}\label{col:domain}
+        (t,u,x,y)\in[0,1]^4,\qquad t/2\le u\le 2t,\qquad x+y\le 1-t,
+    \end{equation}
+    \begin{equation}\label{col:pre}
+        \frac{D_0^2}{3}\le Z<G\le\frac{1}{4},
+        \qquad 0<J\le\frac{1}{16},
+        \qquad \max(x+v,y+u)>c.
+    \end{equation}
+    \bi{Moreover, with}{此外，令}
+    \begin{equation}\label{col:loss}
+        L=\frac{J}{b+t+2D_0/3-1/20},
+        \qquad U(k)=(k-b-t+1/14)_+L,
+    \end{equation}
+    \bi{we have $m<L$ and $km-F(m)\le U(k)$ for every real $k$.}{则 $m<L$，且对任意实数 $k$ 都有 $km-F(m)\le U(k)$。}
+\end{lemma}
+
+\begin{proof}
+    \bi{For fixed $t,u$, both $G$ and $J$ are convex in $(x,y)$.}{固定 $t,u$ 时，$G,J$ 都是 $(x,y)$ 的凸函数。}
+    \bi{For $J$ this follows from}{对 $J$ 而言，这是因为}
+    \begin{equation*}
+        (a r+b s)^2\le (a+b)(a r^2+b s^2)\le 3(a r^2+b s^2).
+    \end{equation*}
+    \bi{It suffices to bound them at the three vertices of $x,y\ge 0$, $x+y\le c$, where}{因此只需在 $x,y\ge 0$、$x+y\le c$ 所定三角形的三个顶点上估计，其取值由下表给出。}
+    \begin{equation*}
+        \begin{array}{c|ccc}
+            (x,y)&(0,0)&(c,0)&(0,c)\\ \hline
+            G&uvt&v(1-v)&u(1-u)\\
+            D_0&t^2-uv&1-v(1-v)&1-u(1-u)
+        \end{array}
+    \end{equation*}
+    \bi{If $u\ge 1$ then $v\le 0$ and all three values of $G$ are nonpositive, contradicting \eqref{col:slack}.}{若 $u\ge 1$，则 $v\le 0$，因而 $G$ 的三个值均非正，与式~\eqref{col:slack} 矛盾。}
+    \bi{This proves \eqref{col:domain}, and $G\le 1/4$ follows from the table.}{这就证明了式~\eqref{col:domain}，而 $G\le 1/4$ 由表中取值即得。}
+    \bi{At the origin $J\le t^3/4-3t^4/16\le 1/16$ since the polynomial increases on $[0,1]$.}{在原点有 $J\le t^3/4-3t^4/16\le 1/16$，因为该多项式在 $[0,1]$ 上递增。}
+    \bi{At the other two vertices $D_0=1-G\ge 3/4$, again giving $J\le 1/16$.}{在其余两个顶点上，$D_0=1-G\ge 3/4$，仍得 $J\le 1/16$。}
+
+    \bi{If $x+v\le c$ and $y+u\le c$, then $G\le uvt\le t^3/4$.}{若 $x+v\le c$ 且 $y+u\le c$，则 $G\le uvt\le t^3/4$。}
+    \bi{When $m\ge at$ we have $Z\ge F(m)\ge tm\ge at^2\ge t^3/4$.}{当 $m\ge at$ 时，$Z\ge F(m)\ge tm\ge at^2\ge t^3/4$。}
+    \bi{When $m<at$ we have $F(m)\ge bm$ and \eqref{eq:shift} with $X=A,Y=B,h=0$ gives $J_*\ge t^3/4-bm$.}{当 $m<at$ 时，$F(m)\ge bm$，而在式~\eqref{eq:shift} 中取 $X=A,Y=B,h=0$ 得 $J_*\ge t^3/4-bm$。}
+    \bi{Both cases contradict $Z<G$, proving \eqref{col:pre}.}{两种情形均与 $Z<G$ 矛盾，式~\eqref{col:pre} 得证。}
+
+    \bi{Finally \eqref{col:slack} gives $m^2/3<G\le 1/4$, hence $m<1$, and}{最后由式~\eqref{col:slack} 得 $m^2/3<G\le 1/4$，故 $m<1$，且}
+    \begin{equation*}
+        J>\biggl(b+t+\frac{2D_0}{3}-\biggl(\frac{1}{a}-\frac{1}{3}\biggr)m\biggr)m
+        \ge m-\frac{2m^2}{3},
+    \end{equation*}
+    \bi{since $b+t\ge 1$ and $a\ge 1$.}{这里用到 $b+t\ge 1$ 和 $a\ge 1$。}
+    \bi{On $[1/14,1]$ the concave quadratic on the right has minimum $10/147>1/16$ at the left endpoint.}{右端凹二次函数在 $[1/14,1]$ 上的最小值为左端点处的 $10/147>1/16$。}
+    \bi{Thus $m<1/14$, giving $(1/a-1/3)m\le 1/21<1/20$ and $F(m)\ge (b+t-1/14)m$.}{所以 $m<1/14$，进而 $(1/a-1/3)m\le 1/21<1/20$ 且 $F(m)\ge (b+t-1/14)m$。}
+    \bi{These two bounds give the claims about $L$ and $U$.}{这两个估计给出关于 $L,U$ 的结论。}
+\end{proof}
+
+\subsection{\bi{Merging colour classes}{合并色类}}
+
+\bi{For $h\ge 0$ define}{对 $h\ge 0$ 定义}
+\begin{equation}\label{col:shift}
+    B_h(r,k)=2hD_0-3h^2+\frac{(r-h)_+^3}{4}-U(k-2h).
+\end{equation}
+\bi{We use \eqref{eq:shift} with groups $A$ and $B\cup S$, where $S$ is a subset of $C$ of mass $s$.}{在式~\eqref{eq:shift} 中取两组 $A$ 和 $B\cup S$，其中 $S$ 是 $C$ 中质量为 $s$ 的子集。}
+\bi{We may split a vertex into two nonadjacent copies of the same total mass, reading all arcs and triples from the original labels.}{允许把一个顶点拆成两个不相邻的副本，保持质量之和不变，弧和三元组均按原标签读取。}
+\bi{This preserves tetrahedron-freeness and all counts by the definition of a template.}{按模板的定义，这一操作保持无四面体性质和各项计数。}
+
+\bi{The two groups have masses at most $2$ since $a\le 2$ and $b+c=2-u\le 2$.}{由于 $a\le 2$ 且 $b+c=2-u\le 2$，两组的质量均不超过 $2$。}
+\bi{Their internal arcs have weight $\int_S(b-g)$ and their missing cross-pairs have weight $m+\int_S f$.}{两组的组内弧总权为 $\int_S(b-g)$，组间缺弧点对总权为 $m+\int_S f$。}
+\bi{Put $w=(t+s-h)_+$ and let $k$ be any upper bound on $\min(a,b+s,2w)$.}{令 $w=(t+s-h)_+$，取 $\min(a,b+s,2w)$ 的任一上界 $k$。}
+\bi{In \eqref{eq:shift} use the coefficient $k$ for $m$ and $2w$ for the other two weights.}{在式~\eqref{eq:shift} 中，对 $m$ 用系数 $k$，对另两项权重用系数 $2w$。}
+\bi{Since $D_*=D_0+m+2l$ and $(k-2h)m-F(m)\le U(k-2h)$, this gives}{由 $D_*=D_0+m+2l$ 和 $(k-2h)m-F(m)\le U(k-2h)$ 得}
+\begin{equation}\label{col:subset}
+    Z\ge B_h(t+s,k)-2w\int_S(b-g+f).
+\end{equation}
+\bi{Here we dropped the nonnegative term $(4h+2)l$.}{这里舍去了非负项 $(4h+2)l$。}
+\bi{Taking $S$ empty and then $S=C$, we obtain}{先取 $S$ 为空集，再取 $S=C$，得到}
+\begin{equation}\label{col:merge}
+    \begin{aligned}
+        Z&\ge B_h\bigl(t,\min(b,2(t-h)_+)\bigr),\\
+        Z&\ge B_h\bigl(1,\min(a,2(1-h)_+)\bigr)-2(1-h)_+\bigl[b(c-y)+ax\bigr].
+    \end{aligned}
+\end{equation}
+
+\bi{For a partial merger we choose $S$ so that the integral in \eqref{col:subset} is exactly $E_-$ from \eqref{col:slack}.}{部分合并时，我们选择 $S$，使式~\eqref{col:subset} 中的积分恰好等于式~\eqref{col:slack} 中的 $E_-$。}
+\bi{Include in $S$ a fraction $d_-(z)/b$ of the mass at each $z\in C$.}{对每个 $z\in C$，将其质量的 $d_-(z)/b$ 这一部分放入 $S$。}
+\bi{Then $s=y$ and}{于是 $s=y$，且}
+\begin{equation*}
+    \int_S(b-g+f)=\frac{1}{b}\int_C d_-(b+d)=E_-.
+\end{equation*}
+\bi{Suppose $b>c$ and put $w=(t+y-h)_+$ and $k=\min(a,2w)$.}{设 $b>c$，令 $w=(t+y-h)_+$ 和 $k=\min(a,2w)$。}
+\bi{Combining \eqref{col:subset} with $G-Z>(b-c)E_-$ gives}{将式~\eqref{col:subset} 与 $G-Z>(b-c)E_-$ 合并，得}
+\begin{equation*}
+    B_h(t+y,k)-G\le 2wE_--(G-Z)<(2w-b+c)E_-.
+\end{equation*}
+\bi{Consequently, for any lower bound $Z_{\min}\le Z$,}{因此对任一下界 $Z_{\min}\le Z$ 都有}
+\begin{equation}\label{col:partial}
+    \bigl[B_h(t+y,k)-G\bigr](b-c)<(2w-b+c)_+(G-Z_{\min}).
+\end{equation}
+
+\bi{When $v\ge 0$, we may also merge into $A$ because $a+c=2-v\le 2$.}{当 $v\ge 0$ 时，由于 $a+c=2-v\le 2$，也可向 $A$ 合并。}
+\bi{Thus the second line of \eqref{col:merge}, inequality~\eqref{col:partial} and the neighbourhood argument below apply again with $(A,a,u,f,x)$ and $(B,b,v,g,y)$ interchanged, subject to their stated conditions in the new order.}{因此，式~\eqref{col:merge} 第二行、式~\eqref{col:partial} 和下文的邻域论证均可在交换 $(A,a,u,f,x)$ 与 $(B,b,v,g,y)$ 后再用一次，各项条件须按新次序检验。}
+\bi{The bound on the missing pairs between $A,B$ is unchanged, so $F(m),L,U$ always use the original order.}{$A,B$ 间缺弧点对的估计保持不变，故 $F(m),L,U$ 始终按原次序计算。}
+\bi{The quantities $G,D_0,J,Z$ are unchanged as well.}{$G,D_0,J,Z$ 的值也不变。}
+
+\subsection{\bi{Removing a neighbourhood}{移出一个邻域}}
+
+\bi{After merging $B$ and $C$ we can improve the bound by moving a neighbourhood out of the merged group.}{将 $B,C$ 合并后，还可以把一个邻域移出合并组以改进估计。}
+\bi{The graph and the measure stay fixed throughout this operation.}{这一操作始终保持原图和测度不变。}
+\bi{Write $W=B\cup C$ and let $N(z)$ be the neighbourhood of $z$ in the undirected graph on $W$.}{记 $W=B\cup C$，令 $N(z)$ 为 $z$ 在 $W$ 的诱导无向图中的邻域。}
+\bi{Put}{令}
+\begin{equation*}
+    d'_z=\mu(N(z)),\qquad e=b(c-y)-l=\frac{1}{2}\int_W d'_z,
+    \qquad U_2=\int_W(d'_z)^2.
+\end{equation*}
+\bi{For $0\le h\le u/2$ put}{对 $0\le h\le u/2$，令}
+\begin{equation*}
+    \lambda=1-h,\qquad \kappa=\frac{3\lambda}{4},\qquad
+    \xi=\min(1+u,2-u,2\lambda).
+\end{equation*}
+
+\begin{lemma}\label{col:neighbourhood}
+    \bi{If $v\le\kappa+2h$, then}{若 $v\le\kappa+2h$，则}
+    \begin{equation}\label{col:trim}
+        \begin{aligned}
+            &(1+2h)\biggl(u-\frac{1}{2}\biggr)^2+\frac{3h}{4}-\frac{9h^2}{4}-\frac{h^3}{4}\\
+            &\qquad <\kappa b(c-y)+(\xi+v-2h)_+ax+U(\xi-2h).
+        \end{aligned}
+    \end{equation}
+\end{lemma}
+
+\begin{proof}
+    \bi{The lower bound in \eqref{eq:shift} for the groups $A,W$ is}{对两组 $A,W$，式~\eqref{eq:shift} 给出的下界是}
+    \begin{equation*}
+        2hD_*-3h^2+\frac{\lambda^3}{4}-2\lambda e-\xi(m+ax+l).
+    \end{equation*}
+    \bi{Replace $W$ by $W\setminus N(z)$ for some $z\in W$.}{对某个 $z\in W$，用 $W\setminus N(z)$ 替换 $W$。}
+    \bi{Since $N(z)$ lies in a single independent class, the internal arc weight decreases by exactly $\int_{N(z)}d'_q\,\mathrm{d}\mu(q)$.}{由于 $N(z)$ 包含在一个独立色类内，组内弧总权恰好减少 $\int_{N(z)}d'_q\,\mathrm{d}\mu(q)$。}
+    \bi{The weight of missing cross-pairs and both coefficients of the subtracted terms cannot increase.}{组间缺弧点对的总权和两个扣除项的系数都不会增大。}
+    \bi{Using $(\lambda-d'_z)_+^3\ge\lambda^3-3\lambda^2d'_z$, we gain at least}{由 $(\lambda-d'_z)_+^3\ge\lambda^3-3\lambda^2d'_z$，下界至少增加}
+    \begin{equation*}
+        2\lambda\int_{N(z)}d'_q\,\mathrm{d}\mu(q)-\frac{3\lambda^2}{4}d'_z.
+    \end{equation*}
+    \bi{Choose each $z\in W$ with probability $\mu_z/(2\lambda)$ and leave $W$ intact with the remaining probability, which is nonnegative since $b+c=2-u\le 2\lambda$.}{以概率 $\mu_z/(2\lambda)$ 选择各点 $z\in W$，以剩余概率保持 $W$ 不变，由 $b+c=2-u\le 2\lambda$ 知剩余概率非负。}
+    \bi{The first term averages to $U_2$ by interchanging the two integrals, and the second costs $\kappa e$.}{交换两次积分的次序，第一项的平均值为 $U_2$，第二项平均扣除 $\kappa e$。}
+    \bi{Thus}{因此}
+    \begin{equation}\label{col:average}
+        J_*\ge 2hD_*-3h^2+\frac{\lambda^3}{4}-(2\lambda+\kappa)e
+        -\xi(m+ax+l)+U_2.
+    \end{equation}
+
+    \bi{To obtain the same $U_2$ in an upper bound on $T$, start with the complete bipartite graph between $A$ and $W$, for which $T=u(1-u)$.}{为在 $T$ 的上界中得到同一项 $U_2$，从 $A,W$ 间的完全二部图出发，此时 $T=u(1-u)$。}
+    \bi{Restoring the internal arcs of $W$ decreases $Q$ by $2e$.}{恢复 $W$ 内的弧使 $Q$ 减少 $2e$。}
+    \bi{The triples that lose all isolated positions lie in $W$ and span exactly two arcs, since the underlying graph on $W$ is bipartite.}{由于 $W$ 上的底图是二部图，失去全部孤立位置的三元组恰为 $W$ 内含两条弧的三元组。}
+    \bi{There are three choices of their unique central position, so $I$ decreases by $3U_2$.}{这两个点对的唯一公共位置有三种选法，故 $I$ 减少 $3U_2$。}
+
+    \bi{Now delete the missing pairs between $A$ and $W$.}{现在删去 $A,W$ 间原本缺失的弧。}
+    \bi{As in Lemma~\ref{col:missing}, use $\Delta_{AB}\ge F(m)$ and count isolation in $C$ on triples meeting all three classes.}{与引理~\ref{col:missing} 中一样，利用 $\Delta_{AB}\ge F(m)$，再对涉及三个色类的三元组计入 $C$ 中的位置孤立的情形。}
+    \bi{For $\Delta_{AC}$ use \eqref{col:pair} with $\Phi_C(f)\le\int_C f^2$.}{对 $\Delta_{AC}$ 使用式~\eqref{col:pair} 和 $\Phi_C(f)\le\int_C f^2$。}
+    \bi{Pointwise we have}{逐点有}
+    \begin{equation*}
+        f(a-v-f+2g)\ge -v(f-g)_++(a-v)\min(f,g),
+    \end{equation*}
+    \bi{since the difference is $(a-f)(f-g)+fg$ for $f\ge g$ and $f(2g-f)$ for $f<g$.}{因为两端之差在 $f\ge g$ 时为 $(a-f)(f-g)+fg$，在 $f<g$ 时为 $f(2g-f)$。}
+    \bi{It follows that}{于是}
+    \begin{align*}
+        T&\le u(1-u)-2e+U_2-F(m)-\int_C f(a-v-f+2g)\\
+         &\le u(1-u)-2e+U_2-F(m)+vax-(a-v)l.
+    \end{align*}
+
+    \bi{Comparing with \eqref{col:average} via $J_*<T$ cancels $U_2$.}{利用 $J_*<T$ 与式~\eqref{col:average} 比较，消去 $U_2$。}
+    \bi{Substituting $D_*=1-u+u^2-e+m+ax+l$ gives}{代入 $D_*=1-u+u^2-e+m+ax+l$，得}
+    \begin{align*}
+        &2h(1-u+u^2)-3h^2+\frac{\lambda^3}{4}-u(1-u)\\
+        &\qquad <\kappa e+(\xi+v-2h)ax+(\xi-a+v-2h)l+(\xi-2h)m-F(m).
+    \end{align*}
+    \bi{Upon replacing $e$ by $b(c-y)-l$, the coefficient of $l$ is $\xi-a+v-2h-\kappa\le 0$ by hypothesis and $\xi\le a$.}{将 $e$ 写成 $b(c-y)-l$ 后，由假设和 $\xi\le a$ 得 $l$ 的系数为 $\xi-a+v-2h-\kappa\le 0$。}
+    \bi{Using \eqref{col:loss} for the last two terms and completing the square on the left gives \eqref{col:trim}.}{对末两项使用式~\eqref{col:loss} 中的估计，再对左端配方，即得式~\eqref{col:trim}。}
+\end{proof}
+
+\begin{proof}[\bi{Proof of Theorem~\ref{thm:colour}}{定理~\ref{thm:colour} 的证明}]
+    \bi{By Lemma~\ref{col:range}, any counterexample yields \eqref{col:domain} and \eqref{col:pre}.}{若有反例，由引理~\ref{col:range} 可得满足式~\eqref{col:domain} 和式~\eqref{col:pre} 的参数。}
+    \bi{They must satisfy \eqref{col:merge}, \eqref{col:partial} and \eqref{col:trim} for every permitted shift and order of the classes.}{对每个允许的平移量和色类次序，这些参数还须满足式~\eqref{col:merge}、式~\eqref{col:partial} 和式~\eqref{col:trim}。}
+    \bi{Lemma~\ref{lem:box} in Appendix~\ref{sec:certificate} rules out all such parameters.}{附录~\ref{sec:certificate} 的引理~\ref{lem:box} 排除了所有这样的参数。}
+    \bi{Hence $p\le 5/9$.}{故 $p\le 5/9$。}
+\end{proof}

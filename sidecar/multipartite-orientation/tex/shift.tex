@@ -1,0 +1,75 @@
+\section{\bi{A bound for two disjoint sets}{两个不交点集上的估计}}\label{sec:shift}
+
+\bi{For applications beyond complete multipartite graphs we need to account for missing arcs between two sets and for arcs inside them.}{将方法用于完全多部图以外的底图时，要同时处理两组之间的缺弧和各组内部的弧。}
+\bi{Throughout this section and the following two sections $D$ is an arbitrary oriented graph and $H$ is a tetrahedron-free template of eligible triples.}{本节及随后两节设 $D$ 为任意定向图，$H$ 为由合格三元组构成的无四面体模板。}
+\bi{We give $x$ mass $\mu_x=3w_x$, write $\mu(S)=\sum_{x\in S}\mu_x$ and integrate against $\mu$ of total mass $3$.}{给点 $x$ 赋予质量 $\mu_x=3w_x$，记 $\mu(S)=\sum_{x\in S}\mu_x$，积分均按总质量为 $3$ 的 $\mu$ 计算。}
+\bi{The probabilities $p$ and $\rho$ still refer to independent draws from $w$.}{$p$ 和 $\rho$ 仍是按 $w$ 独立抽样所得的概率。}
+\bi{Write $\hat{s}_x=3s_x$ for the mass of the outneighbours of $x$ and $Q=9(1-\rho)$ for the mass of ordered pairs spanning no arc.}{记 $\hat{s}_x=3s_x$ 为 $x$ 的出邻居质量，$Q=9(1-\rho)$ 为无弧有序点对的质量。}
+\bi{Let $I$ be the mass of ordered triples with an isolated position and $R$ that of eligible ordered triples omitted from $H$.}{记 $I$ 为有孤立位置的有序三元组质量，$R$ 为未被 $H$ 选取的合格有序三元组质量。}
+\bi{Even when labels repeat, at most one position can point to both others, and then no position is isolated.}{即使标签重复，也至多有一个位置能指向另外两个位置，且此时没有孤立位置。}
+\bi{Consequently}{因此}
+\begin{equation*}
+    27(1-p)=3\int \hat{s}_x^2+I+R,
+    \qquad 2\int \hat{s}_x=9-Q.
+\end{equation*}
+\bi{Putting $u_x=1-\hat{s}_x$, we obtain}{令 $u_x=1-\hat{s}_x$，得到}
+\begin{equation}\label{den:identity}
+    9p-5=T-\mathcal{V}-\frac{R}{3},
+    \qquad T=Q-2-\frac{I}{3},
+    \qquad \mathcal{V}=\int u_x^2.
+\end{equation}
+
+\bi{Thus it suffices to show $J_*\ge T$, where}{因此只需证明 $J_*\ge T$，这里记}
+\begin{equation*}
+    J_*=\mathcal{V}+\frac{R}{3},\qquad
+    D_*=\int u_x=\frac{Q-3}{2}.
+\end{equation*}
+\bi{The freedom to shift the threshold by $h$ below lets us retain part of the mean-square bound $J_*\ge D_*^2/3$ when applying the cover.}{由均方估计有 $J_*\ge D_*^2/3$。下面把阈值平移 $h$，使我们在应用覆盖不等式时仍可利用部分均方估计。}
+
+\begin{lemma}\label{lem:shift}
+\bi{Let $X,Y$ be disjoint sets, each of mass at most $2$, with $\tau=\mu(X)+\mu(Y)-2$.}{设 $X,Y$ 是不交点集，各自质量至多为 $2$，令 $\tau=\mu(X)+\mu(Y)-2$。}
+\bi{Let $e$ be the combined weight of arcs internal to $X$ or $Y$, and $m'$ the weight of missing cross-pairs, counting unordered pairs once with the product of the two masses.}{记 $e$ 为 $X,Y$ 两组内部的弧总权，$m'$ 为两组间无弧点对的总权，每个无序点对按端点质量之积计一次。}
+\bi{For $h\ge 0$ put $w=(\tau-h)_+$.}{对 $h\ge 0$，令 $w=(\tau-h)_+$。}
+\bi{Then}{则}
+\begin{equation}\label{eq:shift}
+    J_*\ge 2hD_*-3h^2+\frac{w^3}{4}
+            -2we-\min\{\mu(X),\mu(Y),2w\}m'.
+\end{equation}
+\bi{The inequality is strict if $w>0$.}{当 $w>0$ 时不等式严格成立。}
+\end{lemma}
+
+\begin{proof}
+\bi{Expanding $\mathcal{V}$ gives $2hD_*-3h^2+\int(1-h-\hat{s}_x)^2$.}{将 $\mathcal{V}$ 展开为 $2hD_*-3h^2+\int(1-h-\hat{s}_x)^2$。}
+\bi{For $w=0$ this proves the claim.}{若 $w=0$，结论即得。}
+\bi{Otherwise both sets have mass at least $w$, since neither exceeds $2$.}{否则，由于两组质量均不超过 $2$，它们也都至少为 $w$。}
+\bi{We complete the cross-pairs to a bipartite tournament and cover all its directed four-cycles.}{将跨组点对补成完全二部图的定向，覆盖其中的全部有向四圈。}
+\bi{In applying \eqref{eq:cover} with vertex weights $\mu_x$ and threshold $w$, count a marked path of weight $m$ at cost $2m$, and a marked pair of weight $m$ at cost $2wm$.}{对点权 $\mu_x$ 和阈值 $w$ 应用式~\eqref{eq:cover} 时，权重为 $m$ 的路标记一次代价为 $2m$，权重为 $m$ 的点对标记一次代价为 $2wm$。}
+
+\bi{For cycles using a new arc, marking all missing cross-pairs costs $2wm'$.}{对于使用新弧的圈，将全部跨组缺弧点对标记，代价为 $2wm'$。}
+\bi{An alternative costs at most $\min\{\mu(X),\mu(Y)\}m'$.}{另一种做法的代价至多为 $\min\{\mu(X),\mu(Y)\}m'$。}
+\bi{Suppose $\mu(Y)\le\mu(X)$ and insert missing arcs one at a time.}{不妨设 $\mu(Y)\le\mu(X)$，逐条补弧。}
+\bi{When joining $x\in X$ to $y\in Y$, compare the current in- and outneighbour masses of $x$ in $Y$.}{在 $x\in X$ 与 $y\in Y$ 间补弧时，比较此时 $x$ 在 $Y$ 中的入邻居和出邻居质量。}
+\bi{Choose the new arc so that the old arcs forming a two-edge path with it through $x$ belong to the smaller class.}{选择新弧的方向，使与它组成以 $x$ 为中点的二步路的旧弧来自质量较小的一类。}
+\bi{Mark these paths, at cost at most $\mu_x\mu_y\mu(Y)$.}{将这些路标记，代价至多为 $\mu_x\mu_y\mu(Y)$。}
+\bi{Every newly completed cycle contains one of them.}{每个刚补成的圈都包含一条这样的路。}
+\bi{Use the cheaper of the two procedures.}{在这两种做法中取代价较小者。}
+
+\bi{Each cycle already present between the groups with both diagonals absent in $D$ is induced in $D$.}{对原先就存在于两组之间的圈，若两条对角线在 $D$ 中均无弧，它就是 $D$ 中的诱导圈。}
+\bi{Mark the omitted two-edge paths on all these cycles, counting each path once.}{标记所有这些圈上被删的二步路，每条路只计一次。}
+\bi{By \Lem{lem:cycle} this covers them, at cost at most $R/3$ by the six orders of each triple.}{由\Lem{lem:cycle}，这些圈均获覆盖，且每个三元组有六种排列，故代价至多为 $R/3$。}
+
+\bi{The remaining cycles have an internal arc as a diagonal.}{余下的圈至少有一条对角线在原图中为组内弧。}
+\bi{Let $d_x$ be the outdegree mass towards the opposite group after completion, and $\gamma_x$ the original internal outdegree mass.}{记 $d_x$ 为补全后指向对组的出邻居质量，$\gamma_x$ 为原图中指向本组的出邻居质量。}
+\bi{Since the mass outside is $1-\tau$, for $x\in X\cup Y$ we have}{两组以外的质量为 $1-\tau$，故对 $x\in X\cup Y$ 有}
+\begin{equation*}
+    (1-h-\hat{s}_x)^2\ge (w-d_x-\gamma_x)_+^2
+          \ge (w-d_x)_+^2-2(w-d_x)_+\gamma_x.
+\end{equation*}
+\bi{For each internal arc $x\to z$ with $d_x\le w$, mark all paths $x\to y\to z$ in the completed bipartite tournament.}{对每条满足 $d_x\le w$ 的组内弧 $x\to z$，标记补全后的二部定向中所有形如 $x\to y\to z$ 的路。}
+\bi{Each cycle with diagonal $xz$ contains such a path.}{以 $xz$ 为对角线的每个圈均含有这样一条路。}
+\bi{The cost plus the loss in the squared term is at most $\mu_x\mu_z(2d_x+2(w-d_x))=2w\mu_x\mu_z$.}{标记代价与平方项损失之和至多为 $\mu_x\mu_z(2d_x+2(w-d_x))=2w\mu_x\mu_z$。}
+\bi{If $d_x>w$, mark the pair $\{x,z\}$ at the same cost with no loss in the squared term.}{若 $d_x>w$，则以同样的代价标记点对 $\{x,z\}$，此时平方项没有损失。}
+\bi{The total for internal arcs is at most $2we$.}{组内弧的这一总量至多为 $2we$。}
+\bi{All cycles are covered, and overlaps only decrease the cost if we keep a single mark on each object.}{至此所有圈均已覆盖，同一对象若只保留一次标记，代价只会减小。}
+\bi{The strict form of \eqref{eq:cover} now gives \eqref{eq:shift}, with both boundary terms zero.}{此时式~\eqref{eq:cover} 中两个边界项均为零，应用其严格形式即得式~\eqref{eq:shift}。}
+\end{proof}

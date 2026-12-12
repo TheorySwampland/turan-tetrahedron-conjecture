@@ -1,0 +1,47 @@
+\section{\bi{A four-cycle forces a deletion}{四圈与必删边}}\label{sec:cycle}
+
+\bi{We record the obstruction from Fon-der-Flaass~\cite[Theorem~1]{fdf} in a form that allows repeated labels and the omission of eligible triples.}{以下将 Fon-der-Flaass~\cite[定理~1]{fdf} 的障碍写成允许标签重复、允许舍去合格三元组的形式。}
+
+\begin{lemma}\label{lem:cycle}
+\bi{For any oriented graph $D$, a template of eligible triples is tetrahedron-free if and only if on every induced directed four-cycle of $D$ at least one of the four consecutive directed paths of length two has its triple omitted.}{对任意定向图 $D$，由合格三元组构成的模板无四面体，当且仅当 $D$ 的每个诱导有向四圈上，四条连续的有向二步路中至少有一条对应的三元组未被选取。}
+\end{lemma}
+
+\begin{proof}
+\bi{Suppose all triples on four positions are eligible.}{设四个位置上的四个三元组全部合格。}
+\bi{Each position has at least two neighbours, since otherwise it can be isolated by dropping one position.}{每个位置至少有两个邻点，否则删去一个位置就能使它孤立。}
+\bi{Each position has outdegree at most one, since two outneighbours would form a forbidden triple with it.}{每个位置的出度至多为一，否则它与两个出邻点组成的三元组就不合格。}
+\bi{Counting arcs by total degree gives at least four, and counting by outdegree gives at most four.}{按总度数计弧得到至少四条，按出度计弧得到至多四条。}
+\bi{Thus every position has degree two and outdegree one, giving an induced directed four-cycle.}{故每个位置的度为二、出度为一，恰好得到一个诱导有向四圈。}
+\bi{Two copies of a label cannot be consecutive, and they cannot be opposite because they have identical relations to the other two positions.}{同一标签的两个副本不可能相邻，也不可能相对，因为它们与另两个位置的弧关系完全相同。}
+\bi{The four labels are therefore distinct.}{所以四个标签互异。}
+\bi{Conversely, the four triples of an induced directed four-cycle are precisely its four directed two-edge paths, all eligible.}{反之，诱导有向四圈上的四个三元组恰好是它的四条有向二步路，全部合格。}
+\bi{They form a tetrahedron exactly when all four are retained.}{这四个三元组全部保留时恰好构成四面体。}
+\end{proof}
+
+\bi{In a complete multipartite graph the two diagonals of an induced four-cycle are nonedges, so the cycle alternates between two parts.}{在完全多部图中，诱导四圈的两条对角线均为非边，故四圈必在两部间交替。}
+\bi{In the bipartite orientation between these parts, a directed path of length two has distinct vertices and is uniquely determined by its unordered triple.}{在这两部之间的二部定向中，有向二步路的三个顶点互异，且由其无序三元组唯一确定。}
+\bi{Deleting that triple can destroy many tetrahedra at once.}{删去这一个三元组可以同时破坏许多四面体。}
+\bi{The cost of a deletion must therefore be counted once, even when the deleted path belongs to many cycles.}{因此，即使被删的路属于许多四圈，其代价也只能计一次。}
+
+\begin{remark}
+\bi{Consider a directed four-cycle on four labels of weight $1/4$, with the two diagonals absent.}{取四个权重均为 $1/4$ 的标签，定向成一个无对角线的有向四圈。}
+\bi{Its four eligible triples of distinct labels and four eligible triples of the form $iij$ give}{四个异标签合格三元组和四个形如 $iij$ 的合格三元组共给出}
+\begin{equation*}
+    p_{\mathrm{all}}=\frac{4\cdot 6+4\cdot 3}{4^3}=\frac{9}{16}
+    =\frac{5}{9}+\frac{1}{144}.
+\end{equation*}
+\bi{The first four triples form a tetrahedron.}{其中四个异标签三元组构成四面体。}
+\bi{Omitting one of them reduces $p$ by $6/64$, and this suffices here.}{删去其中任意一个，$p$ 就减少 $6/64$，在此例中已经足够。}
+\bi{The value $9/16$ also occurs in the balanced bipartite example of Razborov~\cite[Example~1]{raz}.}{$9/16$ 也出现在 Razborov 的均衡二部例子~\cite[例~1]{raz} 中。}
+\bi{Phan~\cite[p.~3]{phan} discusses the relaxation that keeps all eligible triples without the cycle restriction, with the score normalised as $p/6$.}{Phan~\cite[第~3~页]{phan} 讨论了去掉圈限制且取全合格三元组的放宽问题，其目标量为 $p/6$。}
+\end{remark}
+
+\bi{Write $\int_{v\in S}f(v)=\sum_{v\in S}w_vf(v)$, and omit the set when summing over all vertices.}{记 $\int_{v\in S}f(v)=\sum_{v\in S}w_vf(v)$，对全体顶点求和时省略积分域。}
+\bi{For two parts $X,Y$, let $M$ be the sum of the products of vertex weights over the omitted directed two-edge paths between them.}{给定两部 $X,Y$，将两部间所有被删有向二步路的三点权积求和，记为 $M$。}
+\bi{If each part has weight at least $t$, the next theorem implies}{若两部的权重都至少为 $t$，下一节的定理给出}
+\begin{equation}\label{eq:path}
+    \int_{v\in X\cup Y}(t-d_v)_+^2+2M\ge\frac{t^3}{4},
+\end{equation}
+\bi{where $d_v$ counts only the weight of outneighbours in the opposite part and $r_+=\max\{r,0\}$.}{其中 $d_v$ 只计对侧出邻居的总权，$r_+=\max\{r,0\}$。}
+\bi{The coefficient $2$ has a specific role.}{系数 $2$ 在这里有明确的计数来源。}
+\bi{In the density identity below, the squared deviations come with a factor of three, while each omitted path occurs in six orders.}{在下文的密度恒等式中，平方偏差的系数为三，而每条被删的路对应六个有序三元组。}

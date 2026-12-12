@@ -1,0 +1,111 @@
+\section{\bi{Four-cycles that survive a change of orientation}{改选定向仍无法消除的四圈}}\label{sec:example}
+
+\bi{It might seem that a different orientation could make all retained triples eligible without any induced directed four-cycles.}{能否另选一个没有诱导有向四圈的定向，仍使全部保留的三元组合格？}
+\bi{The following example forces a positive density of such cycles in \emph{every} orientation representing the retained triples.}{下面的例子迫使\emph{每个}能使这些三元组合格的定向都含有正密度的诱导有向四圈。}
+
+\begin{figure}[htbp]
+    \centering
+    \begin{minipage}[c]{0.44\linewidth}
+      \centering
+      \begin{tikzpicture}[x=1.2cm,y=1cm,
+          pt/.style={circle,draw=navy,line width=0.75pt,minimum size=6.8mm,inner sep=0pt,text=navy},
+          arrow/.style={-{Stealth[length=2.45mm]},line width=0.9pt,draw=navy}]
+        \node[pt] (x) at (-1.83,0) {$x$};
+        \node[pt] (z) at (0,0) {$z$};
+        \node[pt] (r) at (1.83,0) {$r$};
+        \node[pt,draw=sea] (y) at (0,1.47) {$y$};
+        \node[pt,draw=sea] (w) at (0,-1.47) {$w$};
+        \draw[arrow] (x) -- (y);
+        \draw[arrow] (y) -- (z);
+        \draw[arrow] (z) -- (w);
+        \draw[arrow] (w) -- (x);
+        \draw[arrow] (w) -- (r);
+        \draw[arrow] (r) -- (y);
+      \end{tikzpicture}
+    \end{minipage}
+    \begin{minipage}[c]{0.52\linewidth}
+      \centering\small
+      \begin{tabular}{@{}cc@{}}
+        \toprule
+        \bi{Cycle}{四圈} & \bi{Omitted path triples}{删去的路对应的三元组}\\
+        \midrule
+        $xyzwx$ & $wxy$\\
+        $ryzwr$ & $ryz,\ zwr$\\
+        \bottomrule
+      \end{tabular}
+    \end{minipage}
+    \caption{\bi{The two directed four-cycles share the path $y\to z\to w$. Each arc $i\to j$ also prescribes the retained triple $iij$.}{两个有向四圈共用二步路 $y\to z\to w$。每条弧 $i\to j$ 还指定保留三元组 $iij$。}}\label{fig:five}
+\end{figure}
+
+\bi{Take the parts $\{x,z,r\}$ and $\{y,w\}$ with the six arcs of Figure~\ref{fig:five}.}{取两部 $\{x,z,r\}$ 和 $\{y,w\}$，六条弧如图~\ref{fig:five} 所示。}
+\bi{Retain $iij$ for every arc $i\to j$ and precisely the following four triples of distinct labels.}{对每条弧 $i\to j$ 保留 $iij$，异标签三元组恰保留以下四个。}
+\begin{equation}\label{eq:witness}
+    xyz,\qquad yzw,\qquad zwx,\qquad wry .
+\end{equation}
+\bi{These are eligible, and the two cycles in the figure are the only directed four-cycles.}{这些三元组都合格，且图中列出的两个圈就是全部有向四圈。}
+\bi{Indeed, $x$ and $r$ have identical relations to $y,w$, while $z$ has the opposite relations.}{事实上，$x$ 和 $r$ 与 $y,w$ 的弧向关系相同，而 $z$ 的相应关系恰好相反。}
+\bi{Both cycles lose a triple, so \Lem{lem:cycle} implies tetrahedron-freeness.}{两个圈均有三元组被删，由\Lem{lem:cycle} 可知模板无四面体。}
+
+\subsection{\bi{Forcing the diagonals to be absent}{迫使对角线无弧}}
+
+\bi{Blow up each label to $s\ge 13$ vertices.}{将每个标签放大为 $s\ge 13$ 个顶点。}
+\bi{Let $D'$ be any oriented graph on these vertices in which every edge of the blow-up is eligible.}{设 $D'$ 为这些顶点上的任意定向图，使放大图的每条边都合格。}
+\bi{There is no restriction on the underlying graph of $D'$.}{对 $D'$ 的底图没有任何限制。}
+\bi{For an original arc $i\to j$, fix a copy of $j$.}{对原来的一条弧 $i\to j$，固定一个 $j$ 的副本。}
+\bi{It points to at most one copy of $i$, since two such copies would give an edge $iij$ with a vertex of outdegree two.}{它至多指向一个 $i$ 的副本，否则与其中两个副本组成的边 $iij$ 就有出度为二的点。}
+\bi{It is nonadjacent to at most one copy of $i$, since otherwise it would be isolated on such an edge.}{它也至多与一个 $i$ 的副本不相邻，否则就会在这样一条边上孤立。}
+
+\bi{Choose one representative of each label independently and uniformly.}{对每个标签独立均匀地选取一个代表。}
+\bi{By the union bound all six original arcs occur in $D'$ with probability at least $1-12/s$.}{由并集界，$D'$ 中六条原弧同时出现的概率至少为 $1-12/s$。}
+\bi{For any such choice, $xyz$ rules out $x\to z$ and $zwx$ rules out $z\to x$.}{对这样的选择，$xyz$ 排除 $x\to z$，$zwx$ 排除 $z\to x$。}
+\bi{Likewise $yzw$ rules out $y\to w$ and $wry$ rules out $w\to y$.}{同理，$yzw$ 排除 $y\to w$，$wry$ 排除 $w\to y$。}
+\bi{Consequently $xyzwx$ is induced.}{于是 $xyzwx$ 为诱导有向四圈。}
+\bi{Each resulting four-set has at most $s$ extensions by the representative of $r$, so there are at least $(1-12/s)s^4$ induced directed four-cycles in $D'$.}{每个这样的四点集至多能以 $s$ 种方式补上 $r$ 的代表，故 $D'$ 中至少有 $(1-12/s)s^4$ 个诱导有向四圈。}
+\bi{This excludes even the vanishing-density hypothesis of~\cite[p.~5]{raz}.}{因此连文献~\cite[第~5~页]{raz} 中允许圈密度趋于零的假设也不满足。}
+
+\subsection{\bi{Induced conditions on the complement}{补图上的诱导禁形}}
+
+\bi{There are also earlier bounds stated directly in terms of forbidden induced subgraphs of the complement.}{另有一些先前的上界直接对补图施加诱导禁形条件。}
+\bi{A small modification lets us compare with all three results in~\cite[Theorems~2.1, 4.1 and 4.2]{forbidden}, even after arbitrary tetrahedron-free edge additions.}{稍微改动上例，就能同文献~\cite[定理~2.1、4.1、4.2]{forbidden} 的三项结果逐一比较，即使允许任意补加三元边而维持无四面体条件也一样。}
+\bi{Move $r$ to a third part, add $x\to r$ and $z\to r$, and keep all repeated-label triples prescribed by arcs.}{把 $r$ 移入单独的第三部，增加 $x\to r$ 和 $z\to r$，保留各条弧指定的重标签三元组。}
+\bi{In addition to \eqref{eq:witness}, retain the cyclic triangle $yzr$.}{在式~\eqref{eq:witness} 之外，再保留有向三圈 $yzr$。}
+\bi{The only induced directed four-cycle is now $xyzwx$, still missing $wxy$.}{此时唯一的诱导有向四圈是 $xyzwx$，其中仍缺 $wxy$。}
+\bi{The preceding argument for $D'$ uses only edges that remain present.}{上文关于 $D'$ 的论证用到的边仍全部保留。}
+
+\bi{Let $H'$ be any tetrahedron-free supergraph on the same $5s$ vertices of the modified blow-up.}{设 $H'$ 是同一组 $5s$ 个顶点上包含修改后放大图的任意无四面体三图。}
+\bi{The following triples must be absent for every choice of distinct copies.}{对互异副本的任意选择，下表第一行的三元组都必须缺失。}
+\bi{In each column, adding the indicated triple would complete a tetrahedron with any vertex from the label in the second row.}{在每一列中，若加入第一行的三元组，它就会与第二行所示标签的任意一个副本组成四面体。}
+\begin{center}
+\begin{tabular}{@{}lcccccc@{}}
+    \toprule
+    \bi{Forced nonedge}{必缺的三元组} & $xxz$ & $zzx$ & $yyw$ & $wwy$ & $xyw$ & $xyy$\\
+    \bi{Fourth label}{第四个标签} & $y$ & $w$ & $z$ & $r$ & $z$ & $z$\\
+    \bottomrule
+\end{tabular}
+\end{center}
+\bi{We use strings of position indices for triples in the complement $\overline{H'}$.}{以下用位置编号的串表示补图 $\overline{H'}$ 的三元边。}
+
+\bi{On positions $(y_1,y_2,w_1,w_2,x)$ the only edge of $H'$ is $345$.}{在位置 $(y_1,y_2,w_1,w_2,x)$ 上，$H'$ 唯一的边为 $345$。}
+\bi{Thus $\overline{H'}$ induces the five-vertex graph $H_3$ of~\cite[(3)]{forbidden}, the complement of a single edge.}{所以 $\overline{H'}$ 诱导出文献~\cite[式~(3)]{forbidden} 中的五点图 $H_3$，即单边三图的补图。}
+\bi{Next fix $x_1,x_2$.}{再固定 $x_1,x_2$。}
+\bi{At most one $w$ can have $x_1x_2w$ present, since two such choices together with the retained $wwx$ triples would give a tetrahedron.}{至多有一个 $w$ 能使 $x_1x_2w$ 成为边，否则两个这样的 $w$ 与保留的 $wwx$ 型边会给出四面体。}
+\bi{For any other $w$ and any $y,z$, the complement on $(x_1,w,x_2,y,z)$ has exactly the edges $123,124,234,135$.}{任取其余的 $w$ 及任意 $y,z$，则在 $(x_1,w,x_2,y,z)$ 上补图的边恰为 $123,124,234,135$。}
+\bi{This is $H_4$ of~\cite[Theorem~4.1]{forbidden}.}{这就是文献~\cite[定理~4.1]{forbidden} 中的 $H_4$。}
+
+\bi{Finally take two copies of each of $y,z,r$.}{最后各取 $y,z,r$ 的两个副本。}
+\bi{The eight transversal triples and the six triples of types $yyz,zzr,rry$ are present.}{八个横跨三个标签的三元组和六个形如 $yyz,zzr,rry$ 的三元组均为边。}
+\bi{The reverse types $yyr,zzy,rrz$ are forbidden by adjoining $z,r,y$, respectively.}{对反向的 $yyr,zzy,rrz$ 分别补入 $z,r,y$，即可知这三种均为非边。}
+\bi{Thus the complement is exactly $M_2$ of~\cite[Theorem~4.2]{forbidden}, the complement of the cyclic three-part construction with two vertices per part.}{故补图恰为文献~\cite[定理~4.2]{forbidden} 中的 $M_2$，即每部两个点的循环三部构造的补图。}
+\bi{The numbers of these induced copies of $H_3,H_4,M_2$ are at least}{上述 $H_3,H_4,M_2$ 的诱导副本数依次至少为}
+\begin{equation*}
+    s\binom{s}{2}^{2},\qquad
+    \binom{s}{2}(s-1)s^2,\qquad
+    \binom{s}{2}^{3}.
+\end{equation*}
+\bi{All three have positive limiting lower density.}{三者的诱导密度下极限均为正。}
+
+\bi{The separation persists arbitrarily close to $5/9$.}{这种适用范围的差别在任意接近 $5/9$ 时仍然存在。}
+\bi{Give $x,w$ weight $\delta$ each and $y,z,r$ weight $(1-2\delta)/3$ each.}{令 $x,w$ 各重 $\delta$，$y,z,r$ 各重 $(1-2\delta)/3$。}
+\bi{As $\delta\downarrow0$, the edge probability tends to that of the cyclic triangle on $y,z,r$, namely $5/9$.}{当 $\delta\downarrow0$ 时，边概率趋于 $y,z,r$ 的循环三角形给出的 $5/9$。}
+\bi{For each fixed $0<\delta<1/2$, proportional blow-ups contain the equal-size example on five blocks of size at least a fixed positive fraction of the order, so the same obstructions have positive density.}{对每个固定的 $0<\delta<1/2$，按比例放大后，各块均可取出占总阶数某个固定正比例的等大子块，故相同障碍仍有正密度。}
+\bi{This lower bound on their density need not be uniform in $\delta$.}{这里的密度下界可以依赖于 $\delta$。}

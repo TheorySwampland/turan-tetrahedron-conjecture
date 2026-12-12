@@ -1,0 +1,150 @@
+% XeLaTeX. The language is chosen by the main file, before expansion.
+\ifChinese
+  \NewExpandableDocumentCommand{\bi}{+m+m}{#2}
+\else
+  \NewExpandableDocumentCommand{\bi}{+m+m}{#1}
+\fi
+
+\usepackage[inner=29mm,outer=29mm,top=28mm,bottom=27mm,headheight=28pt,headsep=6mm,footskip=12mm]{geometry}
+\usepackage{fontspec}
+\defaultfontfeatures{Ligatures=TeX}
+\setmainfont{STIXTwoText-Regular.otf}[
+    ItalicFont=STIXTwoText-Italic.otf,
+    BoldFont=STIXTwoText-Bold.otf,
+    BoldItalicFont=STIXTwoText-BoldItalic.otf]
+\setsansfont{LibertinusSans-Regular.otf}[
+    BoldFont=LibertinusSans-Bold.otf,
+    ItalicFont=LibertinusSans-Italic.otf]
+\ifChinese
+  \usepackage{xeCJK}
+  \setCJKmainfont{FandolSong-Regular.otf}[
+      Script=Default,BoldFont=FandolSong-Bold.otf,
+      ItalicFont=FandolKai-Regular.otf,BoldItalicFont=FandolHei-Bold.otf]
+  \setCJKsansfont{FandolHei-Regular.otf}[Script=Default,BoldFont=FandolHei-Bold.otf]
+  \setCJKmonofont{FandolFang-Regular.otf}[Script=Default]
+  \xeCJKsetup{PunctStyle=kaiming,CheckSingle=true}
+  \renewcommand{\refname}{参考文献}
+  \renewcommand{\figurename}{图}
+  \renewcommand{\tablename}{表}
+  \linespread{1.21}
+\else
+  \linespread{1.075}
+\fi
+\usepackage{amsmath}
+\usepackage{unicode-math}
+\setmathfont{STIXTwoMath-Regular.otf}
+\usepackage{microtype}
+\usepackage{booktabs,tabularx,graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\usepackage{xcolor,etoolbox}
+\definecolor{navy}{HTML}{17324C}
+\definecolor{sea}{HTML}{00645F}
+\definecolor{copper}{HTML}{98491F}
+\definecolor{pale}{HTML}{B6C9C7}
+\usepackage{titlesec,fancyhdr}
+\usepackage[labelfont=bf,labelsep=period,font=small,skip=6pt]{caption}
+\usepackage[unicode,colorlinks=true,linkcolor=sea,citecolor=sea,urlcolor=sea,bookmarksnumbered=true]{hyperref}
+\usepackage{bookmark}
+\newcommand{\SubjectTitle}{\bi{Tetrahedron-free triples in orientations of complete multipartite graphs}{定向完全多部图中无四面体三图的密度上界}}
+\newcommand{\RunningTitle}{\bi{Four-cycle covers and tetrahedron-free triples}{有向四圈覆盖与无四面体三图}}
+\ifNote
+  \newcommand{\PDFTitle}{\bi{Significance of the density bound for tetrahedron-free triples}{定向完全多部图中无四面体三图密度上界的重要性}}
+  \newcommand{\HeaderRight}{\bi{Significance}{重要性说明}}
+\else
+  \newcommand{\PDFTitle}{\SubjectTitle}
+  \newcommand{\HeaderRight}{\nouppercase{\leftmark}}
+\fi
+\hypersetup{
+    pdftitle={\PDFTitle},pdfauthor={},pdfcreator={XeLaTeX},
+    pdfsubject={\bi{A weighted bound using covers of directed four-cycles}{利用有向四圈覆盖证明加权密度上界}},
+    pdfkeywords={},pdflang={\bi{en}{zh-CN}},pdfdisplaydoctitle=true}
+
+% Standard amsthm gives the same labels on installations without yurie-thm.
+\newif\ifStock
+\ifdefined\StockTheorem\Stocktrue\fi
+\IfFileExists{yurie-thm.sty}{}{\Stocktrue}
+\ifStock
+  \usepackage{amsthm}
+  \newtheorem{definition}{Definition}[section]
+  \newtheorem{theorem}[definition]{Theorem}
+  \newtheorem{lemma}[definition]{Lemma}
+  \theoremstyle{remark}
+  \newtheorem*{fact}{Fact}
+  \newtheorem*{remark}{Remark}
+\else
+  \usepackage{yurie-thm}
+\fi
+\ifChinese
+  \patchcmd{\theorem}{{Theorem}}{{定理}}{}{\PackageError{paper}{Missing theorem heading}{}}
+  \patchcmd{\lemma}{{Lemma}}{{引理}}{}{\PackageError{paper}{Missing lemma heading}{}}
+  \patchcmd{\definition}{{Definition}}{{定义}}{}{\PackageError{paper}{Missing definition heading}{}}
+  \patchcmd{\fact}{{Fact}}{{事实}}{}{\PackageError{paper}{Missing fact heading}{}}
+  \patchcmd{\remark}{{Remark}}{{注}}{}{\PackageError{paper}{Missing remark heading}{}}
+  \renewcommand{\proofname}{证明}
+\fi
+\newcommand{\ClaimSpace}{\par\addvspace{5pt}}
+\AddToHook{env/theorem/before}{\ClaimSpace}
+\AddToHook{env/lemma/before}{\ClaimSpace}
+\AddToHook{env/definition/before}{\ClaimSpace}
+\AddToHook{env/remark/before}{\ClaimSpace}
+\AddToHook{env/fact/before}{\ClaimSpace}
+\ifNote\else\numberwithin{equation}{section}\fi
+\newcommand{\Thm}[1]{\bi{Theorem}{定理}~\ref{#1}}
+\newcommand{\Lem}[1]{\bi{Lemma}{引理}~\ref{#1}}
+\newcommand{\Sec}[1]{\bi{Section~\ref{#1}}{第~\ref{#1}~节}}
+\newcommand{\Kfour}{K_{4}^{(3)}}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:#1}}
+
+\setlength{\parskip}{3.25pt plus 0.5pt minus 0.4pt}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{1.6em}
+\AtBeginDocument{%
+  \setlength{\abovedisplayskip}{6.5pt plus 1pt minus 1pt}%
+  \setlength{\belowdisplayskip}{6.5pt plus 1pt minus 1pt}%
+  \setlength{\abovedisplayshortskip}{2pt plus 1pt}%
+  \setlength{\belowdisplayshortskip}{4pt plus 1pt}%
+  \setlength{\jot}{3.5pt}}
+\allowdisplaybreaks[1]
+\raggedbottom
+\widowpenalty=9500
+\clubpenalty=9500
+\displaywidowpenalty=8000
+\setcounter{secnumdepth}{1}
+\setcounter{tocdepth}{1}
+\titleformat{\section}{\Large\bfseries\color{navy}}{\textcolor{sea}{\thesection}}{0.6em}{}
+\titleformat{\subsection}{\large\bfseries\color{navy}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{12pt plus 1pt}{4pt}
+\titlespacing*{\subsection}{0pt}{8pt plus 1pt}{3pt}
+\renewcommand{\sectionmark}[1]{\markboth{#1}{}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{navy}\RunningTitle}
+\fancyhead[R]{\small\color{sea}\HeaderRight}
+\fancyfoot[C]{\small\color{navy}\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\renewcommand{\headrule}{\textcolor{pale}{\rule{\headwidth}{\headrulewidth}}}
+\fancypagestyle{firstpage}{
+    \fancyhf{}
+    \fancyfoot[C]{\small\color{navy}\thepage}
+    \renewcommand{\headrulewidth}{0pt}}
+\newcommand{\Heading}{%
+    \thispagestyle{firstpage}
+    \pdfbookmark[0]{\PDFTitle}{front}
+    \begingroup\centering
+    \ifNote
+       {\large\sffamily\bfseries\color{sea}\bi{Significance statement}{重要性说明}\par}
+       \vspace{4pt}
+    \fi
+    {\bfseries\color{navy}\fontsize{\bi{21}{19}}{25}\selectfont
+     \bi{Tetrahedron-free triples in orientations\\of complete multipartite graphs}{\SubjectTitle}\par}
+    \vspace{5pt}
+    {\color{sea}\rule{30mm}{0.8pt}\par}
+    \endgroup
+    \vspace{3pt}}
+\newenvironment{synopsis}{
+  \begin{list}{}{\setlength{\leftmargin}{1.2em}\setlength{\rightmargin}{1.2em}\setlength{\topsep}{2pt}\setlength{\parsep}{2pt}}
+  \item[]\small\textbf{\color{sea}\bi{Abstract}{摘要}}\enspace
+}{\end{list}}
+\newcommand{\lead}[1]{\textbf{\color{navy}#1}\enspace}

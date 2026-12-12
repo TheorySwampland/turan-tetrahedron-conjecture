@@ -1,0 +1,27 @@
+\section{\bi{The limit of the orientation hypothesis}{定向假设的局限}}\label{sec:scope}
+
+\bi{The direction constraint on the retained triples is essential to the scope of the argument.}{保留的三元组必须满足定向条件，这实质性地限制了论证的适用范围。}
+\bi{Indeed, some tetrahedron-free $3$-graphs admit no oriented graph at all in which all their edges are eligible.}{事实上，存在无四面体三图，使得无论选用什么定向图，都无法让它的所有边合格。}
+\bi{Here is a short way to see this.}{以下给出一个简短的证明。}
+
+\begin{fact}
+\bi{For all sufficiently large $n$ there is a tetrahedron-free $3$-graph on $n$ vertices such that no orientation of any underlying graph on these vertices makes every edge eligible.}{对充分大的 $n$，存在 $n$ 点无四面体三图，使得在这组顶点上任取底图及其定向，都不能使每条边合格。}
+\end{fact}
+
+\begin{proof}
+\bi{For a vertex $v$, its link is the graph on the other vertices with $ij$ an edge when $vij$ is a triple of the $3$-graph.}{顶点 $v$ 的链接图以其余顶点为点集，$ij$ 为边当且仅当 $vij$ 是三图的边。}
+\bi{If an orientation as above exists, the outneighbours of $v$ form an independent set in its link, as do the other vertices nonadjacent to $v$.}{若存在所求定向，则 $v$ 的出邻居在它的链接图中构成独立集，与 $v$ 不相邻的其余顶点也构成独立集。}
+\bi{Over all $v$ the sum of the sizes of these two sets is at least $\binom{n}{2}$, since each pair is counted once if adjacent and twice otherwise.}{对所有 $v$ 求这两类集合的大小之和，结果至少为 $\binom{n}{2}$，因为相邻点对计一次，不相邻点对计两次。}
+\bi{Some link must therefore contain an independent set of size at least $(n-1)/4$.}{所以某个链接图必含大小至少为 $(n-1)/4$ 的独立集。}
+
+\bi{Select each triple independently with probability $n^{-3/4}$.}{以概率 $n^{-3/4}$ 独立地选取每个三元组。}
+\bi{For each vertex and each set of $k=\lfloor(n-1)/4\rfloor$ other vertices, the number of link edges inside the set is binomial with mean $\lambda=\binom{k}{2}n^{-3/4}$.}{对每个顶点及其余顶点中的每个 $k=\lfloor(n-1)/4\rfloor$ 元子集，子集内的链接图边数服从均值为 $\lambda=\binom{k}{2}n^{-3/4}$ 的二项分布。}
+\bi{By the Chernoff bound and a union bound, the probability that any such count is below $\lambda/2$ is at most $n2^n\exp(-\lambda/8)=o(1)$.}{由 Chernoff 界与并集界，存在这样的边数小于 $\lambda/2$ 的概率至多为 $n2^n\exp(-\lambda/8)=o(1)$。}
+\bi{The expected number of tetrahedra is $\binom{n}{4}n^{-3}=O(n)$, so with probability tending to one their number is below $n^{9/8}$.}{四面体的期望个数为 $\binom{n}{4}n^{-3}=O(n)$，所以四面体少于 $n^{9/8}$ 个的概率趋于一。}
+\bi{Fix an outcome satisfying both estimates and delete one triple per tetrahedron.}{取同时满足两项估计的结果，对每个四面体删去一个三元组。}
+\bi{Since $n^{9/8}<\lambda/2$ for large $n$, every such set in every link still spans an edge, contradicting the necessary condition.}{由于对充分大的 $n$ 有 $n^{9/8}<\lambda/2$，每个链接图的每个这样的子集仍含边，与上述必要条件矛盾。}
+\end{proof}
+
+\bi{This sparse example only distinguishes the hypotheses.}{这个稀疏例子只用于区分假设的范围。}
+\bi{The argument gives no reduction from a hypothetical counterexample of density above $5/9$ to an orientation satisfying one of the stated conditions.}{本文没有把假想的密度超过 $5/9$ 的反例化为满足上述某一定向条件的对象。}
+\bi{In particular neither a proof nor a counterexample to \eqref{eq:conjecture} follows.}{因此式~\eqref{eq:conjecture} 所述的一般猜想仍未解决。}

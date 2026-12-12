@@ -1,0 +1,113 @@
+\section{\bi{A finite interval certificate}{有限区间证书}}\label{sec:certificate}
+
+\begin{lemma}\label{lem:box}
+\bi{In the notation of \Sec{sec:colour}, no real quadruple $(t,u,x,y)$ in \eqref{col:domain} admits a real $Z$ satisfying \eqref{col:pre} and all the inequalities \eqref{col:merge}, \eqref{col:partial} and \eqref{col:trim} for every admissible shift $h$, lower bound $Z_{\min}\le Z$ and order of the parts.}{沿用\Sec{sec:colour}的记号。在 \eqref{col:domain} 的范围内，不存在实数四元组 $(t,u,x,y)$ 及实数 $Z$，使 \eqref{col:pre} 成立，且对每个适用的位移 $h$、下界 $Z_{\min}\le Z$ 和部的次序，\eqref{col:merge}、\eqref{col:partial} 和 \eqref{col:trim} 均成立。}
+\end{lemma}
+
+\begin{proof}
+\bi{We give the interval calculations of the accompanying Python~3 program \texttt{cycle\_box.py}.}{下面给出随文所附 Python~3 程序 \texttt{cycle\_box.py} 的区间计算。}
+\bi{Each test excludes a whole closed box of real parameters.}{每项检验都排除实参数的整个闭盒。}
+\bi{Write $\underline{r},\overline{r}$ for bounds on $r$ and put}{用 $\underline{r},\overline{r}$ 表示 $r$ 的下界和上界，令}
+\begin{equation*}
+    S=2^{17},\qquad
+    \downarrow(z)=\frac{\lfloor Sz\rfloor}{S},\qquad
+    \uparrow(z)=-\downarrow(-z).
+\end{equation*}
+\bi{The bounds are integer multiples of $1/S$, while the parameters range over real intervals. All operations between the indicated roundings are exact.}{各界值取 $1/S$ 的整数倍，参数则遍历实区间。两次所标舍入之间的运算均为精确运算。}
+
+\lead{\bi{Initial bounds.}{初步估计。}}
+\bi{Start with $[0,1]^4$. On entering each box, intersect the four intervals in turn with the following bounds, using each update immediately and making two passes.}{从 $[0,1]^4$ 出发。每次处理一个盒时，依次用以下约束收紧四个区间，每步立即采用更新后的界，共做两轮。}
+\begin{align*}
+    \downarrow(\underline{u}/2)&\le t\le\min\{2\overline{u},1-\underline{x}-\underline{y}\},
+    &\downarrow(\underline{t}/2)&\le u\le 2\overline{t},\\
+    x&\le 1-\underline{t}-\underline{y},
+    &y&\le 1-\underline{t}-\underline{x}.
+\end{align*}
+\bi{Intersect the interval for $v=t-u$ with $[-\overline{t},\uparrow(\overline{t}/2)]$ and form the intervals for $a=1+u$, $b=1+v$, $c=1-t$.}{将 $v=t-u$ 的区间与 $[-\overline{t},\uparrow(\overline{t}/2)]$ 取交，再得 $a=1+u$、$b=1+v$、$c=1-t$ 的区间。}
+\bi{Test~1 discards empty boxes, including $\underline{x}+\underline{y}>\overline{c}$. Test~2 discards a box if $\max\{\overline{x}+\overline{v},\overline{y}+\overline{u}\}\le\underline{c}$.}{检验~1 排除空盒，包括 $\underline{x}+\underline{y}>\overline{c}$ 的情形。检验~2 在 $\max\{\overline{x}+\overline{v},\overline{y}+\overline{u}\}\le\underline{c}$ 时排除该盒。}
+
+\bi{Bound $ax$ and $by$ by multiplying corresponding endpoints and rounding outwards.}{将对应端点相乘并向外舍入，得到 $ax$ 和 $by$ 的界。}
+\bi{For $r\ge0$ and $s\le q$, the product $rs$ is at most $P(r,q)=\uparrow(\max\{\underline{r}q,\overline{r}q\})$, even when $q<0$.}{对 $r\ge0$ 和 $s\le q$，即使 $q<0$，乘积 $rs$ 也不超过 $P(r,q)=\uparrow(\max\{\underline{r}q,\overline{r}q\})$。}
+\bi{With $W=P(u,\overline{v})$, the inequality $uv\le t^2/4$ and \eqref{col:quantity} give the upper bounds $g_0$ for $uvt$ and $g$ for $G$.}{取 $W=P(u,\overline{v})$，由 $uv\le t^2/4$ 和式~\eqref{col:quantity} 得到 $uvt$ 的上界 $g_0$ 和 $G$ 的上界 $g$。}
+\begin{align*}
+    g_0&=\min\bigl\{P(t,W),\ \downarrow\bigl(\uparrow(\uparrow(\overline{t}^{2})\overline{t})/4\bigr)+1/S\bigr\},\\
+    g&=\min\bigl\{1/4,\ g_0+P(ax,\overline{v}+\overline{x}-\underline{c})
+                       +P(by,\overline{u}+\overline{y}-\underline{c})\bigr\}.
+\end{align*}
+\bi{The extra $1/S$ covers the downward rounding after division by four.}{额外的 $1/S$ 补偿除以四后的向下舍入。}
+\bi{Put $w=\downarrow(\min\{\underline{t}\,\underline{v},\overline{t}\,\underline{v}\})\le tv$. Since $t^2-uv=u^2+tv\ge3t^2/4$, the following bounds satisfy $0\le d\le D_0$ and $J\le j$.}{取 $w=\downarrow(\min\{\underline{t}\,\underline{v},\overline{t}\,\underline{v}\})\le tv$。由 $t^2-uv=u^2+tv\ge3t^2/4$，下列界值满足 $0\le d\le D_0$ 和 $J\le j$。}
+\begin{align*}
+    d&=\underline{ax}+\underline{by}+\max\bigl\{\downarrow(\underline{t}^{2})-W,\ \downarrow(3\underline{t}^{2}/4),\ \downarrow(\underline{u}^{2})+w\bigr\},\\
+    j&=\min\{1/16,\ g-\downarrow(d^2/3)\}.
+\end{align*}
+\bi{Tests~3 and~4 exclude $g\le0$ and $j\le0$, respectively.}{检验~3 和~4 分别排除 $g\le0$ 和 $j\le0$ 的情形。}
+\bi{As $b+t\ge1$, set $r=\max\{1,\underline{b}+\underline{t}\}$. The denominator below is positive, so \eqref{col:loss} gives}{因 $b+t\ge1$，取 $r=\max\{1,\underline{b}+\underline{t}\}$。下式分母为正，故由式~\eqref{col:loss} 得}
+\begin{equation*}
+    L\le\overline{L}=\uparrow\biggl(\frac{j}{r+\downarrow(2d/3)-\uparrow(1/20)}\biggr),
+    \qquad U(k)\le E(k)=\uparrow\bigl((k-r+\uparrow(1/14))_+\,\overline{L}\bigr).
+\end{equation*}
+\bi{The function $E$ is non-decreasing.}{函数 $E$ 单调不减。}
+
+\lead{\bi{Trimming.}{删点估计。}}
+\bi{For the remaining tests we also use the exchanged order $(a,u,x)\leftrightarrow(b,v,y)$ when $\underline{v}\ge0$, keeping $d,g,j,\overline{L},E$ fixed.}{余下的检验在 $\underline{v}\ge0$ 时还使用交换 $(a,u,x)\leftrightarrow(b,v,y)$ 后的次序，保持 $d,g,j,\overline{L},E$ 不变。}
+\bi{Tests~7 and~8 apply \eqref{col:trim} in the original and exchanged orders, respectively. In the order under consideration take}{检验~7 和~8 分别按原次序和交换后的次序使用 \eqref{col:trim}。在当前次序下取}
+\begin{equation*}
+    h=\downarrow\bigl(\min\{1/6,\underline{u}/2\}\bigr),
+    \qquad z=\max\{0,\underline{u}-1/2,1/2-\overline{u}\}.
+\end{equation*}
+\bi{This fixes $0\le h\le u/2$ throughout the box and gives $z\le |u-1/2|$.}{于是全盒都有 $0\le h\le u/2$ 和 $z\le |u-1/2|$。}
+\bi{Use this test only if $4\overline{v}\le3(1-h)+8h$, so that $v\le\kappa+2h$. In either order put}{仅当 $4\overline{v}\le3(1-h)+8h$ 时才做此检验，从而保证 $v\le\kappa+2h$。对每种次序令}
+\begin{equation*}
+    \overline{\kappa}=\uparrow(3(1-h)/4),\qquad
+    \overline{\xi}=\min\{1+\overline{u},2-\underline{u},2(1-h)\},\qquad
+    M=\uparrow\bigl(\overline{b}(\overline{c}-\underline{y})\bigr).
+\end{equation*}
+\bi{Exclude the box if the lower bound on the left of \eqref{col:trim} is at least the upper bound on the right, that is, if}{若式~\eqref{col:trim} 左端的下界达到右端的上界，即可排除该盒。具体判据为}
+\begin{equation*}
+    \downarrow\bigl((1+2h)z^2+(3h-9h^2-h^3)/4\bigr)
+    \ge \uparrow(\overline{\kappa}M)
+        +\uparrow\bigl((\overline{\xi}+\overline{v}-2h)_+\,\overline{ax}\bigr)
+        +E(\overline{\xi}-2h).
+\end{equation*}
+
+\lead{\bi{Merging parts.}{合并估计。}}
+\bi{For tests~5 and~6 let $\delta=\downarrow(d/3)$ and use the fixed shifts}{检验~5 和~6 取 $\delta=\downarrow(d/3)$，使用以下固定位移}
+\begin{equation*}
+    h\in\{0,\delta\}\cup\{\min\{\delta,\downarrow(1/q)\}\mid q\in\{6,8,16\}\}.
+\end{equation*}
+\bi{All are less than one since $j>0$ implies $d^2/3<1/4$.}{因 $j>0$ 蕴含 $d^2/3<1/4$，这些位移均小于一。}
+\bi{For $s=t,1,t+y$ use the lower bound}{对 $s=t,1,t+y$，使用下界}
+\begin{align*}
+    B_h(s,\min\{k,2(s-h)_+\})&\ge P_h(s,k),\\
+    P_h(s,k)&=\downarrow(2hd-3h^2)+\downarrow\bigl((\underline{s}-h)_+^3/4\bigr)\\
+        &\quad-E\bigl(\min\{\overline{k},2(\overline{s}-h)_+\}-2h\bigr).
+\end{align*}
+\bi{In particular, $\underline{t+y}=\underline{t}+\underline{y}$ and $\overline{t+y}=\overline{t}+\overline{y}$.}{特别地，$\underline{t+y}=\underline{t}+\underline{y}$ 且 $\overline{t+y}=\overline{t}+\overline{y}$。}
+\bi{By \eqref{col:pre} and \eqref{col:merge}, a lower bound $Z_{\min}$ on $Z$ is the maximum of}{由 \eqref{col:pre} 和 \eqref{col:merge}，可取下列各量的最大值作为 $Z$ 的下界 $Z_{\min}$，即}
+\begin{equation*}
+    \downarrow(d^2/3),\qquad P_h(t,b),\qquad
+    P_h(1,a)-2\uparrow\bigl((1-h)(M+\overline{ax})\bigr).
+\end{equation*}
+\bi{Take all indicated shifts. Include the exchanged order only for the last expression and only when $\underline{v}\ge0$. Test~5 excludes $Z_{\min}\ge g$.}{取遍上述位移。仅对最后一项且仅在 $\underline{v}\ge0$ 时另取交换次序。检验~5 排除 $Z_{\min}\ge g$ 的情形。}
+
+\bi{For test~6 take each admissible order with $q=\underline{b}-\overline{c}>0$ and put $\tau=(\overline{t}+\overline{y}-h)_+$. Exclude the box if any shift gives}{检验~6 对每个满足 $q=\underline{b}-\overline{c}>0$ 的适用次序，令 $\tau=(\overline{t}+\overline{y}-h)_+$。若有任一位移使下式成立，就排除该盒。}
+\begin{equation*}
+    \bigl(P_h(t+y,a)-g\bigr)q\ge(2\tau-q)_+(g-Z_{\min}).
+\end{equation*}
+\bi{The right side is non-negative and bounds the right side of \eqref{col:partial} from above. Thus the comparison forces $P_h(t+y,a)-g\ge0$, so the product on the left is a valid lower bound. This contradicts the strict inequality in \eqref{col:partial}.}{右端非负，且是 \eqref{col:partial} 右端的上界。因此判据成立必有 $P_h(t+y,a)-g\ge0$，左端两个下界的乘积确为下界，与 \eqref{col:partial} 的严格不等式矛盾。}
+
+\lead{\bi{Subdivision.}{二分。}}
+\bi{Apply the tests in the order shown below, stopping at the first exclusion. Otherwise split a widest interval of the tightened box, breaking ties in the order $t,u,x,y$.}{按下表次序检验，首次排除时即停止处理该盒。若不能排除，则平分收紧后最宽的区间，等宽时按 $t,u,x,y$ 的次序选取。}
+\bi{Both children include the midpoint rounded down by $\downarrow$, so they cover the parent. If the widest interval has length at most $1/S$, the program reports failure instead of splitting. Otherwise each child has strictly smaller total integer width, ensuring termination.}{两个闭子区间都包含向下舍入后的中点，故覆盖原区间。若最宽区间的长度至多为 $1/S$，程序即报错退出。否则每个子盒各边长度之和以 $1/S$ 为单位严格递减，故程序必终止。}
+\bi{The calculation gives $315\,559$ subdivisions and the following counts of excluded leaves.}{计算共二分 $315\,559$ 次，各项检验排除的叶盒数如下。}
+\begin{center}
+    \begin{tabular}{@{}lrrrrrrrr@{}}
+        \toprule
+        \bi{Test}{检验} & 1 & 2 & 3 & 4 & 7 & 8 & 5 & 6 \\
+        \midrule
+        \bi{Leaves}{叶盒数} & 0 & 35 & 22 & $24\,925$ & $104\,836$ & 23 & $1\,170$ & $184\,549$ \\
+        \bottomrule
+    \end{tabular}
+\end{center}
+\bi{These account for all $315\,560$ leaves, proving the lemma.}{全部 $315\,560$ 个叶盒均已排除，引理得证。}
+\end{proof}

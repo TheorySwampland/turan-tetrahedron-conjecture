@@ -1,0 +1,67 @@
+\Heading
+
+\section*{\bi{What the bound rules out}{这个上界排除了什么}}
+
+\bi{Turán's tetrahedron problem asks how many triples of $n$ vertices one can keep if every four vertices must miss at least one of their four triples.}{Turán 四面体问题问，在 $n$ 个顶点上选取三元组，要求每四个点至少缺少一个三元组，至多可以选取多少个？}
+\bi{The cyclic construction with three equal parts has limiting density $5/9$.}{三部等分的循环构造给出极限密度 $5/9$。}
+\bi{Whether any construction can do better remains open.}{是否有构造能严格超过这一值，一般情形仍然开放。}
+
+\bi{The paper settles this question for a class of constructions based on orientations of complete multipartite graphs.}{本文对由完全多部图定向产生的一类构造回答了这个问题。}
+\bi{Partition the vertices into any number of parts.}{将顶点划分成任意多个部。}
+\bi{Between vertices in different parts put exactly one arc, in either direction.}{每对异部顶点间恰放一条弧，方向任选。}
+\bi{Within each part put none.}{同部顶点间不放弧。}
+\bi{A triple is eligible when no vertex is isolated and none points to both others on that triple.}{若一个三元组内部没有孤立点，也没有指向其余两点的顶点，就称它合格。}
+\bi{Keep any subset of eligible triples that leaves no tetrahedron.}{从合格三元组中任意选取一部分保留，只要求不留下四面体。}
+
+\bi{Write $H$ for the retained triples and $\rho$ for the probability that two independent uniform draws are joined by an arc.}{记所留三元组的集合为 $H$，两次独立均匀抽取顶点得到相邻点对的概率为 $\rho$。}
+\bi{The finite bound is}{本文证明有限上界}
+\begin{equation*}
+    \frac{6|H|}{n^3}+\frac{3\rho}{2n}\le\frac{5}{9}.
+\end{equation*}
+\bi{In particular, $\limsup_{n\to\infty}|H|/\binom{n}{3}\le 5/9$.}{特别地，$\limsup_{n\to\infty}|H|/\binom{n}{3}\le 5/9$。}
+\bi{The cyclic construction attains the displayed inequality when $3$ divides $n$.}{当 $3$ 整除 $n$ 时，循环构造使上式取等。}
+\bi{Its ordinary finite density $|H|/\binom{n}{3}$ exceeds $5/9$ and converges to it.}{它的普通有限密度 $|H|/\binom{n}{3}$ 大于 $5/9$，并从上方趋于这一值。}
+
+\section*{\bi{Why the cost of deletion matters}{删边代价为何关键}}
+
+\bi{Four eligible triples form a tetrahedron exactly on an induced directed four-cycle.}{四个合格三元组构成四面体，当且仅当相应四点诱导一个有向四圈。}
+\bi{This is the obstruction identified by \href{https://doi.org/10.1007/BF01158925}{Fon-der-Flaass (1988, Theorem~1)}.}{这就是 \href{https://doi.org/10.1007/BF01158925}{Fon-der-Flaass（1988，定理~1）}指出的障碍。}
+\bi{The four eligible triples are the four consecutive directed paths of length two.}{这四个合格三元组分别对应圈上的四条有向二步路。}
+\bi{Any legal deletion must remove at least one of them, but a single removed path may belong to many cycles.}{要消除四面体，每个这样的圈至少得删去一条路对应的三元组，但同一条路可属于多个圈。}
+\bi{Simply counting cycles can therefore overstate the loss.}{所以直接数圈可能高估删边损失。}
+
+\bi{The issue already appears on four equally weighted labels arranged in a directed four-cycle.}{四个等权标签组成的有向四圈已经显露出这一困难。}
+\bi{Blow up each label to an independent set.}{把每个标签放大为独立集。}
+\bi{The limiting density of all eligible triples, including those with two points of one label, is $9/16$, above $5/9$ by $1/144$.}{若取全合格三元组，包括同一标签取两个点的情形，极限密度为 $9/16$，比 $5/9$ 多出 $1/144$。}
+\bi{The proof shows that the required deletions always eliminate the entire excess for complete multipartite orientations.}{本文证明，对完全多部图的定向，消除所有四面体所需的删边总能抵消全部超额。}
+
+\newpage
+\section*{\bi{The estimate behind the proof}{证明的核心估计}}
+
+\bi{Consider any orientation between two independent parts $X,Y$ with nonnegative vertex weights and all cross-pairs present.}{考虑两个独立部 $X,Y$ 之间的完全二部定向，顶点带非负权。}
+\bi{For every directed path of length two assign a nonnegative mark, including paths lying on no four-cycle.}{给每条有向二步路赋非负标记，包括不属于任何四圈的路。}
+\bi{On each directed four-cycle require the four marks to sum to at least one.}{要求每个有向四圈上四条路的标记之和至少为一。}
+\bi{Let $M$ be the sum of the marks times the products of the three vertex weights and let $d_v$ be the outneighbour weight of $v$.}{记 $M$ 为每条路的标记乘以三个顶点权重之积后所得的总和，$d_v$ 为点 $v$ 的出邻居总权。}
+\bi{If both parts have weight at least $t>0$, then}{若每部的总权都至少为 $t>0$，则}
+\begin{equation*}
+    \sum_{v\in X\cup Y}w_v\max\{t-d_v,0\}^2+2M>\frac{t^3}{4}.
+\end{equation*}
+\bi{The proof counts two families of cycles around a vertex of small outdegree.}{证明在一个低出度顶点附近计数两类四圈。}
+\bi{A common term cancels, and the paths used away from this vertex are disjoint across the two counts.}{两次计数的一个公共项相消，且其中不经过这个顶点的两族路互不相交。}
+\bi{Varying one vertex weight and scaling all weights together then gives the inequality.}{随后分别改变单个顶点的权重、同时缩放全部权重，即得不等式。}
+\bi{For the two largest parts of weights $a\ge b>1/3$ in the probability normalisation, take $t=a+b-2/3$.}{在总权为一的情形下，若最大两部重 $a\ge b>1/3$，就取 $t=a+b-2/3$。}
+\bi{The density calculation multiplies the estimate by three. Each omitted path contributes six orders, just enough to account for $3\cdot 2M$.}{密度计算把上述估计乘以三。每条被删的路对应六种排列，恰好提供 $3\cdot 2M$。}
+
+\section*{\bi{What changes from the earlier construction}{与先前构造的区别}}
+
+\bi{\href{https://arxiv.org/pdf/1008.4707v1\#page=12}{Razborov (2011, Theorem~2.3)} proved the bound for the complete multipartite construction with no induced directed four-cycles.}{\href{https://arxiv.org/pdf/1008.4707v1\#page=12}{Razborov（2011，定理~2.3）}已在无诱导有向四圈的完全多部情形证明该上界。}
+\bi{His argument also allows their density to vanish.}{其论证也允许这类圈的密度趋于零。}
+\bi{Deleting arbitrary triples in that setting is already covered by monotonicity, including the case obtained by blowing up a tournament.}{在这一范围内任意删边，由单调性便得到上界，其中已经包括竞赛图放大的情形。}
+\bi{Here a positive density of induced directed four-cycles is allowed.}{本文允许诱导有向四圈具有正密度。}
+\bi{A five-label example forces such a density even if one can choose a different orientation after seeing which triples remain.}{一个五标签例子表明，即使已知哪些三元组留下来再重新选择定向，也可能无法避免正密度的诱导有向四圈。}
+
+\bi{For weighted templates in the complete multipartite case, equality holds if and only if the positive support has three parts of mass $1/3$, each positive label has outneighbour mass $1/3$, and all eligible triples on the support are retained.}{对完全多部情形的加权模板，取等的充要条件是正权支撑恰有三个各重 $1/3$ 的部，每个正权标签的出邻居总权为 $1/3$，且保留支撑上全部合格三元组。}
+\bi{For general underlying graphs with weighted adjacency probability $\rho\ge 33/50$, equality forces a complete tripartite graph on the support with the same criterion.}{对按点权独立抽样的相邻概率 $\rho\ge 33/50$ 的一般底图，等号迫使正权支撑上的底图为完全三部图，并满足相同判据。}
+\bi{A further bound for three-colourable underlying graphs allows arbitrary missing cross-pairs.}{对底图可三着色的另一个推广允许部间任意缺弧。}
+\bi{Only this last proof uses the supplied integer interval certificate.}{只有最后这项证明用到所附的整数区间证书。}
+\bi{No Lean verification is claimed for these results.}{本文不声称这些结果已经 Lean 形式化验证。}

@@ -1,0 +1,183 @@
+\section{\bi{A fractional cover of directed four-cycles}{有向四圈的分数覆盖}}\label{sec:cover}
+
+\bi{A directed four-cycle has four directed paths of length two and six unordered pairs of vertices.}{一个有向四圈含有四条有向二步路和六个无序点对。}
+\bi{We allow a fractional cover to use both kinds of objects, including the two diagonals of the cycle.}{分数覆盖可以同时使用这两类对象，其中点对也包括四圈的两条对角线。}
+
+\begin{theorem}\label{thm:cover}
+    \bi{Orient a finite complete bipartite graph with vertex set $V=X\sqcup Y$ and give each vertex $v$ a weight $w_v\ge 0$.}{将顶点集为 $V=X\sqcup Y$ 的有限完全二部图定向，并赋予每个顶点 $v$ 权重 $w_v\ge 0$。}
+    \bi{Write $\mu(S)=\sum_{v\in S}w_v$, $d_v=\mu(N^+(v))$ and $s_+=\max\{s,0\}$.}{记 $\mu(S)=\sum_{v\in S}w_v$，$d_v=\mu(N^+(v))$，$s_+=\max\{s,0\}$。}
+    \bi{Assign a nonnegative real mark $h(P)$ to every directed path $P$ of length two and a nonnegative real mark $e(B)$ to every unordered pair $B$ of distinct vertices.}{给每条有向二步路 $P$ 赋非负实数标记 $h(P)$，给每个由两个不同顶点组成的无序点对 $B$ 赋非负实数标记 $e(B)$。}
+    \bi{Suppose that on each directed four-cycle the marks on its four paths and six pairs sum to at least one.}{设每个有向四圈的四条二步路和六个点对上的标记之和至少为 $1$。}
+    \bi{Count each path once in its directed order and put}{每条路按箭头方向计一次，记}
+    \begin{equation*}
+        M=\sum_{P}h(P)\prod_{v\in P}w_v,
+        \qquad
+        E=\sum_{B\in\binom{V}{2}}e(B)\prod_{v\in B}w_v.
+    \end{equation*}
+    \bi{Then for every $t\ge 0$,}{则对任意 $t\ge 0$，有}
+    \begin{equation}\label{eq:cover}
+        \sum_{v\in V}w_v(t-d_v)_+^2+2M+2tE
+        +\frac{(t-\mu(X))_+^3+(t-\mu(Y))_+^3}{3}
+        \ge \frac{t^3}{4}.
+    \end{equation}
+    \bi{The inequality is strict for $t>0$, and at $t=0$ equality holds exactly when $M=0$.}{当 $t>0$ 时不等式严格成立，当 $t=0$ 时等号成立当且仅当 $M=0$。}
+\end{theorem}
+
+\bi{We first count two families of cycles near a vertex of small outdegree and then apply the count at a minimum of an auxiliary function of the vertex weights.}{先在出度较小的顶点附近计数两类四圈，再将计数结果用于一个以顶点权重为变量的辅助函数的极小点。}
+\bi{For the case $t=1$ write}{在 $t=1$ 的情形下，记}
+\begin{equation*}
+    \int_{v\in S} f(v)=\sum_{v\in S}w_v f(v),
+    \qquad
+    \ell_v=(1-d_v)_+,
+    \qquad
+    D_S=\int_{v\in S}\ell_v.
+\end{equation*}
+\bi{All multiple integrals are iterated weighted sums.}{多重积分均表示逐次加权求和。}
+\bi{With the orientation and marks fixed, put $M_x=\partial M/\partial w_x$ and $E_x=\partial E/\partial w_x$.}{固定定向和标记，记 $M_x=\partial M/\partial w_x$，$E_x=\partial E/\partial w_x$。}
+\bi{These derivatives sum the contributions of paths and pairs containing $x$, omitting the factor $w_x$ even when $w_x=0$.}{这两个偏导数分别对含 $x$ 的路和点对求和，每项略去因子 $w_x$，即使 $w_x=0$ 也适用。}
+
+\begin{lemma}\label{cov:local}
+    \bi{Let $x\in X$, $A=N^+(x)$ and $r=\mu(A)\le 1$.}{设 $x\in X$，$A=N^+(x)$，$r=\mu(A)\le 1$。}
+    \bi{Then}{则}
+    \begin{equation}\label{cov:root}
+        M+M_x+2E+E_x
+        \ge \frac{1}{2}-\frac{\ell_x^2}{2}-D_A+\frac{D_A^2}{2}-rD_X.
+    \end{equation}
+\end{lemma}
+
+\begin{proof}
+    \bi{For each $y\in A$, choose $f_y\colon X\to[0,1]$ supported on $N^+(y)$ with integral $k_y=\min\{1,d_y\}$.}{对每个 $y\in A$，取支撑在 $N^+(y)$ 上的函数 $f_y\colon X\to[0,1]$，使其积分为 $k_y=\min\{1,d_y\}$。}
+    \bi{One may take the constant fraction $k_y/d_y$ on this set when $d_y>0$ and the zero function otherwise.}{当 $d_y>0$ 时，可在该集合上取常值 $k_y/d_y$，当 $d_y=0$ 时则取零函数。}
+    \bi{Define}{定义}
+    \begin{equation*}
+        \begin{aligned}
+            K&=\int_{y\in A}k_y=r-D_A,
+            & j(y,u)&=\int_{z\in X}f_y(z)\mathbf{1}_{u\to z},\\
+            p_z&=\int_{y\in A}f_y(z),
+            & q_z&=\int_{y\in A}\mathbf{1}_{y\to z}.
+        \end{aligned}
+    \end{equation*}
+    \bi{Then $0\le p_z\le q_z\le r$, and changing the order of summation gives}{于是 $0\le p_z\le q_z\le r$，交换求和顺序得到}
+    \begin{equation*}
+        \int_{z\in X}p_z=K,
+        \qquad
+        \int_{y,u\in A}j(y,u)=\int_{z\in X}p_zq_z.
+    \end{equation*}
+
+    \bi{First consider cycles $x\to y\to z\to u\to x$, with $y\in A$ and $u\in Y\setminus A$.}{先考虑四圈 $x\to y\to z\to u\to x$，其中 $y\in A$，$u\in Y\setminus A$。}
+    \bi{The outneighbours of $z$ in $A$ have total weight $r-q_z$, so the available weight for $u$ is $d_z-r+q_z$.}{由于 $z$ 在 $A$ 内的出邻居总权为 $r-q_z$，可供选择的 $u$ 的总权为 $d_z-r+q_z$。}
+    \bi{Choose $g_z\colon Y\to[0,1]$ supported on $N^+(z)\setminus A$ with integral $\min\{1,d_z-r+q_z\}$ in the same way as above.}{用同样的方法取支撑在 $N^+(z)\setminus A$ 上的函数 $g_z\colon Y\to[0,1]$，使其积分为 $\min\{1,d_z-r+q_z\}$。}
+    \bi{This integral is at least $1-r+q_z-\ell_z$, since $d_z\ge 1-\ell_z$ and $q_z\le r$.}{由 $d_z\ge 1-\ell_z$ 和 $q_z\le r$，该积分至少为 $1-r+q_z-\ell_z$。}
+    \bi{Give each such cycle weight $w_yw_zw_u f_y(z)g_z(u)$, omitting the weight of the fixed root $x$.}{给每个这样的四圈赋权 $w_yw_zw_u f_y(z)g_z(u)$，略去固定根 $x$ 的权重。}
+    \bi{Using $p_z\le r$, we obtain the following lower bound for their total weight $C_1$.}{由 $p_z\le r$，这类四圈的总权 $C_1$ 满足}
+    \begin{equation}\label{cov:first}
+        C_1=\int_{z\in X}p_z\int_{u\in Y}g_z(u)
+        \ge \int_{z\in X}p_zq_z+(1-r)K-rD_X.
+    \end{equation}
+
+    \bi{For an upper bound, multiply each cycle weight by the sum of the marks covering that cycle and collect terms by path or pair.}{为求上界，将每个四圈的权重乘以覆盖它的标记之和，再按路或点对归并各项。}
+    \bi{For a fixed path or pair, its completion weight is the sum over the remaining vertices of their weight products times the selection factors.}{固定一条路或一个点对后，将其余顶点的权积乘以选择系数再求和，称所得值为补圈权。}
+    \bi{Here the root is fixed throughout and contributes no weight factor.}{这里始终固定根，计算补圈权时也略去根的权重。}
+    \bi{The paths $xyz$, $zux$ and $uxy$ have completion weights at most $1$, $r$ and $k_y$, respectively, by the bounds on $\int_{u\in Y}g_z(u)$, $\mu(A)$ and $\int_{z\in X}f_y(z)$.}{由 $\int_{u\in Y}g_z(u)$、$\mu(A)$ 和 $\int_{z\in X}f_y(z)$ 的上界，三条路 $xyz$、$zux$ 和 $uxy$ 的补圈权分别至多为 $1$、$r$ 和 $k_y$。}
+    \bi{The remaining path $yzu$ determines the cycle once $x$ is fixed.}{固定 $x$ 后，余下的路 $yzu$ 唯一确定这个四圈。}
+    \bi{Let $M_{\mathrm{out}}$ be the contribution to $M$ of paths starting in $A$ and ending in $Y\setminus A$.}{记从 $A$ 出发到达 $Y\setminus A$ 的二步路对 $M$ 的贡献为 $M_{\mathrm{out}}$。}
+
+    \bi{For the pair $xy$, summing first over $u$ and then over $z$ gives completion weight at most $k_y$.}{对点对 $xy$，先对 $u$ 再对 $z$ 求和，补圈权至多为 $k_y$。}
+    \bi{For $xz$ it is at most $r\cdot 1$, and for $xu$ it is at most $\int_{y\in A}k_y\le r$.}{对 $xz$，补圈权至多为 $r\cdot 1$，对 $xu$ 则至多为 $\int_{y\in A}k_y\le r$。}
+    \bi{The pairs $yz$, $zu$ and $yu$ leave one vertex to be chosen, with respective bounds $1$, $r$ and $k_y$.}{点对 $yz$、$zu$ 和 $yu$ 各留下一个待选顶点，补圈权分别至多为 $1$、$r$ 和 $k_y$。}
+    \bi{Membership in $A$ distinguishes $y$ from $u$, so each given pair can play only one of these roles.}{由是否属于 $A$ 可以区分 $y$ 和 $u$，故同一点对只能占据上述位置中的一种。}
+    \bi{As all these bounds are at most one,}{由于这些上界均不超过 $1$，有}
+    \begin{equation}\label{cov:first-upper}
+        C_1\le M_x+M_{\mathrm{out}}+E_x+E.
+    \end{equation}
+
+    \bi{Next consider cycles $y\to z\to u\to z'\to y$ with $y,u\in A$.}{再考虑四圈 $y\to z\to u\to z'\to y$，其中 $y,u\in A$。}
+    \bi{Weight each by the product of all four vertex weights times $f_y(z)f_u(z')$.}{给每个这样的四圈赋权，取四个顶点的权积乘以 $f_y(z)f_u(z')$。}
+    \bi{Starting at $y$ or at $u$ gives the same weight, so we divide the sum by two.}{从 $y$ 或 $u$ 出发所得权重相同，故将总和除以 $2$。}
+    \bi{For fixed $y,u$, the selected weight of $z$ satisfying $z\to u$ is $k_y-j(y,u)$, and the analogous expression for $z'$ is $k_u-j(u,y)$.}{固定 $y,u$ 后，满足 $z\to u$ 的 $z$ 经选择后的总权为 $k_y-j(y,u)$，同理 $z'$ 的相应总权为 $k_u-j(u,y)$。}
+    \bi{The diagonal $y=u$ contributes zero, and the arc conditions preclude $z=z'$.}{对角项 $y=u$ 的贡献为零，箭头方向也排除了 $z=z'$ 的情形。}
+    \bi{Expanding the product and using $k_y,k_u\le 1$ and $j\ge 0$ gives the total weight estimate}{展开乘积，并利用 $k_y,k_u\le 1$ 和 $j\ge 0$，得到总权估计}
+    \begin{equation}\label{cov:second}
+        \begin{aligned}
+            C_2
+            &=\frac{1}{2}\int_{y,u\in A}
+                (k_y-j(y,u))(k_u-j(u,y))\\
+            &\ge\frac{K^2}{2}-\int_{z\in X}p_zq_z.
+        \end{aligned}
+    \end{equation}
+
+    \bi{No such cycle contains $x$, since $x$ sends an arc to every vertex of $A$.}{由于 $x$ 指向 $A$ 中的每个顶点，这类四圈不含 $x$。}
+    \bi{Let $M_{\mathrm{in}}$ be the contribution to $M$ of paths avoiding $x$ whose vertices in $Y$ all lie in $A$.}{记不含 $x$ 且所有 $Y$ 侧顶点均在 $A$ 内的二步路对 $M$ 的贡献为 $M_{\mathrm{in}}$。}
+    \bi{For a fixed path with endpoints in $Y$, the missing vertex is selected by the function attached to the last endpoint, giving completion weight at most one.}{固定一条两端在 $Y$ 的路后，余下顶点由末端对应的选择函数选取，补圈权至多为 $1$。}
+    \bi{For a path with endpoints in $X$, the missing vertex lies in $A$, giving the bound $r$.}{若路的两端在 $X$，则余下顶点在 $A$ 内，补圈权至多为 $r$。}
+    \bi{For a same-part pair, fix one of its vertices as the starting point.}{对同侧点对，固定其中一个顶点为起点。}
+    \bi{For a pair in $Y$, the two remaining vertices are selected by $f_y$ and $f_u$, so the completion weight is at most $k_yk_u$.}{对 $Y$ 侧点对，两个待选顶点分别受 $f_y$ 和 $f_u$ 限制，补圈权至多为 $k_yk_u$。}
+    \bi{For a pair in $X$, both remaining vertices lie in $A$, giving the bound $r^2$.}{对 $X$ 侧点对，两个待选顶点均在 $A$ 内，补圈权至多为 $r^2$。}
+    \bi{For a cross-pair, start at its $Y$-vertex.}{对跨侧点对，从其中的 $Y$ 侧顶点出发。}
+    \bi{The direction of the fixed arc determines the position of its $X$-vertex, leaving one choice in $A$ and one governed by a selection function, of combined weight at most $r$.}{给定的箭头方向确定了其中 $X$ 侧顶点的位置，余下两点一个在 $A$ 内，另一个受选择函数限制，补圈权至多为 $r$。}
+    \bi{Each of these counts uses one representation per cycle, so $C_2\le M_{\mathrm{in}}+E$.}{上述计数对每个四圈只取一种表示，故 $C_2\le M_{\mathrm{in}}+E$。}
+
+    \bi{The two path families are disjoint, so $M_{\mathrm{out}}+M_{\mathrm{in}}\le M$.}{这两族路互不相交，故 $M_{\mathrm{out}}+M_{\mathrm{in}}\le M$。}
+    \bi{A pair may contribute to both counts, so \eqref{cov:first-upper} and the bound on $C_2$ give $C_1+C_2\le M+M_x+2E+E_x$.}{同一点对可能在两次计数中都出现，由式~\eqref{cov:first-upper} 和 $C_2$ 的上界得到 $C_1+C_2\le M+M_x+2E+E_x$。}
+    \bi{Adding \eqref{cov:first} and \eqref{cov:second} cancels $\int_{z\in X}p_zq_z$ and gives}{将式~\eqref{cov:first} 和式~\eqref{cov:second} 相加，消去 $\int_{z\in X}p_zq_z$，得到}
+    \begin{equation*}
+        \begin{aligned}
+            M+M_x+2E+E_x
+            &\ge\frac{K^2}{2}+(1-r)K-rD_X\\
+            &=\frac{1}{2}-\frac{\ell_x^2}{2}-D_A+\frac{D_A^2}{2}-rD_X,
+        \end{aligned}
+    \end{equation*}
+    \bi{where the last step uses $K=r-D_A$ and $\ell_x=1-r$.}{最后一步使用了 $K=r-D_A$ 和 $\ell_x=1-r$。}
+\end{proof}
+
+\begin{proof}[\bi{Proof of Theorem~\ref{thm:cover}}{定理~\ref{thm:cover} 的证明}]
+    \bi{At $t=0$ the inequality reduces to $2M\ge 0$.}{当 $t=0$ 时，不等式化为 $2M\ge 0$。}
+    \bi{For $t>0$, applying the case $t=1$ to the weights $w_v/t$ and multiplying by $t^3$ gives \eqref{eq:cover}, since $M$ is cubic and $E$ is quadratic in the weights.}{当 $t>0$ 时，由于 $M$ 和 $E$ 分别是权重的三次和二次齐次式，将 $t=1$ 的结论用于权重 $w_v/t$ 后乘以 $t^3$ 即得 \eqref{eq:cover}。}
+    \bi{It remains to prove strictness at $t=1$.}{下面证明 $t=1$ 时的严格不等式。}
+
+    \bi{Set $W=\mu(V)$, $D=D_X+D_Y$, $L=\int_{v\in V}\ell_v^2$ and $b_S=(1-\mu(S))_+$.}{记 $W=\mu(V)$，$D=D_X+D_Y$，$L=\int_{v\in V}\ell_v^2$，$b_S=(1-\mu(S))_+$。}
+    \bi{The covering condition depends only on the orientation and the marks, so we can keep them fixed and vary all vertex weights independently over $[0,\infty)$.}{覆盖条件只涉及定向和标记，故可将两者固定，让各顶点权重在 $[0,\infty)$ 内独立变化。}
+    \bi{For $\varepsilon\ge 0$ define}{对 $\varepsilon\ge 0$，定义}
+    \begin{equation*}
+        F_\varepsilon(w)
+        =L+2M+2E+\frac{b_X^3+b_Y^3}{3}+\varepsilon W.
+    \end{equation*}
+    \bi{Suppose that $F_0$ takes a value at most $1/4$.}{假设 $F_0$ 能取到不超过 $1/4$ 的值。}
+    \bi{If $F_0(w)<1/4$ for some $w$, choose $\varepsilon>0$ small enough that $F_\varepsilon(w)<1/4$.}{若存在 $w$ 使 $F_0(w)<1/4$，则选取充分小的 $\varepsilon>0$，使 $F_\varepsilon(w)<1/4$。}
+    \bi{Since $F_\varepsilon$ is continuous and $F_\varepsilon\ge\varepsilon W$, its sublevel set at $1/4$ is compact and the minimum is attained.}{由于 $F_\varepsilon$ 连续且 $F_\varepsilon\ge\varepsilon W$，满足 $F_\varepsilon\le 1/4$ 的权重构成紧集，故最小值能够取到。}
+    \bi{Otherwise take $\varepsilon=0$, in which case the minimum is $1/4$ and is attained by assumption.}{若不能取到更小的值，则取 $\varepsilon=0$，此时由假设知最小值为 $1/4$ 且能够取到。}
+    \bi{Fix a minimiser $w$ and write $F=F_\varepsilon(w)\le 1/4$.}{固定一组使函数取到最小值的权重 $w$，记 $F=F_\varepsilon(w)\le 1/4$。}
+    \bi{Both parts have positive weight, since a part of weight zero would contribute $1/3$ to the boundary term.}{两侧权重均为正，因为权重为零的一侧对边界项的贡献已达 $1/3$。}
+
+    \bi{The functions $s\mapsto(s_+)^2$ and $s\mapsto(s_+)^3$ are differentiable at zero, so the thresholds $d_v=1$ and $\mu(S)=1$ cause no exception in the following derivatives.}{函数 $s\mapsto(s_+)^2$ 和 $s\mapsto(s_+)^3$ 在零点可微，故以下求导也适用于 $d_v=1$ 和 $\mu(S)=1$ 的情形。}
+    \bi{We may scale all weights by a factor $s$ on either side of $1$.}{可将全部权重同时乘以因子 $s$，并让 $s$ 在 $1$ 的两侧变化。}
+    \bi{At $s=1$, the derivative of $s w_v(1-s d_v)_+^2$ is $w_v(3\ell_v^2-2\ell_v)$, and that of $(1-s\mu(S))_+^3/3$ is $b_S^3-b_S^2$.}{在 $s=1$ 处，$s w_v(1-s d_v)_+^2$ 的导数为 $w_v(3\ell_v^2-2\ell_v)$，$(1-s\mu(S))_+^3/3$ 的导数为 $b_S^3-b_S^2$。}
+    \bi{Stationarity under scaling therefore gives}{因此沿缩放方向的驻定条件为}
+    \begin{equation*}
+        0=3L-2D+6M+4E+b_X^3-b_X^2+b_Y^3-b_Y^2+\varepsilon W,
+    \end{equation*}
+    \bi{or equivalently}{即}
+    \begin{equation}\label{cov:scale}
+        \frac{3}{2}F=D+\frac{b_X^2+b_Y^2}{2}+E+\varepsilon W.
+    \end{equation}
+
+    \bi{Some vertex of positive weight must have $d_v<1$.}{必有一个正权顶点满足 $d_v<1$。}
+    \bi{Indeed, otherwise both parts have weight at least one and $L=D=b_X=b_Y=0$.}{否则两侧权重均至少为 $1$，且 $L=D=b_X=b_Y=0$。}
+    \bi{The scaling derivative then gives $6M+4E+\varepsilon W=0$, forcing $\varepsilon=0$ and $F=0$, contrary to the choice of $\varepsilon$.}{此时缩放导数给出 $6M+4E+\varepsilon W=0$，从而 $\varepsilon=0$ 且 $F=0$，与 $\varepsilon$ 的选取矛盾。}
+    \bi{Interchanging the parts if needed, choose such a vertex $x\in X$ and set $A=N^+(x)$, $r=d_x$.}{必要时交换两侧，取这样的顶点 $x\in X$，记 $A=N^+(x)$，$r=d_x$。}
+
+    \bi{Since $w_x>0$, we may also vary this coordinate in both directions.}{由于 $w_x>0$，该坐标同样可以双向变化。}
+    \bi{Changing $w_x$ leaves $d_x$ unchanged and changes precisely the outdegrees of vertices in $Y\setminus A$, each at unit rate.}{改变 $w_x$ 时，$d_x$ 保持不变，只有 $Y\setminus A$ 中顶点的出度随之变化，变化率均为 $1$。}
+    \bi{Thus the derivative with respect to $w_x$ gives}{故对 $w_x$ 求偏导得到}
+    \begin{equation*}
+        0=\ell_x^2-2(D_Y-D_A)+2M_x+2E_x-b_X^2+\varepsilon.
+    \end{equation*}
+    \bi{Eliminating $M_x+E_x$ from \eqref{cov:root} yields}{从 \eqref{cov:root} 中消去 $M_x+E_x$，得到}
+    \begin{equation*}
+        M+2E+D+\frac{b_X^2}{2}
+        \ge\frac{1}{2}+\ell_xD_X+\frac{D_A^2}{2}+\frac{\varepsilon}{2}
+        >\frac{1}{2},
+    \end{equation*}
+    \bi{since $\ell_xD_X\ge w_x\ell_x^2>0$.}{其中严格不等式来自 $\ell_xD_X\ge w_x\ell_x^2>0$。}
+    \bi{By \eqref{cov:scale} and $2(M+E)\le F$, the left-hand side is at most $3F/2+M+E\le 2F\le 1/2$, a contradiction.}{由 \eqref{cov:scale} 和 $2(M+E)\le F$，左边至多为 $3F/2+M+E\le 2F\le 1/2$，矛盾。}
+\end{proof}

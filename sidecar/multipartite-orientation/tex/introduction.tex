@@ -1,0 +1,86 @@
+\section{\bi{The density problem}{密度问题}}\label{sec:introduction}
+
+\bi{A tetrahedron $\Kfour$ consists of the four triples on four distinct vertices.}{四面体 $\Kfour$ 由四个互异顶点上的全部四个三元组组成。}
+\bi{How many triples can one take on $n$ vertices without forming a tetrahedron?}{在 $n$ 个顶点上，至多能选出多少个三元组而不形成四面体？}
+\bi{Turán's conjecture~\cite{turan} asserts that}{Turán 猜想~\cite{turan} 断言}
+\begin{equation}\label{eq:conjecture}
+    \pi(\Kfour)=\lim_{n\to\infty}\frac{\operatorname{ex}_{3}(n,\Kfour)}{\binom{n}{3}}=\frac{5}{9}.
+\end{equation}
+\bi{The limit exists by averaging over induced subgraphs of each smaller order.}{对较小阶数的诱导子图取平均，可知极值密度随阶数不增，故极限存在。}
+\bi{For the lower bound, take three nearly equal parts in cyclic order, all triples meeting all three parts, and all triples with two points in a part and one in its successor.}{下界来自如下构造。将顶点尽量等分为按循环排列的三部，取与三部都相交的全部三元组，再取由同一部的两个点与下一部的一个点组成的全部三元组。}
+\bi{The unrestricted problem remains open.}{一般情形仍然开放。}
+\bi{The seven-vertex certificate of Jeong, Park, Im, Lee and Yang~\cite[Theorem~1.1]{jeong} gives the upper bound in}{Jeong、Park、Im、Lee 和 Yang 的七点证书~\cite[定理~1.1]{jeong} 给出下式的上界。}
+\begin{equation*}
+    \frac{5}{9}\le \pi(\Kfour)\le
+    \frac{14993367693127837}{26880000000000000}<0.557789.
+\end{equation*}
+
+\bi{We study the following way to choose triples.}{本文研究一种借助定向图选取三元组的方法。}
+\bi{An oriented graph $D$ has no loops and at most one arc on each unordered pair.}{定向图 $D$ 无自环，每个无序点对上至多有一条弧。}
+\bi{Call a triple \emph{eligible} if the orientation it induces has neither an isolated vertex nor a vertex pointing to both other vertices.}{若三元组所诱导的定向中既无孤立点，也没有指向其余两点的顶点，就称该三元组\emph{合格}。}
+\bi{On a complete multipartite graph there are no arcs within a part and exactly one arc on each pair in different parts.}{在定向完全多部图中，同部点对之间无弧，异部点对之间恰有一条弧。}
+\bi{The direction may vary from pair to pair even between the same two parts.}{即使固定两部，部间各点对的弧向也可以不同。}
+
+\bi{In the convention of Razborov~\cite{raz}, the eligible triples form the complement of the Fon-der-Flaass construction.}{按 Razborov~\cite{raz} 的约定，合格三元组构成 Fon-der-Flaass 构造的补图。}
+\bi{This convention reverses all arcs in the original definition~\cite{fdf}.}{这一约定将原定义~\cite{fdf} 中的所有弧反向。}
+\bi{A set of four vertices carries four eligible triples precisely when it induces a directed four-cycle.}{四个顶点上的四个三元组全部合格，当且仅当这四点诱导一个有向四圈。}
+\bi{We allow such cycles and delete eligible triples until every cycle of this kind has lost at least one of its four triples.}{我们允许这种四圈出现，再从合格三元组中删边，使每个这样的四圈至少失去一个三元组。}
+\bi{The choice of deletions is arbitrary.}{满足这一条件的删法可以任意选取。}
+
+\subsection{\bi{Weighted formulation}{加权表述}}
+
+\bi{A template $H$ on a finite set $V$ is a set of three-element multisets of labels from $V$.}{有限标签集 $V$ 上的模板 $H$ 是一族无序三元多重集。}
+\bi{To test eligibility, put a separate vertex at each position, with no arc between copies of one label and the arc of $D$ between copies of different labels whenever that arc exists.}{检验合格性时，每个位置对应一个独立的顶点，同标签副本间无弧，不同标签的副本间照搬 $D$ 中相应点对的弧或无弧关系。}
+\bi{In particular, $iij$ is eligible exactly when $i\to j$, and $iii$ is never eligible.}{特别地，$iij$ 合格当且仅当 $i\to j$，而 $iii$ 总不合格。}
+\bi{We call $H$ tetrahedron-free if every four positions, with any labels, have a three-position subset whose multiset does not belong to $H$.}{若任意四个位置无论如何赋予标签，总能删去一个位置使余下的三元多重集不属于 $H$，则称 $H$ 无四面体。}
+\bi{This is equivalent to requiring all blow-ups of $H$ to be tetrahedron-free, since four positions can be realised by four distinct copies.}{这等价于 $H$ 的全部放大图都无四面体，因为任意四个位置均可由四个互异副本实现。}
+
+\bi{Give label $i$ a weight $w_i\ge 0$, with $\sum_i w_i=1$.}{赋予标签 $i$ 权重 $w_i\ge 0$，且 $\sum_i w_i=1$。}
+\bi{Write $s_i=\sum_{j:i\to j}w_j$.}{记 $s_i=\sum_{j:i\to j}w_j$。}
+\bi{The probabilities that three independent labels form an edge and that two independent labels are adjacent are respectively}{三次独立抽取标签得到边的概率和两次独立抽取得到相邻点对的概率分别为}
+\begin{equation}\label{eq:mass}
+    p=6\sum_{\substack{\{i,j,k\}\in H\\|\{i,j,k\}|=3}}w_iw_jw_k
+       +3\sum_{iij\in H}w_i^2w_j,
+    \qquad
+    \rho=2\sum_i w_i s_i .
+\end{equation}
+\bi{Here and below $H$ contains only eligible triples, and each multiset in a sum is counted once.}{下文均假设 $H$ 只含合格三元组，求和时每个多重集只计一次。}
+
+\begin{theorem}[\bi{Complete multipartite case}{完全多部情形}]\label{thm:multi}
+\bi{If $D$ is an orientation of a complete multipartite graph and $H$ is a tetrahedron-free template of eligible triples, then $p\le 5/9$.}{若 $D$ 是完全多部图的定向且 $H$ 是由合格三元组组成的无四面体模板，则 $p\le 5/9$。}
+\bi{Equality holds if and only if, on the positive support, there are exactly three parts of weight $1/3$ each, every $s_i$ is $1/3$, and $H$ contains every eligible triple.}{等号成立当且仅当在正权支撑上恰有三部且各重 $1/3$，每个 $s_i$ 都等于 $1/3$，并且 $H$ 包含全部合格三元组。}
+\end{theorem}
+
+\begin{theorem}[\bi{Dense case}{稠密情形}]\label{thm:dense}
+\bi{For any oriented graph $D$, if $\rho\ge 33/50$ and $H$ is a tetrahedron-free template of eligible triples, then $p\le 5/9$.}{对任意定向图 $D$，若 $\rho\ge 33/50$ 且 $H$ 是由合格三元组组成的无四面体模板，则 $p\le 5/9$。}
+\bi{Equality holds precisely when the underlying graph on the positive support is complete tripartite and the equality conditions of \Thm{thm:multi} hold there.}{取等当且仅当正权支撑上的底图为完全三部图，并满足\Thm{thm:multi} 的等号条件。}
+\end{theorem}
+
+\begin{theorem}[\bi{Three-colourable case}{可三着色情形}]\label{thm:colour}
+\bi{If the underlying graph of $D$ is three-colourable and $H$ is a tetrahedron-free template of eligible triples, then $p\le 5/9$.}{若 $D$ 的底图可三着色且 $H$ 是由合格三元组组成的无四面体模板，则 $p\le 5/9$。}
+\bi{All three pairs of colour classes may have missing arcs.}{三个色类之间的任何一对都允许缺弧。}
+\end{theorem}
+
+\bi{For a simple $3$-graph $H$ all its edges use distinct labels.}{若 $H$ 是简单三图，则每条边的三个标签互异。}
+\bi{Under any one of these hypotheses we obtain the stronger finite inequality}{在上述任一定理的假设下，简单三图满足更强的有限不等式}
+\begin{equation}\label{eq:finite}
+    6\sum_{\{i,j,k\}\in H} w_iw_jw_k+3\sum_i w_i^2s_i\le\frac{5}{9}.
+\end{equation}
+\bi{In particular, for equal weights on $n$ vertices, $6|H|/n^3+3\rho/(2n)\le 5/9$.}{特别地，$n$ 个顶点等权时有 $6|H|/n^3+3\rho/(2n)\le 5/9$。}
+\bi{We prove the correction term and the passage to ordinary density in \Sec{sec:bound}.}{\Sec{sec:bound} 将证明此修正项并说明如何转回普通边密度。}
+
+\subsection{\bi{Relation to previous bounds}{与已有上界的关系}}
+
+\bi{Razborov~\cite[Theorem~2.3]{raz} obtained the corresponding asymptotic bound for the full set of eligible triples in the absence of induced directed four-cycles, when the underlying graph is complete multipartite or has edge density at least $2/3-\varepsilon$ for some absolute $\varepsilon>0$.}{在定向图无诱导有向四圈的前提下，若底图为完全多部图或其边密度至少为 $2/3-\varepsilon$（某个绝对常数 $\varepsilon>0$），Razborov~\cite[定理~2.3]{raz} 已对全部合格三元组证明相应的渐近上界。}
+\bi{His introduction also notes that induced directed four-cycles of density $o(1)$ are harmless.}{该文引言还指出，诱导有向四圈的密度为 $o(1)$ 时仍可应用其论证。}
+\bi{In these settings the bound persists under arbitrary deletions by monotonicity.}{在这些情形下，由单调性可知任意继续删边都保持上界。}
+\bi{Here induced four-cycles may have positive density, and the density of all eligible triples can then exceed $5/9$.}{本文允许诱导有向四圈具有正密度，此时全部合格三元组的密度可以超过 $5/9$。}
+\bi{The main issue is to prove that deletions forced by the four-cycles always offset this possible excess.}{问题的关键在于证明四圈迫使我们删去的边总能抵消可能的超额。}
+
+\bi{We use the four-cycle criterion in \Sec{sec:cycle} to turn the deletions into a cover.}{\Sec{sec:cycle} 借助四圈判据把删边问题化为覆盖问题。}
+\bi{The weighted estimate in \Sec{sec:cover} is the main step in all three proofs.}{\Sec{sec:cover} 的加权估计是三项证明的共同核心。}
+\bi{The complete multipartite argument uses only paths in the cover.}{完全多部情形的覆盖只用到路。}
+\bi{For the dense case, pairs in the cover account for errors in an approximate tripartition.}{在稠密情形中，覆盖中的点对用来计入近似三部划分的误差。}
+\bi{The three-colourable case uses the same estimate on several choices of two sets, followed by a finite calculation with integer intervals in Appendix~\ref{sec:certificate}.}{可三着色情形对若干种不同的点集选择应用同一估计，最后使用附录~\ref{sec:certificate} 中的有限整数区间计算。}
+\bi{The example in \Sec{sec:example} distinguishes the hypotheses from earlier results even if one is free to change the orientation.}{\Sec{sec:example} 的例子说明，即使允许改选定向，本文的适用范围也可超出先前定理的假设。}
+\bi{References to numbered results of Razborov in~\cite{raz,forbidden} use the indicated preprint versions.}{本文引用 Razborov 的文献~\cite{raz,forbidden} 时，结论编号均按所列预印本版本。}
