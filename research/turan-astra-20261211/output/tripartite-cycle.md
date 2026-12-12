@@ -56,7 +56,7 @@ $$
 
 设 $w=(t+y-h)_+$，$k=\min(a,2w)$。由 (1)，$Z\ge B_h(t+y,k)-2w E_S$。因此 $b>c$ 时，对任意已证下界 $Z_{\min}\le Z$ 必有
 $$
-[B_h(t+y,k)-G](b-c)
+\bigl(B_h(t+y,k)-G\bigr)(b-c)
 < (2w-b+c)_+(G-Z_{\min}).
 \tag{3}
 $$
