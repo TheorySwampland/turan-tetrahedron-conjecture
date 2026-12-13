@@ -7,7 +7,7 @@
 * [题目登记](../../../../research-task/problem/turan/status.toml) 在 `04c8d54a0360cb69a1a367f75580c1c4d5343076` 的 SHA-256 为 `f9a2e8a5822a3d2120813a83d28a6997d890be9ff79a66b38094f7dbad5560c2`。目标是普通简单无四面体三图的渐近边密度能否严格超过 $5/9$。等价的无界阶数有限判据是存在 $54|E|>5n^3$ 的无四面体简单三图。有限的 $|E|/\binom n3>5/9$ 不够。
 * [旧单元题卡](../../research/weighted-template-counterexample/input/atlas/card.md) 所指 B010-R1-01 固定于 `ebfd7a6c56e187998f9bf6cad60afcc0a643c7b9`。旧单元采用本仓 `4779c93004c60bfbced49acf5917e526d3f1f4a6` 的 [statement](../../research/weighted-template-counterexample/input/statement.md)、[foundation](../../research/weighted-template-counterexample/work/foundation.md) 和 [structure](../../research/weighted-template-counterexample/work/structure.md)。前两份给出四位置条件与放大计数，后者的带权竞赛图部分只作已知子类对照。没有把有限搜索、扩张排除、数值拟合或未定候选引入证明。
 * [本轮入口](../../research/turan-astra-20261211/ENTRY.md)、[题意](../../research/turan-astra-20261211/input/README.md)、[查重底稿](../../research/turan-astra-20261211/input/literature.md) 及[研究交接](../../research/turan-astra-20261211/README.md) 核对到 `19ab2bd560d77bd1f93f2bad7113903597b5cf4c`。主线限于完全多部、稠密和可三着色三项，后两项共用同一两组估计。收束后未加入 `450a0236237753bc6437908eae1b6ad687050aa3` 的另一独立部应用或其程序。
-* 以下三份查重和复核记录不在其仓的版本跟踪中，按实际内容固定。审阅时的 SHA-256 分别为 [discrete](../../../../research-discussion/zoo/lean/screen/discrete.md) 的 `81a7a2b77350eb105d808a77473f7dde879183ce0004cea408b259d80d667624`、[partial-discrete](../../../../research-discussion/zoo/lean/review/partial-discrete.md) 的 `5a0386672deb6c40f4894f204322c9c0a3bddf357c6cb82e2520cef988461989` 及 [discrete-update](../../../../research-discussion/zoo/lean/review/discrete-update.md) 的 `f761e75d7861cfbf3be9a16b12494aa91669a8b6dfef7ccc0dd0723ffa8f664e`。最后一份复核范围是最初的二步路不等式、完全多部应用及五标签区分，不能据此声称后续各章也在该复核之内。
+* 以下三份查重和复核记录不在其仓的版本跟踪中，按实际内容固定。审阅时的 SHA-256 分别为 [discrete](../../../../research-task/task/research-swarm/lean/screen/discrete.md) 的 `81a7a2b77350eb105d808a77473f7dde879183ce0004cea408b259d80d667624`、[partial-discrete](../../../../research-task/task/research-swarm/lean/review/partial-discrete.md) 的 `5a0386672deb6c40f4894f204322c9c0a3bddf357c6cb82e2520cef988461989` 及 [discrete-update](../../../../research-task/task/research-swarm/lean/review/discrete-update.md) 的 `f761e75d7861cfbf3be9a16b12494aa91669a8b6dfef7ccc0dd0723ffa8f664e`。最后一份复核范围是最初的二步路不等式、完全多部应用及五标签区分，不能据此声称后续各章也在该复核之内。
 
 ## 证明来源
 
@@ -30,7 +30,7 @@
 
 ## 形式化界线
 
-[竞赛图工程](../../research/weighted-tournament-lean/ENTRY.md) 的初始化提交为 `9deac09d098d5f6f8e3e04cbf735fa018e808876`。按[已有状态](../../../../research-discussion/zoo/lean/STATUS.state.md)与[前次复核](../../../../research-discussion/zoo/lean/review/partial-discrete.md)，下列未提交文件曾由原实施者编译。以下是只读源码对应关系，未在本次重建工程，未重新作公理检查，未运行 Comparator。
+[竞赛图工程](../../research/weighted-tournament-lean/ENTRY.md) 的初始化提交为 `9deac09d098d5f6f8e3e04cbf735fa018e808876`。按[已有状态](../../../../research-task/task/research-swarm/lean/STATUS.state.md)与[前次复核](../../../../research-task/task/research-swarm/lean/review/partial-discrete.md)，下列未提交文件曾由原实施者编译。以下是只读源码对应关系，未在本次重建工程，未重新作公理检查，未运行 Comparator。
 
 | 文件 | 审阅快照 SHA-256 | 实际范围 |
 | --- | --- | --- |
