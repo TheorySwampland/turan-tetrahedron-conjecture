@@ -30,7 +30,7 @@
 
 ## 形式化界线
 
-[竞赛图工程](../../research/weighted-tournament-lean/ENTRY.md) 的初始化提交为 `9deac09d098d5f6f8e3e04cbf735fa018e808876`。按[已有状态](../../../../research-task/task/research-swarm/lean/STATUS.state.md)与[前次复核](../../../../research-task/task/research-swarm/lean/review/partial-discrete.md)，下列未提交文件曾由原实施者编译。以下是只读源码对应关系，未在本次重建工程，未重新作公理检查，未运行 Comparator。
+[竞赛图工程](https://github.com/ACACIA0047/turan-tetrahedron-conjecture/blob/9deac09d098d5f6f8e3e04cbf735fa018e808876/research/weighted-tournament-lean/ENTRY.md) 的初始化提交为 `9deac09d098d5f6f8e3e04cbf735fa018e808876`。按[已有状态](../../../../research-task/task/research-swarm/lean/STATUS.state.md)与[前次复核](../../../../research-task/task/research-swarm/lean/review/partial-discrete.md)，下列未提交文件曾由原实施者编译。以下是只读源码对应关系，未在本次重建工程，未重新作公理检查，未运行 Comparator。
 
 | 文件 | 审阅快照 SHA-256 | 实际范围 |
 | --- | --- | --- |
