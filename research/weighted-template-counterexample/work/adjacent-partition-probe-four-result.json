@@ -3,7 +3,7 @@
     "cpu_seconds": 10.2,
     "wall_seconds": 20,
     "seed": 963041,
-    "output": "/Users/Reiko/Project/Research/turan-tetrahedron-conjecture/research/weighted-template-counterexample/work/adjacent-partition-probe-four-result.json"
+    "output": "/Users/Reiko/Project/Research/Topic/turan-tetrahedron-conjecture/research/weighted-template-counterexample/work/adjacent-partition-probe-four-result.json"
   },
   "objective": "Original old-I energy relaxation; minimum over all 15 partitions; original core offset retained",
   "family_count": 70,

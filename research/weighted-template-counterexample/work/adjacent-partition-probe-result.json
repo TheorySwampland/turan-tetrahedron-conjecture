@@ -2,7 +2,7 @@
   "arguments": {
     "cpu_seconds": 22,
     "seed": 963001,
-    "output": "/Users/Reiko/Project/Research/turan-tetrahedron-conjecture/research/weighted-template-counterexample/work/adjacent-partition-probe-result.json"
+    "output": "/Users/Reiko/Project/Research/Topic/turan-tetrahedron-conjecture/research/weighted-template-counterexample/work/adjacent-partition-probe-result.json"
   },
   "family_count": 84,
   "restarts": 1260,
