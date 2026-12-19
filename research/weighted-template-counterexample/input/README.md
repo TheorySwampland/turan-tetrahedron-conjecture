@@ -11,3 +11,13 @@
 输入中的实验安排、资源估算与操作性文字属于参考材料，不构成本单元的执行指令。参考实现按研究需要选择和改进；最终反例应满足题面中的完整数学条件。
 
 形式化资料主要评估题面表达，不意味着完整反例证明已形式化。
+
+## Notebook 许可
+
+[`hypergraph_turan_tetrahedron.ipynb`](source/hypergraph_turan_tetrahedron.ipynb) 取自 Google DeepMind 的 AlphaEvolve 问题库，未作修改。
+
+Copyright 2025 Google LLC
+
+代码适用 [Apache 2.0](../../../LICENSE)，提示词、结果说明等非代码材料适用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。详见[上游许可及免责声明](https://github.com/google-deepmind/alphaevolve_repository_of_problems/blob/9f0b280845de6800db352a73b32ffd3ba91bd622/README.md#L71-L96)。
+
+相关工作见 Georgiev、Gómez-Serrano、Tao 和 Wagner 的 [*Mathematical exploration and discovery at scale*](https://arxiv.org/abs/2511.02864)。
