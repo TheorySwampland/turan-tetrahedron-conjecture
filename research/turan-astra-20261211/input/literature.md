@@ -1,6 +1,6 @@
 # 文献核对
 
-启动检索日为 2026-12-12 UTC。以[本机查重](https://github.com/ACACIA0047/research-discussion/blob/48635fc7a2c0ff234e3374008383b6339b62786a/zoo/lean/screen/discrete.md)所列机构、版本和定理为基线。下列版本中未定位到精确解决本题的结果，不能由检索推出不存在其他解答。
+启动检索日为 2026-12-12 UTC。以[本机查重](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/lean/screen/discrete.md)所列机构、版本和定理为基线。下列版本中未定位到精确解决本题的结果，不能由检索推出不存在其他解答。
 
 ## 普通密度
 
